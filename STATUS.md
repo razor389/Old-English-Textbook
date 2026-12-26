@@ -1,5 +1,9 @@
 # Status
 
+## Practice revision · 26 December 2026
+
+[Unit 2](typesetting/ch02/README.md) is complete in standalone form. [Independent review](docs/revisions/practice-2026-12/ch02-review.md) covers 61 tasks and 34 pages. The next checkpoint will integrate Units 2 and 3 in both volumes and the glossary inventories.
+
 ## Editorial audit · 26 December 2026
 
 The [course audit](docs/audits/course-2026-12/README.md) is complete. Its [findings](docs/audits/course-2026-12/findings.md) and [Gothic comparison](docs/audits/course-2026-12/lambdin.md) inform the next requested revisions. All 644 Cook prompts agree with the archived transcriptions. The review identified corrections to teaching, grading and assessment records. The 19 follow-ups in Beads cover individual units and glossary lookup. No lesson, contract, register or accepted PDF was changed by this audit.

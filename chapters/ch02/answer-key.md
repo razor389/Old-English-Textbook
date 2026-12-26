@@ -2,13 +2,13 @@
 
 ## Reading the models
 
-Models use the selected spellings of the lesson. An evidence-supported alternative listed there is valid Old English; where an exercise requests the selected form, distinguish that validity from showing recall of the stated target. Different word order is acceptable when the same cases, agreement, reference and meaning remain clear. Keep the required quantity marks and **ę**.
+The models use the selected spellings. Alternatives listed in the lesson are valid. Retain the requested form when practising that particular paradigm. Other word orders are possible if case, agreement and meaning remain clear. Keep the length marks and **ę**.
 
-A complete verb paradigm includes all three singular and all three plural persons in both tenses. In the compact tables below, the plural row explicitly serves all three persons; dual subjects use that row too. A preterite ending in **-e** usually has both a first- and a third-singular analysis in these paradigms. Pronouns or context determine which is meant.
+A complete paradigm includes three singular and three plural persons in each tense. A plural row also serves dual subjects. In the preterite the subject distinguishes first from third singular.
 
-Infinitive/participle columns are lookup aids, not tests of nonfinite recall or syntax. The six first-/second-person genitives and all **nabban** forms are recognition material. The source-reading help may be consulted throughout its exercises. This key is newly authored; it is not Cook’s own answer key.
+Use the principal parts for lookup and the local help for the source reading. The first- and second-person genitives and **nabban** are for recognition. These models are new teaching material.
 
-## 9. Pronoun practice
+## Pronoun practice
 
 <!-- item: NEW-U02-P01 -->
 <!-- key: KEY-NEW-U02-P01 -->
@@ -30,7 +30,7 @@ The dative may mean “to/for me” or “to/for you” in a suitable constructi
 <!-- item: NEW-U02-P03 -->
 <!-- key: KEY-NEW-U02-P03 -->
 
-3. **Wē, ūs, ūs**; **gē, ēow, ēow**, in nominative–dative–accusative order. The supplied context asks for ordinary plural forms, rather than the explicitly dual forms.
+3. **Wē, ūs, ūs** and **gē, ēow, ēow**, in nominative, dative and accusative order. All six pronouns change. The verb remains plural.
 
 <!-- item: NEW-U02-P04 -->
 <!-- key: KEY-NEW-U02-P04 -->
@@ -40,10 +40,10 @@ The dative may mean “to/for me” or “to/for you” in a suitable constructi
 | Gender | Nominative | Dative | Accusative |
 |---|---|---|---|
 | Masculine | hē | him | hine |
-| Feminine | hēo | hiere | hīe |
 | Neuter | hit | him | hit |
+| Feminine | hēo | hiere | hīe |
 
-Grammatical gender governs the choice. English “it” alone does not determine which row an Old English antecedent requires.
+**Dæg** takes the masculine row, **hof** the neuter and **eorðe** the feminine. Both **dæg** and **hof** take dative **him**. An English “it” could refer to any of the three.
 
 <!-- item: NEW-U02-P05 -->
 <!-- key: KEY-NEW-U02-P05 -->
@@ -55,7 +55,7 @@ Grammatical gender governs the choice. English “it” alone does not determine
 
 6. **Mīn**: first singular; **ðīn**: second singular; **uncer**: first dual; **incer**: second dual; **ūre**: first plural; **ēower**: second plural. All are given genitives. This recognition answer does not require composing possessive-adjective phrases.
 
-## 10. Verb forms
+## Class I practice
 
 <!-- item: NEW-U02-F01 -->
 <!-- key: KEY-NEW-U02-F01 -->
@@ -79,22 +79,24 @@ Grammatical gender governs the choice. English “it” alone does not determine
 <!-- item: NEW-U02-F03 -->
 <!-- key: KEY-NEW-U02-F03 -->
 
-3. Present 2 singular **cyst**; present 3 singular **cyst**; preterite 2 singular **cystest**; preterite 1/2/3 plural **cyston**. The two present cells coincide; their persons do not. The full stem’s **ss** is not retained in these contracted/dental combinations.
+3. **Ðū cyst hine. Hē cyst ðē.** You kiss him. He kisses you. In the past, **Ðū cystest hine. Hē cyste ðē.** With a plural subject, **Hīe cyssað ðē. Hīe cyston ðē. Wē cyston ðē. Gē cyston ðē.** The subject distinguishes the two persons of **cyst** and all three of **cyssað** and **cyston**. The preterite **cyste** may be first or third singular. The person kissed remains singular.
 
 <!-- item: NEW-U02-F04 -->
 <!-- key: KEY-NEW-U02-F04 -->
 
-4. **Sęttan**: present 1 singular **sętte**; preterite 1 singular **sętte**; preterite all plural **sętton**. **Sęndan**: present 1 singular **sęnde**; preterite 1 singular **sęnde**; preterite all plural **sęndon**. The identical singular forms need different tense labels. Neither past takes another written dental.
+4. Today **sętte, sęnde**. Yesterday **sętte, sęnde**. With “we”, plural “you” and “they”, **sętton, sęndon** throughout. Only the time given distinguishes these first-person singular forms. Keep **tt** in **sętton** and **nd** in **sęndon**.
 
 <!-- item: NEW-U02-F05 -->
 <!-- key: KEY-NEW-U02-F05 -->
 
-5. **Lǣdan**: present 2 singular **lǣtst**; present 3 singular **lǣtt**; preterite 2 singular **lǣddest**. **Mētan**: **mētst, mētt, mēttest** in the same order. Third-singular **lǣt/mēt** are valid final-**t** alternatives. The long vowels remain long in every requested form; the past of **lǣdan** has **dd**, that of **mētan** **tt**.
+5. **Lǣtst, mētst**. With “he”, **lǣtt, mētt**. In the past with “you”, **lǣddest, mēttest**. Compare the **d** of **lǣdan** with the **t** of **mētan**. Final **lǣt, mēt** are also valid in the third singular.
 
 <!-- item: NEW-U02-F06 -->
 <!-- key: KEY-NEW-U02-F06 -->
 
 6. **Īecan**: present 1 singular **īece**; present 3 singular **īecð**; preterite 1 singular **īecte**. **Gierwan**: **gierwe, giereð, gierede** in the same order. Preserve the selected **w** in the first form and its absence in the other two. No sentence frame for “increase” or “prepare” is being tested.
+
+## 9. Further Class I practice
 
 <!-- item: NEW-U02-F07 -->
 <!-- key: KEY-NEW-U02-F07 -->
@@ -108,7 +110,7 @@ Grammatical gender governs the choice. English “it” alone does not determine
 | 3 sg. | geręst | geręste |
 | 1–3 pl. | geręstað | geręston |
 
-**Hē geręste hine**, “he rested himself/he rested”. **Hē** is nominative, **hine** accusative and coreferential with it. Contracted present 2 singular **geręst** is also valid; the table selects **geręstest**. Past **geręste** has one **t**, and its spelling alone permits first or third singular.
+**Hē geręst hine**, “he rests”. The object **hine** refers back to the subject **hē**. Keep the accusative even when English omits “himself”. The selected second singular is **geręstest**, also contracted to **geręst**.
 
 <!-- item: NEW-U02-F08 -->
 <!-- key: KEY-NEW-U02-F08 -->
@@ -127,7 +129,7 @@ Grammatical gender governs the choice. English “it” alone does not determine
 <!-- item: NEW-U02-F09 -->
 <!-- key: KEY-NEW-U02-F09 -->
 
-9. Present 2 singular **gewyrcst**; present 3 singular **gewyrcð**. Preterite: 1 singular **geworhte**, 2 singular **geworhtest**, 3 singular **geworhte**. Retain **ge-** and the past **worht-** stem. This is the paradigm of **gewyrcean**, not a general transformation licensed for every prefixed verb.
+9. **Gewyrcst, gewyrcð**. In the past **geworhtest, geworhte**. With “I” again **geworhte**. First and third singular share the preterite. Retain **ge-** and the changed stem **worht-**.
 
 <!-- item: NEW-U02-F10 -->
 <!-- key: KEY-NEW-U02-F10 -->
@@ -153,6 +155,8 @@ Grammatical gender governs the choice. English “it” alone does not determine
 
 **Wit nęriað**, “we two save”; **ðū nęredest**, “you saved”. Retain present **i** in the first singular and plural, but not in **nęrest/nęreð** or the selected past **nęred-**. Dual **wit** takes the plural verb.
 
+## 10. Classes II and III. Principal parts
+
 <!-- item: NEW-U02-F13 -->
 <!-- key: KEY-NEW-U02-F13 -->
 
@@ -165,7 +169,7 @@ Grammatical gender governs the choice. English “it” alone does not determine
 | 3 sg. | lufað | lufode |
 | 1–3 pl. | lufiað | lufodon |
 
-The present second-singular ending contains **a**, **-ast**; the preterite has **o**, **-od-**. Its infinitive **-ian** does not justify Class I **-est/-ede**. **Lufedon** is a valid source plural alternative; **lufodon** is the selected target.
+**Lufast, lufodest** beside **nęrest, nęredest**. Class II has **-ast** and **-od-** where this Class I verb has **-est** and **-ed-**. Both infinitives end in **-ian**. Cook also gives plural **lufedon** beside **lufodon**.
 
 <!-- item: NEW-U02-F14 -->
 <!-- key: KEY-NEW-U02-F14 -->
@@ -184,7 +188,7 @@ The present second-singular ending contains **a**, **-ast**; the preterite has *
 | 3 sg.: hē / hēo / hit | hæfð | hæfde |
 | 1–3 pl.: wē / gē / hīe | habbað | hæfdon |
 
-Each slash-separated pronoun has the verb printed in its row. The third singular may use any appropriate **hē/hēo/hit**; the plural row represents each of first, second and third person. Source variants **hafast, hafað, hæbbað** remain valid. The requested paradigm is affirmative; **næbbe** is a negative form.
+**Ic hæfde, hē hæfde**. The verb alone leaves the person uncertain. **Næfde** would make the statement negative. **Hafast, hafað, hæbbað** are valid present alternatives.
 
 <!-- item: NEW-U02-F16 -->
 <!-- key: KEY-NEW-U02-F16 -->
@@ -198,7 +202,7 @@ Each slash-separated pronoun has the verb printed in its row. The third singular
 | 3 sg. | leofað | lifde |
 | 1–3 pl. | libbað | lifdon |
 
-Keep **libb-** in the selected first singular/plural present, **leof-** in the other present singular persons, and **lifd-** in the past. **Lifiað** is a valid alternative present plural; the selected table is not a regular **lufian** paradigm.
+**Leofað, libbað** become **lifde, lifdon**. Compare three stems, **leof-, libb-, lifd-** (past **lif-** with dental **d**). The present third singular in **-að** is easily mistaken for a plural. **Lifiað** is also a valid plural.
 
 <!-- item: NEW-U02-F17 -->
 <!-- key: KEY-NEW-U02-F17 -->
@@ -212,7 +216,7 @@ Keep **libb-** in the selected first singular/plural present, **leof-** in the o
 | 3 sg. | sægð | sægde |
 | 1–3 pl. | sęcgað | sægdon |
 
-Documented alternatives include **sęgst/sagast**, **sęgð/sagað**, plural **sęcgeað**, and the past series **sǣde, sǣdest, sǣdon**. Use a source-supported series and preserve its quantities. No indirect-speech construction is being tested.
+**Sægð, sægst** become **sægde, sægdest**. Keep the past dental in both forms. Other present forms include **sęgð, sagað** and **sęgst, sagast**, with plural **sęcgeað**. The alternative past is **sǣde, sǣdest, sǣdon**.
 
 <!-- item: NEW-U02-F18 -->
 <!-- key: KEY-NEW-U02-F18 -->
@@ -226,7 +230,7 @@ Documented alternatives include **sęgst/sagast**, **sęgð/sagað**, plural **s
 | 3 sg. | hygð | hogode |
 | 1–3 pl. | hycgað | hogodon |
 
-Documented alternatives include **hogast/hogað**, plural **hycgeað**, and past **hogde, hogdest, hogdon**. The full selected morphology does not itself provide an indirect question or other complement frame.
+**Hycge, hygð, hycgað** become **hogode, hogode, hogodon**. First and third singular coincide. Compare the alternative **hogde, hogde, hogdon**. The present also admits **hogast, hogað** and plural **hycgeað**.
 
 <!-- item: NEW-U02-F19 -->
 <!-- key: KEY-NEW-U02-F19 -->
@@ -270,7 +274,7 @@ The plural verb forms also occur with appropriate dual subjects. The given spell
 <!-- item: NEW-U02-C04 -->
 <!-- key: KEY-NEW-U02-C04 -->
 
-4. **Git nęriað mē. Ic hīere inc.** **Git** is nominative dual and takes plural **nęriað**; **mē** is accusative singular. In the second clause **inc** is accusative dual, the two people addressed. Singular **hīere** agrees with **ic**.
+4. **Git nęriað mē. Ic ne hīere inc.** The two addressees require a plural verb with **git**. They become the accusative dual object **inc** when **ic** is the subject. Put **ne** before the second verb.
 
 <!-- item: NEW-U02-C05 -->
 <!-- key: KEY-NEW-U02-C05 -->
@@ -295,7 +299,7 @@ The plural verb forms also occur with appropriate dual subjects. The given spell
 <!-- item: NEW-U02-C09 -->
 <!-- key: KEY-NEW-U02-C09 -->
 
-9. **Ic geręste mē. Hē geręste hine.** Subjects: nominative **ic**, **hē**. Objects: accusative **mē**, **hine**, each referring back to its subject. The past verb is identical in first and third singular; that does not make the subjects interchangeable. Natural English may omit the reflexive after “rested”.
+9. **Ic geręste mē. Hē ne geręste hine.** The subjects are **ic** and **hē**, the accusative objects **mē** and **hine** respectively. Each object refers to its own subject. The preterite is the same for both subjects. Only the second statement is negative.
 
 <!-- item: NEW-U02-C10 -->
 <!-- key: KEY-NEW-U02-C10 -->
@@ -342,7 +346,7 @@ The plural verb forms also occur with appropriate dual subjects. The given spell
 <!-- item: NEW-U02-T05 -->
 <!-- key: KEY-NEW-U02-T05 -->
 
-5. **“He made his dwelling. They performed their work. He rested himself in the dwelling.”** “Built” is suitable for **geworhte** here; “accomplished/completed” for **gefręmedon**; ordinary “rested” may omit English “himself”. **His/hiera** identify possessors, **hine** is reflexive accusative, and **on ðǣm hofe** gives a dative location. Do not translate **gefręmedon** as the separate unprefixed sense “benefited”.
+5. **“He built his dwelling. They did not perform their work. The man rested in the dwelling.”** “Made”, “complete” and “rested himself” also fit. **His** and **hiera** identify different possessors. **Ne** belongs with **gefręmedon** alone. **Hine** refers back to **se mann**, and **on ðǣm hofe** gives the location.
 
 <!-- item: NEW-U02-T06 -->
 <!-- key: KEY-NEW-U02-T06 -->
@@ -416,7 +420,7 @@ The changes are **hæfde → hæfð**, **hæfdon → habbað**, **lifdon → lib
 
 “Accordingly, then, the heavens and the earth and all their array were completed. And God then completed on the seventh day his work which he had made, and he rested himself on the seventh day from all the work which he had performed. And God blessed the seventh day and hallowed it, because on that day he ceased from his work which he created to make.”
 
-“Thus” may replace “accordingly”; “finished” may replace “completed”; “made holy/consecrated” may replace “hallowed”. English “rested” need not retain “himself”. Simple “made/performed” as well as “had made/had performed” can convey the relative past actions. Preserve the source’s distinct completing, resting, blessing and hallowing, and its final causal relation. **Hine** after hallowing refers to the day, not God.
+“Thus” may replace “accordingly”; “finished” may replace “completed”; “made holy/consecrated” may replace “hallowed”. English “rested” need not retain “himself”. Simple “made/performed” as well as “had made/had performed” can convey the relative past actions. Preserve the source’s distinct completing, resting, blessing and hallowing, and its final causal relation. In **hine gehālgode**, **hine** refers to the day.
 
 The ending deliberately remains close to **gescēop tō wyrceanne**. Cook’s own note gives “created to make”; a defensible close “created to do” may also convey the relation. The understood maker/doer is God. Neither “created and made” nor “finished creating” translates that relation as stated. The learner may consult the supplied explanation; independent mastery of this infinitive, the relative clauses or the passive is not being assessed. [1]
 

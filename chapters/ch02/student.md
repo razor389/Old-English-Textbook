@@ -1,10 +1,10 @@
 # Unit 2. Personal pronouns and weak indicative verbs
 
-This unit completes the personal-pronoun tables begun in Unit 1 and introduces the present and preterite indicative of weak verbs. Learn the finite forms in the tables, together with their stem changes. The six first- and second-person genitives and the negative verb **nabban** are for recognition. Infinitive and participle citations are available for lookup; their uses in sentences come later.
+Unit 1 introduced the subject pronouns. Here we add the other cases and the present and preterite indicative of weak verbs. Recognize the first- and second-person genitives and the negative verb **nabban**. The infinitives and participles in §8 are for dictionary use.
 
 ## 1. Personal pronouns
 
-The tables repeat the subject forms learned in Unit 1 and add the other cases. First person identifies the speaker; second person, the addressee; third person, someone or something else. The first and second persons also have a **dual**, explicitly referring to two. As in Unit 1, a dual subject takes a **plural verb form**; there is no separate dual verb ending. Use the dual when an exercise requests “we two” or “you two”; ordinary plurals can also include two. [1]
+The first person names the speaker, the second the person addressed. The **dual** specifies two. Both dual and plural subjects take a plural verb. Use the dual for “we two” and “you two”. A plural can also include two. [1]
 
 <!-- teaching: NEW-U02-PAR-ic NEW-U02-PAR-thu NEW-U02-PAR-he NEW-U02-VOC-ic NEW-U02-VOC-thu NEW-U02-VOC-he NEW-U02-GRAM-personal-pronouns NEW-U02-GRAM-personal-genitive-citation NEW-U02-GRAM-dual-agreement -->
 
@@ -35,29 +35,57 @@ The tables repeat the subject forms learned in Unit 1 and add the other cases. F
 | Dative | him | him | hiere | him |
 | Accusative | hine | hit | hīe | hīe |
 
-Recognize **mīn, uncer, ūre, ðīn, incer, ēower** as genitives of the persons and numbers shown. Their corresponding possessive adjectives have endings not yet taught. Do not use this table alone to form attributive “my”, “your” or “our” phrases. Review the nominatives; learn the new dative, accusative and third-person genitive cells for the constructions below.
+Recognize **mīn, uncer, ūre** and **ðīn, incer, ēower** as genitives. The possessive adjectives corresponding to these forms have their own endings (§6 of Unit 3). Learn the dative and accusative forms and all the third-person genitives.
 
 <!-- teaching: NEW-U02-GRAM-pronoun-reference -->
 
-The nominative is the subject form. The accusative can be a direct object; the dative can name a recipient. Their spelling often coincides: **mē** and **ðē** each serve two cases. **Him** can be singular or plural; **hīe** can be feminine singular accusative or plural nominative/accusative. The sentence and its context settle the analysis.
+The nominative marks the subject, the accusative a direct object and the dative a recipient. One spelling may serve several functions. **Mē** and **ðē** can be dative or accusative, **him** singular or plural. **Hīe** can be feminine accusative singular or nominative or accusative plural.
 
-Third-person pronouns follow the grammatical gender and number of their referents. English “it” therefore need not correspond to **hit**: a feminine noun can be resumed by **hēo**, a masculine one by **hē**. Case still follows the pronoun’s role in its own clause.
+A third-person pronoun normally follows the gender and number of its antecedent. English “it” may therefore be **hē**, **hit** or **hēo**. In referring to a person the pronoun may follow natural gender. Its case depends on its function in its own clause. [1]
 
 The table selects one spelling for each cell. Cook also has **mec, ðec, ūsic, ēowic** as accusatives, **ūser** as first-person plural genitive, **hiene** beside **hine**, **hire** beside **hiere**, and **hira/heora** beside **hiera**. Other third-person spellings include **hīo/hī** for feminine nominative, **hī/hēo** for feminine accusative and plural nominative/accusative. These are reference alternatives, not extra recall requirements. Preserve the quantities in the selected forms: **hīe**, but **hine, hiere, hiera**.
 
 <!-- teaching: NEW-U02-GRAM-third-person-possessors -->
 
-Third-person genitives can be used as invariant possessors: **his**, “his/its”; **hiere**, “her”; **hiera**, “their”. Choose the form by the possessor. It does not change to agree with the possessed noun, which retains its own case and number. Thus the singular or plural of a possessed noun does not change **his**; a dative possessed noun does not turn **hiera** into **him**. These genitives precede the noun without an added article in our model phrases. [2]
+The third-person genitives **his** “his, its”, **hiere** “her” and **hiera** “their” stand before the noun without an article. Choose the form by the possessor. It remains unchanged whatever the case or number of the thing possessed. [2]
+
+### Pronoun practice
+
+Give the forms in the order requested. Name both cases where two forms coincide.
+
+<!-- item: NEW-U02-P01 -->
+
+1. Give the pronouns for the speaker, then for one person addressed. In each set name the subject first, the recipient second and the direct object last. Give the case and English meaning of each form.
+
+<!-- item: NEW-U02-P02 -->
+
+2. Repeat 1 for “we two” and “you two”. Which verb number goes with each subject?
+
+<!-- item: NEW-U02-P03 -->
+
+3. Repeat 2 for two groups of more than two people. Which pronouns change? Does the verb number change?
+
+<!-- item: NEW-U02-P04 -->
+
+4. Refer in turn to dæg “day”, hof “dwelling” and eorðe “earth”. Give the singular pronoun as subject, in the dative and as direct object. Which two nouns share a dative pronoun?
+
+<!-- item: NEW-U02-P05 -->
+
+5. Now give the same three pronoun forms for groups of people or things. Which distinctions disappear in the plural?
+
+<!-- item: NEW-U02-P06 -->
+
+6. Match these genitive forms to person and number: mīn, ðīn, uncer, incer, ūre, ēower. Use “first” or “second” person and “singular”, “dual” or “plural”.
 
 ## 2. Reading the verb tables
 
 <!-- teaching: NEW-U02-GRAM-weak-indicative-scope -->
 
-Weak verbs form their preterite with a dental element, **d** or **t**, sometimes accompanied by a stem change. The **indicative** states an action or state; the **preterite** is the past tense. The three classes below must be learned with the verb: the infinitive ending alone does not identify the class.
+Weak verbs form the preterite (past tense) with **d** or **t**, sometimes with a change of stem. Learn the class with each verb. The infinitive ending alone will not identify it.
 
-Every paradigm gives the complete singular and plural present and preterite indicative. **1–3 pl.** includes first, second and third plural; the shared plural row also supplies the form for dual subjects. In principal-part citations, **1/3 sg.** means both first and third singular. All twelve person–number–tense combinations remain explicit.
+The tables give the present and preterite indicative. In each tense **1–3 pl.** serves all three plural persons and both dual persons. In the principal parts **1/3 sg.** means first and third singular.
 
-In the selected preterite, the first and third singular coincide. Add **-st** to that form for the second singular; replace its final **-e** with **-on** for all three plural persons. The present singular distinguishes three persons, while all three plural persons coincide. Observe the actual stems and contractions; do not simply attach endings to an infinitive. [3]
+The present singular usually has three distinct forms. In the preterite the first and third singular coincide. Add **-st** to this form for the second singular. Replace the final **-e** with **-on** for the plural. [3]
 
 ## 3. Class I: long stems and dental changes
 
@@ -90,7 +118,7 @@ The basic present endings are **-e, -(e)st, -(e)ð, -að**. In the longer stems,
 | 3 sg. | sęnt | sęnde |
 | 1–3 pl. | sęndað | sęndon |
 
-**Hīeran** has ordinary **-de**. In **gefyllan**, doubled **ll** becomes single before another consonant: **gefylst, gefylð, gefylde**. The **ss/ff/pp** family has **-te** with simplification, here **cyssan → cyste**. Its contracted present second and third singular are both **cyst**. **Sęttan** retains **tt** in **sętte**; **sęndan** has **sęnde**, without an added written dental. First singular present and first/third singular preterite can consequently look alike.
+Compare **hīerde** with **gefylde**. The **ll** of **gefyllan** becomes single before a consonant, as in **gefylst, gefylð**. The **ss, ff, pp** type takes **-te** with simplification. In **cyssan** the preterite is **cyste**. The present **cyst** serves both second and third singular. In **sęttan** these persons differ, **sętst** and **sętt**. Here **sętte** may be present first singular or preterite first or third singular. Compare **sęnde**, with no additional written dental.
 
 <!-- teaching: NEW-U02-PAR-laedan NEW-U02-PAR-iecan NEW-U02-PAR-gerestan NEW-U02-PAR-metan NEW-U02-PAR-gierwan -->
 
@@ -125,6 +153,38 @@ Keep these contrasts together:
 - Before the present second/third singular endings, dental combinations give **sęntst/sęnt**, **lǣtst/lǣtt**, and **mētst/mētt**. Final **tt** can also be written **t**: **sęt, lǣt, mēt** are valid third-singular alternatives.
 - **Geręstest** is our selected second singular present; contracted **geręst** is also valid. The selected third singular is **geręst**. Do not add another **t** to the preterite **geręste**.
 - In the **rw/lw** family, **gierwan → gierede**. The selected present paradigm retains **w** in the first singular and plural, but uses **gierest, giereð** in the other singular persons. The sources also allow present forms with **w** retained or omitted; the selected paradigm is not a rule deleting every present **w**.
+
+### Class I practice
+
+<!-- teaching: NEW-U02-GRAM-active-agreement NEW-U02-GRAM-direct-object -->
+
+<!-- teaching: NEW-U02-VOC-hieran NEW-U02-VOC-gefyllan NEW-U02-VOC-cyssan NEW-U02-VOC-settan NEW-U02-VOC-sendan NEW-U02-VOC-laedan NEW-U02-VOC-iecan NEW-U02-VOC-gerestan NEW-U02-VOC-metan NEW-U02-VOC-gierwan -->
+
+The verb agrees with its subject. With **hīeran** “hear” and **cyssan** “kiss” the person heard or kissed is accusative. Use **lǣdan** “lead”, **mētan** “meet”, **īecan** “increase” and **gierwan** “prepare”. Give the selected forms from memory. One row may serve all three plural persons.
+
+<!-- item: NEW-U02-F01 -->
+
+1. Write the complete present and preterite indicative of hīeran. Group identical plural forms if you label all three persons. Then give “you two heard”.
+
+<!-- item: NEW-U02-F02 -->
+
+2. Give “you (singular) finish”, “he finishes”, “I finished” and “we finished”, using gefyllan in the sense “finish; accomplish”. Explain the difference between the present and preterite stem spellings.
+
+<!-- item: NEW-U02-F03 -->
+
+3. Complete Ðū … hine and Hē … ðē with cyssan “kiss”. Give both sentences in the present, then in the preterite. In the second sentence replace hē by hīe “they” and give both tenses again. Finally substitute wē and gē for hīe in the past. Which forms leave the person uncertain?
+
+<!-- item: NEW-U02-F04 -->
+
+4. With sęttan “put down” and sęndan “send”, give the verb forms for “I put down, I send” today, then for the same actions yesterday. Retell yesterday’s actions with “we”, “you” (plural) and “they”. What tells you the tense in the first two sets?
+
+<!-- item: NEW-U02-F05 -->
+
+5. Give the verb forms for “you lead, you meet”, addressing one person. Change “you” to “he”. Return to the first pair and put it in the past. Use lǣdan and mētan.
+
+<!-- item: NEW-U02-F06 -->
+
+6. Give the present forms of īecan and gierwan for “I”, then for “he”. Put the first pair in the past. In which of the three forms of gierwan does w remain?
 
 ## 4. Class I: irregular and short stems
 
@@ -219,7 +279,7 @@ All four surviving Class III verbs are included. Their present stem changes and 
 | 3 sg. | sægð | sægde | hygð | hogode |
 | 1–3 pl. | sęcgað | sægdon | hycgað | hogodon |
 
-Reference alternatives include **hafast, hafað, hæbbað** for **habban**; **lifian/lifiað** beside **libban/libbað**; **sęcgean/sęcgeað**, **sęgst/sagast**, **sęgð/sagað**, and past **sǣde, sǣdest, sǣdon** beside the selected **sęcgan** forms. For **hycgan**, alternatives include **hycgean/hycgeað**, **hogast/hogað**, and past **hogde, hogdest, hogdon**. They are valid forms, not extra required paradigms.
+Reference alternatives include **hafast, hafað, hæbbað** for **habban**; **lifian/lifiað** beside **libban/libbað**; **sęcgean/sęcgeað**, **sęgst/sagast**, **sęgð/sagað**, and past **sǣde, sǣdest, sǣdon** beside the selected **sęcgan** forms. The selected **hogode** follows a common Late West Saxon Class II pattern. Other forms of **hycgan** include **hycgean/hycgeað**, **hogast/hogað**, and the Class III past **hogde, hogdest, hogdon**. [7]
 
 <!-- teaching: NEW-U02-GRAM-nabban-reference -->
 
@@ -241,8 +301,6 @@ Reference alternatives include **hafast, hafað, hæbbað** for **habban**; **li
 ## 7. Using the forms
 
 The following examples are newly composed teaching material.
-
-<!-- teaching: NEW-U02-GRAM-active-agreement NEW-U02-GRAM-direct-object -->
 
 The finite verb agrees in person and number with its nominative subject. An accusative object does not control the verb. Use the object constructions specified in the vocabulary; a weak paradigm alone does not tell us which case every verb governs. [8]
 
@@ -292,7 +350,7 @@ Ordinary personal pronouns also serve reflexively, referring to the subject. Wit
 
 **And** joins clauses or predicates. When two coordinated verbs have the same subject, that subject may remain understood with the second verb. Keep each verb’s object and tense clear.
 
-**Sęcgan** can introduce direct speech: the words inside quotation marks form their own independent utterance. Pronouns inside the quotation refer to that utterance’s speaker and addressees. The construction below does not introduce indirect speech. [11]
+**Sęcgan** introduces direct speech. The quoted words form an independent utterance. The first person includes the speaker of those words. The second person names the addressee. [11]
 
 <!-- example: NEW-U02-EXAMPLE-07 -->
 
@@ -302,7 +360,7 @@ Ordinary personal pronouns also serve reflexively, referring to the subject. Wit
 
 The nouns and the article are those of Unit 1. The following verb senses and constructions are used here. The four entries marked **forms only** are practised as morphology; their complement constructions are not assigned.
 
-<!-- teaching: NEW-U02-VOC-hieran NEW-U02-VOC-gefyllan NEW-U02-VOC-cyssan NEW-U02-VOC-settan NEW-U02-VOC-sendan NEW-U02-VOC-laedan NEW-U02-VOC-iecan NEW-U02-VOC-gerestan NEW-U02-VOC-metan NEW-U02-VOC-gierwan NEW-U02-VOC-sellan NEW-U02-VOC-gewyrcean NEW-U02-VOC-gefremman NEW-U02-VOC-efnan NEW-U02-VOC-nerian NEW-U02-VOC-lufian NEW-U02-VOC-gebletsian NEW-U02-VOC-gehalgian NEW-U02-VOC-habban NEW-U02-VOC-libban NEW-U02-VOC-secgan NEW-U02-VOC-hycgan NEW-U02-VOC-nabban -->
+<!-- teaching: NEW-U02-VOC-sellan NEW-U02-VOC-gewyrcean NEW-U02-VOC-gefremman NEW-U02-VOC-efnan NEW-U02-VOC-nerian NEW-U02-VOC-lufian NEW-U02-VOC-gebletsian NEW-U02-VOC-gehalgian NEW-U02-VOC-habban NEW-U02-VOC-libban NEW-U02-VOC-secgan NEW-U02-VOC-hycgan NEW-U02-VOC-nabban -->
 
 | Verb | Class | Meaning and use |
 |---|---|---|
@@ -362,67 +420,13 @@ The three principal parts are supplied below for lookup. The middle column is th
 | hycgan | hogode | (ge)hogod |
 | nabban | næfde | (ge)næfd |
 
-The alternative past series of **sęcgan** and **hycgan** have the participle citations **(ge)sǣd** and **(ge)hogd**. These too are reference forms only.
+Cook prints **(ge)sęnd(ed)**. The shorter participle is West Saxon, the longer Anglian. Compare also the participles **(ge)sǣd** and **(ge)hogd** beside the entries for **sęcgan** and **hycgan**. [4, 7]
 
-## 9. Pronoun practice
-
-Use the selected forms in §1. Identical spellings must still be labelled with their separate cases.
-
-<!-- item: NEW-U02-P01 -->
-
-1. Write the nominative, dative and accusative personal pronouns for the first person singular and the second person singular. Give the English meaning of each row.
-
-<!-- item: NEW-U02-P02 -->
-
-2. Write the nominative, dative and accusative personal pronouns for “we two” and “you two”. State which number of verb form goes with each nominative.
-
-<!-- item: NEW-U02-P03 -->
-
-3. Write the nominative, dative and accusative personal pronouns for “we” and “you” when more than two people are meant.
-
-<!-- item: NEW-U02-P04 -->
-
-4. Write the third-person singular nominative, dative and accusative pronouns for masculine, feminine and neuter referents. Keep the three gender rows distinct.
-
-<!-- item: NEW-U02-P05 -->
-
-5. Write the third-person plural nominative, dative and accusative personal pronouns. Are separate forms needed for the three genders?
-
-<!-- item: NEW-U02-P06 -->
-
-6. Match these genitive forms to person and number: mīn, ðīn, uncer, incer, ūre, ēower. Use “first” or “second” person and “singular”, “dual” or “plural”.
-
-## 10. Verb forms
-
-Except for the given negative forms in exercise 19 and the lookup exercise 20, produce the requested forms from memory. When a complete paradigm is requested, label all three singular and all three plural persons in both tenses; identical plural forms may be grouped.
-
-<!-- item: NEW-U02-F01 -->
-
-1. Write the complete present and preterite indicative of hīeran. Group identical plural forms if you label all three persons. Then give “you two heard”.
-
-<!-- item: NEW-U02-F02 -->
-
-2. Give “you (singular) finish”, “he finishes”, “I finished” and “we finished”, using gefyllan in the sense “finish; accomplish”. Explain the difference between the present and preterite stem spellings.
-
-<!-- item: NEW-U02-F03 -->
-
-3. Give the second and third singular present indicative and the second singular and plural preterite indicative of cyssan.
-
-<!-- item: NEW-U02-F04 -->
-
-4. For sęttan and sęndan, give the first singular present, first singular preterite and plural preterite. Label the tense of each form.
-
-<!-- item: NEW-U02-F05 -->
-
-5. For lǣdan and mētan, give the second singular present, third singular present and second singular preterite. Keep every printed length mark.
-
-<!-- item: NEW-U02-F06 -->
-
-6. For īecan and gierwan, give the first singular present, third singular present and first singular preterite. This is a form exercise, not a sentence translation.
+## 9. Further Class I practice
 
 <!-- item: NEW-U02-F07 -->
 
-7. Write the complete present and preterite indicative of geręstan. Then give “he rested himself” using its ordinary reflexive construction.
+7. Write the complete present and preterite indicative of geręstan. Then give “he rests himself” using its ordinary reflexive construction.
 
 <!-- item: NEW-U02-F08 -->
 
@@ -430,43 +434,45 @@ Except for the given negative forms in exercise 19 and the lookup exercise 20, p
 
 <!-- item: NEW-U02-F09 -->
 
-9. Give the second and third singular present indicative and all persons of the singular preterite indicative of gewyrcean.
+9. With gewyrcean give the verb in “you build” and “he builds”. Address one person. Put both in the past, then change “he” to “I” in the past. Which two forms coincide?
 
 <!-- item: NEW-U02-F10 -->
 
-10. For gefręmman, give the first, second and third singular present, the plural present, and the first singular preterite.
+10. Give the present of gefręmman for “I”, “you” (one person), “he” and all three plural persons. Put the first form in the past. Where must you retain double m?
 
 <!-- item: NEW-U02-F11 -->
 
-11. For ęfnan, give the first singular present, second singular present, first singular preterite and plural preterite.
+11. Use ęfnan. Change “I” to “you” (singular) in the present. Return to “I”, change to the past, then give all three plural forms in that tense. Give verb forms only.
 
 <!-- item: NEW-U02-F12 -->
 
 12. Write the complete present and preterite indicative of nęrian. Then give “we two save” and “you (singular) saved”.
 
+## 10. Classes II and III. Principal parts
+
 <!-- item: NEW-U02-F13 -->
 
-13. Write the complete present and preterite indicative of lufian. Identify the vowel in the present second singular ending and in the preterite stem.
+13. Give the complete present and preterite indicative of lufian. Then give the verbs in “you love, you loved” for one person. Compare the endings with those of nęrian in 12.
 
 <!-- item: NEW-U02-F14 -->
 
-14. For geblētsian and gehālgian, give the third singular present, second singular preterite and plural preterite.
+14. Give the verbs in “he blesses, he hallows”. Change both to past actions of one person addressed, then of “we”, “you” (plural) and “they”. Use geblētsian and gehālgian.
 
 <!-- item: NEW-U02-F15 -->
 
-15. Write the complete present and preterite indicative of habban. Include the personal pronouns in the three singular rows.
+15. Write the complete present and preterite indicative of habban. Include the personal pronouns in the three singular rows. Compare what you would say for “I had” and “he had”. Can you leave out the subject and still tell which is meant?
 
 <!-- item: NEW-U02-F16 -->
 
-16. Write the complete present and preterite indicative of libban.
+16. Write the complete present and preterite indicative of libban. Give the verbs in “he lives, they live”. Put both in the past. How many different stems occur in these four forms?
 
 <!-- item: NEW-U02-F17 -->
 
-17. Write the complete present and preterite indicative of sęcgan.
+17. Write the complete present and preterite indicative of sęcgan. Give the verb in “he says”, then in “you say” to one person. Report both acts of speaking as past. Give only the verbs.
 
 <!-- item: NEW-U02-F18 -->
 
-18. Write the complete present and preterite indicative of hycgan.
+18. Write the complete present and preterite indicative of hycgan. For the verb alone change “I think” to “he thinks” and “they think”. Put each in the past. Which two past forms coincide?
 
 <!-- item: NEW-U02-F19 -->
 
@@ -494,7 +500,7 @@ Use the meanings and constructions in §8. Give complete sentences where a trans
 
 <!-- item: NEW-U02-C04 -->
 
-4. Translate “You two save me. I hear you two.” Use the dual personal pronouns where appropriate.
+4. Translate “You two save me. I do not hear you two.” Use the dual personal pronouns where appropriate.
 
 <!-- item: NEW-U02-C05 -->
 
@@ -514,7 +520,7 @@ Use the meanings and constructions in §8. Give complete sentences where a trans
 
 <!-- item: NEW-U02-C09 -->
 
-9. Translate “I rested myself. He rested himself.” Mark the subject and object in each clause.
+9. Translate “I rested myself. He did not rest himself.” Mark the subject and object in each clause.
 
 <!-- item: NEW-U02-C10 -->
 
@@ -552,7 +558,7 @@ Use the meanings and constructions in §8. Give complete sentences where a trans
 
 <!-- item: NEW-U02-T05 -->
 
-5. Translate Hē geworhte his hof. Hīe gefręmedon hiera weorc. Hē geręste hine on ðǣm hofe.
+5. Translate Hē geworhte his hof. Hīe ne gefręmedon hiera weorc. Se mann geręste hine on ðǣm hofe.
 
 <!-- item: NEW-U02-T06 -->
 
@@ -650,7 +656,7 @@ In each clause, **ðe** represents the direct object. The preceding noun has its
 
 **For-ðon-ðe** introduces the reason, “because”. The causal clause continues to the end of the paragraph.
 
-**Geswāc his weorces**, “ceased from his work”: **geswāc** is a supplied strong past form, third singular; the verb here governs genitive **weorces**. Recognizing the noun’s genitive does not by itself explain this government. [16]
+**Geswāc his weorces**, “ceased from his work”. The strong preterite **geswāc** is third singular and governs genitive **weorces**. [16]
 
 **Gescēop**, “created”, is another supplied third-singular strong past form. The whole ending **ðe hē gescēop tō wyrceanne** is “which he created to make”. **Tō wyrceanne** is an inflected infinitive phrase; it is not a second finite verb. The understood maker is God. Cook explicitly retains this “created to make” relation: preserve it rather than substitute a familiar modern version of the Creation story. A close English rendering may be awkward; no single polished paraphrase is required. [17]
 
@@ -670,7 +676,7 @@ In each clause, **ðe** represents the direct object. The preceding noun has its
 
 <!-- item: NEW-U02-R04 -->
 
-4. In hiera frætwung, his weorc and his weorces, identify the possessor and the possessed noun. Explain why the pronoun spelling is unchanged when the head’s number or case changes. Use the supplied construction note for weorces.
+4. In hiera frætwung, his weorc and his weorces identify the possessors and the nouns possessed. What changes between his weorc and his weorces? Would a plural noun change his? Use the supplied note on weorces.
 
 <!-- item: NEW-U02-R05 -->
 
@@ -700,19 +706,19 @@ In each clause, **ðe** represents the direct object. The preceding noun has its
 
 ## Source notes
 
-[1] Cook, *A First Book in Old English*, second edition (1895), §§81–82, pp.48–49 / PDF64–65, supplies the personal forms. Ringe and Taylor, *The Development of Old English* (2014), §1.1.2, p.6 / publisher-preview PDF21, explicitly confirms plural verbs with dual subjects. Cook’s spelling is retained.
+[1] Cook, *A First Book in Old English*, second edition (1895), §§81–82, pp.48–49 / PDF64–65, supplies the personal forms. Ringe and Taylor, *The Development of Old English* (2014), §1.1.2, p.6 / publisher-preview PDF21, explicitly confirms plural verbs with dual subjects. Cook’s spelling is retained. On natural gender see R. D. Fulk, *An Introductory Grammar of Old English*, corrected reprint (2020), §26, p.16 / PDF28.
 
 [2] Cook §83, p.50 / PDF66: invariant third-person genitives and the separate inflecting possessive adjectives.
 
 [3] Cook §96, p.56 / PDF72, and the complete weak paradigms, §§117–124, pp.72–76 / PDF88–92. Some complete paradigms here combine a checked lexical stem with an explicit source pattern; they do not claim that every displayed cell occurs in the reading.
 
-[4] Cook §113, pp.67–69 / PDF83–85, with §§23,33–36, pp.18–19,24–25 / PDF34–35,40–41. Independent checks: Wright and Wright, *Old English Grammar*, second edition (1914), §§305,476,524,528–529,533, pp.151,248,267,269–270,273 / PDF171,268,287,289–290,293. These corroborate the contractions, inherited consonants and selected **gierwan** forms; no alternative dialectal spelling is silently imported.
+[4] Cook §113, pp.68–69 / PDF84–85, with §§23,33–36, pp.18–19,24–25 / PDF34–35,40–41. Independent checks: Wright and Wright, *Old English Grammar*, second edition (1914), §§305,476,524,528–529,533, pp.151,248,267,269–270,273 / PDF171,268,287,289–290,293. These corroborate the contractions, inherited consonants and selected **gierwan** forms; no alternative dialectal spelling is silently imported. For the object of **cyssan** see Cook p.172 / PDF188, between lines 5 and 10. For the participle of **sęndan** see Fulk §113, p.81 / PDF93.
 
 [5] Cook §§114–117, pp.69–72 / PDF85–88; §18, p.14 / PDF30, for optional **e** after **c/g** before a further vowel. Wright and Wright §532, p.273 / PDF293, confirms the **ęfnan** type and both past patterns. The short-stem exception and impersonal limit follow Cook §§115,171,190.
 
 [6] Cook §§118–119, pp.73–74 / PDF89–90.
 
-[7] Cook §§120–124, pp.74–76 / PDF90–92; §29, p.23 / PDF39, on frequent negative contraction.
+[7] Cook §§120–124, pp.74–76 / PDF90–92; §29, p.23 / PDF39, on frequent negative contraction. Compare Fulk §121, pp.86–87 / PDF98–99 for **hycgan**.
 
 [8] Cook §§168,189–191, pp.96,102 / PDF112,118; giving recipients §§160,164(a), pp.93–94 / PDF109–110. Lexical constructions remain limited to the senses stated in §8.
 

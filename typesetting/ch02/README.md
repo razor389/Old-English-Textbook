@@ -1,5 +1,20 @@
 # Unit 2 exports
 
+The revised [learner chapter](chapter-02.pdf) has **20 pages** and the [key](answer-key.pdf) **14 pages**. Pronoun practice follows §1 and the first verb set follows §3. The 61 tasks retain their IDs. See the [learning contract](../../docs/revisions/practice-2026-12/ch02-contract.json), [independent review](../../docs/revisions/practice-2026-12/ch02-review.md) and [export record](../../docs/revisions/practice-2026-12/ch02-edition.json).
+
+To check these files from the repository root, run the following command.
+
+```powershell
+python -B -X utf8 scripts/check_course_exports.py --chapter 2 --revision docs/revisions/practice-2026-12/ch02-edition.json --retained --report build/ch02-retained-check.json
+```
+
+For a new export run LuaLaTeX twice on each complete TeX file from this directory with `-output-directory=build`. Validate the changed edition and inspect its pages before replacing the accepted files.
+
+## Prior checkpoints
+
+The instructions and page receipts below describe earlier revisions at their own checkpoints.
+
+
 The current [learner PDF](chapter-02.pdf) has **20 pages**. The [14-page key](answer-key.pdf) is unchanged. Three opening paragraphs now distinguish the ten nominative subject forms learned in Unit 1 from the thirty oblique cells introduced here. All forty pronoun cells, exercises, targets, readings and answers remain intact.
 
 The [prerequisite bridge](../../docs/revisions/opening/unit2-bridge.json), [independent review](../../docs/revisions/opening/reviews/unit2-bridge-acceptance.json), [complete content check](../../docs/revisions/opening/exports/unit2-check.json), and [all-page visual review](../../docs/revisions/opening/reviews/unit2-pages.json) bind the revised learner export.

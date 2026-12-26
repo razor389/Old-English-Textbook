@@ -2,7 +2,6 @@
   "schema_version": 2,
   "chapter_id": "ch02",
   "title": "Personal pronouns and weak indicative verbs",
-  "status": "reviewed_complete",
   "contract_date": "2026-10-22",
   "contract_prepared_before_prose": true,
   "prerequisite_chapters": [
@@ -48,7 +47,7 @@
     {
       "rule_id": "U02-R01",
       "domain": "all selected finite paradigms",
-      "rule": "Present indicative has person-distinct singular and one form for allplural persons; weak preterite1/3sg coincide, 2sg adds -st to the selected1/3sg form, plural replaces its final e with on. No independent dual verb ending.",
+      "rule": "The present singular usually has distinct forms for the three persons. The preterite has one form for first and third singular. Add -st for second singular or replace final -e by -on for the plural. Each tense has a common plural form, also used with dual subjects.",
       "evidence_refs": [
         "U02-WEAK",
         "U02-I-TABLE",
@@ -79,7 +78,7 @@
     {
       "rule_id": "U02-R04",
       "domain": "cyssan, sęttan",
-      "rule": "ff/pp/ss dental preterites take -te and simplify gemination; tt type sęttan has sętte. Present2/3sg and past can coincide, but their analysis differs.",
+      "rule": "The ff/pp/ss type simplifies before -te. Cyssan has cyst in both second and third singular present, and cyste in first and third singular preterite. Sęttan has sętst and sętt in the present. Sętte is first singular present and first or third singular preterite.",
       "evidence_refs": [
         "U02-I-LONG",
         "U02-DENTAL"
@@ -202,7 +201,7 @@
       "key_id": "KEY-NEW-U02-P01",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the nominative, dative and accusative personal pronouns for the first person singular and the second person singular. Give the English meaning of each row.",
+      "prompt": "Give the pronouns for the speaker, then for one person addressed. In each set name the subject first, the recipient second and the direct object last. Give the case and English meaning of each form.",
       "target_specification": "Six cells: ic/mē/mē; ðū/ðē/ðē. Dative and accusative are distinct cases despite identical selected spellings.",
       "required_form_ids": [
         "ic-nom-sg",
@@ -318,15 +317,16 @@
         ],
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
-        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "From speech roles to person and case."
     },
     {
       "task_id": "NEW-U02-P02",
       "key_id": "KEY-NEW-U02-P02",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the nominative, dative and accusative personal pronouns for “we two” and “you two”. State which number of verb form goes with each nominative.",
+      "prompt": "Repeat 1 for “we two” and “you two”. Which verb number goes with each subject?",
       "target_specification": "wit/unc/unc; git/inc/inc; both subjects take plural finite verb forms.",
       "required_form_ids": [
         "ic-nom-dual",
@@ -445,15 +445,16 @@
         ],
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
-        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Singular to dual with plural agreement."
     },
     {
       "task_id": "NEW-U02-P03",
       "key_id": "KEY-NEW-U02-P03",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the nominative, dative and accusative personal pronouns for “we” and “you” when more than two people are meant.",
+      "prompt": "Repeat 2 for two groups of more than two people. Which pronouns change? Does the verb number change?",
       "target_specification": "wē/ūs/ūs; gē/ēow/ēow.",
       "required_form_ids": [
         "ic-nom-pl",
@@ -477,7 +478,8 @@
         "thu-personal"
       ],
       "required_feature_ids": [
-        "u02-personal-pronouns"
+        "u02-personal-pronouns",
+        "u02-dual-agreement"
       ],
       "dependency_status": "closed",
       "notes": "",
@@ -486,7 +488,8 @@
         "thu-personal"
       ],
       "tested_feature_ids": [
-        "u02-personal-pronouns"
+        "u02-personal-pronouns",
+        "u02-dual-agreement"
       ],
       "evidence_refs": [
         "U02-PRON",
@@ -569,16 +572,17 @@
         ],
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
-        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Dual to plural. Retain plural agreement."
     },
     {
       "task_id": "NEW-U02-P04",
       "key_id": "KEY-NEW-U02-P04",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the third-person singular nominative, dative and accusative pronouns for masculine, feminine and neuter referents. Keep the three gender rows distinct.",
-      "target_specification": "Masculine hē/him/hine; feminine hēo/hiere/hīe; neuter hit/him/hit.",
+      "prompt": "Refer in turn to dæg “day”, hof “dwelling” and eorðe “earth”. Give the singular pronoun as subject, in the dative and as direct object. Which two nouns share a dative pronoun?",
+      "target_specification": "Masculine hē/him/hine, neuter hit/him/hit, feminine hēo/hiere/hīe. The first two share him.",
       "required_form_ids": [
         "he-m-nom-sg",
         "he-m-dat-sg",
@@ -588,7 +592,10 @@
         "he-f-acc-sg",
         "he-n-nom-sg",
         "he-n-dat-sg",
-        "he-n-acc-sg"
+        "he-n-acc-sg",
+        "daeg-nom-sg",
+        "hof-nom-sg",
+        "eorthe-nom-sg"
       ],
       "tested_form_ids": [
         "he-m-nom-sg",
@@ -601,9 +608,16 @@
         "he-n-dat-sg",
         "he-n-acc-sg"
       ],
-      "supplied_form_ids": [],
+      "supplied_form_ids": [
+        "daeg-nom-sg",
+        "hof-nom-sg",
+        "eorthe-nom-sg"
+      ],
       "required_sense_ids": [
-        "he-1"
+        "he-1",
+        "daeg-1",
+        "hof-1",
+        "eorthe-1"
       ],
       "required_feature_ids": [
         "u02-personal-pronouns",
@@ -730,15 +744,21 @@
         ],
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
-        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Unit 1 antecedents select gender. The role selects case.",
+      "supplied_sense_ids": [
+        "daeg-1",
+        "hof-1",
+        "eorthe-1"
+      ]
     },
     {
       "task_id": "NEW-U02-P05",
       "key_id": "KEY-NEW-U02-P05",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the third-person plural nominative, dative and accusative personal pronouns. Are separate forms needed for the three genders?",
+      "prompt": "Now give the same three pronoun forms for groups of people or things. Which distinctions disappear in the plural?",
       "target_specification": "hīe/him/hīe; the selected plural forms serve all genders.",
       "required_form_ids": [
         "he-nom-pl",
@@ -815,8 +835,9 @@
         ],
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
-        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Compare plural pronouns with the three singular sets. No plural noun production."
     },
     {
       "task_id": "NEW-U02-P06",
@@ -1237,8 +1258,8 @@
       "key_id": "KEY-NEW-U02-F03",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Give the second and third singular present indicative and the second singular and plural preterite indicative of cyssan.",
-      "target_specification": "Four exact cells from cyssan; distinguish ss and the assimilated st/st sequence as the source paradigm requires.",
+      "prompt": "Complete Ðū … hine and Hē … ðē with cyssan “kiss”. Give both sentences in the present, then in the preterite. In the second sentence replace hē by hīe “they” and give both tenses again. Finally substitute wē and gē for hīe in the past. Which forms leave the person uncertain?",
+      "target_specification": "Present cyst twice, then cystest and cyste. Plural cyssað and cyston. Keep ðē as object for all changes to the second clause. All three persons use cyston.",
       "required_form_ids": [
         "cyssan-pres-2-sg",
         "cyssan-pres-3-sg",
@@ -1246,7 +1267,16 @@
         "cyssan-pret-1-pl",
         "cyssan-pret-2-pl",
         "cyssan-pret-3-pl",
-        "cyssan-infinitive-citation"
+        "cyssan-infinitive-citation",
+        "cyssan-pret-3-sg",
+        "cyssan-pres-3-pl",
+        "thu-nom-sg",
+        "he-m-acc-sg",
+        "he-m-nom-sg",
+        "thu-acc-sg",
+        "he-nom-pl",
+        "ic-nom-pl",
+        "thu-nom-pl"
       ],
       "tested_form_ids": [
         "cyssan-pres-2-sg",
@@ -1254,16 +1284,30 @@
         "cyssan-pret-2-sg",
         "cyssan-pret-1-pl",
         "cyssan-pret-2-pl",
-        "cyssan-pret-3-pl"
+        "cyssan-pret-3-pl",
+        "cyssan-pret-3-sg",
+        "cyssan-pres-3-pl"
       ],
       "supplied_form_ids": [
-        "cyssan-infinitive-citation"
+        "cyssan-infinitive-citation",
+        "thu-nom-sg",
+        "he-m-acc-sg",
+        "he-m-nom-sg",
+        "thu-acc-sg",
+        "he-nom-pl",
+        "ic-nom-pl",
+        "thu-nom-pl"
       ],
       "required_sense_ids": [
-        "cyssan-1"
+        "cyssan-1",
+        "ic-personal",
+        "thu-personal",
+        "he-1"
       ],
       "required_feature_ids": [
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-active-agreement",
+        "u02-direct-object"
       ],
       "dependency_status": "closed",
       "notes": "",
@@ -1271,7 +1315,8 @@
         "cyssan-1"
       ],
       "tested_feature_ids": [
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-active-agreement"
       ],
       "evidence_refs": [
         "U02-I-LONG",
@@ -1340,7 +1385,33 @@
             "person": 3,
             "number": "plural"
           }
+        },
+        {
+          "form_id": "cyssan-pres-3-pl",
+          "form": "cyssað",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "cyssan-pret-3-sg",
+          "form": "cyste",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          }
         }
+      ],
+      "application": "Change tense, then subject number and person, keeping the objects. No completed clause in the rule.",
+      "supplied_sense_ids": [
+        "ic-personal",
+        "thu-personal",
+        "he-1"
       ]
     },
     {
@@ -1348,8 +1419,8 @@
       "key_id": "KEY-NEW-U02-F04",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "For sęttan and sęndan, give the first singular present, first singular preterite and plural preterite. Label the tense of each form.",
-      "target_specification": "Six cells; sęttan preterite with tt, sęndan with nd; no extra invented dental consonant.",
+      "prompt": "With sęttan “put down” and sęndan “send”, give the verb forms for “I put down, I send” today, then for the same actions yesterday. Retell yesterday’s actions with “we”, “you” (plural) and “they”. What tells you the tense in the first two sets?",
+      "target_specification": "First singular present and past sętte, sęnde. All three persons plural past sętton, sęndon. Time, not the singular spelling, distinguishes tenses.",
       "required_form_ids": [
         "settan-pres-1-sg",
         "settan-pret-1-sg",
@@ -1504,14 +1575,15 @@
             "number": "plural"
           }
         }
-      ]
+      ],
+      "application": "Change time, then change the speaker and number. Verb forms alone."
     },
     {
       "task_id": "NEW-U02-F05",
       "key_id": "KEY-NEW-U02-F05",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "For lǣdan and mētan, give the second singular present, third singular present and second singular preterite. Keep every printed length mark.",
+      "prompt": "Give the verb forms for “you lead, you meet”, addressing one person. Change “you” to “he”. Return to the first pair and put it in the past. Use lǣdan and mētan.",
       "target_specification": "Six diagnostic cells from the audited paradigms; vowel quantity and dental assimilation preserved.",
       "required_form_ids": [
         "laedan-pres-2-sg",
@@ -1619,14 +1691,15 @@
             "number": "singular"
           }
         }
-      ]
+      ],
+      "application": "Recast second as third person, then present as preterite."
     },
     {
       "task_id": "NEW-U02-F06",
       "key_id": "KEY-NEW-U02-F06",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "For īecan and gierwan, give the first singular present, third singular present and first singular preterite. This is a form exercise, not a sentence translation.",
+      "prompt": "Give the present forms of īecan and gierwan for “I”, then for “he”. Put the first pair in the past. In which of the three forms of gierwan does w remain?",
       "target_specification": "Six audited cells: c/ct and w-retention/loss patterns.",
       "required_form_ids": [
         "iecan-pres-1-sg",
@@ -1734,15 +1807,16 @@
             "number": "singular"
           }
         }
-      ]
+      ],
+      "application": "Isolated morphology only. Change person and tense independently."
     },
     {
       "task_id": "NEW-U02-F07",
       "key_id": "KEY-NEW-U02-F07",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the complete present and preterite indicative of geręstan. Then give “he rested himself” using its ordinary reflexive construction.",
-      "target_specification": "Complete12 cells; hē geręste hine.",
+      "prompt": "Write the complete present and preterite indicative of geręstan. Then give “he rests himself” using its ordinary reflexive construction.",
+      "target_specification": "Complete twelve cells. Hē geręst hine.",
       "required_form_ids": [
         "gerestan-pres-1-sg",
         "gerestan-pres-2-sg",
@@ -1967,7 +2041,8 @@
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
         "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+      },
+      "application": "Present reflexive. Leave the positive past for X3."
     },
     {
       "task_id": "NEW-U02-F08",
@@ -2188,7 +2263,7 @@
       "key_id": "KEY-NEW-U02-F09",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Give the second and third singular present indicative and all persons of the singular preterite indicative of gewyrcean.",
+      "prompt": "With gewyrcean give the verb in “you build” and “he builds”. Address one person. Put both in the past, then change “he” to “I” in the past. Which two forms coincide?",
       "target_specification": "Five exact audited cells; present/preterite stem contrast is lexical, not a general rule for every verb with ge-.",
       "required_form_ids": [
         "gewyrcean-pres-2-sg",
@@ -2281,14 +2356,15 @@
             "number": "singular"
           }
         }
-      ]
+      ],
+      "application": "Select the changed stem by time. Distinguish past persons by subject."
     },
     {
       "task_id": "NEW-U02-F10",
       "key_id": "KEY-NEW-U02-F10",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "For gefręmman, give the first, second and third singular present, the plural present, and the first singular preterite.",
+      "prompt": "Give the present of gefręmman for “I”, “you” (one person), “he” and all three plural persons. Put the first form in the past. Where must you retain double m?",
       "target_specification": "gefręmme/gefręmest/gefręmeð/gefręmmað/gefręmede.",
       "required_form_ids": [
         "gefremman-pres-1-sg",
@@ -2404,14 +2480,15 @@
             "number": "singular"
           }
         }
-      ]
+      ],
+      "application": "Track gemination through a change of time and person."
     },
     {
       "task_id": "NEW-U02-F11",
       "key_id": "KEY-NEW-U02-F11",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "For ęfnan, give the first singular present, second singular present, first singular preterite and plural preterite.",
+      "prompt": "Use ęfnan. Change “I” to “you” (singular) in the present. Return to “I”, change to the past, then give all three plural forms in that tense. Give verb forms only.",
       "target_specification": "ęfne, ęfnest, ęfnede, ęfnedon; source contracted preterite alternatives ęfnde/ęfndon remain valid.",
       "required_form_ids": [
         "efnan-pres-1-sg",
@@ -2514,7 +2591,8 @@
             "number": "plural"
           }
         }
-      ]
+      ],
+      "application": "Change one feature at a time with a morphology-only verb."
     },
     {
       "task_id": "NEW-U02-F12",
@@ -2754,7 +2832,7 @@
       "key_id": "KEY-NEW-U02-F13",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the complete present and preterite indicative of lufian. Identify the vowel in the present second singular ending and in the preterite stem.",
+      "prompt": "Give the complete present and preterite indicative of lufian. Then give the verbs in “you love, you loved” for one person. Compare the endings with those of nęrian in 12.",
       "target_specification": "Complete12 cells; lufast versus lufode-; no Class I -ian analogy.",
       "required_form_ids": [
         "lufian-pres-1-sg",
@@ -2769,7 +2847,9 @@
         "lufian-pret-1-pl",
         "lufian-pret-2-pl",
         "lufian-pret-3-pl",
-        "lufian-infinitive-citation"
+        "lufian-infinitive-citation",
+        "nerian-pres-2-sg",
+        "nerian-pret-2-sg"
       ],
       "tested_form_ids": [
         "lufian-pres-1-sg",
@@ -2783,27 +2863,33 @@
         "lufian-pret-3-sg",
         "lufian-pret-1-pl",
         "lufian-pret-2-pl",
-        "lufian-pret-3-pl"
+        "lufian-pret-3-pl",
+        "nerian-pres-2-sg",
+        "nerian-pret-2-sg"
       ],
       "supplied_form_ids": [
         "lufian-infinitive-citation"
       ],
       "required_sense_ids": [
-        "lufian-1"
+        "lufian-1",
+        "nerian-1"
       ],
       "required_feature_ids": [
         "u02-weak-indicative-scope",
-        "u02-weak-II"
+        "u02-weak-II",
+        "u02-weak-I-ian"
       ],
       "dependency_status": "closed",
       "notes": "",
       "target_paradigm_id": "NEW-U02-PAR-lufian",
       "tested_sense_ids": [
-        "lufian-1"
+        "lufian-1",
+        "nerian-1"
       ],
       "tested_feature_ids": [
         "u02-weak-indicative-scope",
-        "u02-weak-II"
+        "u02-weak-II",
+        "u02-weak-I-ian"
       ],
       "evidence_refs": [
         "U02-II"
@@ -2929,15 +3015,36 @@
             "person": 3,
             "number": "plural"
           }
+        },
+        {
+          "form_id": "nerian-pres-2-sg",
+          "form": "nęrest",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 2,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "nerian-pret-2-sg",
+          "form": "nęredest",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 2,
+            "number": "singular"
+          }
         }
-      ]
+      ],
+      "application": "Contrast two classes in -ian under the same subject and time change."
     },
     {
       "task_id": "NEW-U02-F14",
       "key_id": "KEY-NEW-U02-F14",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "For geblētsian and gehālgian, give the third singular present, second singular preterite and plural preterite.",
+      "prompt": "Give the verbs in “he blesses, he hallows”. Change both to past actions of one person addressed, then of “we”, “you” (plural) and “they”. Use geblētsian and gehālgian.",
       "target_specification": "Six exact Class II cells, with each lexical prefix retained.",
       "required_form_ids": [
         "gebletsian-pres-3-sg",
@@ -3093,15 +3200,16 @@
             "number": "plural"
           }
         }
-      ]
+      ],
+      "application": "Contrast third singular present -að and the past plural -odon."
     },
     {
       "task_id": "NEW-U02-F15",
       "key_id": "KEY-NEW-U02-F15",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the complete present and preterite indicative of habban. Include the personal pronouns in the three singular rows.",
-      "target_specification": "Complete12 affirmative cells; selected hæbbe/hæfst/hæfð/habbað and hæfde/hæfdest/hæfdon.",
+      "prompt": "Write the complete present and preterite indicative of habban. Include the personal pronouns in the three singular rows. Compare what you would say for “I had” and “he had”. Can you leave out the subject and still tell which is meant?",
+      "target_specification": "Complete12 affirmative cells; selected hæbbe/hæfst/hæfð/habbað and hæfde/hæfdest/hæfdon. Identify which distinction the verb alone loses in the past.",
       "required_form_ids": [
         "habban-pres-1-sg",
         "habban-pres-2-sg",
@@ -3339,16 +3447,17 @@
         ],
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
-        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Identify which distinction the verb alone loses in the past."
     },
     {
       "task_id": "NEW-U02-F16",
       "key_id": "KEY-NEW-U02-F16",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the complete present and preterite indicative of libban.",
-      "target_specification": "Complete12 cells; selected libbe/leofast/leofað/libbað and lifde/lifdest/lifdon; spelling not levelled to a regular Class II verb.",
+      "prompt": "Write the complete present and preterite indicative of libban. Give the verbs in “he lives, they live”. Put both in the past. How many different stems occur in these four forms?",
+      "target_specification": "Complete12 cells; selected libbe/leofast/leofað/libbað and lifde/lifdest/lifdon; spelling not levelled to a regular Class II verb. Number and tense select leof-, libb- and lifd-.",
       "required_form_ids": [
         "libban-pres-1-sg",
         "libban-pres-2-sg",
@@ -3524,15 +3633,16 @@
             "number": "plural"
           }
         }
-      ]
+      ],
+      "application": "Number and tense select leof-, libb- and lifd-."
     },
     {
       "task_id": "NEW-U02-F17",
       "key_id": "KEY-NEW-U02-F17",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the complete present and preterite indicative of sęcgan.",
-      "target_specification": "Complete12 selected cells; variants accepted as documented, but no dependent-clause syntax assessed.",
+      "prompt": "Write the complete present and preterite indicative of sęcgan. Give the verb in “he says”, then in “you say” to one person. Report both acts of speaking as past. Give only the verbs.",
+      "target_specification": "Complete12 selected cells; variants accepted as documented, but no dependent-clause syntax assessed. Change the speaker, then the tense. No indirect syntax.",
       "required_form_ids": [
         "secgan-pres-1-sg",
         "secgan-pres-2-sg",
@@ -3709,15 +3819,16 @@
             "number": "plural"
           }
         }
-      ]
+      ],
+      "application": "Change the speaker, then the tense. No indirect syntax."
     },
     {
       "task_id": "NEW-U02-F18",
       "key_id": "KEY-NEW-U02-F18",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write the complete present and preterite indicative of hycgan.",
-      "target_specification": "Complete12 selected cells.",
+      "prompt": "Write the complete present and preterite indicative of hycgan. For the verb alone change “I think” to “he thinks” and “they think”. Put each in the past. Which two past forms coincide?",
+      "target_specification": "Complete12 selected cells. Morphology only. Contrast changing singular persons with shared past forms.",
       "required_form_ids": [
         "hycgan-pres-1-sg",
         "hycgan-pres-2-sg",
@@ -3893,7 +4004,8 @@
             "number": "plural"
           }
         }
-      ]
+      ],
+      "application": "Morphology only. Contrast changing singular persons with shared past forms."
     },
     {
       "task_id": "NEW-U02-F19",
@@ -4550,15 +4662,16 @@
       "key_id": "KEY-NEW-U02-C04",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Translate “You two save me. I hear you two.” Use the dual personal pronouns where appropriate.",
-      "target_specification": "Git nęriað mē. Ic hīere inc. mē accsg; inc accdual.",
+      "prompt": "Translate “You two save me. I do not hear you two.” Use the dual personal pronouns where appropriate.",
+      "target_specification": "Git nęriað mē. Ic ne hīere inc. mē accsg; inc accdual.",
       "required_form_ids": [
         "thu-nom-dual",
         "nerian-pres-2-pl",
         "ic-acc-sg",
         "ic-nom-sg",
         "hieran-pres-1-sg",
-        "thu-acc-dual"
+        "thu-acc-dual",
+        "ne-invariant"
       ],
       "tested_form_ids": [
         "thu-nom-dual",
@@ -4566,37 +4679,42 @@
         "ic-acc-sg",
         "ic-nom-sg",
         "hieran-pres-1-sg",
-        "thu-acc-dual"
+        "thu-acc-dual",
+        "ne-invariant"
       ],
       "supplied_form_ids": [],
       "required_sense_ids": [
         "thu-personal",
         "nerian-1",
         "ic-personal",
-        "hieran-1"
+        "hieran-1",
+        "ne-1"
       ],
       "required_feature_ids": [
         "u02-dual-agreement",
         "u02-pronoun-reference",
         "u02-direct-object",
         "u02-weak-I-ian",
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-simple-negation"
       ],
       "dependency_status": "closed",
       "notes": "",
-      "target_old_english": "Git nęriað mē. Ic hīere inc.",
+      "target_old_english": "Git nęriað mē. Ic ne hīere inc.",
       "tested_sense_ids": [
         "thu-personal",
         "nerian-1",
         "ic-personal",
-        "hieran-1"
+        "hieran-1",
+        "ne-1"
       ],
       "tested_feature_ids": [
         "u02-dual-agreement",
         "u02-pronoun-reference",
         "u02-direct-object",
         "u02-weak-I-ian",
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-simple-negation"
       ],
       "evidence_refs": [
         "U02-PRON",
@@ -4604,7 +4722,9 @@
         "U02-I-IAN",
         "U02-I-TABLE",
         "U02-I-LONG",
-        "U02-HIERAN-LEX"
+        "U02-HIERAN-LEX",
+        "U02-NE-LEX",
+        "U02-NEG-READER"
       ],
       "assessment_boundary": "Supplied forms/constructions may be consulted; only tested_* records are targets of recall or independent analysis. A source-supported comprehension task does not confer supplied-item milestones.",
       "opening_revision_prior_subjects": {
@@ -4623,7 +4743,8 @@
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
         "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+      },
+      "application": "Negate just the second clause and preserve agreement. The related narrative or conversation supplies no complete answer."
     },
     {
       "task_id": "NEW-U02-C05",
@@ -4954,15 +5075,16 @@
       "key_id": "KEY-NEW-U02-C09",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Translate “I rested myself. He rested himself.” Mark the subject and object in each clause.",
-      "target_specification": "Ic geręste mē. Hē geręste hine. Reflexive personal pronouns retain ordinary case; no self adjective.",
+      "prompt": "Translate “I rested myself. He did not rest himself.” Mark the subject and object in each clause.",
+      "target_specification": "Ic geręste mē. Hē ne geręste hine. Reflexive personal pronouns retain ordinary case; no self adjective.",
       "required_form_ids": [
         "ic-nom-sg",
         "gerestan-pret-1-sg",
         "ic-acc-sg",
         "he-m-nom-sg",
         "gerestan-pret-3-sg",
-        "he-m-acc-sg"
+        "he-m-acc-sg",
+        "ne-invariant"
       ],
       "tested_form_ids": [
         "ic-nom-sg",
@@ -4970,31 +5092,36 @@
         "ic-acc-sg",
         "he-m-nom-sg",
         "gerestan-pret-3-sg",
-        "he-m-acc-sg"
+        "he-m-acc-sg",
+        "ne-invariant"
       ],
       "supplied_form_ids": [],
       "required_sense_ids": [
         "ic-personal",
         "gerestan-1",
-        "he-1"
+        "he-1",
+        "ne-1"
       ],
       "required_feature_ids": [
         "u02-reflexive-use",
         "u02-pronoun-reference",
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-simple-negation"
       ],
       "dependency_status": "closed",
       "notes": "",
-      "target_old_english": "Ic geręste mē. Hē geręste hine.",
+      "target_old_english": "Ic geręste mē. Hē ne geręste hine.",
       "tested_sense_ids": [
         "ic-personal",
         "gerestan-1",
-        "he-1"
+        "he-1",
+        "ne-1"
       ],
       "tested_feature_ids": [
         "u02-reflexive-use",
         "u02-pronoun-reference",
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-simple-negation"
       ],
       "evidence_refs": [
         "U02-PRON",
@@ -5004,7 +5131,9 @@
         "U02-DENTAL",
         "U02-PREFIX-LEX-C",
         "U02-REFLEX",
-        "U02-READING"
+        "U02-READING",
+        "U02-NE-LEX",
+        "U02-NEG-READER"
       ],
       "assessment_boundary": "Supplied forms/constructions may be consulted; only tested_* records are targets of recall or independent analysis. A source-supported comprehension task does not confer supplied-item milestones.",
       "opening_revision_prior_subjects": {
@@ -5023,7 +5152,8 @@
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
         "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+      },
+      "application": "Negate just the second clause and preserve agreement. The related narrative or conversation supplies no complete answer."
     },
     {
       "task_id": "NEW-U02-C10",
@@ -5701,8 +5831,8 @@
       "key_id": "KEY-NEW-U02-T05",
       "origin": "new_teaching_material",
       "mode": "analysis",
-      "prompt": "Translate Hē geworhte his hof. Hīe gefręmedon hiera weorc. Hē geręste hine on ðǣm hofe.",
-      "target_specification": "He made his dwelling. They performed/completed their work. He rested (himself) in the dwelling.",
+      "prompt": "Translate Hē geworhte his hof. Hīe ne gefręmedon hiera weorc. Se mann geręste hine on ðǣm hofe.",
+      "target_specification": "He made his dwelling. They did not perform their work. The man rested (himself) in the dwelling.",
       "required_form_ids": [
         "he-m-nom-sg",
         "gewyrcean-pret-3-sg",
@@ -5716,7 +5846,10 @@
         "he-m-acc-sg",
         "on-invariant",
         "se-n-dat-sg",
-        "hof-dat-sg"
+        "hof-dat-sg",
+        "ne-invariant",
+        "se-m-nom-sg",
+        "mann-nom-sg"
       ],
       "tested_form_ids": [
         "he-m-nom-sg",
@@ -5731,7 +5864,10 @@
         "he-m-acc-sg",
         "on-invariant",
         "se-n-dat-sg",
-        "hof-dat-sg"
+        "hof-dat-sg",
+        "ne-invariant",
+        "se-m-nom-sg",
+        "mann-nom-sg"
       ],
       "supplied_form_ids": [],
       "required_sense_ids": [
@@ -5743,7 +5879,9 @@
         "weorc-1",
         "gerestan-1",
         "on-1",
-        "se-the"
+        "se-the",
+        "ne-1",
+        "mann-1"
       ],
       "required_feature_ids": [
         "u02-direct-object",
@@ -5752,11 +5890,13 @@
         "on-dative-location",
         "u02-weak-I-irregular",
         "u02-weak-I-short",
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-simple-negation",
+        "article-agreement"
       ],
       "dependency_status": "closed",
       "notes": "",
-      "target_old_english": "Hē geworhte his hof. Hīe gefręmedon hiera weorc. Hē geręste hine on ðǣm hofe.",
+      "target_old_english": "Hē geworhte his hof. Hīe ne gefręmedon hiera weorc. Se mann geręste hine on ðǣm hofe.",
       "tested_sense_ids": [
         "he-1",
         "gewyrcean-1",
@@ -5766,7 +5906,9 @@
         "weorc-1",
         "gerestan-1",
         "on-1",
-        "se-the"
+        "se-the",
+        "ne-1",
+        "mann-1"
       ],
       "tested_feature_ids": [
         "u02-direct-object",
@@ -5775,7 +5917,9 @@
         "on-dative-location",
         "u02-weak-I-irregular",
         "u02-weak-I-short",
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-simple-negation",
+        "article-agreement"
       ],
       "evidence_refs": [
         "U02-PRON",
@@ -5791,7 +5935,9 @@
         "U02-DENTAL",
         "U02-PREFIX-LEX-C",
         "U02-REFLEX",
-        "FB172"
+        "FB172",
+        "U02-NE-LEX",
+        "U02-NEG-READER"
       ],
       "assessment_boundary": "Supplied forms/constructions may be consulted; only tested_* records are targets of recall or independent analysis. A source-supported comprehension task does not confer supplied-item milestones.",
       "opening_revision_prior_subjects": {
@@ -5809,7 +5955,8 @@
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
         "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+      },
+      "application": "Read negation and the expressed noun subject in a new context, then identify their effect on the reading."
     },
     {
       "task_id": "NEW-U02-T06",
@@ -6182,7 +6329,8 @@
       "tested_form_ids": [
         "he-nom-pl",
         "he-acc-pl",
-        "he-dat-pl"
+        "he-dat-pl",
+        "he-gen-pl"
       ],
       "supplied_form_ids": [],
       "required_sense_ids": [
@@ -6210,16 +6358,19 @@
         "ic-personal"
       ],
       "required_feature_ids": [
-        "u02-pronoun-reference"
+        "u02-pronoun-reference",
+        "u02-third-person-possessors"
       ],
       "dependency_status": "closed",
       "notes": "",
       "composition_id": "NEW-U02-TEXT-NARRATIVE-01",
       "tested_sense_ids": [
-        "he-1"
+        "he-1",
+        "he-possessor"
       ],
       "tested_feature_ids": [
-        "u02-pronoun-reference"
+        "u02-pronoun-reference",
+        "u02-third-person-possessors"
       ],
       "evidence_refs": [
         "U02-PRON",
@@ -6492,7 +6643,8 @@
         "u02-pronoun-reference",
         "u02-dual-agreement",
         "u02-active-agreement",
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-direct-object"
       ],
       "dependency_status": "closed",
       "notes": "The task distinguishes object number from the subject controlling agreement; it does not imply a dual object automatically requires a plural verb.",
@@ -6505,9 +6657,9 @@
       ],
       "tested_feature_ids": [
         "u02-pronoun-reference",
-        "u02-dual-agreement",
         "u02-active-agreement",
-        "u02-weak-I-long"
+        "u02-weak-I-long",
+        "u02-direct-object"
       ],
       "evidence_refs": [
         "U02-PRON",
@@ -7322,8 +7474,6 @@
         "u02-pronoun-reference",
         "u02-weak-indicative-scope",
         "u02-weak-I-long",
-        "u02-weak-I-irregular",
-        "u02-weak-I-short",
         "u02-weak-II"
       ],
       "tested_sense_ids": [
@@ -7385,7 +7535,7 @@
       "key_id": "KEY-NEW-U02-R04",
       "origin": "new_teaching_material_about_exact_source",
       "mode": "supported_analysis",
-      "prompt": "In hiera frætwung, his weorc and his weorces, identify the possessor and the possessed noun. Explain why the pronoun spelling is unchanged when the head’s number or case changes. Use the supplied construction note for weorces.",
+      "prompt": "In hiera frætwung, his weorc and his weorces identify the possessors and the nouns possessed. What changes between his weorc and his weorces? Would a plural noun change his? Use the supplied note on weorces.",
       "target_specification": "hiera refers collectively to heavens/earth; his to God in both phrases. Third-person genitive possessors invariant; head morphology still independent.",
       "required_form_ids": [
         "eornostlice-invariant",
@@ -7515,12 +7665,7 @@
       "reading_id": "NEW-U02-READING-SABBATH",
       "source_record_id": "FB-I-CREATION-SABBATH-01",
       "tested_feature_ids": [
-        "u02-third-person-possessors",
-        "u02-weak-indicative-scope",
-        "u02-weak-I-long",
-        "u02-weak-I-irregular",
-        "u02-weak-I-short",
-        "u02-weak-II"
+        "u02-third-person-possessors"
       ],
       "tested_sense_ids": [
         "he-possessor",
@@ -7571,8 +7716,9 @@
         ],
         "knowledge_status": "previously_taught",
         "source_contract": "chapters/ch01/coverage.json",
-        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching. Prompts, target forms and all other dependencies are unchanged."
-      }
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Distinguish attested case change and hypothetical number change."
     },
     {
       "task_id": "NEW-U02-R05",
@@ -7711,12 +7857,7 @@
       "source_record_id": "FB-I-CREATION-SABBATH-01",
       "tested_feature_ids": [
         "subject-agreement",
-        "noun-coordination",
-        "u02-weak-indicative-scope",
-        "u02-weak-I-long",
-        "u02-weak-I-irregular",
-        "u02-weak-I-short",
-        "u02-weak-II"
+        "noun-coordination"
       ],
       "tested_sense_ids": [
         "wesan-be",
@@ -7907,8 +8048,6 @@
       "tested_feature_ids": [
         "u02-weak-indicative-scope",
         "u02-weak-I-long",
-        "u02-weak-I-irregular",
-        "u02-weak-I-short",
         "u02-weak-II"
       ],
       "tested_sense_ids": [
@@ -8099,12 +8238,7 @@
       "source_record_id": "FB-I-CREATION-SABBATH-01",
       "tested_feature_ids": [
         "u02-pronoun-reference",
-        "u02-third-person-possessors",
-        "u02-weak-indicative-scope",
-        "u02-weak-I-long",
-        "u02-weak-I-irregular",
-        "u02-weak-I-short",
-        "u02-weak-II"
+        "u02-third-person-possessors"
       ],
       "tested_sense_ids": [
         "daeg-1",
@@ -17401,8 +17535,12 @@
             "NEW-U02-PAR-cyssan"
           ],
           "scope_note": "Complete finite morphology; syntax limited to separately taught lexical frames.",
-          "used_in_tasks": [],
-          "assessed_in": []
+          "used_in_tasks": [
+            "NEW-U02-F03"
+          ],
+          "assessed_in": [
+            "NEW-U02-F03"
+          ]
         },
         {
           "form_id": "cyssan-pret-1-sg",
@@ -17477,8 +17615,12 @@
             "NEW-U02-PAR-cyssan"
           ],
           "scope_note": "Complete finite morphology; syntax limited to separately taught lexical frames.",
-          "used_in_tasks": [],
-          "assessed_in": []
+          "used_in_tasks": [
+            "NEW-U02-F03"
+          ],
+          "assessed_in": [
+            "NEW-U02-F03"
+          ]
         },
         {
           "form_id": "cyssan-pret-1-pl",
@@ -22211,12 +22353,14 @@
           "used_in_tasks": [
             "NEW-U02-F12",
             "NEW-U02-C04",
-            "NEW-U02-T03"
+            "NEW-U02-T03",
+            "NEW-U02-F13"
           ],
           "assessed_in": [
             "NEW-U02-F12",
             "NEW-U02-C04",
-            "NEW-U02-T03"
+            "NEW-U02-T03",
+            "NEW-U02-F13"
           ]
         }
       ],
@@ -22267,10 +22411,12 @@
           ],
           "scope_note": "Complete finite morphology; syntax limited to separately taught lexical frames.",
           "used_in_tasks": [
-            "NEW-U02-F12"
+            "NEW-U02-F12",
+            "NEW-U02-F13"
           ],
           "assessed_in": [
-            "NEW-U02-F12"
+            "NEW-U02-F12",
+            "NEW-U02-F13"
           ]
         },
         {
@@ -22425,10 +22571,12 @@
           ],
           "scope_note": "Complete finite morphology; syntax limited to separately taught lexical frames.",
           "used_in_tasks": [
-            "NEW-U02-F12"
+            "NEW-U02-F12",
+            "NEW-U02-F13"
           ],
           "assessed_in": [
-            "NEW-U02-F12"
+            "NEW-U02-F12",
+            "NEW-U02-F13"
           ]
         },
         {
@@ -26030,7 +26178,8 @@
             "NEW-U02-TEXT-DIALOGUE-01",
             "NEW-U02-EXAMPLE-01",
             "NEW-U02-EXAMPLE-02",
-            "NEW-U02-EXAMPLE-07"
+            "NEW-U02-EXAMPLE-07",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P01",
@@ -26094,7 +26243,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-ic"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P01",
@@ -26234,7 +26383,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-ic"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P01",
@@ -26265,7 +26414,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-ic"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "mec"
           ],
@@ -26300,7 +26449,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-ic"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P02",
@@ -26416,7 +26565,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-ic"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P02",
@@ -26445,7 +26594,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-ic"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P02",
@@ -26481,7 +26630,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-ic"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P03",
@@ -26492,7 +26641,8 @@
             "NEW-U02-X01",
             "NEW-U02-TEXT-DIALOGUE-01",
             "NEW-U02-EXAMPLE-01",
-            "NEW-U02-EXAMPLE-07"
+            "NEW-U02-EXAMPLE-07",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P03",
@@ -26596,7 +26746,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-ic"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P03"
@@ -26623,7 +26773,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-ic"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "ūsic"
           ],
@@ -26673,7 +26823,8 @@
             "NEW-U02-N04",
             "NEW-U02-TEXT-DIALOGUE-01",
             "NEW-U02-EXAMPLE-03",
-            "NEW-U02-EXAMPLE-06"
+            "NEW-U02-EXAMPLE-06",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P01",
@@ -26729,7 +26880,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-thu"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P01",
@@ -26741,7 +26892,8 @@
             "NEW-U02-N03",
             "NEW-U02-N04",
             "NEW-U02-TEXT-DIALOGUE-01",
-            "NEW-U02-EXAMPLE-03"
+            "NEW-U02-EXAMPLE-03",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P01",
@@ -26847,7 +26999,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-thu"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P01"
@@ -26874,13 +27026,14 @@
           "teaching_ids": [
             "NEW-U02-PAR-thu"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "ðec"
           ],
           "used_in_tasks": [
             "NEW-U02-P01",
-            "NEW-U02-T02"
+            "NEW-U02-T02",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P01",
@@ -26905,7 +27058,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-thu"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P02",
@@ -27015,7 +27168,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-thu"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P02"
@@ -27042,7 +27195,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-thu"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P02",
@@ -27078,13 +27231,14 @@
           "teaching_ids": [
             "NEW-U02-PAR-thu"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P03",
             "NEW-U02-N03",
             "NEW-U02-N04",
-            "NEW-U02-TEXT-DIALOGUE-01"
+            "NEW-U02-TEXT-DIALOGUE-01",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P03",
@@ -27174,7 +27328,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-thu"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P03"
@@ -27201,7 +27355,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-thu"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "ēowic"
           ],
@@ -27274,7 +27428,8 @@
             "NEW-U02-TEXT-DIALOGUE-01",
             "NEW-U02-EXAMPLE-05",
             "NEW-U02-EXAMPLE-07",
-            "NEW-U02-EXAMPLE-08"
+            "NEW-U02-EXAMPLE-08",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P04",
@@ -27348,7 +27503,8 @@
             "NEW-U02-N06",
             "NEW-U02-R01",
             "NEW-U02-R04",
-            "NEW-U02-R07"
+            "NEW-U02-R07",
+            "NEW-U02-N02"
           ]
         }
       ],
@@ -27371,7 +27527,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P04",
@@ -27393,7 +27549,8 @@
             "NEW-U02-X02",
             "NEW-U02-X03",
             "NEW-U02-EXAMPLE-07",
-            "NEW-U02-EXAMPLE-08"
+            "NEW-U02-EXAMPLE-08",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P04",
@@ -27496,7 +27653,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-C06",
@@ -27536,7 +27693,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P04",
@@ -27569,7 +27726,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "hiene"
           ],
@@ -27590,7 +27747,8 @@
             "NEW-U02-R06",
             "NEW-U02-R07",
             "NEW-U02-X02",
-            "NEW-U02-X03"
+            "NEW-U02-X03",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P04",
@@ -27624,7 +27782,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P04"
@@ -27685,7 +27843,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [],
           "assessed_in": []
@@ -27708,7 +27866,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P04"
@@ -27735,7 +27893,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P04",
@@ -27766,7 +27924,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "hīo",
             "hī",
@@ -27845,7 +28003,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "hire"
           ],
@@ -27874,7 +28032,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "hire"
           ],
@@ -27903,7 +28061,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "hī",
             "hēo"
@@ -27934,7 +28092,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "hī"
           ],
@@ -27952,7 +28110,8 @@
             "NEW-U02-N06",
             "NEW-U02-X01",
             "NEW-U02-TEXT-NARRATIVE-01",
-            "NEW-U02-TEXT-DIALOGUE-01"
+            "NEW-U02-TEXT-DIALOGUE-01",
+            "NEW-U02-F03"
           ],
           "assessed_in": [
             "NEW-U02-P05",
@@ -28047,7 +28206,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "hira",
             "heora"
@@ -28076,7 +28235,8 @@
             "NEW-U02-N05",
             "NEW-U02-N06",
             "NEW-U02-R01",
-            "NEW-U02-R04"
+            "NEW-U02-R04",
+            "NEW-U02-N02"
           ]
         },
         {
@@ -28097,7 +28257,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [],
           "used_in_tasks": [
             "NEW-U02-P05",
@@ -28131,7 +28291,7 @@
           "teaching_ids": [
             "NEW-U02-PAR-he"
           ],
-          "scope_note": "Form supports only separately taught constructions; grammatical referent gender controls third-person singular.",
+          "scope_note": "Form supports only separately taught constructions; grammatical gender normally guides third-person singular reference.",
           "variants": [
             "hī"
           ],
@@ -28185,14 +28345,20 @@
             "NEW-U02-N02",
             "NEW-U02-X01",
             "NEW-U02-TEXT-NARRATIVE-01",
-            "NEW-U02-EXAMPLE-06"
+            "NEW-U02-EXAMPLE-06",
+            "NEW-U02-C04",
+            "NEW-U02-C09",
+            "NEW-U02-T05"
           ],
           "assessed_in": [
             "NEW-U02-C11",
             "NEW-U02-C12",
             "NEW-U02-T03",
             "NEW-U02-N01",
-            "NEW-U02-X01"
+            "NEW-U02-X01",
+            "NEW-U02-C04",
+            "NEW-U02-C09",
+            "NEW-U02-T05"
           ]
         }
       ],
@@ -28219,14 +28385,20 @@
             "NEW-U02-N02",
             "NEW-U02-X01",
             "NEW-U02-TEXT-NARRATIVE-01",
-            "NEW-U02-EXAMPLE-06"
+            "NEW-U02-EXAMPLE-06",
+            "NEW-U02-C04",
+            "NEW-U02-C09",
+            "NEW-U02-T05"
           ],
           "assessed_in": [
             "NEW-U02-C11",
             "NEW-U02-C12",
             "NEW-U02-T03",
             "NEW-U02-N01",
-            "NEW-U02-X01"
+            "NEW-U02-X01",
+            "NEW-U02-C04",
+            "NEW-U02-C09",
+            "NEW-U02-T05"
           ]
         }
       ]
@@ -29086,7 +29258,8 @@
         "NEW-U02-X01",
         "NEW-U02-X02",
         "NEW-U02-TEXT-DIALOGUE-01",
-        "NEW-U02-EXAMPLE-06"
+        "NEW-U02-EXAMPLE-06",
+        "NEW-U02-P03"
       ],
       "assessed_in": [
         "NEW-U02-P02",
@@ -29097,15 +29270,15 @@
         "NEW-U02-C10",
         "NEW-U02-T02",
         "NEW-U02-N03",
-        "NEW-U02-N04",
         "NEW-U02-X01",
-        "NEW-U02-X02"
+        "NEW-U02-X02",
+        "NEW-U02-P03"
       ],
       "opening_revision_scope": "Build on the bounded Unit 1 nominative subject scope; full-case reference, active weak-verb agreement and object/recipient contrasts remain Unit 2 teaching."
     },
     {
       "feature_id": "u02-pronoun-reference",
-      "description": "Use nominative subjects and governed object/recipient cases; grammatical gender/number tracks referents, including inanimate nouns. Syncretic spelling alone does not settle antecedence.",
+      "description": "Case follows clause function. Grammatical gender and number normally guide reference. Pronouns referring to people may follow natural gender. Identical spellings require context.",
       "knowledge_status": "new_production",
       "evidence_refs": [
         "U02-PRON",
@@ -29200,7 +29373,8 @@
         "NEW-U02-R06",
         "NEW-U02-R07",
         "NEW-U02-TEXT-NARRATIVE-01",
-        "NEW-U02-EXAMPLE-04"
+        "NEW-U02-EXAMPLE-04",
+        "NEW-U02-N02"
       ],
       "assessed_in": [
         "NEW-U02-C06",
@@ -29212,7 +29386,8 @@
         "NEW-U02-N06",
         "NEW-U02-R01",
         "NEW-U02-R04",
-        "NEW-U02-R07"
+        "NEW-U02-R07",
+        "NEW-U02-N02"
       ]
     },
     {
@@ -29268,15 +29443,12 @@
         "NEW-U02-R01",
         "NEW-U02-R02",
         "NEW-U02-R03",
-        "NEW-U02-R04",
-        "NEW-U02-R05",
-        "NEW-U02-R06",
-        "NEW-U02-R07"
+        "NEW-U02-R06"
       ]
     },
     {
       "feature_id": "u02-weak-I-long",
-      "description": "Long-stem ClassI full indicative; all assigned dental/consonant subpatterns together with exact2/3singular and preterite surfaces.",
+      "description": "Complete indicative of long stems including the dental and consonant changes in §§2–3. Distinguish the identical present forms cyst by subject, and distinguish present from past sętte by context.",
       "knowledge_status": "new_production",
       "evidence_refs": [
         "U02-I-LONG",
@@ -29349,10 +29521,7 @@
         "NEW-U02-R01",
         "NEW-U02-R02",
         "NEW-U02-R03",
-        "NEW-U02-R04",
-        "NEW-U02-R05",
         "NEW-U02-R06",
-        "NEW-U02-R07",
         "NEW-U02-X01",
         "NEW-U02-X02",
         "NEW-U02-X03"
@@ -29407,11 +29576,6 @@
         "NEW-U02-N05",
         "NEW-U02-R01",
         "NEW-U02-R02",
-        "NEW-U02-R03",
-        "NEW-U02-R04",
-        "NEW-U02-R05",
-        "NEW-U02-R06",
-        "NEW-U02-R07",
         "NEW-U02-X01",
         "NEW-U02-X02",
         "NEW-U02-X03"
@@ -29452,12 +29616,7 @@
         "NEW-U02-N01",
         "NEW-U02-N06",
         "NEW-U02-R01",
-        "NEW-U02-R02",
-        "NEW-U02-R03",
-        "NEW-U02-R04",
-        "NEW-U02-R05",
-        "NEW-U02-R06",
-        "NEW-U02-R07"
+        "NEW-U02-R02"
       ]
     },
     {
@@ -29475,12 +29634,14 @@
       "used_in_tasks": [
         "NEW-U02-F12",
         "NEW-U02-C04",
-        "NEW-U02-T03"
+        "NEW-U02-T03",
+        "NEW-U02-F13"
       ],
       "assessed_in": [
         "NEW-U02-F12",
         "NEW-U02-C04",
-        "NEW-U02-T03"
+        "NEW-U02-T03",
+        "NEW-U02-F13"
       ]
     },
     {
@@ -29524,10 +29685,7 @@
         "NEW-U02-R01",
         "NEW-U02-R02",
         "NEW-U02-R03",
-        "NEW-U02-R04",
-        "NEW-U02-R05",
-        "NEW-U02-R06",
-        "NEW-U02-R07"
+        "NEW-U02-R06"
       ]
     },
     {
@@ -29699,7 +29857,8 @@
         "NEW-U02-TEXT-NARRATIVE-01",
         "NEW-U02-TEXT-DIALOGUE-01",
         "NEW-U02-EXAMPLE-01",
-        "NEW-U02-EXAMPLE-02"
+        "NEW-U02-EXAMPLE-02",
+        "NEW-U02-F03"
       ],
       "assessed_in": [
         "NEW-U02-C01",
@@ -29707,7 +29866,8 @@
         "NEW-U02-N01",
         "NEW-U02-N03",
         "NEW-U02-N04",
-        "NEW-U02-N05"
+        "NEW-U02-N05",
+        "NEW-U02-F03"
       ]
     },
     {
@@ -29756,7 +29916,9 @@
         "NEW-U02-EXAMPLE-02",
         "NEW-U02-EXAMPLE-06",
         "NEW-U02-EXAMPLE-07",
-        "NEW-U02-EXAMPLE-08"
+        "NEW-U02-EXAMPLE-08",
+        "NEW-U02-F03",
+        "NEW-U02-N04"
       ],
       "assessed_in": [
         "NEW-U02-C01",
@@ -29779,7 +29941,8 @@
         "NEW-U02-N06",
         "NEW-U02-X01",
         "NEW-U02-X02",
-        "NEW-U02-X03"
+        "NEW-U02-X03",
+        "NEW-U02-N04"
       ]
     },
     {
@@ -29927,19 +30090,25 @@
         "NEW-U02-N01",
         "NEW-U02-X01",
         "NEW-U02-TEXT-NARRATIVE-01",
-        "NEW-U02-EXAMPLE-06"
+        "NEW-U02-EXAMPLE-06",
+        "NEW-U02-C04",
+        "NEW-U02-C09",
+        "NEW-U02-T05"
       ],
       "assessed_in": [
         "NEW-U02-C11",
         "NEW-U02-C12",
         "NEW-U02-T03",
         "NEW-U02-N01",
-        "NEW-U02-X01"
+        "NEW-U02-X01",
+        "NEW-U02-C04",
+        "NEW-U02-C09",
+        "NEW-U02-T05"
       ]
     },
     {
       "feature_id": "u02-direct-quotation",
-      "description": "Subject+sęcgan introduces a direct independent utterance with colon/quotation marks. Quoted pronouns belong to its speaker; no indirect complement syntax.",
+      "description": "Sęcgan introduces an independent quotation. First and second persons refer to the quoted speaker and addressee. No indirect complement syntax.",
       "knowledge_status": "new_production",
       "evidence_refs": [
         "U02-DIRECT-SPEECH",
@@ -30293,7 +30462,8 @@
           "NEW-U02-R04",
           "NEW-U02-R05",
           "NEW-U02-R06",
-          "NEW-U02-R07"
+          "NEW-U02-R07",
+          "NEW-U02-P04"
         ]
       },
       {
@@ -30494,7 +30664,8 @@
         "record_status": "reviewed",
         "required_by": [
           "NEW-U02-C06",
-          "NEW-U02-C08"
+          "NEW-U02-C08",
+          "NEW-U02-P04"
         ]
       },
       {
@@ -30576,7 +30747,8 @@
           "NEW-U02-N05",
           "NEW-U02-X03",
           "NEW-U02-TEXT-NARRATIVE-01",
-          "NEW-U02-EXAMPLE-02"
+          "NEW-U02-EXAMPLE-02",
+          "NEW-U02-T05"
         ]
       },
       {
@@ -30779,7 +30951,8 @@
           "NEW-U02-N05",
           "NEW-U02-X03",
           "NEW-U02-TEXT-NARRATIVE-01",
-          "NEW-U02-EXAMPLE-02"
+          "NEW-U02-EXAMPLE-02",
+          "NEW-U02-T05"
         ]
       },
       {
@@ -30945,7 +31118,8 @@
           "NEW-U02-X03",
           "NEW-U02-EXAMPLE-07",
           "NEW-U02-EXAMPLE-08",
-          "FB-I-CREATION-SABBATH-01"
+          "FB-I-CREATION-SABBATH-01",
+          "NEW-U02-F03"
         ],
         "scope": "Nominative subject form only."
       },
@@ -30997,7 +31171,8 @@
           "NEW-U02-N06",
           "NEW-U02-X01",
           "NEW-U02-TEXT-NARRATIVE-01",
-          "NEW-U02-TEXT-DIALOGUE-01"
+          "NEW-U02-TEXT-DIALOGUE-01",
+          "NEW-U02-F03"
         ],
         "scope": "Nominative subject form only."
       },
@@ -31064,7 +31239,8 @@
           "NEW-U02-X01",
           "NEW-U02-EXAMPLE-01",
           "NEW-U02-EXAMPLE-07",
-          "NEW-U02-TEXT-DIALOGUE-01"
+          "NEW-U02-TEXT-DIALOGUE-01",
+          "NEW-U02-F03"
         ],
         "scope": "Nominative subject form only."
       },
@@ -31085,7 +31261,8 @@
           "NEW-U02-N03",
           "NEW-U02-N04",
           "NEW-U02-EXAMPLE-03",
-          "NEW-U02-TEXT-DIALOGUE-01"
+          "NEW-U02-TEXT-DIALOGUE-01",
+          "NEW-U02-F03"
         ],
         "scope": "Nominative subject form only."
       },
@@ -31119,9 +31296,21 @@
           "NEW-U02-P03",
           "NEW-U02-N03",
           "NEW-U02-N04",
-          "NEW-U02-TEXT-DIALOGUE-01"
+          "NEW-U02-TEXT-DIALOGUE-01",
+          "NEW-U02-F03"
         ],
         "scope": "Nominative subject form only."
+      },
+      {
+        "form_id": "daeg-nom-sg",
+        "knowledge_status": "previously_taught",
+        "recognition_taught_in": "ch01",
+        "production_taught_in": "ch01",
+        "source_contract": "chapters/ch01/coverage.json",
+        "record_status": "reviewed",
+        "required_by": [
+          "NEW-U02-P04"
+        ]
       }
     ],
     "senses": [
@@ -31167,7 +31356,8 @@
           "NEW-U02-R05",
           "NEW-U02-R06",
           "NEW-U02-R07",
-          "NEW-U02-EXAMPLE-08"
+          "NEW-U02-EXAMPLE-08",
+          "NEW-U02-P04"
         ]
       },
       {
@@ -31186,7 +31376,8 @@
           "NEW-U02-R04",
           "NEW-U02-R05",
           "NEW-U02-R06",
-          "NEW-U02-R07"
+          "NEW-U02-R07",
+          "NEW-U02-P04"
         ]
       },
       {
@@ -31294,7 +31485,8 @@
           "NEW-U02-N02",
           "NEW-U02-N05",
           "NEW-U02-TEXT-NARRATIVE-01",
-          "NEW-U02-EXAMPLE-04"
+          "NEW-U02-EXAMPLE-04",
+          "NEW-U02-P04"
         ]
       },
       {
@@ -31317,7 +31509,8 @@
           "NEW-U02-TEXT-NARRATIVE-01",
           "NEW-U02-EXAMPLE-01",
           "NEW-U02-EXAMPLE-02",
-          "NEW-U02-EXAMPLE-06"
+          "NEW-U02-EXAMPLE-06",
+          "NEW-U02-T05"
         ]
       },
       {
@@ -31612,7 +31805,8 @@
         "record_status": "reviewed",
         "required_by": [
           "NEW-U02-C02",
-          "NEW-U02-T01"
+          "NEW-U02-T01",
+          "NEW-U02-T05"
         ]
       },
       {
@@ -32777,7 +32971,6 @@
     "typeset": "oec-u02-typeset",
     "finish": "oec-u02-finish"
   },
-  "review_status": "passed",
   "amendments": [
     {
       "date": "2026-10-22",
@@ -32827,93 +33020,6 @@
   },
   "hash_convention": "Original raw working-file SHA-256 values retained. Companion LF hashes identify the same UTF-8 content under repository .gitattributes line-ending normalization; no linguistic characters are normalized by this comparison.",
   "evidence_artifact_policy": "U02-DUAL modern publisher-preview page image is an ignored inspection artifact; its retained report records exact source locator, PDF hash and reproduction. Public-domain Cook/Wright inspection pages are retained.",
-  "textual_review": {
-    "scope": "Original Unit 2 linguistic acceptance plus independently accepted three-paragraph/prerequisite bridge; all tasks, targets, source text and key unchanged.",
-    "original_review": {
-      "status": "accepted",
-      "date": "2026-10-22",
-      "reviewer": "opening_source",
-      "review_file": "chapters/ch02/review.md",
-      "solutions_file": "chapters/ch02/independent-solutions.md",
-      "independent_solve_before_key": true,
-      "solved_tasks": 61,
-      "learner_hash_at_solve": "77d05eeed25204afd30eb11249eedc8af136b0e0d8d79f99c9b9101155b4eb1e",
-      "solutions_sha256": "b223dda5e9197d3b6981cc3543472bfb8c444d5acd822467a91d4ed366efa870",
-      "accepted_text_sha256": {
-        "student.md": "7ac884d55c143f1e5ce6d5eead3b09ec11ea9121cb5f23f4c96e0a9addb0dea2",
-        "answer-key.md": "d857f67bf3ee98905dea2b9cbccf21f3f4d88644c3f81e499d18a661c097bdf5"
-      },
-      "material_findings_open": 0,
-      "minor_repairs": [
-        "Key R06 explicitly includes ceasing from work in the causal clause; trailing spaces removed.",
-        "Learner source note3 distinguishes §96 p56/PDF72 from §§117–124 pp72–76/PDF88–92. No task or paradigm changed."
-      ],
-      "coordinator_checks": "All61 exact prompts and key IDs;89 teaching IDs;23 complete selected verb rows/principal parts;40 pronouns;exact source and composed material; dependency gates; unchanged Unit1 contract/text."
-    },
-    "opening_bridge_review": "docs/revisions/opening/reviews/unit2-bridge-acceptance.json",
-    "opening_bridge_review_sha256": "c41f8a840b2421bc9ee8e94fcf056e4f7f5090074f5b7ff9b40582e79650437b",
-    "verdict": "passed",
-    "date": "2026-11-02"
-  },
-  "presentation_review": {
-    "report": "docs/revisions/opening/reviews/unit2-pages.json",
-    "report_sha256": "42f117cd3b9a7e6b6759846fce100edeef68f4d0a8117549f09380075e8377b0",
-    "learner_pages": 20,
-    "all_learner_pages_inspected": true,
-    "key_unchanged": true,
-    "key_pdf_sha256": "03f2211d492bb80655aa5dc4c1863e3a37f6b2f07afe8b07ac52ea89bedd4ab0",
-    "scope": "All twenty revised learner pages accepted; original accepted key unchanged.",
-    "date": "2026-11-02"
-  },
-  "presentation_revision": {
-    "id": "course-table-layout-2026-10",
-    "status": "accepted",
-    "date": "2026-10-29",
-    "contract": "docs/revisions/table-layout/contract.json",
-    "mapping": "docs/revisions/table-layout/tables.json",
-    "exports": [
-      {
-        "document": "ch02/learner",
-        "chapter": 2,
-        "kind": "learner",
-        "pdf": "typesetting/ch02/chapter-02.pdf",
-        "pdf_sha256": "3b1e6f541d6bb996c9e60decf85fa8677cacaefcf7bfb9bd21575f17b42212f6",
-        "pages": 20,
-        "master": "chapters/ch02/student.md",
-        "master_sha256": "8d1d5ca743749ccccda28cdaa13ebb534eee31053998e56baa975ec3940c2505",
-        "tex": "typesetting/ch02/chapter-02.tex",
-        "tex_sha256": "4e3f8fac7e249f546e6953cadbd2665f39c4d5744c2270cb5636c5722476217f",
-        "initial_pages": 19,
-        "initial_pdf_sha256": "54eddab2d7f2284a6e4bd82c5da34cb1fd71baa7af11e7db576ada41b10b3a0d",
-        "page_review": "docs/revisions/table-layout/page-review.json",
-        "content_review": "docs/revisions/table-layout/export-text-review.json",
-        "master_sha256_normalized_lf": "8d1d5ca743749ccccda28cdaa13ebb534eee31053998e56baa975ec3940c2505",
-        "tex_sha256_normalized_lf": "6b6c51050d964d88911c1a0d4a3b5d72e1d0018ee51f50679b4119e620200075"
-      },
-      {
-        "document": "ch02/key",
-        "chapter": 2,
-        "kind": "key",
-        "pdf": "typesetting/ch02/answer-key.pdf",
-        "pdf_sha256": "03f2211d492bb80655aa5dc4c1863e3a37f6b2f07afe8b07ac52ea89bedd4ab0",
-        "pages": 14,
-        "master": "chapters/ch02/answer-key.md",
-        "master_sha256": "e92678fabfb798725eb0c4d089e6a7e47b20961b402295cc5410ef151033dbab",
-        "tex": "typesetting/ch02/answer-key.tex",
-        "tex_sha256": "a0eda3c76026cd31fa1a2648ab66e3821c63eea5a6d673e9650a5e5625a779de",
-        "initial_pages": 14,
-        "initial_pdf_sha256": "d9ef81ef44157f08d4e9f1e1a450eaa761b30031c986ecbb61608534df3c1608",
-        "page_review": "docs/revisions/table-layout/page-review.json",
-        "content_review": "docs/revisions/table-layout/export-text-review.json",
-        "master_sha256_normalized_lf": "e92678fabfb798725eb0c4d089e6a7e47b20961b402295cc5410ef151033dbab",
-        "tex_sha256_normalized_lf": "167959a814e5c635d6e3d2c581a1242e1d8ed404b117af08f125faf7b1c94447"
-      }
-    ],
-    "page_review": "docs/revisions/table-layout/page-review.json",
-    "content_review": "docs/revisions/table-layout/export-text-review.json",
-    "logical_scope": "Canonical paradigm arrays retain complete logical cells; shared physical rows and panel orientation are governed by the presentation mapping.",
-    "earlier_review_scope": "Existing textual_review, presentation_review and completion identities document original authoring checkpoints; this object identifies the current accepted exports."
-  },
   "revision_history": [
     {
       "id": "opening-2026-11-02",
@@ -32986,9 +33092,113 @@
         },
         "review_status": "accepted_text_and_presentation"
       }
+    },
+    {
+      "id": "practice-2026-12-ch02",
+      "base": "28f840f",
+      "prior_acceptance": {
+        "status": "reviewed_complete",
+        "completion": {
+          "date": "2026-11-02",
+          "revision": "opening-2026-11-02",
+          "learner_pdf": "typesetting/ch02/chapter-02.pdf",
+          "learner_pdf_sha256": "eff231ced271fc70985b39f23200d85240570d410a712bb14380f24dcda37cab",
+          "key_pdf": "typesetting/ch02/answer-key.pdf",
+          "key_pdf_sha256": "03f2211d492bb80655aa5dc4c1863e3a37f6b2f07afe8b07ac52ea89bedd4ab0",
+          "outstanding_material_findings": []
+        },
+        "presentation_review": {
+          "report": "docs/revisions/opening/reviews/unit2-pages.json",
+          "report_sha256": "42f117cd3b9a7e6b6759846fce100edeef68f4d0a8117549f09380075e8377b0",
+          "learner_pages": 20,
+          "all_learner_pages_inspected": true,
+          "key_unchanged": true,
+          "key_pdf_sha256": "03f2211d492bb80655aa5dc4c1863e3a37f6b2f07afe8b07ac52ea89bedd4ab0",
+          "scope": "All twenty revised learner pages accepted; original accepted key unchanged.",
+          "date": "2026-11-02"
+        },
+        "textual_review": {
+          "scope": "Original Unit 2 linguistic acceptance plus independently accepted three-paragraph/prerequisite bridge; all tasks, targets, source text and key unchanged.",
+          "original_review": {
+            "status": "accepted",
+            "date": "2026-10-22",
+            "reviewer": "opening_source",
+            "review_file": "chapters/ch02/review.md",
+            "solutions_file": "chapters/ch02/independent-solutions.md",
+            "independent_solve_before_key": true,
+            "solved_tasks": 61,
+            "learner_hash_at_solve": "77d05eeed25204afd30eb11249eedc8af136b0e0d8d79f99c9b9101155b4eb1e",
+            "solutions_sha256": "b223dda5e9197d3b6981cc3543472bfb8c444d5acd822467a91d4ed366efa870",
+            "accepted_text_sha256": {
+              "student.md": "7ac884d55c143f1e5ce6d5eead3b09ec11ea9121cb5f23f4c96e0a9addb0dea2",
+              "answer-key.md": "d857f67bf3ee98905dea2b9cbccf21f3f4d88644c3f81e499d18a661c097bdf5"
+            },
+            "material_findings_open": 0,
+            "minor_repairs": [
+              "Key R06 explicitly includes ceasing from work in the causal clause; trailing spaces removed.",
+              "Learner source note3 distinguishes §96 p56/PDF72 from §§117–124 pp72–76/PDF88–92. No task or paradigm changed."
+            ],
+            "coordinator_checks": "All61 exact prompts and key IDs;89 teaching IDs;23 complete selected verb rows/principal parts;40 pronouns;exact source and composed material; dependency gates; unchanged Unit1 contract/text."
+          },
+          "opening_bridge_review": "docs/revisions/opening/reviews/unit2-bridge-acceptance.json",
+          "opening_bridge_review_sha256": "c41f8a840b2421bc9ee8e94fcf056e4f7f5090074f5b7ff9b40582e79650437b",
+          "verdict": "passed",
+          "date": "2026-11-02"
+        },
+        "review_status": "passed",
+        "active_revision_contract": "docs/revisions/opening/contract.json",
+        "presentation_revision": {
+          "id": "course-table-layout-2026-10",
+          "status": "accepted",
+          "date": "2026-10-29",
+          "contract": "docs/revisions/table-layout/contract.json",
+          "mapping": "docs/revisions/table-layout/tables.json",
+          "exports": [
+            {
+              "document": "ch02/learner",
+              "chapter": 2,
+              "kind": "learner",
+              "pdf": "typesetting/ch02/chapter-02.pdf",
+              "pdf_sha256": "3b1e6f541d6bb996c9e60decf85fa8677cacaefcf7bfb9bd21575f17b42212f6",
+              "pages": 20,
+              "master": "chapters/ch02/student.md",
+              "master_sha256": "8d1d5ca743749ccccda28cdaa13ebb534eee31053998e56baa975ec3940c2505",
+              "tex": "typesetting/ch02/chapter-02.tex",
+              "tex_sha256": "4e3f8fac7e249f546e6953cadbd2665f39c4d5744c2270cb5636c5722476217f",
+              "initial_pages": 19,
+              "initial_pdf_sha256": "54eddab2d7f2284a6e4bd82c5da34cb1fd71baa7af11e7db576ada41b10b3a0d",
+              "page_review": "docs/revisions/table-layout/page-review.json",
+              "content_review": "docs/revisions/table-layout/export-text-review.json",
+              "master_sha256_normalized_lf": "8d1d5ca743749ccccda28cdaa13ebb534eee31053998e56baa975ec3940c2505",
+              "tex_sha256_normalized_lf": "6b6c51050d964d88911c1a0d4a3b5d72e1d0018ee51f50679b4119e620200075"
+            },
+            {
+              "document": "ch02/key",
+              "chapter": 2,
+              "kind": "key",
+              "pdf": "typesetting/ch02/answer-key.pdf",
+              "pdf_sha256": "03f2211d492bb80655aa5dc4c1863e3a37f6b2f07afe8b07ac52ea89bedd4ab0",
+              "pages": 14,
+              "master": "chapters/ch02/answer-key.md",
+              "master_sha256": "e92678fabfb798725eb0c4d089e6a7e47b20961b402295cc5410ef151033dbab",
+              "tex": "typesetting/ch02/answer-key.tex",
+              "tex_sha256": "a0eda3c76026cd31fa1a2648ab66e3821c63eea5a6d673e9650a5e5625a779de",
+              "initial_pages": 14,
+              "initial_pdf_sha256": "d9ef81ef44157f08d4e9f1e1a450eaa761b30031c986ecbb61608534df3c1608",
+              "page_review": "docs/revisions/table-layout/page-review.json",
+              "content_review": "docs/revisions/table-layout/export-text-review.json",
+              "master_sha256_normalized_lf": "e92678fabfb798725eb0c4d089e6a7e47b20961b402295cc5410ef151033dbab",
+              "tex_sha256_normalized_lf": "167959a814e5c635d6e3d2c581a1242e1d8ed404b117af08f125faf7b1c94447"
+            }
+          ],
+          "page_review": "docs/revisions/table-layout/page-review.json",
+          "content_review": "docs/revisions/table-layout/export-text-review.json",
+          "logical_scope": "Canonical paradigm arrays retain complete logical cells; shared physical rows and panel orientation are governed by the presentation mapping.",
+          "earlier_review_scope": "Existing textual_review, presentation_review and completion identities document original authoring checkpoints; this object identifies the current accepted exports."
+        }
+      }
     }
   ],
-  "active_revision_contract": "docs/revisions/opening/contract.json",
   "opening_revision_prerequisite_bridge": {
     "revision": "opening-2026-11-02",
     "status": "accepted",
@@ -33420,13 +33630,34 @@
       "sha256": "c41f8a840b2421bc9ee8e94fcf056e4f7f5090074f5b7ff9b40582e79650437b"
     }
   },
+  "status": "reviewed_complete",
+  "review_status": "passed",
+  "active_revision_contract": "docs/revisions/practice-2026-12/ch02-contract.json",
+  "practice_revision": {
+    "id": "practice-2026-12-ch02",
+    "issue": "oec-mh0j",
+    "date": "2026-12-26",
+    "scope": "Personal reference, coincident verbal forms, early practice in §§1 and 3 and applications in §§9–10. Retain the 61 IDs, four morphology-only verbs, recognition limits, connected texts, Sabbath and all complete paradigms. No Cook exercise is assigned here.",
+    "contract_before_prose": true,
+    "register_policy": "Retain all milestones and supplied histories. Record the added applications under the same task IDs."
+  },
+  "textual_review": {
+    "path": "docs/revisions/practice-2026-12/ch02-review.md",
+    "sha256": "769385c51d4daba12735474c2473f422705e8cf0977519d6bb7d9ee13bae9b23"
+  },
+  "presentation_review": {
+    "path": "docs/revisions/practice-2026-12/ch02-edition.json",
+    "sha256": "f951b6e31b7fe3aa329b1dcdf80801f8194391c8c8287e7ed07c0df81f122dc4"
+  },
   "completion": {
-    "date": "2026-11-02",
-    "revision": "opening-2026-11-02",
+    "date": "2026-12-26",
+    "revision": "practice-2026-12-ch02",
     "learner_pdf": "typesetting/ch02/chapter-02.pdf",
-    "learner_pdf_sha256": "eff231ced271fc70985b39f23200d85240570d410a712bb14380f24dcda37cab",
+    "learner_pdf_sha256": "035ad3730da0e595cce372de6893686b8011d0a11e8cd937836b2570fe172077",
     "key_pdf": "typesetting/ch02/answer-key.pdf",
-    "key_pdf_sha256": "03f2211d492bb80655aa5dc4c1863e3a37f6b2f07afe8b07ac52ea89bedd4ab0",
-    "outstanding_material_findings": []
+    "key_pdf_sha256": "39e571a3b1a334828f4e40412a4710110245483ec75ee1db2213596346c8004c",
+    "task_count": 61,
+    "registers_integrated": true,
+    "pdfs_inspected": true
   }
 }

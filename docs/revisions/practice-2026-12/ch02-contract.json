@@ -1,0 +1,924 @@
+{
+  "id": "practice-2026-12-ch02",
+  "base": "28f840f",
+  "issue": "oec-mh0j",
+  "chapter": "ch02",
+  "scope": "Personal reference, coincident verbal forms, early practice in §§1 and 3 and applications in §§9–10. Retain the 61 IDs, four morphology-only verbs, recognition limits, connected texts, Sabbath and all complete paradigms. No Cook exercise is assigned here.",
+  "date": "2026-12-26",
+  "before": {
+    "chapters/ch02/student.md": "c28b7b10d9bd7efe3e8abfc21c9407eb6d3e91412e04418dd473eb012f54369d",
+    "chapters/ch02/answer-key.md": "e92678fabfb798725eb0c4d089e6a7e47b20961b402295cc5410ef151033dbab",
+    "typesetting/ch02/chapter-02.tex": "41af34dd890eff19cf86dfad835137376a86391907810e0d899cef7fd91d90f2",
+    "typesetting/ch02/answer-key.tex": "a0eda3c76026cd31fa1a2648ab66e3821c63eea5a6d673e9650a5e5625a779de",
+    "chapters/ch02/coverage.json": "e405233ca9c9f406504c02e8aa64d0b8be2927980d46d963c959c7aea0551037",
+    "typesetting/ch02/chapter-02.pdf": "eff231ced271fc70985b39f23200d85240570d410a712bb14380f24dcda37cab",
+    "typesetting/ch02/answer-key.pdf": "03f2211d492bb80655aa5dc4c1863e3a37f6b2f07afe8b07ac52ea89bedd4ab0",
+    "lexicon/entries.json": "392f1d566576ba548e12f80c33bca5fb1f2249017c5ca58f6d2fa50342f48b5e",
+    "curriculum/grammar.json": "aa46f8910d420c63c5a6275c44b9d590c01a196511ac9cd0123cf2c4ed5a4b93"
+  },
+  "evidence": [
+    "Cook FB 1895 2nd §§81–82 pp.48–49 / PDF64–65, §113 p.68 / PDF84, §124 p.76 / PDF92. Reader XII p.172 / PDF188, editorial lines 6–7 between printed 5 and 10, cyste with personal accusative. Selected spellings preserved.",
+    "Wright and Wright 1914 §§476,524 pp.248,267 / PDF268,287 corroborate the contracted pair and distinct second and third singular of sęttan.",
+    "Fulk 2020 §§26,113,121 pp.16,81,86–87 / PDF28,93,98–99. Personal reference and Anglian / Late West Saxon variants. Independent source editor checked images.",
+    "Lambdin 2006 Gothic exercises 6–8, 11, printed pp.23–24,27–28,33–34,49–50. New teaching material in Old English. No Gothic input is transcribed."
+  ],
+  "assignment": {
+    "n": 61,
+    "source_ids": [],
+    "readings": 1,
+    "paradigms": 26
+  },
+  "practice": [
+    "P1–5 after §1. Recover case from roles, change number twice, then select pronouns from three antecedents and repeat with plural referents. P6 remains recognition.",
+    "F1–6 after §3. Place direct-object and agreement guidance and the needed glosses above them. Both pronouns in F3 are cues. Reuse the frames in each tense. The paradigm supplies individual forms but never the completed series.",
+    "F7–12 stay after reflexives and vocabulary. F13–18 contrast present and past for changing subjects. For forms-only verbs use a change of person or tense in isolation. F19–20 use the existing recognition and lookup material.",
+    "C1–13 and T1–6 apply objects, dual, possessors, negation, agreement and case in context. Read both new texts, with N1–6 testing reference, quotation and retelling. R1–7 are supported, R4 separates the observed case change from a hypothetical number change. X1–3 combine tense, agreement and composition. No reply is counted as independent if supplied."
+  ],
+  "changes": {
+    "NEW-U02-P01": {
+      "prompt": "Give the pronouns for the speaker, then for one person addressed. In each set name the subject first, the recipient second and the direct object last. Give the case and English meaning of each form.",
+      "opening_revision_prior_subjects": {
+        "form_ids": [
+          "ic-nom-sg",
+          "thu-nom-sg"
+        ],
+        "bounded_sense_ids": [
+          "ic-subject",
+          "thu-subject"
+        ],
+        "bounded_feature_ids": [
+          "u01-subject-pronouns"
+        ],
+        "knowledge_status": "previously_taught",
+        "source_contract": "chapters/ch01/coverage.json",
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "From speech roles to person and case."
+    },
+    "NEW-U02-P02": {
+      "prompt": "Repeat 1 for “we two” and “you two”. Which verb number goes with each subject?",
+      "opening_revision_prior_subjects": {
+        "form_ids": [
+          "ic-nom-dual",
+          "thu-nom-dual"
+        ],
+        "bounded_sense_ids": [
+          "ic-subject",
+          "thu-subject"
+        ],
+        "bounded_feature_ids": [
+          "u01-subject-pronouns",
+          "u01-dual-subject-agreement"
+        ],
+        "knowledge_status": "previously_taught",
+        "source_contract": "chapters/ch01/coverage.json",
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Singular to dual with plural agreement."
+    },
+    "NEW-U02-P03": {
+      "prompt": "Repeat 2 for two groups of more than two people. Which pronouns change? Does the verb number change?",
+      "required_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-dual-agreement"
+      ],
+      "tested_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-dual-agreement"
+      ],
+      "opening_revision_prior_subjects": {
+        "form_ids": [
+          "ic-nom-pl",
+          "thu-nom-pl"
+        ],
+        "bounded_sense_ids": [
+          "ic-subject",
+          "thu-subject"
+        ],
+        "bounded_feature_ids": [
+          "u01-subject-pronouns"
+        ],
+        "knowledge_status": "previously_taught",
+        "source_contract": "chapters/ch01/coverage.json",
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Dual to plural. Retain plural agreement."
+    },
+    "NEW-U02-P04": {
+      "prompt": "Refer in turn to dæg “day”, hof “dwelling” and eorðe “earth”. Give the singular pronoun as subject, in the dative and as direct object. Which two nouns share a dative pronoun?",
+      "target_specification": "Masculine hē/him/hine, neuter hit/him/hit, feminine hēo/hiere/hīe. The first two share him.",
+      "required_form_ids": [
+        "he-m-nom-sg",
+        "he-m-dat-sg",
+        "he-m-acc-sg",
+        "he-f-nom-sg",
+        "he-f-dat-sg",
+        "he-f-acc-sg",
+        "he-n-nom-sg",
+        "he-n-dat-sg",
+        "he-n-acc-sg",
+        "daeg-nom-sg",
+        "hof-nom-sg",
+        "eorthe-nom-sg"
+      ],
+      "supplied_form_ids": [
+        "daeg-nom-sg",
+        "hof-nom-sg",
+        "eorthe-nom-sg"
+      ],
+      "required_sense_ids": [
+        "he-1",
+        "daeg-1",
+        "hof-1",
+        "eorthe-1"
+      ],
+      "opening_revision_prior_subjects": {
+        "form_ids": [
+          "he-m-nom-sg",
+          "he-f-nom-sg",
+          "he-n-nom-sg"
+        ],
+        "bounded_sense_ids": [
+          "he-subject"
+        ],
+        "bounded_feature_ids": [
+          "u01-subject-pronouns",
+          "u01-subject-pronoun-reference"
+        ],
+        "knowledge_status": "previously_taught",
+        "source_contract": "chapters/ch01/coverage.json",
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Unit 1 antecedents select gender. The role selects case.",
+      "supplied_sense_ids": [
+        "daeg-1",
+        "hof-1",
+        "eorthe-1"
+      ]
+    },
+    "NEW-U02-P05": {
+      "prompt": "Now give the same three pronoun forms for groups of people or things. Which distinctions disappear in the plural?",
+      "opening_revision_prior_subjects": {
+        "form_ids": [
+          "he-nom-pl"
+        ],
+        "bounded_sense_ids": [
+          "he-subject"
+        ],
+        "bounded_feature_ids": [
+          "u01-subject-pronouns",
+          "u01-subject-pronoun-reference"
+        ],
+        "knowledge_status": "previously_taught",
+        "source_contract": "chapters/ch01/coverage.json",
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Compare plural pronouns with the three singular sets. No plural noun production."
+    },
+    "NEW-U02-F03": {
+      "prompt": "Complete Ðū … hine and Hē … ðē with cyssan “kiss”. Give both sentences in the present, then in the preterite. In the second sentence replace hē by hīe “they” and give both tenses again. Finally substitute wē and gē for hīe in the past. Which forms leave the person uncertain?",
+      "target_specification": "Present cyst twice, then cystest and cyste. Plural cyssað and cyston. Keep ðē as object for all changes to the second clause. All three persons use cyston.",
+      "required_form_ids": [
+        "cyssan-pres-2-sg",
+        "cyssan-pres-3-sg",
+        "cyssan-pret-2-sg",
+        "cyssan-pret-1-pl",
+        "cyssan-pret-2-pl",
+        "cyssan-pret-3-pl",
+        "cyssan-infinitive-citation",
+        "cyssan-pret-3-sg",
+        "cyssan-pres-3-pl",
+        "thu-nom-sg",
+        "he-m-acc-sg",
+        "he-m-nom-sg",
+        "thu-acc-sg",
+        "he-nom-pl",
+        "ic-nom-pl",
+        "thu-nom-pl"
+      ],
+      "tested_form_ids": [
+        "cyssan-pres-2-sg",
+        "cyssan-pres-3-sg",
+        "cyssan-pret-2-sg",
+        "cyssan-pret-1-pl",
+        "cyssan-pret-2-pl",
+        "cyssan-pret-3-pl",
+        "cyssan-pret-3-sg",
+        "cyssan-pres-3-pl"
+      ],
+      "supplied_form_ids": [
+        "cyssan-infinitive-citation",
+        "thu-nom-sg",
+        "he-m-acc-sg",
+        "he-m-nom-sg",
+        "thu-acc-sg",
+        "he-nom-pl",
+        "ic-nom-pl",
+        "thu-nom-pl"
+      ],
+      "required_sense_ids": [
+        "cyssan-1",
+        "ic-personal",
+        "thu-personal",
+        "he-1"
+      ],
+      "required_feature_ids": [
+        "u02-weak-I-long",
+        "u02-active-agreement",
+        "u02-direct-object"
+      ],
+      "tested_feature_ids": [
+        "u02-weak-I-long",
+        "u02-active-agreement"
+      ],
+      "target_form_records": [
+        {
+          "form_id": "cyssan-pres-2-sg",
+          "form": "cyst",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 2,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "cyssan-pres-3-sg",
+          "form": "cyst",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "cyssan-pret-2-sg",
+          "form": "cystest",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 2,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "cyssan-pret-1-pl",
+          "form": "cyston",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 1,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "cyssan-pret-2-pl",
+          "form": "cyston",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 2,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "cyssan-pret-3-pl",
+          "form": "cyston",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "cyssan-pres-3-pl",
+          "form": "cyssað",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "cyssan-pret-3-sg",
+          "form": "cyste",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          }
+        }
+      ],
+      "application": "Change tense, then subject number and person, keeping the objects. No completed clause in the rule.",
+      "supplied_sense_ids": [
+        "ic-personal",
+        "thu-personal",
+        "he-1"
+      ]
+    },
+    "NEW-U02-F04": {
+      "prompt": "With sęttan “put down” and sęndan “send”, give the verb forms for “I put down, I send” today, then for the same actions yesterday. Retell yesterday’s actions with “we”, “you” (plural) and “they”. What tells you the tense in the first two sets?",
+      "target_specification": "First singular present and past sętte, sęnde. All three persons plural past sętton, sęndon. Time, not the singular spelling, distinguishes tenses.",
+      "application": "Change time, then change the speaker and number. Verb forms alone."
+    },
+    "NEW-U02-F05": {
+      "prompt": "Give the verb forms for “you lead, you meet”, addressing one person. Change “you” to “he”. Return to the first pair and put it in the past. Use lǣdan and mētan.",
+      "application": "Recast second as third person, then present as preterite."
+    },
+    "NEW-U02-F06": {
+      "prompt": "Give the present forms of īecan and gierwan for “I”, then for “he”. Put the first pair in the past. In which of the three forms of gierwan does w remain?",
+      "application": "Isolated morphology only. Change person and tense independently."
+    },
+    "NEW-U02-F09": {
+      "prompt": "With gewyrcean give the verb in “you build” and “he builds”. Address one person. Put both in the past, then change “he” to “I” in the past. Which two forms coincide?",
+      "application": "Select the changed stem by time. Distinguish past persons by subject."
+    },
+    "NEW-U02-F10": {
+      "prompt": "Give the present of gefręmman for “I”, “you” (one person), “he” and all three plural persons. Put the first form in the past. Where must you retain double m?",
+      "application": "Track gemination through a change of time and person."
+    },
+    "NEW-U02-F11": {
+      "prompt": "Use ęfnan. Change “I” to “you” (singular) in the present. Return to “I”, change to the past, then give all three plural forms in that tense. Give verb forms only.",
+      "application": "Change one feature at a time with a morphology-only verb."
+    },
+    "NEW-U02-F13": {
+      "prompt": "Give the complete present and preterite indicative of lufian. Then give the verbs in “you love, you loved” for one person. Compare the endings with those of nęrian in 12.",
+      "required_form_ids": [
+        "lufian-pres-1-sg",
+        "lufian-pres-2-sg",
+        "lufian-pres-3-sg",
+        "lufian-pres-1-pl",
+        "lufian-pres-2-pl",
+        "lufian-pres-3-pl",
+        "lufian-pret-1-sg",
+        "lufian-pret-2-sg",
+        "lufian-pret-3-sg",
+        "lufian-pret-1-pl",
+        "lufian-pret-2-pl",
+        "lufian-pret-3-pl",
+        "lufian-infinitive-citation",
+        "nerian-pres-2-sg",
+        "nerian-pret-2-sg"
+      ],
+      "tested_form_ids": [
+        "lufian-pres-1-sg",
+        "lufian-pres-2-sg",
+        "lufian-pres-3-sg",
+        "lufian-pres-1-pl",
+        "lufian-pres-2-pl",
+        "lufian-pres-3-pl",
+        "lufian-pret-1-sg",
+        "lufian-pret-2-sg",
+        "lufian-pret-3-sg",
+        "lufian-pret-1-pl",
+        "lufian-pret-2-pl",
+        "lufian-pret-3-pl",
+        "nerian-pres-2-sg",
+        "nerian-pret-2-sg"
+      ],
+      "required_sense_ids": [
+        "lufian-1",
+        "nerian-1"
+      ],
+      "required_feature_ids": [
+        "u02-weak-indicative-scope",
+        "u02-weak-II",
+        "u02-weak-I-ian"
+      ],
+      "tested_sense_ids": [
+        "lufian-1",
+        "nerian-1"
+      ],
+      "tested_feature_ids": [
+        "u02-weak-indicative-scope",
+        "u02-weak-II",
+        "u02-weak-I-ian"
+      ],
+      "target_form_records": [
+        {
+          "form_id": "lufian-pres-1-sg",
+          "form": "lufie",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 1,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "lufian-pres-2-sg",
+          "form": "lufast",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 2,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "lufian-pres-3-sg",
+          "form": "lufað",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "lufian-pres-1-pl",
+          "form": "lufiað",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 1,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "lufian-pres-2-pl",
+          "form": "lufiað",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 2,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "lufian-pres-3-pl",
+          "form": "lufiað",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "lufian-pret-1-sg",
+          "form": "lufode",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 1,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "lufian-pret-2-sg",
+          "form": "lufodest",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 2,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "lufian-pret-3-sg",
+          "form": "lufode",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "lufian-pret-1-pl",
+          "form": "lufodon",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 1,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "lufian-pret-2-pl",
+          "form": "lufodon",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 2,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "lufian-pret-3-pl",
+          "form": "lufodon",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          }
+        },
+        {
+          "form_id": "nerian-pres-2-sg",
+          "form": "nęrest",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 2,
+            "number": "singular"
+          }
+        },
+        {
+          "form_id": "nerian-pret-2-sg",
+          "form": "nęredest",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 2,
+            "number": "singular"
+          }
+        }
+      ],
+      "application": "Contrast two classes in -ian under the same subject and time change."
+    },
+    "NEW-U02-F14": {
+      "prompt": "Give the verbs in “he blesses, he hallows”. Change both to past actions of one person addressed, then of “we”, “you” (plural) and “they”. Use geblētsian and gehālgian.",
+      "application": "Contrast third singular present -að and the past plural -odon."
+    },
+    "NEW-U02-F15": {
+      "prompt": "Write the complete present and preterite indicative of habban. Include the personal pronouns in the three singular rows. Compare what you would say for “I had” and “he had”. Can you leave out the subject and still tell which is meant?",
+      "target_specification": "Complete12 affirmative cells; selected hæbbe/hæfst/hæfð/habbað and hæfde/hæfdest/hæfdon. Identify which distinction the verb alone loses in the past.",
+      "opening_revision_prior_subjects": {
+        "form_ids": [
+          "ic-nom-sg",
+          "thu-nom-sg",
+          "he-m-nom-sg"
+        ],
+        "bounded_sense_ids": [
+          "ic-subject",
+          "thu-subject",
+          "he-subject"
+        ],
+        "bounded_feature_ids": [
+          "u01-subject-pronouns",
+          "u01-subject-pronoun-reference"
+        ],
+        "knowledge_status": "previously_taught",
+        "source_contract": "chapters/ch01/coverage.json",
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Identify which distinction the verb alone loses in the past."
+    },
+    "NEW-U02-F16": {
+      "prompt": "Write the complete present and preterite indicative of libban. Give the verbs in “he lives, they live”. Put both in the past. How many different stems occur in these four forms?",
+      "target_specification": "Complete12 cells; selected libbe/leofast/leofað/libbað and lifde/lifdest/lifdon; spelling not levelled to a regular Class II verb. Number and tense select leof-, libb- and lifd-.",
+      "application": "Number and tense select leof-, libb- and lifd-."
+    },
+    "NEW-U02-F17": {
+      "prompt": "Write the complete present and preterite indicative of sęcgan. Give the verb in “he says”, then in “you say” to one person. Report both acts of speaking as past. Give only the verbs.",
+      "target_specification": "Complete12 selected cells; variants accepted as documented, but no dependent-clause syntax assessed. Change the speaker, then the tense. No indirect syntax.",
+      "application": "Change the speaker, then the tense. No indirect syntax."
+    },
+    "NEW-U02-F18": {
+      "prompt": "Write the complete present and preterite indicative of hycgan. For the verb alone change “I think” to “he thinks” and “they think”. Put each in the past. Which two past forms coincide?",
+      "target_specification": "Complete12 selected cells. Morphology only. Contrast changing singular persons with shared past forms.",
+      "application": "Morphology only. Contrast changing singular persons with shared past forms."
+    },
+    "NEW-U02-R04": {
+      "prompt": "In hiera frætwung, his weorc and his weorces identify the possessors and the nouns possessed. What changes between his weorc and his weorces? Would a plural noun change his? Use the supplied note on weorces.",
+      "opening_revision_prior_subjects": {
+        "form_ids": [
+          "he-m-nom-sg"
+        ],
+        "bounded_sense_ids": [
+          "he-subject"
+        ],
+        "bounded_feature_ids": [
+          "u01-subject-pronouns",
+          "u01-subject-pronoun-reference"
+        ],
+        "knowledge_status": "previously_taught",
+        "source_contract": "chapters/ch01/coverage.json",
+        "scope": "Known nominative subject forms and their bounded use are reviewed here; the other personal cases and broader constructions retain Unit 2 teaching."
+      },
+      "application": "Distinguish attested case change and hypothetical number change.",
+      "tested_feature_ids": [
+        "u02-third-person-possessors"
+      ]
+    },
+    "NEW-U02-F07": {
+      "prompt": "Write the complete present and preterite indicative of geręstan. Then give “he rests himself” using its ordinary reflexive construction.",
+      "target_specification": "Complete twelve cells. Hē geręst hine.",
+      "application": "Present reflexive. Leave the positive past for X3."
+    },
+    "NEW-U02-C04": {
+      "prompt": "Translate “You two save me. I do not hear you two.” Use the dual personal pronouns where appropriate.",
+      "target_specification": "Git nęriað mē. Ic ne hīere inc. mē accsg; inc accdual.",
+      "required_form_ids": [
+        "thu-nom-dual",
+        "nerian-pres-2-pl",
+        "ic-acc-sg",
+        "ic-nom-sg",
+        "hieran-pres-1-sg",
+        "thu-acc-dual",
+        "ne-invariant"
+      ],
+      "tested_form_ids": [
+        "thu-nom-dual",
+        "nerian-pres-2-pl",
+        "ic-acc-sg",
+        "ic-nom-sg",
+        "hieran-pres-1-sg",
+        "thu-acc-dual",
+        "ne-invariant"
+      ],
+      "required_sense_ids": [
+        "thu-personal",
+        "nerian-1",
+        "ic-personal",
+        "hieran-1",
+        "ne-1"
+      ],
+      "required_feature_ids": [
+        "u02-dual-agreement",
+        "u02-pronoun-reference",
+        "u02-direct-object",
+        "u02-weak-I-ian",
+        "u02-weak-I-long",
+        "u02-simple-negation"
+      ],
+      "target_old_english": "Git nęriað mē. Ic ne hīere inc.",
+      "tested_sense_ids": [
+        "thu-personal",
+        "nerian-1",
+        "ic-personal",
+        "hieran-1",
+        "ne-1"
+      ],
+      "tested_feature_ids": [
+        "u02-dual-agreement",
+        "u02-pronoun-reference",
+        "u02-direct-object",
+        "u02-weak-I-ian",
+        "u02-weak-I-long",
+        "u02-simple-negation"
+      ],
+      "evidence_refs": [
+        "U02-PRON",
+        "U02-POSS",
+        "U02-I-IAN",
+        "U02-I-TABLE",
+        "U02-I-LONG",
+        "U02-HIERAN-LEX",
+        "U02-NE-LEX",
+        "U02-NEG-READER"
+      ],
+      "application": "Negate just the second clause and preserve agreement. The related narrative or conversation supplies no complete answer."
+    },
+    "NEW-U02-C09": {
+      "prompt": "Translate “I rested myself. He did not rest himself.” Mark the subject and object in each clause.",
+      "target_specification": "Ic geręste mē. Hē ne geręste hine. Reflexive personal pronouns retain ordinary case; no self adjective.",
+      "required_form_ids": [
+        "ic-nom-sg",
+        "gerestan-pret-1-sg",
+        "ic-acc-sg",
+        "he-m-nom-sg",
+        "gerestan-pret-3-sg",
+        "he-m-acc-sg",
+        "ne-invariant"
+      ],
+      "tested_form_ids": [
+        "ic-nom-sg",
+        "gerestan-pret-1-sg",
+        "ic-acc-sg",
+        "he-m-nom-sg",
+        "gerestan-pret-3-sg",
+        "he-m-acc-sg",
+        "ne-invariant"
+      ],
+      "required_sense_ids": [
+        "ic-personal",
+        "gerestan-1",
+        "he-1",
+        "ne-1"
+      ],
+      "required_feature_ids": [
+        "u02-reflexive-use",
+        "u02-pronoun-reference",
+        "u02-weak-I-long",
+        "u02-simple-negation"
+      ],
+      "target_old_english": "Ic geręste mē. Hē ne geręste hine.",
+      "tested_sense_ids": [
+        "ic-personal",
+        "gerestan-1",
+        "he-1",
+        "ne-1"
+      ],
+      "tested_feature_ids": [
+        "u02-reflexive-use",
+        "u02-pronoun-reference",
+        "u02-weak-I-long",
+        "u02-simple-negation"
+      ],
+      "evidence_refs": [
+        "U02-PRON",
+        "U02-POSS",
+        "U02-I-LONG",
+        "U02-I-TABLE",
+        "U02-DENTAL",
+        "U02-PREFIX-LEX-C",
+        "U02-REFLEX",
+        "U02-READING",
+        "U02-NE-LEX",
+        "U02-NEG-READER"
+      ],
+      "application": "Negate just the second clause and preserve agreement. The related narrative or conversation supplies no complete answer."
+    },
+    "NEW-U02-T05": {
+      "prompt": "Translate Hē geworhte his hof. Hīe ne gefręmedon hiera weorc. Se mann geręste hine on ðǣm hofe.",
+      "target_specification": "He made his dwelling. They did not perform their work. The man rested (himself) in the dwelling.",
+      "required_form_ids": [
+        "he-m-nom-sg",
+        "gewyrcean-pret-3-sg",
+        "he-m-gen-sg",
+        "hof-acc-sg",
+        "he-nom-pl",
+        "gefremman-pret-3-pl",
+        "he-gen-pl",
+        "weorc-acc-sg",
+        "gerestan-pret-3-sg",
+        "he-m-acc-sg",
+        "on-invariant",
+        "se-n-dat-sg",
+        "hof-dat-sg",
+        "ne-invariant",
+        "se-m-nom-sg",
+        "mann-nom-sg"
+      ],
+      "tested_form_ids": [
+        "he-m-nom-sg",
+        "gewyrcean-pret-3-sg",
+        "he-m-gen-sg",
+        "hof-acc-sg",
+        "he-nom-pl",
+        "gefremman-pret-3-pl",
+        "he-gen-pl",
+        "weorc-acc-sg",
+        "gerestan-pret-3-sg",
+        "he-m-acc-sg",
+        "on-invariant",
+        "se-n-dat-sg",
+        "hof-dat-sg",
+        "ne-invariant",
+        "se-m-nom-sg",
+        "mann-nom-sg"
+      ],
+      "required_sense_ids": [
+        "he-1",
+        "gewyrcean-1",
+        "he-possessor",
+        "hof-1",
+        "gefremman-1",
+        "weorc-1",
+        "gerestan-1",
+        "on-1",
+        "se-the",
+        "ne-1",
+        "mann-1"
+      ],
+      "required_feature_ids": [
+        "u02-direct-object",
+        "u02-third-person-possessors",
+        "u02-reflexive-use",
+        "on-dative-location",
+        "u02-weak-I-irregular",
+        "u02-weak-I-short",
+        "u02-weak-I-long",
+        "u02-simple-negation",
+        "article-agreement"
+      ],
+      "target_old_english": "Hē geworhte his hof. Hīe ne gefręmedon hiera weorc. Se mann geręste hine on ðǣm hofe.",
+      "tested_sense_ids": [
+        "he-1",
+        "gewyrcean-1",
+        "he-possessor",
+        "hof-1",
+        "gefremman-1",
+        "weorc-1",
+        "gerestan-1",
+        "on-1",
+        "se-the",
+        "ne-1",
+        "mann-1"
+      ],
+      "tested_feature_ids": [
+        "u02-direct-object",
+        "u02-third-person-possessors",
+        "u02-reflexive-use",
+        "on-dative-location",
+        "u02-weak-I-irregular",
+        "u02-weak-I-short",
+        "u02-weak-I-long",
+        "u02-simple-negation",
+        "article-agreement"
+      ],
+      "evidence_refs": [
+        "U02-PRON",
+        "U02-POSS",
+        "U02-I-IRREG",
+        "U02-I-TABLE",
+        "U02-OPTIONAL-E",
+        "U02-PREFIX-LEX-D",
+        "U02-READING",
+        "U02-I-SHORT",
+        "U02-PREFIX-LEX-B",
+        "U02-I-LONG",
+        "U02-DENTAL",
+        "U02-PREFIX-LEX-C",
+        "U02-REFLEX",
+        "FB172",
+        "U02-NE-LEX",
+        "U02-NEG-READER"
+      ],
+      "application": "Read negation and the expressed noun subject in a new context, then identify their effect on the reading."
+    },
+    "NEW-U02-N02": {
+      "tested_form_ids": [
+        "he-nom-pl",
+        "he-acc-pl",
+        "he-dat-pl",
+        "he-gen-pl"
+      ],
+      "required_feature_ids": [
+        "u02-pronoun-reference",
+        "u02-third-person-possessors"
+      ],
+      "tested_sense_ids": [
+        "he-1",
+        "he-possessor"
+      ],
+      "tested_feature_ids": [
+        "u02-pronoun-reference",
+        "u02-third-person-possessors"
+      ]
+    },
+    "NEW-U02-N04": {
+      "required_feature_ids": [
+        "u02-pronoun-reference",
+        "u02-dual-agreement",
+        "u02-active-agreement",
+        "u02-weak-I-long",
+        "u02-direct-object"
+      ],
+      "tested_feature_ids": [
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u02-weak-I-long",
+        "u02-direct-object"
+      ]
+    },
+    "NEW-U02-R03": {
+      "tested_feature_ids": [
+        "u02-reflexive-use",
+        "u02-pronoun-reference",
+        "u02-weak-indicative-scope",
+        "u02-weak-I-long",
+        "u02-weak-II"
+      ]
+    },
+    "NEW-U02-R05": {
+      "tested_feature_ids": [
+        "subject-agreement",
+        "noun-coordination"
+      ]
+    },
+    "NEW-U02-R06": {
+      "tested_feature_ids": [
+        "u02-weak-indicative-scope",
+        "u02-weak-I-long",
+        "u02-weak-II"
+      ]
+    },
+    "NEW-U02-R07": {
+      "tested_feature_ids": [
+        "u02-pronoun-reference",
+        "u02-third-person-possessors"
+      ]
+    }
+  },
+  "coverage_before_prose_sha256": "b14c1e3722a01d31ff0cc2cda9f33e04ca0afb9a5b05ed53b8c164a559fd155b",
+  "amendments": [
+    {
+      "reason": "Independent review identified repeated positive clauses in F7, C4, C9, T5 and X3. Vary tense, polarity or subject. Avoid suggesting plural earth in P5.",
+      "before_sha256": "b14c1e3722a01d31ff0cc2cda9f33e04ca0afb9a5b05ed53b8c164a559fd155b",
+      "after_sha256": "18a863fb890459516e95f68f4dc2bbbec005058b40587fe255e95c02ae1edcea"
+    },
+    {
+      "reason": "Assessment review. Keep passage dependencies separate from the specific response. Include hiera in N2 and the direct object in N4. F3 supplies the accusatives. Clarify person in direct quotation.",
+      "before_sha256": "18a863fb890459516e95f68f4dc2bbbec005058b40587fe255e95c02ae1edcea",
+      "after_sha256": "c428b152139ece59edf22ba48ef711c0b1c38c5fea3541c24d3e1f5a690347b1"
+    }
+  ]
+}

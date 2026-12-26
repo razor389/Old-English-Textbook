@@ -162,12 +162,34 @@ def check_table_cells(doc,groups,error):
     tables.ERRORS.clear()
 
 
+def practice_tables(doc):
+    """Apply the one declared P4 row permutation after checking the original map."""
+    if doc['path'] != 'chapters/ch02/answer-key.md':
+        return
+    table = doc['tables'][1]
+    block, = table['output_blocks']
+    if [row[0] for row in block['rows']] != ['Masculine', 'Feminine', 'Neuter']:
+        raise ValueError('Unexpected original Unit 2 pronoun rows')
+    for field in ('rows', 'cell_origins'):
+        block[field][-2:] = reversed(block[field][-2:])
+    lines = block['raw'].splitlines(keepends=True)
+    lines[-2:] = reversed(lines[-2:])
+    block['raw'] = table['revised'] = ''.join(lines)
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pdftotext',default=shutil.which('pdftotext') or 'C:/Program Files/Git/mingw64/bin/pdftotext.exe')
     parser.add_argument('--report',type=Path,default=Path('build/course-export-check.json'))
     parser.add_argument('--chapter',type=int,help='Optional diagnostic restriction; omit for full acceptance.')
+    parser.add_argument('--revision',type=Path,help='Explicit chapter edition manifest for a practice revision.')
+    parser.add_argument('--retained',action='store_true',help='Check the retained PDFs in place of the build products.')
     args=parser.parse_args()
+    edition = None
+    if args.revision:
+        edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
+        if args.chapter not in (2, 3) or edition['chapter'] != f'ch{args.chapter:02d}':
+            parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))
     bound={doc['path']:doc for doc in accepted['documents']}
@@ -176,10 +198,18 @@ def main():
         if args.chapter and doc['chapter']!=args.chapter:continue
         errors=[];typography=[];missing=[]
         source=(ROOT/doc['path']).read_text(encoding='utf8');texpath=ROOT/doc['tex_path'];tex=texpath.read_text(encoding='utf8')
-        pdfpath=texpath.parent/'build'/(texpath.stem+'.pdf')
+        pdfpath=texpath.with_suffix('.pdf') if args.retained else texpath.parent/'build'/(texpath.stem+'.pdf')
         def error(message):errors.append(message)
-        if tables.sha(source)!=bound[doc['path']]['sha256_normalized_lf']:error('Master identity differs from acceptance')
+        expected_master = bound[doc['path']]['sha256_normalized_lf']
+        if edition:
+            expected_master = edition['masters_lf'][doc['path']]
+            for path in (texpath, pdfpath):
+                if hashlib.sha256(path.read_bytes()).hexdigest()!=edition['artifacts'][path.name]:
+                    error('Edition identity differs: '+path.name)
+        if tables.sha(source)!=expected_master:error('Master identity differs from acceptance')
         if tables.logical_mapping_digest(doc)!=bound[doc['path']]['logical_mapping_sha256']:error('Logical table identity differs from acceptance')
+        if edition:
+            practice_tables(doc)
         try:title,events,comments=master_events(source,doc)
         except Exception as e:
             reports.append({'master':doc['path'],'errors':['Markdown inventory: '+str(e)]});continue
@@ -238,9 +268,10 @@ def main():
                 cursor=at+len(wanted)
         suspicious=Counter(c for c in extraction if c=='\ufffd' or unicodedata.category(c) in ['Co','Cn'] or (unicodedata.category(c)=='Cc' and not c.isspace()))
         if suspicious:error({'type':'suspicious_pdf_characters','characters':dict(suspicious)})
-        logpath=pdfpath.with_suffix('.log')
-        glyphs=re.findall(r'Missing character:[^\n]*',logpath.read_text(encoding='utf8',errors='replace')) if logpath.exists() else ['Build log not present']
-        if glyphs:error({'type':'glyph_log','messages':glyphs})
+        if not args.retained:
+            logpath=pdfpath.with_suffix('.log')
+            glyphs=re.findall(r'Missing character:[^\n]*',logpath.read_text(encoding='utf8',errors='replace')) if logpath.exists() else ['Build log not present']
+            if glyphs:error({'type':'glyph_log','messages':glyphs})
         reports.append({'master':doc['path'],'master_sha256':hashlib.sha256((ROOT/doc['path']).read_bytes()).hexdigest(),'tex':doc['tex_path'],'tex_sha256':hashlib.sha256(texpath.read_bytes()).hexdigest(),'pdf':pdfpath.relative_to(ROOT).as_posix(),'pdf_sha256':hashlib.sha256(pdfpath.read_bytes()).hexdigest(),'pages':extraction.count('\f'),'prose_blocks':len(prose),'editorial_comments':len(comments),'visible_table_cells':visible_cells,'table_captions':captions,'pdf_events':len(visible),'errors':errors,'missing_pdf_events':missing,'typographic_quote_projections':typography})
     result={'status':'pass' if all(not d['errors'] and not d.get('missing_pdf_events') for d in reports) else 'fail','document_count':len(reports),'method':'Independent complete Markdown block inventory, TeX text decoder and direct Xpdf raw extraction. NFC, whitespace and Xpdf soft-hyphen normalization; quote projections reported separately. Every prose block, table row/cell and caption checked in document order.','documents':reports}
     dest=args.report if args.report.is_absolute() else ROOT/args.report;dest.parent.mkdir(parents=True,exist_ok=True)
