@@ -2,7 +2,6 @@
   "schema_version": 2,
   "chapter_id": "ch03",
   "title": "Adjectives, comparison and number",
-  "status": "complete_reviewed",
   "contract_date": "2026-10-22",
   "contract_prepared_before_prose": true,
   "prerequisite_chapters": [
@@ -256,8 +255,8 @@
       "key_id": "KEY-NEW-U03-A01",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Give the complete strong nominative, genitive, dative and accusative of gōd in all three genders, singular and plural. Label every case even where spellings coincide.",
-      "target_specification": "Complete positive strong NGDA system; long-stem zero in feminine singular and neuter plural nominative/accusative.",
+      "prompt": "Decline gōd strong in all three genders, singular and plural. Label the nominative, genitive, dative and accusative even where forms coincide. Which forms describe several birds as subject and one bird as direct object?",
+      "target_specification": "Complete strong positive NGDA. Select the masculine nominative plural and accusative singular from the same paradigm.",
       "dependency_status": "closed",
       "required_form_ids": [
         "god-adjective-nom-m-sg-strong",
@@ -697,7 +696,8 @@
         "U03-STRONG",
         "U03-ADJ-USE",
         "U03-WRIGHT-USE"
-      ]
+      ],
+      "application": "Select forms by function immediately after §3. The noun is given in English."
     },
     {
       "task_id": "NEW-U03-A02",
@@ -2447,7 +2447,7 @@
       "key_id": "KEY-NEW-U03-A07",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "These phrases are nominative. Add the appropriate article to each and change the adjective as needed: gōd fugol; gōd wyrt; gōd trēo; gōde fuglas. Keep the same case and number.",
+      "prompt": "Translate these nominative groups. Add the definite article to each, making any necessary change in the adjective. Keep the same number. Use the tree in §2 as a model. (a) gōd fugol  (b) gōd wyrt  (c) gōd trēo  (d) gōde fuglas",
       "target_specification": "Nominative phrases change from strong to weak after article; noun and article gender/number retained.",
       "dependency_status": "closed",
       "required_form_ids": [
@@ -2475,9 +2475,6 @@
         "se-f-nom-sg",
         "god-adjective-nom-f-sg-weak",
         "wyrt-nom-sg",
-        "se-n-nom-sg",
-        "god-adjective-nom-n-sg-weak",
-        "treo-nom-sg",
         "se-all-nom-pl",
         "god-adjective-nom-m-pl-weak",
         "fugol-nom-pl",
@@ -2486,7 +2483,11 @@
         "god-adjective-nom-n-sg",
         "god-adjective-nom-m-pl-strong"
       ],
-      "supplied_form_ids": [],
+      "supplied_form_ids": [
+        "se-n-nom-sg",
+        "god-adjective-nom-n-sg-weak",
+        "treo-nom-sg"
+      ],
       "required_sense_ids": [
         "se-the",
         "god-adjective-1",
@@ -2919,56 +2920,85 @@
           "sense_status": "new_production"
         }
       ],
-      "notes": "",
+      "notes": "In (c) the definite tree group is modelled in §2. Credit the translation of the bare group, with its strong adjective. Score independent conversion in (a), (b) and (d).",
       "assessment_boundary": "Only tested_* records are independent recall/analysis targets. Supplied material is available in local support and does not gain a milestone from a supported task.",
       "evidence_refs": [
         "U03-ADJ-USE",
         "U03-WRIGHT-USE",
         "U03-POSSESSIVE"
-      ]
+      ],
+      "application": "Guided transformation for the tree. Apply the same rule to the other three groups. The translations concern the bare groups."
     },
     {
       "task_id": "NEW-U03-A08",
       "key_id": "KEY-NEW-U03-A08",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Translate and explain the different adjective forms: Ðā gōdan fuglas sindon on ðǣm hofe. Ðā fuglas sindon gōde.",
-      "target_specification": "Weak attributive versus strong predicate masculine plural; adjective agreement follows the noun, not proximity to an article.",
+      "prompt": "Turn each definite group in A7 into a statement that the subject is good. Give all four in the present. Put the two statements about birds in the past. Finally translate “The good birds are in the dwelling.” Explain why the two plural adjective endings differ.",
+      "target_specification": "Four present predicates and two past ones. Contrast strong predicate and weak attributive masculine plural in the same vocabulary. Retain dative location.",
       "dependency_status": "closed",
       "required_form_ids": [
+        "se-m-nom-sg",
+        "fugol-nom-sg",
+        "wesan-pres-3-sg",
+        "god-adjective-nom-m-sg-strong",
+        "se-f-nom-sg",
+        "wyrt-nom-sg",
+        "god-adjective-nom-f-sg-strong",
+        "se-n-nom-sg",
+        "treo-nom-sg",
+        "god-adjective-nom-n-sg",
         "se-all-nom-pl",
-        "god-adjective-nom-m-pl-weak",
         "fugol-nom-pl",
         "wesan-pres-3-pl",
+        "god-adjective-nom-m-pl-strong",
+        "wesan-pret-3-sg",
+        "wesan-pret-3-pl",
+        "god-adjective-nom-m-pl-weak",
         "on-invariant",
         "se-n-dat-sg",
-        "hof-dat-sg",
-        "god-adjective-nom-m-pl-strong"
+        "hof-dat-sg"
       ],
       "tested_form_ids": [
+        "se-m-nom-sg",
+        "fugol-nom-sg",
+        "wesan-pres-3-sg",
+        "god-adjective-nom-m-sg-strong",
+        "se-f-nom-sg",
+        "wyrt-nom-sg",
+        "god-adjective-nom-f-sg-strong",
+        "se-n-nom-sg",
+        "treo-nom-sg",
+        "god-adjective-nom-n-sg",
         "se-all-nom-pl",
-        "god-adjective-nom-m-pl-weak",
         "fugol-nom-pl",
         "wesan-pres-3-pl",
+        "god-adjective-nom-m-pl-strong",
+        "wesan-pret-3-sg",
+        "wesan-pret-3-pl",
+        "god-adjective-nom-m-pl-weak",
         "on-invariant",
         "se-n-dat-sg",
-        "hof-dat-sg",
-        "god-adjective-nom-m-pl-strong"
+        "hof-dat-sg"
       ],
       "supplied_form_ids": [],
       "required_sense_ids": [
         "se-the",
-        "god-adjective-1",
         "fugol-1",
         "wesan-be",
+        "god-adjective-1",
+        "wyrt-1",
+        "treo-1",
         "on-1",
         "hof-1"
       ],
       "tested_sense_ids": [
         "se-the",
-        "god-adjective-1",
         "fugol-1",
         "wesan-be",
+        "god-adjective-1",
+        "wyrt-1",
+        "treo-1",
         "on-1",
         "hof-1"
       ],
@@ -2987,6 +3017,360 @@
         "subject-agreement"
       ],
       "target_sequences": [
+        {
+          "forms": [
+            {
+              "form_id": "se-m-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "se",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "m"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "fugol-nom-sg",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fugol",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-sg-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōd",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-f-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "sēo",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "f"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wyrt-nom-sg",
+              "sense_id": "wyrt-1",
+              "lemma_id": "wyrt",
+              "form": "wyrt",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "feminine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-f-sg-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōd",
+              "analysis": {
+                "case": "nom",
+                "gender": "f",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-n-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðæt",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "n"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "treo-nom-sg",
+              "sense_id": "treo-1",
+              "lemma_id": "treo",
+              "form": "trēo",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "neuter"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-n-sg",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōd",
+              "analysis": {
+                "case": "nom",
+                "gender": "n",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-all-nom-pl",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðā",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "all"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "fugol-nom-pl",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fuglas",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-pl",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "sindon",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "plural"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-pl-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōde",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "pl",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-m-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "se",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "m"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "fugol-nom-sg",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fugol",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pret-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "wæs",
+              "analysis": {
+                "tense": "preterite",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-sg-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōd",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-all-nom-pl",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðā",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "all"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "fugol-nom-pl",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fuglas",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pret-3-pl",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "wǣron",
+              "analysis": {
+                "tense": "preterite",
+                "mood": "indicative",
+                "person": 3,
+                "number": "plural"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-pl-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōde",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "pl",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
         {
           "forms": [
             {
@@ -3082,68 +3466,146 @@
               "sense_status": "previously_taught"
             }
           ]
-        },
-        {
-          "forms": [
-            {
-              "form_id": "se-all-nom-pl",
-              "sense_id": "se-the",
-              "lemma_id": "se",
-              "form": "ðā",
-              "analysis": {
-                "case": "nominative",
-                "number": "plural",
-                "gender": "all"
-              },
-              "form_status": "previously_taught",
-              "sense_status": "previously_taught"
-            },
-            {
-              "form_id": "fugol-nom-pl",
-              "sense_id": "fugol-1",
-              "lemma_id": "fugol",
-              "form": "fuglas",
-              "analysis": {
-                "case": "nominative",
-                "number": "plural",
-                "gender": "masculine"
-              },
-              "form_status": "previously_taught",
-              "sense_status": "previously_taught"
-            },
-            {
-              "form_id": "wesan-pres-3-pl",
-              "sense_id": "wesan-be",
-              "lemma_id": "wesan",
-              "form": "sindon",
-              "analysis": {
-                "tense": "present",
-                "mood": "indicative",
-                "person": 3,
-                "number": "plural"
-              },
-              "form_status": "previously_taught",
-              "sense_status": "previously_taught"
-            },
-            {
-              "form_id": "god-adjective-nom-m-pl-strong",
-              "sense_id": "god-adjective-1",
-              "lemma_id": "god-adjective",
-              "form": "gōde",
-              "analysis": {
-                "case": "nom",
-                "gender": "m",
-                "number": "pl",
-                "declension": "strong",
-                "degree": "positive"
-              },
-              "form_status": "new_production",
-              "sense_status": "new_production"
-            }
-          ]
         }
       ],
       "target_form_records": [
+        {
+          "form_id": "se-m-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "se",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "m"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "fugol-nom-sg",
+          "sense_id": "fugol-1",
+          "lemma_id": "fugol",
+          "form": "fugol",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-3-sg",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "is",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-m-sg-strong",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōd",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "se-f-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "sēo",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "f"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wyrt-nom-sg",
+          "sense_id": "wyrt-1",
+          "lemma_id": "wyrt",
+          "form": "wyrt",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "feminine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-f-sg-strong",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōd",
+          "analysis": {
+            "case": "nom",
+            "gender": "f",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "se-n-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðæt",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "n"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "treo-nom-sg",
+          "sense_id": "treo-1",
+          "lemma_id": "treo",
+          "form": "trēo",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "neuter"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-n-sg",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōd",
+          "analysis": {
+            "case": "nom",
+            "gender": "n",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
         {
           "form_id": "se-all-nom-pl",
           "sense_id": "se-the",
@@ -3156,21 +3618,6 @@
           },
           "form_status": "previously_taught",
           "sense_status": "previously_taught"
-        },
-        {
-          "form_id": "god-adjective-nom-m-pl-weak",
-          "sense_id": "god-adjective-1",
-          "lemma_id": "god-adjective",
-          "form": "gōdan",
-          "analysis": {
-            "case": "nom",
-            "gender": "m",
-            "number": "pl",
-            "declension": "weak",
-            "degree": "positive"
-          },
-          "form_status": "new_production",
-          "sense_status": "new_production"
         },
         {
           "form_id": "fugol-nom-pl",
@@ -3198,6 +3645,64 @@
           },
           "form_status": "previously_taught",
           "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-m-pl-strong",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōde",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "pl",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "wesan-pret-3-sg",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "wæs",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pret-3-pl",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "wǣron",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-m-pl-weak",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōdan",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "pl",
+            "declension": "weak",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
         },
         {
           "form_id": "on-invariant",
@@ -3235,21 +3740,6 @@
           },
           "form_status": "previously_taught",
           "sense_status": "previously_taught"
-        },
-        {
-          "form_id": "god-adjective-nom-m-pl-strong",
-          "sense_id": "god-adjective-1",
-          "lemma_id": "god-adjective",
-          "form": "gōde",
-          "analysis": {
-            "case": "nom",
-            "gender": "m",
-            "number": "pl",
-            "declension": "strong",
-            "degree": "positive"
-          },
-          "form_status": "new_production",
-          "sense_status": "new_production"
         }
       ],
       "notes": "",
@@ -3258,7 +3748,8 @@
         "U03-ADJ-USE",
         "U03-WRIGHT-USE",
         "U03-POSSESSIVE"
-      ]
+      ],
+      "application": "Use the outputs of A7. Change tense without changing adjective agreement, then restore the weak form inside a definite group."
     },
     {
       "task_id": "NEW-U03-A09",
@@ -3554,7 +4045,7 @@
       "key_id": "KEY-NEW-U03-A10",
       "origin": "new_teaching_material",
       "mode": "recognition",
-      "prompt": "The strong table contains gōde as masculine nominative plural and as masculine or neuter instrumental singular. State each analysis. Compare the corresponding entries of glæd.",
+      "prompt": "In the strong table of gōd find a masculine nominative plural and two instrumental singular forms that look alike. Which genders share the instrumental? Repeat with glæd.",
       "target_specification": "Recognition of instrumental table cells and syncretism with ordinary plural forms; no independent instrumental construction.",
       "dependency_status": "closed",
       "required_form_ids": [
@@ -3688,7 +4179,8 @@
       "evidence_refs": [
         "U03-STRONG",
         "U03-DEMONSTRATIVE"
-      ]
+      ],
+      "application": "Find the syncretism in the paradigms. No instrumental construction is requested."
     },
     {
       "task_id": "NEW-U03-P01",
@@ -5158,7 +5650,7 @@
       "key_id": "KEY-NEW-U03-P05",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Translate “His birds live in my dwelling. Their dwelling is greater than our dwelling.” Use a male singular possessor for “his”.",
+      "prompt": "Translate separately. (a) “His birds live in my dwelling.” The owner is a man. (b) “Their dwelling is greater than our dwelling.” Here “our” includes three or more speakers.",
       "target_specification": "Invariant his/hiera contrasted with agreeing mīn/ūre; parallel nominative standards after ðonne.",
       "dependency_status": "closed",
       "required_form_ids": [
@@ -5590,14 +6082,15 @@
         "U03-COMP-GEN",
         "U03-WEAK",
         "U03-THAN"
-      ]
+      ],
+      "application": "After the first example of ðonne with nominative subjects. Independent contexts for the owners. Contrast plural with dual."
     },
     {
       "task_id": "NEW-U03-P06",
       "key_id": "KEY-NEW-U03-P06",
       "origin": "new_teaching_material",
       "mode": "recognition",
-      "prompt": "The phrases mīne fuglas and uncer fugol are clause subjects; ēowrum hofe follows locative on. Identify each possessor’s person and number, then the possessed noun’s gender, number and case. Which information comes from the possessive stem, and which from its ending?",
+      "prompt": "Take the words for “my birds” in P2 as a subject. Does the spelling change? Compare them with uncer fugol as a subject and the words for “your dwelling” after on in P4. Give each owner’s person and number and each noun’s gender, number and case. What does the possessive stem tell you? What does the ending tell you?",
       "target_specification": "Possessor/possessed distinction; nominative contexts assigned for first two phrases, dative singular for hofe.",
       "dependency_status": "closed",
       "required_form_ids": [
@@ -5830,14 +6323,15 @@
       "evidence_refs": [
         "U03-POSSESSIVE",
         "U03-WRIGHT-POSSESSIVE"
-      ]
+      ],
+      "application": "Recognition from the learner’s two earlier answers. Nominative and accusative masculine plural coincide."
     },
     {
       "task_id": "NEW-U03-C01",
       "key_id": "KEY-NEW-U03-C01",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Give the selected positive, comparative and superlative masculine nominative singular of lēof, eald, gōd, micel, lȳtel and yfel. Use the weak superlative forms.",
+      "prompt": "Give the masculine nominative singular in all three degrees of lēof, eald, gōd, micel, lȳtel and yfel. Use the strong positive, the comparative and the weak superlative.",
       "target_specification": "Regular, umlaut and all four assigned irregular comparison series; no English analytic more substituted for requested forms.",
       "dependency_status": "closed",
       "required_form_ids": [
@@ -6215,7 +6709,8 @@
         "U03-COMP-GEN",
         "U03-WEAK",
         "U03-WRIGHT-USE"
-      ]
+      ],
+      "application": "Name the selected declensions so that the key has a determinate target."
     },
     {
       "task_id": "NEW-U03-C02",
@@ -16857,8 +17352,6 @@
         "u03-agreement",
         "u03-determiner-conditions",
         "u03-predicate-adjective",
-        "u03-possessive-agreement",
-        "u03-possessor-reference",
         "u03-comparison-thonne",
         "u03-comparative-weak",
         "u03-cardinal-one",
@@ -16872,8 +17365,6 @@
         "u03-agreement",
         "u03-determiner-conditions",
         "u03-predicate-adjective",
-        "u03-possessive-agreement",
-        "u03-possessor-reference",
         "u03-comparison-thonne",
         "u03-comparative-weak",
         "u03-cardinal-one",
@@ -19169,7 +19660,7 @@
           "sense_status": "previously_taught"
         }
       ],
-      "notes": "Complete local source support remains available. Do not grade a unique accusative/dative decision for source ofer eorðan; both analyses fit its spelling.",
+      "notes": "Complete local source support remains available. Do not grade a unique accusative/dative decision for source ofer eorðan; both analyses fit its spelling. Identify the two singular noun groups as appositions to the counted object in the local help.",
       "assessment_boundary": "Only tested_* records are independent recall/analysis targets. Supplied material is available in local support and does not gain a milestone from a supported task.",
       "evidence_refs": [
         "U03-S-READ125",
@@ -19220,11 +19711,7 @@
         "wesan-pret-3-sg"
       ],
       "tested_form_ids": [
-        "se-n-acc-sg",
-        "he-nom-pl",
-        "he-n-nom-sg",
-        "god-adjective-nom-n-sg",
-        "wesan-pret-3-sg"
+        "se-n-acc-sg"
       ],
       "supplied_form_ids": [
         "thaet-conjunction-invariant",
@@ -19240,18 +19727,16 @@
         "wesan-be"
       ],
       "tested_sense_ids": [
-        "se-the",
-        "he-1",
-        "god-adjective-1",
-        "wesan-be"
+        "se-the"
       ],
       "required_feature_ids": [
         "u03-light-count-sense",
         "u03-source-purpose",
-        "u03-source-see-content"
+        "u03-source-see-content",
+        "article-agreement"
       ],
       "tested_feature_ids": [
-        "u03-light-count-sense"
+        "article-agreement"
       ],
       "target_sequences": [],
       "target_form_records": [
@@ -19349,7 +19834,7 @@
           "sense_status": "previously_taught"
         }
       ],
-      "notes": "Complete local source support remains available. Do not grade a unique accusative/dative decision for source ofer eorðan; both analyses fit its spelling.",
+      "notes": "Credit identification and analysis of the articles. The other two occurrences are located by their following words. The clause notes supply both constructions. Counted light is context for the noun phrases.",
       "assessment_boundary": "Only tested_* records are independent recall/analysis targets. Supplied material is available in local support and does not gain a milestone from a supported task.",
       "evidence_refs": [
         "U03-S-READ125",
@@ -20572,8 +21057,8 @@
       "key_id": "KEY-NEW-U03-X02",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Correct the four marked adjective or numeral forms so that the sentences mean “The second day was good. My birds live in the great dwelling. The bird is smaller.”: Se *ōðra dæg wæs gōd. *Mīn fuglas libbað on ðǣm *micel hofe. Se fugol is *lǣss.",
-      "target_specification": "ōðer strong; mīne plural agreement; miclan weak dative; lǣssa weak comparative. Asterisks identify the proposed erroneous forms.",
+      "prompt": "Correct the four starred forms. The sentences should mean “The second day was good. My birds live in the great dwelling. The herb is smaller.” Se *ōðra dæg wæs gōd. *Mīn fuglas libbað on ðǣm *micel hofe. Sēo wyrt is *lǣssa.",
+      "target_specification": "Strong ōðer, plural mīne, weak dative miclan and weak feminine comparative lǣsse. Stars flag errors.",
       "dependency_status": "closed",
       "required_form_ids": [
         "se-m-nom-sg",
@@ -20588,9 +21073,10 @@
         "se-n-dat-sg",
         "micel-dat-n-sg-weak",
         "hof-dat-sg",
-        "fugol-nom-sg",
+        "se-f-nom-sg",
+        "wyrt-nom-sg",
         "wesan-pres-3-sg",
-        "lytel-comp-nom-m-sg-weak"
+        "lytel-comp-nom-f-sg-weak"
       ],
       "tested_form_ids": [
         "se-m-nom-sg",
@@ -20605,9 +21091,10 @@
         "se-n-dat-sg",
         "micel-dat-n-sg-weak",
         "hof-dat-sg",
-        "fugol-nom-sg",
+        "se-f-nom-sg",
+        "wyrt-nom-sg",
         "wesan-pres-3-sg",
-        "lytel-comp-nom-m-sg-weak"
+        "lytel-comp-nom-f-sg-weak"
       ],
       "supplied_form_ids": [],
       "required_sense_ids": [
@@ -20622,6 +21109,7 @@
         "on-1",
         "micel-1",
         "hof-1",
+        "wyrt-1",
         "lytel-comp-1"
       ],
       "tested_sense_ids": [
@@ -20636,6 +21124,7 @@
         "on-1",
         "micel-1",
         "hof-1",
+        "wyrt-1",
         "lytel-comp-1"
       ],
       "required_feature_ids": [
@@ -20644,7 +21133,8 @@
         "u03-determiner-conditions",
         "u03-comparative-weak",
         "on-dative-location",
-        "u02-libban-location"
+        "u02-libban-location",
+        "u03-agreement"
       ],
       "tested_feature_ids": [
         "u03-ordinal-other",
@@ -20652,7 +21142,8 @@
         "u03-determiner-conditions",
         "u03-comparative-weak",
         "on-dative-location",
-        "u02-libban-location"
+        "u02-libban-location",
+        "u03-agreement"
       ],
       "target_sequences": [
         {
@@ -20830,27 +21321,27 @@
         {
           "forms": [
             {
-              "form_id": "se-m-nom-sg",
+              "form_id": "se-f-nom-sg",
               "sense_id": "se-the",
               "lemma_id": "se",
-              "form": "se",
+              "form": "sēo",
               "analysis": {
                 "case": "nominative",
                 "number": "singular",
-                "gender": "m"
+                "gender": "f"
               },
               "form_status": "previously_taught",
               "sense_status": "previously_taught"
             },
             {
-              "form_id": "fugol-nom-sg",
-              "sense_id": "fugol-1",
-              "lemma_id": "fugol",
-              "form": "fugol",
+              "form_id": "wyrt-nom-sg",
+              "sense_id": "wyrt-1",
+              "lemma_id": "wyrt",
+              "form": "wyrt",
               "analysis": {
                 "case": "nominative",
                 "number": "singular",
-                "gender": "masculine"
+                "gender": "feminine"
               },
               "form_status": "previously_taught",
               "sense_status": "previously_taught"
@@ -20870,13 +21361,13 @@
               "sense_status": "previously_taught"
             },
             {
-              "form_id": "lytel-comp-nom-m-sg-weak",
+              "form_id": "lytel-comp-nom-f-sg-weak",
               "sense_id": "lytel-comp-1",
               "lemma_id": "lytel-comp",
-              "form": "lǣssa",
+              "form": "lǣsse",
               "analysis": {
                 "case": "nom",
-                "gender": "m",
+                "gender": "f",
                 "number": "sg",
                 "declension": "weak",
                 "degree": "comparative"
@@ -21053,14 +21544,27 @@
           "sense_status": "previously_taught"
         },
         {
-          "form_id": "fugol-nom-sg",
-          "sense_id": "fugol-1",
-          "lemma_id": "fugol",
-          "form": "fugol",
+          "form_id": "se-f-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "sēo",
           "analysis": {
             "case": "nominative",
             "number": "singular",
-            "gender": "masculine"
+            "gender": "f"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wyrt-nom-sg",
+          "sense_id": "wyrt-1",
+          "lemma_id": "wyrt",
+          "form": "wyrt",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "feminine"
           },
           "form_status": "previously_taught",
           "sense_status": "previously_taught"
@@ -21080,13 +21584,13 @@
           "sense_status": "previously_taught"
         },
         {
-          "form_id": "lytel-comp-nom-m-sg-weak",
+          "form_id": "lytel-comp-nom-f-sg-weak",
           "sense_id": "lytel-comp-1",
           "lemma_id": "lytel-comp",
-          "form": "lǣssa",
+          "form": "lǣsse",
           "analysis": {
             "case": "nom",
-            "gender": "m",
+            "gender": "f",
             "number": "sg",
             "declension": "weak",
             "degree": "comparative"
@@ -21107,28 +21611,29 @@
         "U03-COMPARE",
         "U03-COMP-GEN",
         "U03-WEAK"
-      ]
+      ],
+      "application": "Carry the masculine comparative in C7 over to a feminine subject."
     },
     {
       "task_id": "NEW-U03-X03",
       "key_id": "KEY-NEW-U03-X03",
       "origin": "new_teaching_material",
       "mode": "production",
-      "prompt": "Write four connected Old English sentences: introduce two dwellings of unequal size, compare them, say that an old man has three birds, and give a direct quotation in which he says that he gives his birds food. Use an agreeing possessive in the quotation.",
-      "target_specification": "Controlled composition using only assigned senses/constructions; fourth sentence uses a direct quotation for the giving statement and first-person agreeing possessive.",
+      "prompt": "Write four connected sentences in the present. Introduce a small dwelling and a large one, in that order. Say that the small one is smaller than the large one. An old man has three birds. Quote him directly as he says that he gives his birds food. Use an agreeing possessive in the quotation.",
+      "target_specification": "Simultaneous control of predicate and attributive adjectives, neuter comparison with ðonne, a counted object and direct speech with first-person agreeing possessive.",
       "dependency_status": "closed",
       "required_form_ids": [
         "an-nom-n-sg-strong",
         "hof-nom-sg",
         "wesan-pres-3-sg",
-        "micel-nom-n-sg-strong",
-        "and-invariant",
         "lytel-nom-n-sg-strong",
+        "and-invariant",
+        "micel-nom-n-sg-strong",
         "se-n-nom-sg",
-        "micel-nom-n-sg-weak",
-        "micel-comp-nom-n-sg-weak",
-        "thonne-invariant",
         "lytel-nom-n-sg-weak",
+        "lytel-comp-nom-n-sg-weak",
+        "thonne-invariant",
+        "micel-nom-n-sg-weak",
         "eald-nom-m-sg-strong",
         "mann-nom-sg",
         "habban-pres-3-sg",
@@ -21146,14 +21651,14 @@
         "an-nom-n-sg-strong",
         "hof-nom-sg",
         "wesan-pres-3-sg",
-        "micel-nom-n-sg-strong",
-        "and-invariant",
         "lytel-nom-n-sg-strong",
+        "and-invariant",
+        "micel-nom-n-sg-strong",
         "se-n-nom-sg",
-        "micel-nom-n-sg-weak",
-        "micel-comp-nom-n-sg-weak",
-        "thonne-invariant",
         "lytel-nom-n-sg-weak",
+        "lytel-comp-nom-n-sg-weak",
+        "thonne-invariant",
+        "micel-nom-n-sg-weak",
         "eald-nom-m-sg-strong",
         "mann-nom-sg",
         "habban-pres-3-sg",
@@ -21172,11 +21677,11 @@
         "an-1",
         "hof-1",
         "wesan-be",
-        "micel-1",
-        "and-1",
         "lytel-1",
+        "and-1",
+        "micel-1",
         "se-the",
-        "micel-comp-1",
+        "lytel-comp-1",
         "thonne-than",
         "eald-1",
         "mann-1",
@@ -21194,11 +21699,11 @@
         "an-1",
         "hof-1",
         "wesan-be",
-        "micel-1",
-        "and-1",
         "lytel-1",
+        "and-1",
+        "micel-1",
         "se-the",
-        "micel-comp-1",
+        "lytel-comp-1",
         "thonne-than",
         "eald-1",
         "mann-1",
@@ -21227,12 +21732,10 @@
         "u02-active-agreement",
         "u02-direct-object",
         "u02-giving-recipient",
-        "u02-third-person-possessors",
         "u02-direct-quotation",
-        "u02-libban-location",
-        "on-dative-location",
         "u02-personal-pronouns",
-        "u02-clause-coordination"
+        "u02-clause-coordination",
+        "subject-agreement"
       ],
       "tested_feature_ids": [
         "u03-agreement",
@@ -21249,12 +21752,10 @@
         "u02-active-agreement",
         "u02-direct-object",
         "u02-giving-recipient",
-        "u02-third-person-possessors",
         "u02-direct-quotation",
-        "u02-libban-location",
-        "on-dative-location",
         "u02-personal-pronouns",
-        "u02-clause-coordination"
+        "u02-clause-coordination",
+        "subject-agreement"
       ],
       "target_sequences": [
         {
@@ -21302,10 +21803,10 @@
               "sense_status": "previously_taught"
             },
             {
-              "form_id": "micel-nom-n-sg-strong",
-              "sense_id": "micel-1",
-              "lemma_id": "micel",
-              "form": "micel",
+              "form_id": "lytel-nom-n-sg-strong",
+              "sense_id": "lytel-1",
+              "lemma_id": "lytel",
+              "form": "lȳtel",
               "analysis": {
                 "case": "nom",
                 "gender": "n",
@@ -21370,10 +21871,10 @@
               "sense_status": "previously_taught"
             },
             {
-              "form_id": "lytel-nom-n-sg-strong",
-              "sense_id": "lytel-1",
-              "lemma_id": "lytel",
-              "form": "lȳtel",
+              "form_id": "micel-nom-n-sg-strong",
+              "sense_id": "micel-1",
+              "lemma_id": "micel",
+              "form": "micel",
               "analysis": {
                 "case": "nom",
                 "gender": "n",
@@ -21402,10 +21903,10 @@
               "sense_status": "previously_taught"
             },
             {
-              "form_id": "micel-nom-n-sg-weak",
-              "sense_id": "micel-1",
-              "lemma_id": "micel",
-              "form": "micle",
+              "form_id": "lytel-nom-n-sg-weak",
+              "sense_id": "lytel-1",
+              "lemma_id": "lytel",
+              "form": "lȳtle",
               "analysis": {
                 "case": "nom",
                 "gender": "n",
@@ -21444,10 +21945,10 @@
               "sense_status": "previously_taught"
             },
             {
-              "form_id": "micel-comp-nom-n-sg-weak",
-              "sense_id": "micel-comp-1",
-              "lemma_id": "micel-comp",
-              "form": "māre",
+              "form_id": "lytel-comp-nom-n-sg-weak",
+              "sense_id": "lytel-comp-1",
+              "lemma_id": "lytel-comp",
+              "form": "lǣsse",
               "analysis": {
                 "case": "nom",
                 "gender": "n",
@@ -21483,10 +21984,10 @@
               "sense_status": "previously_taught"
             },
             {
-              "form_id": "lytel-nom-n-sg-weak",
-              "sense_id": "lytel-1",
-              "lemma_id": "lytel",
-              "form": "lȳtle",
+              "form_id": "micel-nom-n-sg-weak",
+              "sense_id": "micel-1",
+              "lemma_id": "micel",
+              "form": "micle",
               "analysis": {
                 "case": "nom",
                 "gender": "n",
@@ -21730,10 +22231,10 @@
           "sense_status": "previously_taught"
         },
         {
-          "form_id": "micel-nom-n-sg-strong",
-          "sense_id": "micel-1",
-          "lemma_id": "micel",
-          "form": "micel",
+          "form_id": "lytel-nom-n-sg-strong",
+          "sense_id": "lytel-1",
+          "lemma_id": "lytel",
+          "form": "lȳtel",
           "analysis": {
             "case": "nom",
             "gender": "n",
@@ -21756,10 +22257,10 @@
           "sense_status": "previously_taught"
         },
         {
-          "form_id": "lytel-nom-n-sg-strong",
-          "sense_id": "lytel-1",
-          "lemma_id": "lytel",
-          "form": "lȳtel",
+          "form_id": "micel-nom-n-sg-strong",
+          "sense_id": "micel-1",
+          "lemma_id": "micel",
+          "form": "micel",
           "analysis": {
             "case": "nom",
             "gender": "n",
@@ -21784,10 +22285,10 @@
           "sense_status": "previously_taught"
         },
         {
-          "form_id": "micel-nom-n-sg-weak",
-          "sense_id": "micel-1",
-          "lemma_id": "micel",
-          "form": "micle",
+          "form_id": "lytel-nom-n-sg-weak",
+          "sense_id": "lytel-1",
+          "lemma_id": "lytel",
+          "form": "lȳtle",
           "analysis": {
             "case": "nom",
             "gender": "n",
@@ -21799,10 +22300,10 @@
           "sense_status": "new_production"
         },
         {
-          "form_id": "micel-comp-nom-n-sg-weak",
-          "sense_id": "micel-comp-1",
-          "lemma_id": "micel-comp",
-          "form": "māre",
+          "form_id": "lytel-comp-nom-n-sg-weak",
+          "sense_id": "lytel-comp-1",
+          "lemma_id": "lytel-comp",
+          "form": "lǣsse",
           "analysis": {
             "case": "nom",
             "gender": "n",
@@ -21825,10 +22326,10 @@
           "sense_status": "new_production"
         },
         {
-          "form_id": "lytel-nom-n-sg-weak",
-          "sense_id": "lytel-1",
-          "lemma_id": "lytel",
-          "form": "lȳtle",
+          "form_id": "micel-nom-n-sg-weak",
+          "sense_id": "micel-1",
+          "lemma_id": "micel",
+          "form": "micle",
           "analysis": {
             "case": "nom",
             "gender": "n",
@@ -22018,7 +22519,8 @@
         "U03-WEAK",
         "U03-NUMERAL",
         "U03-WRIGHT-NUMERAL"
-      ]
+      ],
+      "application": "Reverse the direction of comparison used in L5. Keep the four sentences connected and the choice of wording open."
     },
     {
       "task_id": "EX-I-04-01",
@@ -43741,7 +44243,6 @@
             "NEW-U03-L04",
             "NEW-U03-L05",
             "NEW-U03-R01",
-            "NEW-U03-R04",
             "NEW-U03-R06",
             "NEW-U03-X01",
             "NEW-U03-X02",
@@ -43789,13 +44290,15 @@
             "NEW-U03-C01",
             "NEW-U03-X02",
             "NEW-U03-EXAMPLE-01",
-            "NEW-U03-PAR-god-adjective-strong"
+            "NEW-U03-PAR-god-adjective-strong",
+            "NEW-U03-A08"
           ],
           "assessed_in": [
             "NEW-U03-A01",
             "NEW-U03-A07",
             "NEW-U03-C01",
-            "NEW-U03-X02"
+            "NEW-U03-X02",
+            "NEW-U03-A08"
           ]
         },
         {
@@ -43921,7 +44424,8 @@
             "NEW-U03-R04",
             "NEW-U03-R06",
             "NEW-U03-TEXT-DWELLINGS-01",
-            "NEW-U03-PAR-god-adjective-strong"
+            "NEW-U03-PAR-god-adjective-strong",
+            "NEW-U03-A08"
           ],
           "assessed_in": [
             "NEW-U03-A01",
@@ -43930,9 +44434,9 @@
             "NEW-U03-L01",
             "NEW-U03-L04",
             "NEW-U03-R01",
-            "NEW-U03-R04",
             "NEW-U03-R06",
-            "NEW-U03-TEXT-DWELLINGS-01"
+            "NEW-U03-TEXT-DWELLINGS-01",
+            "NEW-U03-A08"
           ],
           "prior_history": {
             "recognition_taught_in": null,
@@ -44058,11 +44562,13 @@
           "used_in_tasks": [
             "NEW-U03-A01",
             "NEW-U03-A07",
-            "NEW-U03-PAR-god-adjective-strong"
+            "NEW-U03-PAR-god-adjective-strong",
+            "NEW-U03-A08"
           ],
           "assessed_in": [
             "NEW-U03-A01",
-            "NEW-U03-A07"
+            "NEW-U03-A07",
+            "NEW-U03-A08"
           ]
         },
         {
@@ -44767,8 +45273,7 @@
             "NEW-U03-PAR-god-adjective-weak"
           ],
           "assessed_in": [
-            "NEW-U03-A03",
-            "NEW-U03-A07"
+            "NEW-U03-A03"
           ]
         },
         {
@@ -67532,7 +68037,6 @@
             "NEW-U03-R01",
             "NEW-U03-R03",
             "NEW-U03-X01",
-            "NEW-U03-X03",
             "EX-I-04-08",
             "NEW-U03-TEXT-DWELLINGS-01"
           ],
@@ -67547,7 +68051,6 @@
             "NEW-U03-R01",
             "NEW-U03-R03",
             "NEW-U03-X01",
-            "NEW-U03-X03",
             "EX-I-04-08",
             "NEW-U03-TEXT-DWELLINGS-01"
           ],
@@ -67717,7 +68220,6 @@
             "NEW-U03-L04",
             "NEW-U03-L05",
             "NEW-U03-X01",
-            "NEW-U03-X03",
             "EX-I-04-08",
             "NEW-U03-TEXT-DWELLINGS-01",
             "NEW-U03-PAR-micel-comp-weak"
@@ -67730,7 +68232,6 @@
             "NEW-U03-L04",
             "NEW-U03-L05",
             "NEW-U03-X01",
-            "NEW-U03-X03",
             "EX-I-04-08",
             "NEW-U03-TEXT-DWELLINGS-01"
           ]
@@ -68375,7 +68876,8 @@
             "NEW-U03-R01",
             "NEW-U03-R03",
             "NEW-U03-X02",
-            "EX-I-04-07"
+            "EX-I-04-07",
+            "NEW-U03-X03"
           ],
           "assessed_in": [
             "NEW-U03-C01",
@@ -68383,7 +68885,8 @@
             "NEW-U03-R01",
             "NEW-U03-R03",
             "NEW-U03-X02",
-            "EX-I-04-07"
+            "EX-I-04-07",
+            "NEW-U03-X03"
           ],
           "scope_note": ""
         }
@@ -68416,14 +68919,12 @@
           "used_in_tasks": [
             "NEW-U03-C01",
             "NEW-U03-C07",
-            "NEW-U03-X02",
             "EX-I-04-07",
             "NEW-U03-PAR-lytel-comp-weak"
           ],
           "assessed_in": [
             "NEW-U03-C01",
             "NEW-U03-C07",
-            "NEW-U03-X02",
             "EX-I-04-07"
           ]
         },
@@ -68539,9 +69040,12 @@
           ],
           "scope_note": "Comparative always weak, including predicate. Gpl is transparently rule-derived; lǣssena/wiersena select the licensed -ena alternative.",
           "used_in_tasks": [
-            "NEW-U03-PAR-lytel-comp-weak"
+            "NEW-U03-PAR-lytel-comp-weak",
+            "NEW-U03-X03"
           ],
-          "assessed_in": []
+          "assessed_in": [
+            "NEW-U03-X03"
+          ]
         },
         {
           "form_id": "lytel-comp-gen-n-sg-weak",
@@ -68660,9 +69164,12 @@
           ],
           "scope_note": "Comparative always weak, including predicate. Gpl is transparently rule-derived; lǣssena/wiersena select the licensed -ena alternative.",
           "used_in_tasks": [
-            "NEW-U03-PAR-lytel-comp-weak"
+            "NEW-U03-PAR-lytel-comp-weak",
+            "NEW-U03-X02"
           ],
-          "assessed_in": []
+          "assessed_in": [
+            "NEW-U03-X02"
+          ]
         },
         {
           "form_id": "lytel-comp-gen-f-sg-weak",
@@ -93716,7 +94223,8 @@
         "EX-I-04-17",
         "NEW-U03-TEXT-DWELLINGS-01",
         "NEW-U03-EXAMPLE-01",
-        "NEW-U03-EXAMPLE-02"
+        "NEW-U03-EXAMPLE-02",
+        "NEW-U03-X02"
       ],
       "assessed_in": [
         "NEW-U03-A01",
@@ -93757,7 +94265,8 @@
         "EX-I-04-15",
         "EX-I-04-16",
         "EX-I-04-17",
-        "NEW-U03-TEXT-DWELLINGS-01"
+        "NEW-U03-TEXT-DWELLINGS-01",
+        "NEW-U03-X02"
       ]
     },
     {
@@ -94117,7 +94626,6 @@
         "NEW-U03-P06",
         "NEW-U03-L01",
         "NEW-U03-L03",
-        "NEW-U03-L05",
         "NEW-U03-X01",
         "NEW-U03-X02",
         "NEW-U03-X03",
@@ -94135,7 +94643,6 @@
         "NEW-U03-P06",
         "NEW-U03-L01",
         "NEW-U03-L03",
-        "NEW-U03-L05",
         "NEW-U03-X01",
         "NEW-U03-X02",
         "NEW-U03-X03",
@@ -94162,7 +94669,6 @@
         "NEW-U03-P06",
         "NEW-U03-L01",
         "NEW-U03-L03",
-        "NEW-U03-L05",
         "NEW-U03-X01",
         "NEW-U03-X03",
         "NEW-U03-TEXT-DWELLINGS-01",
@@ -94178,7 +94684,6 @@
         "NEW-U03-P06",
         "NEW-U03-L01",
         "NEW-U03-L03",
-        "NEW-U03-L05",
         "NEW-U03-X01",
         "NEW-U03-X03",
         "NEW-U03-TEXT-DWELLINGS-01"
@@ -94717,7 +95222,6 @@
         "NEW-U03-R01",
         "NEW-U03-R02",
         "NEW-U03-R03",
-        "NEW-U03-R04",
         "NEW-U03-R05",
         "EX-I-04-05"
       ]
@@ -94983,7 +95487,8 @@
           "NEW-U03-TEXT-DWELLINGS-01",
           "NEW-U03-EXAMPLE-02",
           "NEW-U03-EXAMPLE-07",
-          "NEW-U03-PAR-se-demonstrative"
+          "NEW-U03-PAR-se-demonstrative",
+          "NEW-U03-A08"
         ]
       },
       {
@@ -94999,9 +95504,9 @@
           "NEW-U03-C05",
           "NEW-U03-C06",
           "NEW-U03-C07",
-          "NEW-U03-X02",
           "EX-I-04-07",
-          "NEW-U03-EXAMPLE-07"
+          "NEW-U03-EXAMPLE-07",
+          "NEW-U03-A08"
         ]
       },
       {
@@ -95016,7 +95521,9 @@
           "NEW-U03-O01",
           "EX-I-04-02",
           "EX-I-04-12",
-          "NEW-U03-PAR-se-demonstrative"
+          "NEW-U03-PAR-se-demonstrative",
+          "NEW-U03-A08",
+          "NEW-U03-X02"
         ]
       },
       {
@@ -95027,7 +95534,9 @@
         "source_contract": "chapters/ch01/coverage.json",
         "record_status": "reviewed",
         "required_by": [
-          "NEW-U03-A07"
+          "NEW-U03-A07",
+          "NEW-U03-A08",
+          "NEW-U03-X02"
         ]
       },
       {
@@ -95052,7 +95561,8 @@
           "EX-I-04-08",
           "NEW-U03-TEXT-DWELLINGS-01",
           "NEW-U03-EXAMPLE-03",
-          "NEW-U03-PAR-se-demonstrative"
+          "NEW-U03-PAR-se-demonstrative",
+          "NEW-U03-A08"
         ]
       },
       {
@@ -95070,7 +95580,8 @@
           "NEW-U03-D02",
           "NEW-U03-X01",
           "EX-I-04-08",
-          "NEW-U03-EXAMPLE-03"
+          "NEW-U03-EXAMPLE-03",
+          "NEW-U03-A08"
         ]
       },
       {
@@ -95384,7 +95895,8 @@
           "NEW-U03-EXAMPLE-01",
           "NEW-U03-EXAMPLE-03",
           "NEW-U03-EXAMPLE-07",
-          "NEW-U03-EXAMPLE-10"
+          "NEW-U03-EXAMPLE-10",
+          "NEW-U03-A08"
         ]
       },
       {
@@ -96008,7 +96520,8 @@
           "NEW-U03-R06",
           "NEW-U03-X02",
           "EX-I-04-02",
-          "NEW-U03-TEXT-DWELLINGS-01"
+          "NEW-U03-TEXT-DWELLINGS-01",
+          "NEW-U03-A08"
         ]
       },
       {
@@ -96372,7 +96885,8 @@
         "source_contract": "chapters/ch01/coverage.json",
         "record_status": "reviewed",
         "required_by": [
-          "EX-I-04-03"
+          "EX-I-04-03",
+          "NEW-U03-A08"
         ]
       },
       {
@@ -96763,7 +97277,9 @@
         "required_by": [
           "NEW-U03-A07",
           "NEW-U03-N03",
-          "NEW-U03-N05"
+          "NEW-U03-N05",
+          "NEW-U03-A08",
+          "NEW-U03-X02"
         ]
       },
       {
@@ -96786,7 +97302,8 @@
           "EX-I-04-04",
           "EX-I-04-08",
           "NEW-U03-EXAMPLE-03",
-          "NEW-U03-EXAMPLE-09"
+          "NEW-U03-EXAMPLE-09",
+          "NEW-U03-A08"
         ]
       },
       {
@@ -97461,7 +97978,8 @@
           "EX-I-04-15",
           "EX-I-04-16",
           "EX-I-04-17",
-          "NEW-U03-TEXT-DWELLINGS-01"
+          "NEW-U03-TEXT-DWELLINGS-01",
+          "NEW-U03-R04"
         ]
       },
       {
@@ -97482,7 +98000,6 @@
           "NEW-U03-L01",
           "NEW-U03-X01",
           "NEW-U03-X02",
-          "NEW-U03-X03",
           "NEW-U03-TEXT-DWELLINGS-01",
           "NEW-U03-EXAMPLE-01",
           "NEW-U03-EXAMPLE-10"
@@ -97498,7 +98015,8 @@
         "required_by": [
           "NEW-U03-A08",
           "NEW-U03-C07",
-          "NEW-U03-EXAMPLE-03"
+          "NEW-U03-EXAMPLE-03",
+          "NEW-U03-X03"
         ]
       },
       {
@@ -97547,7 +98065,6 @@
           "NEW-U03-L01",
           "NEW-U03-X01",
           "NEW-U03-X02",
-          "NEW-U03-X03",
           "NEW-U03-TEXT-DWELLINGS-01"
         ]
       },
@@ -97632,7 +98149,6 @@
           "NEW-U03-P05",
           "NEW-U03-L01",
           "NEW-U03-X01",
-          "NEW-U03-X03",
           "NEW-U03-TEXT-DWELLINGS-01"
         ]
       },
@@ -99042,7 +99558,6 @@
     "typeset": "oec-u03-typeset",
     "finish": "oec-u03-finish"
   },
-  "review_status": "independently_accepted_text_and_exports",
   "amendments": [
     {
       "kind": "nonmaterial_source_locator",
@@ -99069,22 +99584,6 @@
     "unresolved_dependencies": 0,
     "design_validation": "curriculum/proposals/unit03/validation.json"
   },
-  "completion": {
-    "complete": true,
-    "registers_integrated": true,
-    "pdfs_inspected": true,
-    "independent_review_clear": true,
-    "register_integration_record": "chapters/ch03/register-integration.json",
-    "register_counts": {
-      "lemmas": 163,
-      "forms": 2319,
-      "senses": 178,
-      "constructions": 127
-    },
-    "no_later_unit_drafted": true,
-    "local_export_checkpoint": "95c68d6",
-    "beads_chain_closed": true
-  },
   "contract_checkpoint": "9626f6f",
   "file_identity_policy": "Raw SHA256 identifies audited working bytes; normalized-LF companion identifies the same text after Git line-ending conversion. Neither normalizes spelling or Unicode.",
   "draft_masters": {
@@ -99097,83 +99596,139 @@
       "sha256": "7a97bb18d56bb907e12abe76d82bf56b63d13211534928a58c1bc3d8709fc202"
     }
   },
-  "textual_review": {
-    "status": "accepted",
-    "review": "chapters/ch03/review.md",
-    "findings": "chapters/ch03/review-findings.json",
-    "independent_solutions": "chapters/ch03/independent-solutions.md",
-    "learner_sha256": "30afcad1a4a9338aeb2ca3826754573fe5ce299f5ea8cd9e48309ef7166605d9",
-    "learner_sha256_normalized_lf": "f01f6f325ffe0e335a72c60f1c7a4e83f9a3874d5216f572f9a5606486e93187",
-    "key_sha256": "7a97bb18d56bb907e12abe76d82bf56b63d13211534928a58c1bc3d8709fc202",
-    "material_findings_remaining": 0,
-    "accepted_text_checkpoint": "e528af8"
-  },
-  "presentation_review": {
-    "status": "accepted",
-    "record": "typesetting/ch03/page-review.json",
-    "complete_content_parity": true,
-    "every_page_inspected": true,
-    "lualatex_logs_clean": true,
-    "pdfs": {
-      "learner": {
-        "path": "typesetting/ch03/chapter-03.pdf",
-        "pages": 30,
-        "sha256": "f6f7a35fe1a51adb62aba56823051a6ca1a6484aaa552aefd6423da73d96733e"
-      },
-      "key": {
-        "path": "typesetting/ch03/answer-key.pdf",
-        "pages": 19,
-        "sha256": "9ef35625e6918eeef6ab0e22ea7408f593711e13f0bd4871e4514e99ce82d5f1"
+  "revision_history": [
+    {
+      "id": "practice-2026-12-ch03",
+      "base": "ef7103b",
+      "prior_acceptance": {
+        "status": "complete_reviewed",
+        "completion": {
+          "complete": true,
+          "registers_integrated": true,
+          "pdfs_inspected": true,
+          "independent_review_clear": true,
+          "register_integration_record": "chapters/ch03/register-integration.json",
+          "register_counts": {
+            "lemmas": 163,
+            "forms": 2319,
+            "senses": 178,
+            "constructions": 127
+          },
+          "no_later_unit_drafted": true,
+          "local_export_checkpoint": "95c68d6",
+          "beads_chain_closed": true
+        },
+        "presentation_review": {
+          "status": "accepted",
+          "record": "typesetting/ch03/page-review.json",
+          "complete_content_parity": true,
+          "every_page_inspected": true,
+          "lualatex_logs_clean": true,
+          "pdfs": {
+            "learner": {
+              "path": "typesetting/ch03/chapter-03.pdf",
+              "pages": 30,
+              "sha256": "f6f7a35fe1a51adb62aba56823051a6ca1a6484aaa552aefd6423da73d96733e"
+            },
+            "key": {
+              "path": "typesetting/ch03/answer-key.pdf",
+              "pages": 19,
+              "sha256": "9ef35625e6918eeef6ab0e22ea7408f593711e13f0bd4871e4514e99ce82d5f1"
+            }
+          }
+        },
+        "textual_review": {
+          "status": "accepted",
+          "review": "chapters/ch03/review.md",
+          "findings": "chapters/ch03/review-findings.json",
+          "independent_solutions": "chapters/ch03/independent-solutions.md",
+          "learner_sha256": "30afcad1a4a9338aeb2ca3826754573fe5ce299f5ea8cd9e48309ef7166605d9",
+          "learner_sha256_normalized_lf": "f01f6f325ffe0e335a72c60f1c7a4e83f9a3874d5216f572f9a5606486e93187",
+          "key_sha256": "7a97bb18d56bb907e12abe76d82bf56b63d13211534928a58c1bc3d8709fc202",
+          "material_findings_remaining": 0,
+          "accepted_text_checkpoint": "e528af8"
+        },
+        "review_status": "independently_accepted_text_and_exports",
+        "presentation_revision": {
+          "id": "course-table-layout-2026-10",
+          "status": "accepted",
+          "date": "2026-10-29",
+          "contract": "docs/revisions/table-layout/contract.json",
+          "mapping": "docs/revisions/table-layout/tables.json",
+          "exports": [
+            {
+              "document": "ch03/learner",
+              "chapter": 3,
+              "kind": "learner",
+              "pdf": "typesetting/ch03/chapter-03.pdf",
+              "pdf_sha256": "bdd95bb5443071dd021750d0219e5c759c4e783bf0a7c5c5d736824c2184dd28",
+              "pages": 31,
+              "master": "chapters/ch03/student.md",
+              "master_sha256": "0c00a1f1d96fe7a4cbc11b9b633021a9c0cb7a73c1296e44a0d74a7d3da28b49",
+              "tex": "typesetting/ch03/chapter-03.tex",
+              "tex_sha256": "2f956a0b777c2eecf48ea49e482230478df98f4c4e7f3791baa04c418f7d3337",
+              "initial_pages": 30,
+              "initial_pdf_sha256": "f6f7a35fe1a51adb62aba56823051a6ca1a6484aaa552aefd6423da73d96733e",
+              "page_review": "docs/revisions/table-layout/page-review.json",
+              "content_review": "docs/revisions/table-layout/export-text-review.json",
+              "master_sha256_normalized_lf": "0c00a1f1d96fe7a4cbc11b9b633021a9c0cb7a73c1296e44a0d74a7d3da28b49",
+              "tex_sha256_normalized_lf": "8e7a6a22a60e31262157943e6e5fe22c775a8741ef032512d063f0dec488cb97"
+            },
+            {
+              "document": "ch03/key",
+              "chapter": 3,
+              "kind": "key",
+              "pdf": "typesetting/ch03/answer-key.pdf",
+              "pdf_sha256": "eb40fc270f1b460acbd21c624ef9e3402f3951637ec97aebdaeea49fcb7cad0c",
+              "pages": 21,
+              "master": "chapters/ch03/answer-key.md",
+              "master_sha256": "94c8b7ac365046bcf304f966d166673189ef8a88ebde024c8d8dbaae46aa0ee9",
+              "tex": "typesetting/ch03/answer-key.tex",
+              "tex_sha256": "29a49aa657326e7fdf85750675564552a89275058106b83d2272a665f5f45136",
+              "initial_pages": 19,
+              "initial_pdf_sha256": "9ef35625e6918eeef6ab0e22ea7408f593711e13f0bd4871e4514e99ce82d5f1",
+              "page_review": "docs/revisions/table-layout/page-review.json",
+              "content_review": "docs/revisions/table-layout/export-text-review.json",
+              "master_sha256_normalized_lf": "94c8b7ac365046bcf304f966d166673189ef8a88ebde024c8d8dbaae46aa0ee9",
+              "tex_sha256_normalized_lf": "29a49aa657326e7fdf85750675564552a89275058106b83d2272a665f5f45136"
+            }
+          ],
+          "page_review": "docs/revisions/table-layout/page-review.json",
+          "content_review": "docs/revisions/table-layout/export-text-review.json",
+          "logical_scope": "Canonical paradigm arrays retain complete logical cells; shared physical rows and panel orientation are governed by the presentation mapping.",
+          "earlier_review_scope": "Existing textual_review, presentation_review and completion identities document original authoring checkpoints; this object identifies the current accepted exports."
+        }
       }
     }
+  ],
+  "status": "reviewed_complete",
+  "review_status": "passed",
+  "active_revision_contract": "docs/revisions/practice-2026-12/ch03-contract.json",
+  "practice_revision": {
+    "id": "practice-2026-12-ch03",
+    "issue": "oec-tgpr",
+    "date": "2026-12-26",
+    "scope": "Move adjective practice next to its models, build sentences from A7, teach comparison before P5, vary later transfer and align both reading sequences. Preserve Cook I.4.1–17, all 78 paradigm records, historical evidence and taught milestones.",
+    "contract_before_prose": true,
+    "register_policy": "Retain all milestones and supplied histories. Record the added applications under the same task IDs."
   },
-  "presentation_revision": {
-    "id": "course-table-layout-2026-10",
-    "status": "accepted",
-    "date": "2026-10-29",
-    "contract": "docs/revisions/table-layout/contract.json",
-    "mapping": "docs/revisions/table-layout/tables.json",
-    "exports": [
-      {
-        "document": "ch03/learner",
-        "chapter": 3,
-        "kind": "learner",
-        "pdf": "typesetting/ch03/chapter-03.pdf",
-        "pdf_sha256": "bdd95bb5443071dd021750d0219e5c759c4e783bf0a7c5c5d736824c2184dd28",
-        "pages": 31,
-        "master": "chapters/ch03/student.md",
-        "master_sha256": "0c00a1f1d96fe7a4cbc11b9b633021a9c0cb7a73c1296e44a0d74a7d3da28b49",
-        "tex": "typesetting/ch03/chapter-03.tex",
-        "tex_sha256": "2f956a0b777c2eecf48ea49e482230478df98f4c4e7f3791baa04c418f7d3337",
-        "initial_pages": 30,
-        "initial_pdf_sha256": "f6f7a35fe1a51adb62aba56823051a6ca1a6484aaa552aefd6423da73d96733e",
-        "page_review": "docs/revisions/table-layout/page-review.json",
-        "content_review": "docs/revisions/table-layout/export-text-review.json",
-        "master_sha256_normalized_lf": "0c00a1f1d96fe7a4cbc11b9b633021a9c0cb7a73c1296e44a0d74a7d3da28b49",
-        "tex_sha256_normalized_lf": "8e7a6a22a60e31262157943e6e5fe22c775a8741ef032512d063f0dec488cb97"
-      },
-      {
-        "document": "ch03/key",
-        "chapter": 3,
-        "kind": "key",
-        "pdf": "typesetting/ch03/answer-key.pdf",
-        "pdf_sha256": "eb40fc270f1b460acbd21c624ef9e3402f3951637ec97aebdaeea49fcb7cad0c",
-        "pages": 21,
-        "master": "chapters/ch03/answer-key.md",
-        "master_sha256": "94c8b7ac365046bcf304f966d166673189ef8a88ebde024c8d8dbaae46aa0ee9",
-        "tex": "typesetting/ch03/answer-key.tex",
-        "tex_sha256": "29a49aa657326e7fdf85750675564552a89275058106b83d2272a665f5f45136",
-        "initial_pages": 19,
-        "initial_pdf_sha256": "9ef35625e6918eeef6ab0e22ea7408f593711e13f0bd4871e4514e99ce82d5f1",
-        "page_review": "docs/revisions/table-layout/page-review.json",
-        "content_review": "docs/revisions/table-layout/export-text-review.json",
-        "master_sha256_normalized_lf": "94c8b7ac365046bcf304f966d166673189ef8a88ebde024c8d8dbaae46aa0ee9",
-        "tex_sha256_normalized_lf": "29a49aa657326e7fdf85750675564552a89275058106b83d2272a665f5f45136"
-      }
-    ],
-    "page_review": "docs/revisions/table-layout/page-review.json",
-    "content_review": "docs/revisions/table-layout/export-text-review.json",
-    "logical_scope": "Canonical paradigm arrays retain complete logical cells; shared physical rows and panel orientation are governed by the presentation mapping.",
-    "earlier_review_scope": "Existing textual_review, presentation_review and completion identities document original authoring checkpoints; this object identifies the current accepted exports."
+  "textual_review": {
+    "path": "docs/revisions/practice-2026-12/ch03-review.md",
+    "sha256": "f94427a93bf2f9e55286aaf543c0acc5563d1b0d530bd7dd4626e160fa8171bf"
+  },
+  "presentation_review": {
+    "path": "docs/revisions/practice-2026-12/ch03-edition.json",
+    "sha256": "882b252dd0c760fe6d2336ffc51030e3967b43a44c5e5448f49632e29ee315b9"
+  },
+  "completion": {
+    "date": "2026-12-26",
+    "revision": "practice-2026-12-ch03",
+    "learner_pdf": "typesetting/ch03/chapter-03.pdf",
+    "learner_pdf_sha256": "d4a9bd581aa0ec01964daf2c0491eb559cdaaa3d82bdeee578db8520518af554",
+    "key_pdf": "typesetting/ch03/answer-key.pdf",
+    "key_pdf_sha256": "0bfc2f40550bd92d24a01df7178724c9547a58e825a427e88a2d4edd8c717146",
+    "task_count": 70,
+    "registers_integrated": true,
+    "pdfs_inspected": true
   }
 }

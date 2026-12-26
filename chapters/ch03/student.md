@@ -1,8 +1,8 @@
 # Unit 3. Adjectives, comparison and number
 
-This unit adds description, possession, comparison and counting to the noun and indicative-verb systems of Units 1–2. The grammar and vocabulary below supply the new material needed for independent practice. The final source passage has additional forms and constructions; its local help remains available throughout the reading tasks.
+Compare gōd męte “good food” with se gōda mann “the good man”. In both groups the noun is masculine, nominative and singular. Why does the adjective change?
 
-In tables, **m.**, **n.** and **f.** mean masculine, neuter and feminine; **sg.** and **pl.** mean singular and plural. **N/G/D/A** mean nominative, genitive, dative and accusative. Use the selected forms when a task requests them. A documented alternative may be valid Old English even when it does not meet that particular instruction. Length marks and the distinction between e and ę are retained.
+In the tables **m.**, **n.**, **f.** stand for masculine, neuter, feminine and **sg.**, **pl.** for singular and plural. **N/G/D/A** stand for nominative, genitive, dative and accusative. Keep the length marks and distinguish e from ę. Use the forms specified in each exercise. You may consult the notes throughout the final reading.
 
 ## 1. Descriptive vocabulary
 
@@ -48,7 +48,7 @@ In tables, **m.**, **n.** and **f.** mean masculine, neuter and feminine; **sg.*
 | gearu | ready | gearw-/gearo- |
 | hēah | high | special contraction |
 
-Learn the meaning with the inflection guide. **Styriendlic** is an adjective meaning “moving”; its use here does not require a participle paradigm. The particular compound **æppelbǣre** is Cook’s word for “fruit-bearing”. The following tables and stem map give the complete selected forms of every adjective in this list.
+Learn each adjective with its stem. **Styriendlic** “moving” is used here as an adjective. **Æppelbǣre** “fruit-bearing” is Cook’s compound.
 
 ## 2. Agreement and the two declensions
 
@@ -58,9 +58,9 @@ Learn the meaning with the inflection guide. **Styriendlic** is an adjective mea
 
 <!-- teaching: NEW-U03-GRAM-predicate-adjective -->
 
-An adjective agrees with its own noun in gender, number and case. An attributive adjective belongs inside a noun phrase. A predicate adjective states something about the subject with the copula and is nominative. Agreement is grammatical: a neuter noun takes a neuter adjective regardless of the English meaning.
+An adjective agrees with its noun in gender, number and case. An **attributive** adjective forms a group with its noun. A **predicate** adjective describes the subject through the copula and stands in the nominative.
 
-Ordinary adjectives have a **strong** and a **weak** declension. Use the strong form in a bare noun phrase and for an ordinary positive predicate adjective. Use the weak form after the article or a demonstrative. An article inside the subject does not make its predicate adjective weak. Comparatives are always weak; ordinals and superlatives have the rules given later.
+Ordinary adjectives have two declensions. Use the **strong** forms in a bare noun group and in the positive degree as a predicate. Use the **weak** forms inside a group introduced by the article or a demonstrative. Compare gōda and gōdne below. Comparatives are always weak. We shall take up superlatives and ordinals separately.
 
 The following examples are newly composed teaching material.
 
@@ -88,7 +88,7 @@ The good tree is great.
 
 Gōde is weak inside the determined subject phrase. Micel is a strong neuter nominative singular predicate.
 
-A following ordinary adjective may be strong or weak after a possessive: Cook describes the weak form as occurring sometimes. Do not turn possession into an invariable weak-adjective rule. The exercises avoid requiring a new general rule for an adjective after a limiting noun genitive.
+After a possessive an ordinary adjective may be strong or weak. Cook describes the weak form as occurring sometimes. The exercises leave aside the choice of declension after a limiting genitive.
 
 ## 3. Complete strong and weak models
 
@@ -143,6 +143,14 @@ The weak adjective has -a in masculine nominative singular, -e in feminine nomin
 <!-- teaching: NEW-U03-GRAM-instrumental-reference -->
 
 The distinct strong instrumental singular is recorded for recognition. It has the same spelling as several ordinary -e forms, so a spelling alone does not identify its case. No instrumental phrase or construction is required in independent production here. Weak instrumental forms coincide with the corresponding datives; no separate instrumental use is being introduced.
+
+### Adjectives — A1
+
+**A1.**
+
+<!-- item: NEW-U03-A01 -->
+
+Decline gōd strong in all three genders, singular and plural. Label the nominative, genitive, dative and accusative even where forms coincide. Which forms describe several birds as subject and one bird as direct object?
 
 ## 4. Stems and important exceptions
 
@@ -299,38 +307,7 @@ The selected hēaum has the supported alternative hēam. Hēanne may appear as h
 
 Eall means “all”. Its strong morphology is for recognition here; no independent quantifier construction is required. Apply the complete strong gōd pattern with headword eall, V-stem eall-, C-stem eal-, feminine nominative singular eall and neuter N/A plural eall. The instrumental singular is ealle. The single l before -ne/-re/-ra is deliberate. Do not construct a weak paradigm from this reference.
 
-## 5. Things and counted lights
-
-<!-- teaching: NEW-U03-VOC-thing -->
-
-<!-- teaching: NEW-U03-VOC-leoht -->
-
-<!-- teaching: NEW-U03-GRAM-thing-noun -->
-
-<!-- teaching: NEW-U03-GRAM-light-count-sense -->
-
-<!-- teaching: NEW-U03-PAR-thing -->
-
-<!-- teaching: NEW-U03-PAR-leoht-count -->
-
-Ðing, neuter, means “thing”. Lēoht, neuter, can now also name an individual light or luminary. This counted sense differs from the mass sense “light” already learned. Both follow the complete heavy-neuter pattern:
-
-| Case | ðing singular | ðing plural | lēoht singular | lēoht plural |
-| --- | --- | --- | --- | --- |
-| Nominative | ðing | ðing | lēoht | lēoht |
-| Genitive | ðinges | ðinga | lēohtes | lēohta |
-| Dative | ðinge | ðingum | lēohte | lēohtum |
-| Accusative | ðing | ðing | lēoht | lēoht |
-
-Use all four plural cases of counted lēoht productively. The unchanged spelling lēoht in nominative/accusative plural does not make it singular. Number is also shown by its determiner, numeral, adjective and clause context.
-
-### Adjectives — A1–A10
-
-**A1.**
-
-<!-- item: NEW-U03-A01 -->
-
-Give the complete strong nominative, genitive, dative and accusative of gōd in all three genders, singular and plural. Label every case even where spellings coincide.
+### Adjectives — A2–A5
 
 **A2.**
 
@@ -356,6 +333,33 @@ For micel, lȳtel, īdel and ǣmtig, give the strong masculine genitive singular
 
 For æppelbǣre, give the strong masculine and feminine nominative singular, masculine accusative singular, neuter nominative plural and genitive plural. Explain why the headword ends in -e. For gearu and hēah, give the strong masculine nominative, genitive, dative and accusative singular and the weak masculine nominative singular.
 
+## 5. Things and counted lights
+
+<!-- teaching: NEW-U03-VOC-thing -->
+
+<!-- teaching: NEW-U03-VOC-leoht -->
+
+<!-- teaching: NEW-U03-GRAM-thing-noun -->
+
+<!-- teaching: NEW-U03-GRAM-light-count-sense -->
+
+<!-- teaching: NEW-U03-PAR-thing -->
+
+<!-- teaching: NEW-U03-PAR-leoht-count -->
+
+Ðing, neuter, means “thing”. Lēoht, neuter, can now also name an individual light or luminary. This counted sense differs from the mass sense “light” already learned. Both follow the complete heavy-neuter pattern:
+
+| Case | ðing singular | ðing plural | lēoht singular | lēoht plural |
+| --- | --- | --- | --- | --- |
+| Nominative | ðing | ðing | lēoht | lēoht |
+| Genitive | ðinges | ðinga | lēohtes | lēohta |
+| Dative | ðinge | ðingum | lēohte | lēohtum |
+| Accusative | ðing | ðing | lēoht | lēoht |
+
+Use all four plural cases of counted lēoht productively. The unchanged spelling lēoht in nominative/accusative plural does not make it singular. Number is also shown by its determiner, numeral, adjective and clause context.
+
+### Adjectives — A6–A10
+
 **A6.**
 
 <!-- item: NEW-U03-A06 -->
@@ -366,13 +370,13 @@ Give the four cases of ðing in the singular and plural. Give its meaning in the
 
 <!-- item: NEW-U03-A07 -->
 
-These phrases are nominative. Add the appropriate article to each and change the adjective as needed: gōd fugol; gōd wyrt; gōd trēo; gōde fuglas. Keep the same case and number.
+Translate these nominative groups. Add the definite article to each, making any necessary change in the adjective. Keep the same number. Use the tree in §2 as a model. (a) gōd fugol  (b) gōd wyrt  (c) gōd trēo  (d) gōde fuglas
 
 **A8.**
 
 <!-- item: NEW-U03-A08 -->
 
-Translate and explain the different adjective forms: Ðā gōdan fuglas sindon on ðǣm hofe. Ðā fuglas sindon gōde.
+Turn each definite group in A7 into a statement that the subject is good. Give all four in the present. Put the two statements about birds in the past. Finally translate “The good birds are in the dwelling.” Explain why the two plural adjective endings differ.
 
 **A9.**
 
@@ -384,7 +388,7 @@ Translate “The birds live in the good man’s dwelling.” Put the limiting ge
 
 <!-- item: NEW-U03-A10 -->
 
-The strong table contains gōde as masculine nominative plural and as masculine or neuter instrumental singular. State each analysis. Compare the corresponding entries of glæd.
+In the strong table of gōd find a masculine nominative plural and two instrumental singular forms that look alike. Which genders share the instrumental? Repeat with glæd.
 
 ## 6. Agreeing possessives
 
@@ -519,7 +523,7 @@ Instrumental singular, recognition only: masculine ēowre; neuter ēowre.
 
 Ūre has feminine nominative singular ūre, as well as masculine and neuter nominative singular ūre; its selected neuter plural is ūru. Keep the table’s ūrre and ūrra distinct from the supported alternatives ūre and ūra. Ēower has ēowr- before vowel endings and ēower- before consonantal endings. Its supported unsyncopated -u alternative is ēoweru; single-r ēowere/ēowera also occur. These variants are valid alternatives, not reasons to ignore the selected paradigm when it is requested.
 
-### Possessives — P1–P6
+### Possessives — P1–P4
 
 **P1.**
 
@@ -544,18 +548,6 @@ Translate “We two have a dwelling. Our dwelling is small. You two have a tree.
 <!-- item: NEW-U03-P04 -->
 
 Translate “Our birds live in your dwelling.” The possessors are several speakers and several addressees.
-
-**P5.**
-
-<!-- item: NEW-U03-P05 -->
-
-Translate “His birds live in my dwelling. Their dwelling is greater than our dwelling.” Use a male singular possessor for “his”.
-
-**P6.**
-
-<!-- item: NEW-U03-P06 -->
-
-The phrases mīne fuglas and uncer fugol are clause subjects; ēowrum hofe follows locative on. Identify each possessor’s person and number, then the possessed noun’s gender, number and case. Which information comes from the possessive stem, and which from its ending?
 
 ## 7. Comparison
 
@@ -702,13 +694,27 @@ The man is older than the bird.
 
 Mann and fugol are the contrasted nominative subjects. Ieldra is weak masculine nominative singular although it is a predicate.
 
+### Possessives and comparison — P5–P6
+
+**P5.**
+
+<!-- item: NEW-U03-P05 -->
+
+Translate separately. (a) “His birds live in my dwelling.” The owner is a man. (b) “Their dwelling is greater than our dwelling.” Here “our” includes three or more speakers.
+
+**P6.**
+
+<!-- item: NEW-U03-P06 -->
+
+Take the words for “my birds” in P2 as a subject. Does the spelling change? Compare them with uncer fugol as a subject and the words for “your dwelling” after on in P4. Give each owner’s person and number and each noun’s gender, number and case. What does the possessive stem tell you? What does the ending tell you?
+
 ### Comparison — C1–C7
 
 **C1.**
 
 <!-- item: NEW-U03-C01 -->
 
-Give the selected positive, comparative and superlative masculine nominative singular of lēof, eald, gōd, micel, lȳtel and yfel. Use the weak superlative forms.
+Give the masculine nominative singular in all three degrees of lēof, eald, gōd, micel, lȳtel and yfel. Use the strong positive, the comparative and the weak superlative.
 
 **C2.**
 
@@ -1410,7 +1416,7 @@ God cwæð ðā sōðlice, “Bēon nū lēoht on ðǣre heofonan fæstnesse, an
 
 **Closing day formula.** And wæs geworden ǣfen and męrgen se fēorða dæg = and evening and morning came to pass, the fourth day. This is a supplied formula, including its word order and singular wæs.
 
-The two occurrences of geworhte belong to the familiar indicative paradigm of gewyrcean. The paired greater and lesser lights use the new counted sense of lēoht. The text assigns their functions without naming the sun and moon. The final ordinal identifies the fourth day. The known wæs forms within fulfilment formulae do not make the larger constructions independent production material.
+**The two lights.** After twā miclu lēoht the two groups following the colon name the lights separately. Each takes the case of twā miclu lēoht. The passage gives their functions without naming the sun and moon. Both occurrences of geworhte belong to gewyrcean. Use the notes for the formulas with wæs.
 
 ### Source reading — R1–R6
 
@@ -1466,13 +1472,13 @@ Translate “This good man gives my birds seed. My birds live in his small dwell
 
 <!-- item: NEW-U03-X02 -->
 
-Correct the four marked adjective or numeral forms so that the sentences mean “The second day was good. My birds live in the great dwelling. The bird is smaller.”: Se *ōðra dæg wæs gōd. *Mīn fuglas libbað on ðǣm *micel hofe. Se fugol is *lǣss.
+Correct the four starred forms. The sentences should mean “The second day was good. My birds live in the great dwelling. The herb is smaller.” Se *ōðra dæg wæs gōd. *Mīn fuglas libbað on ðǣm *micel hofe. Sēo wyrt is *lǣssa.
 
 **X3.**
 
 <!-- item: NEW-U03-X03 -->
 
-Write four connected Old English sentences: introduce two dwellings of unequal size, compare them, say that an old man has three birds, and give a direct quotation in which he says that he gives his birds food. Use an agreeing possessive in the quotation.
+Write four connected sentences in the present. Introduce a small dwelling and a large one, in that order. Say that the small one is smaller than the large one. An old man has three birds. Quote him directly as he says that he gives his birds food. Use an agreeing possessive in the quotation.
 
 ## 16. Source and editorial notes
 

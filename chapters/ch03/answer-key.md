@@ -29,7 +29,7 @@ Instrumental forms, **eall**, and plural **ān** have recognition/reference limi
 | Dative | gōdum | gōdum | gōdum |
 | Accusative | gōde | gōd | gōda |
 
-The feminine nominative singular and neuter nominative/accusative plural have no **-u** after this long stem. Masculine plural **gōde** and feminine plural **gōda** remain distinct selected forms.
+Use **gōde** for the birds as subject (masculine nominative plural) and **gōdne** for the bird as object (masculine accusative singular). The feminine nominative singular and neuter nominative and accusative plural lack **-u** after this long stem. Distinguish masculine plural **gōde** from feminine plural **gōda**.
 
 <!-- item: NEW-U03-A02 -->
 <!-- key: KEY-NEW-U03-A02 -->
@@ -126,12 +126,12 @@ The headword belongs to the **-e** pattern. Its **-e** is present where no other
 <!-- item: NEW-U03-A07 -->
 <!-- key: KEY-NEW-U03-A07 -->
 
-**A7.** **Se gōda fugol; sēo gōde wyrt; ðæt gōde trēo; ðā gōdan fuglas.** “The good bird; the good herb; the good tree; the good birds.” Each adjective becomes weak after its article. The first three remain singular, the fourth masculine plural; all remain nominative.
+**A7.** (a) “A good bird,” **se gōda fugol**. (b) “A good herb,” **sēo gōde wyrt**. (c) “A good tree,” **ðæt gōde trēo**. (d) “Good birds,” **ðā gōdan fuglas**. The article gives “the good bird,” etc. It calls for the weak adjective. All four groups remain nominative.
 
 <!-- item: NEW-U03-A08 -->
 <!-- key: KEY-NEW-U03-A08 -->
 
-**A8.** “The good birds are in the dwelling. The birds are good.” **Gōdan** is weak nominative masculine plural inside **ðā gōdan fuglas**. Predicate **gōde** is strong nominative masculine plural, agreeing with **fuglas**. The subject’s article does not make a separate predicate adjective weak. **On ðǣm hofe** is a dative location.
+**A8.** **Se fugol is gōd. Sēo wyrt is gōd. Ðæt trēo is gōd. Ðā fuglas sindon gōde.** In the past, **Se fugol wæs gōd. Ðā fuglas wǣron gōde.** Only the verb changes. “The good birds are in the dwelling” is **Ðā gōdan fuglas sindon on ðǣm hofe.** In **ðā gōdan fuglas** the adjective belongs to the definite group and is weak. In **ðā fuglas sindon gōde** it is a strong predicate. Both forms are masculine nominative plural. **On ðǣm hofe** gives the location in the dative.
 
 <!-- item: NEW-U03-A09 -->
 <!-- key: KEY-NEW-U03-A09 -->
@@ -141,7 +141,7 @@ The headword belongs to the **-e** pattern. Its **-e** is present where no other
 <!-- item: NEW-U03-A10 -->
 <!-- key: KEY-NEW-U03-A10 -->
 
-**A10.** **Gōde** can be strong masculine nominative plural, masculine instrumental singular, or neuter instrumental singular in the stated table cells. The corresponding **glæd** forms are **glade** in all three cells, with **a**. Identical spellings do not collapse the analyses. Recognition of the instrumental cells is sufficient; no independent instrumental construction is required.
+**A10.** **Gōde** and **glade** each occur three times in the cells in question. Each can be masculine nominative plural, masculine instrumental singular or neuter instrumental singular. Notice the **a** in **glade**. Recognizing the instrumental forms here is sufficient.
 
 ## Possessives
 
@@ -181,15 +181,17 @@ The owner is first-person singular throughout. The **possessed noun’s gender, 
 
 **P4.** **Ūre fuglas libbað on ēowrum hofe.** **Ūre** identifies several speakers as owners and agrees with masculine nominative plural **fuglas**. **Ēowrum** identifies several addressees as owners and agrees with neuter dative singular **hofe**. The locative construction, not the number of owners, determines the dative.
 
+### Possessives and comparison — P5–P6
+
 <!-- item: NEW-U03-P05 -->
 <!-- key: KEY-NEW-U03-P05 -->
 
-**P5.** **His fuglas libbað on mīnum hofe. Hiera hof is māre ðonne ūre hof.** **His/hiera** are invariant third-person possessors, here a male singular owner and plural owners. **Mīnum** agrees with dative neuter singular **hofe**; **ūre** with nominative neuter singular **hof**. Both dwellings in the comparison are nominative subjects, with the second **is** unexpressed. Adding that repeated **is** is acceptable.
+**P5.** (a) **His fuglas libbað on mīnum hofe.** (b) **Hiera hof is māre ðonne ūre hof.** The third-person possessors **his** and **hiera** are invariable. **Mīnum** agrees with dative neuter singular **hofe**, **ūre** with nominative neuter singular **hof**. Both dwellings are subjects. A second **is** may be expressed after **ūre hof**.
 
 <!-- item: NEW-U03-P06 -->
 <!-- key: KEY-NEW-U03-P06 -->
 
-**P6.** The given contexts fix these analyses:
+**P6.** The spelling of **mīne fuglas** stays the same. The object in P2 was accusative. As subject the group is nominative.
 
 | Phrase | Owner | Possessed noun |
 |---|---|---|
@@ -434,6 +436,95 @@ Keep short **e** in selected masculine **ðes** and long **ē** in feminine **ð
 
 **D4.** **Ðes gōda mann; ðās miclan trēowu; gōde męnn.** The first two adjectives are weak after demonstratives: masculine nominative singular **gōda** and neuter nominative plural **miclan**. Bare indefinite **gōde męnn**, “good men”, has a strong masculine nominative plural adjective. No demonstrative is needed in the last phrase.
 
+## Cook I.4, items 1–17
+
+The original item numbers are retained. Noun-phrase heads use the requested nominative convention; dependent genitives retain their own cases. A contextual accusative phrase can be valid Old English while missing that stated target. Put dependent genitives before their heads as requested. Equivalent postposed genitives are valid Old English, but miss this exercise’s positioning convention.
+
+<!-- item: EX-I-04-01 -->
+<!-- key: KEY-EX-I-04-01 -->
+
+**1.** **Ðā miclan hwalas.** “The great whales.” The adjective is weak nominative masculine plural after **ðā**; **hwalas** has the taught **æ/a** noun-stem alternation.
+
+<!-- item: EX-I-04-02 -->
+<!-- key: KEY-EX-I-04-02 -->
+
+**2.** **Sēo eorðe wæs īdel and ǣmtig.** Both adjectives are strong nominative feminine singular predicates. **Ǣmtig and īdel** is also defensible: Cook’s vocabulary gives both for empty/void. The subject’s article does not make these predicate adjectives weak.
+
+<!-- item: EX-I-04-03 -->
+<!-- key: KEY-EX-I-04-03 -->
+
+**3.** **Ðā ðing wǣron gōd.** “The things were good.” **Ðing** is nominative neuter plural with zero ending; plural **wǣron** agrees with it. Strong neuter plural predicate **gōd** likewise has no added **-u**. Masculine **gōde** would not match the noun’s gender.
+
+<!-- item: EX-I-04-04 -->
+<!-- key: KEY-EX-I-04-04 -->
+
+**4.** **Ðā æppelbǣran trēowu.** The adjective is weak nominative neuter plural; **trēowu** is the taught plural of **trēo**. The attested compound **æppelbǣre** supplies the meaning “fruit-bearing”.
+
+<!-- item: EX-I-04-05 -->
+<!-- key: KEY-EX-I-04-05 -->
+
+**5.** **Ðā miclan lēoht.** “The great lights.” The weak adjective and article accompany a nominative neuter plural count noun. This is the new luminary sense, not the earlier uncounted “light”. Zero noun ending does not make the phrase singular.
+
+<!-- item: EX-I-04-06 -->
+<!-- key: KEY-EX-I-04-06 -->
+
+**6.** **Se lȳtla steorra.** The adjective is weak nominative masculine singular, with selected stem **lȳtl-**. **Steorra** is masculine despite its final **-a**; neuter/feminine **lȳtle** would not be the selected agreement.
+
+<!-- item: EX-I-04-07 -->
+<!-- key: KEY-EX-I-04-07 -->
+
+**7.** **Se lǣssa fugol.** “The smaller bird.” Comparative **lǣssa** is weak nominative masculine singular; the comparative is weak even without an article.
+
+<!-- item: EX-I-04-08 -->
+<!-- key: KEY-EX-I-04-08 -->
+
+**8.** **Ðæt māre trēo.** “The larger tree.” Comparative **māre** is weak nominative neuter singular. Masculine **māra** would not agree with **trēo**.
+
+<!-- item: EX-I-04-09 -->
+<!-- key: KEY-EX-I-04-09 -->
+
+**9.** **Ðæs gōdan mannes līf.** **Ðæs gōdan mannes** is genitive masculine singular, “of the good man”; **līf** is the nominative neuter head. **Gōdan** agrees with the man, not with life. **Ðæt līf ðæs gōdan mannes** is valid Old English, but its postposed genitive misses the requested positioning convention.
+
+<!-- item: EX-I-04-10 -->
+<!-- key: KEY-EX-I-04-10 -->
+
+**10.** **Ðǣre seofoðan niht anginn.** **Seofoðan** is weak genitive feminine singular with **niht**; **anginn** is the nominative neuter head, “beginning”. The ordinal is weak in its own right. Endingless **niht** is genitive here.
+
+<!-- item: EX-I-04-11 -->
+<!-- key: KEY-EX-I-04-11 -->
+
+**11.** **Ðæs miclan sǣs wæteru.** “The waters of the great sea.” **Ðæs miclan sǣs** is genitive masculine singular; **wæteru** is nominative neuter plural. The adjective describes the sea, not the waters. Preserve the taught singular genitive **sǣs**.
+
+<!-- item: EX-I-04-12 -->
+<!-- key: KEY-EX-I-04-12 -->
+
+**12.** **Se ōðer dæg and sēo ōðru niht.** Both heads are nominative singular. **Ōðer** stays strong after the article; selected feminine **ōðru** agrees with **niht**. **Sēo ōðer niht** and **sēo ōðeru niht** are documented alternatives. The original **(80)** is Cook’s grammatical reference, not part of the phrase to translate.
+
+<!-- item: EX-I-04-13 -->
+<!-- key: KEY-EX-I-04-13 -->
+
+**13.** **Ðæs ōðres gēares ðridda dæg.** The limiting genitive **ðæs ōðres gēares** is neuter singular, “of the second year”; **ðridda dæg** is nominative masculine singular, “the third day”. **Ōðres** is strong, while **ðridda** is weak even without an article immediately before it. **Se ðridda dæg ðæs ōðres gēares** is valid Old English, but its postposed genitive misses the requested positioning convention.
+
+<!-- item: EX-I-04-14 -->
+<!-- key: KEY-EX-I-04-14 -->
+
+**14.** **Ðæs fīftan mannes męte.** The ordinal is weak genitive masculine singular with **mannes**. **Męte**, “food”, is the nominative masculine head; its final **-e** does not make it dative here.
+
+<!-- item: EX-I-04-15 -->
+<!-- key: KEY-EX-I-04-15 -->
+
+**15.** **Ðæs siextan ǣfenes lēoht.** **Siextan** agrees with genitive neuter singular **ǣfenes**. The head **lēoht** is nominative neuter singular in the mass sense “light”, not a plurality of luminaries.
+
+<!-- item: EX-I-04-16 -->
+<!-- key: KEY-EX-I-04-16 -->
+
+**16.** **Ðāra styriendlicra gesceafta weorc.** The phrase **ðāra styriendlicra gesceafta** is genitive feminine plural; **weorc** is the nominative neuter plural head. Selected weak-adjective genitive **styriendlicra** has **-ra**. **Styriendlic**, “moving”, is the taught lexical adjective; no independently recalled participle is required. Documented ordinary weak-genitive alternatives remain valid, but the model shows the selected ending.
+
+<!-- item: EX-I-04-17 -->
+<!-- key: KEY-EX-I-04-17 -->
+
+**17.** **Ðæs ǣrestan dæges morgen.** **Ǣrestan** is weak genitive masculine singular with **dæges**; **morgen** is the nominative masculine head. The selected ordinal **ǣresta** means “first”. The source reading’s supplied **męrgen** is a documented variant, but **morgen** remains the ordinary selected production form.
+
 ## Controlled reading: Two dwellings and three birds
 
 <!-- item: NEW-U03-L01 -->
@@ -443,7 +534,7 @@ Keep short **e** in selected masculine **ðes** and long **ē** in feminine **ð
 
 “The good men built two dwellings. One dwelling was large, and one dwelling was small. The large dwelling was larger than the small dwelling. They gave the large dwelling to the old man. He had three birds. He gave his birds seed and water. The birds lived in the large dwelling. The man said: ‘My birds are good. Our work is good.’”
 
-“Made” for **geworhton**, “great/little” for **micel/lȳtel**, and “houses/homes” for **hofu** are defensible in this setting. The builders give the dwelling; the old man receives it and then gives seed and water to his birds. By the stated orientation he is one of the builders: **mīne** refers to his birds, while **ūre** includes the group’s work. Do not change the two quoted present statements to past merely because **sægde** is past.
+“Made” for **geworhton**, “great” and “little” for **micel** and **lȳtel**, and “houses” or “homes” for **hofu** also fit. The builders give the dwelling to the old man. He gives seed and water to his birds. In his own words **mīne** identifies him as their owner. **Ūre** refers to all the builders, including the speaker. Keep both statements in the present even though **sægde** is past.
 
 <!-- item: NEW-U03-L02 -->
 <!-- key: KEY-NEW-U03-L02 -->
@@ -556,109 +647,20 @@ The birds are dative recipients in the first clause, nominative subjects in the 
 <!-- item: NEW-U03-X02 -->
 <!-- key: KEY-NEW-U03-X02 -->
 
-**X2.** **Se ōðer dæg wæs gōd. Mīne fuglas libbað on ðǣm miclan hofe. Se fugol is lǣssa.**
+**X2.** **Se ōðer dæg wæs gōd. Mīne fuglas libbað on ðǣm miclan hofe. Sēo wyrt is lǣsse.**
 
-The four repairs are **ōðra → ōðer**, because this ordinal remains strong; **Mīn → Mīne**, for masculine nominative plural agreement; **micel → miclan**, for weak dative neuter singular after the article; and **lǣss → lǣssa**, for a weak masculine nominative singular comparative. **Gōd** is already the correct strong predicate, so it does not change.
+Use **ōðer** even after **se**. This ordinal stays strong. **Mīne** agrees with the masculine nominative plural subject. After **ðǣm**, **miclan** is weak dative neuter singular. The comparative must be weak even as a predicate. Masculine **lǣssa** suited **fugol** in C7. Feminine **wyrt** requires **lǣsse**.
 
 <!-- item: NEW-U03-X03 -->
 <!-- key: KEY-NEW-U03-X03 -->
 
-**X3.** One four-sentence model:
+**X3.** One possible solution follows.
 
-**Ān hof is micel, and ān hof is lȳtel. Ðæt micle hof is māre ðonne ðæt lȳtle hof. Eald mann hæfð ðrīe fuglas. Hē sægð: “Ic sęlle mīnum fuglum męte.”**
+**Ān hof is lȳtel, and ān hof is micel. Ðæt lȳtle hof is lǣsse ðonne ðæt micle hof. Eald mann hæfð ðrīe fuglas. Hē sægð: “Ic sęlle mīnum fuglum męte.”**
 
-“One dwelling is large, and one dwelling is small. The large dwelling is larger than the small dwelling. An old man has three birds. He says: ‘I give my birds food.’”
+“One dwelling is small, and one dwelling is large. The small dwelling is smaller than the large dwelling. An old man has three birds. He says, ‘I give my birds food.’”
 
-Other connected solutions are acceptable within the taught vocabulary and constructions. The essentials are two distinguishable dwellings of unequal size, a comparison, an old man with three birds, and a quotation in which he gives those birds food. In the model **mīnum** is an agreeing possessive with dative plural recipients **fuglum**; **męte** is the accusative thing given. The first-person **ic/mīn-** belongs to the speaking man. Merely reporting that he gives food, without the requested quotation and agreeing possessive, would miss those targets.
-
-## Cook I.4, items 1–17
-
-The original item numbers are retained. Noun-phrase heads use the requested nominative convention; dependent genitives retain their own cases. A contextual accusative phrase can be valid Old English while missing that stated target. Put dependent genitives before their heads as requested. Equivalent postposed genitives are valid Old English, but miss this exercise’s positioning convention.
-
-<!-- item: EX-I-04-01 -->
-<!-- key: KEY-EX-I-04-01 -->
-
-**1.** **Ðā miclan hwalas.** “The great whales.” The adjective is weak nominative masculine plural after **ðā**; **hwalas** has the taught **æ/a** noun-stem alternation.
-
-<!-- item: EX-I-04-02 -->
-<!-- key: KEY-EX-I-04-02 -->
-
-**2.** **Sēo eorðe wæs īdel and ǣmtig.** Both adjectives are strong nominative feminine singular predicates. **Ǣmtig and īdel** is also defensible: Cook’s vocabulary gives both for empty/void. The subject’s article does not make these predicate adjectives weak.
-
-<!-- item: EX-I-04-03 -->
-<!-- key: KEY-EX-I-04-03 -->
-
-**3.** **Ðā ðing wǣron gōd.** “The things were good.” **Ðing** is nominative neuter plural with zero ending; plural **wǣron** agrees with it. Strong neuter plural predicate **gōd** likewise has no added **-u**. Masculine **gōde** would not match the noun’s gender.
-
-<!-- item: EX-I-04-04 -->
-<!-- key: KEY-EX-I-04-04 -->
-
-**4.** **Ðā æppelbǣran trēowu.** The adjective is weak nominative neuter plural; **trēowu** is the taught plural of **trēo**. The attested compound **æppelbǣre** supplies the meaning “fruit-bearing”.
-
-<!-- item: EX-I-04-05 -->
-<!-- key: KEY-EX-I-04-05 -->
-
-**5.** **Ðā miclan lēoht.** “The great lights.” The weak adjective and article accompany a nominative neuter plural count noun. This is the new luminary sense, not the earlier uncounted “light”. Zero noun ending does not make the phrase singular.
-
-<!-- item: EX-I-04-06 -->
-<!-- key: KEY-EX-I-04-06 -->
-
-**6.** **Se lȳtla steorra.** The adjective is weak nominative masculine singular, with selected stem **lȳtl-**. **Steorra** is masculine despite its final **-a**; neuter/feminine **lȳtle** would not be the selected agreement.
-
-<!-- item: EX-I-04-07 -->
-<!-- key: KEY-EX-I-04-07 -->
-
-**7.** **Se lǣssa fugol.** “The smaller bird.” Comparative **lǣssa** is weak nominative masculine singular; the comparative is weak even without an article.
-
-<!-- item: EX-I-04-08 -->
-<!-- key: KEY-EX-I-04-08 -->
-
-**8.** **Ðæt māre trēo.** “The larger tree.” Comparative **māre** is weak nominative neuter singular. Masculine **māra** would not agree with **trēo**.
-
-<!-- item: EX-I-04-09 -->
-<!-- key: KEY-EX-I-04-09 -->
-
-**9.** **Ðæs gōdan mannes līf.** **Ðæs gōdan mannes** is genitive masculine singular, “of the good man”; **līf** is the nominative neuter head. **Gōdan** agrees with the man, not with life. **Ðæt līf ðæs gōdan mannes** is valid Old English, but its postposed genitive misses the requested positioning convention.
-
-<!-- item: EX-I-04-10 -->
-<!-- key: KEY-EX-I-04-10 -->
-
-**10.** **Ðǣre seofoðan niht anginn.** **Seofoðan** is weak genitive feminine singular with **niht**; **anginn** is the nominative neuter head, “beginning”. The ordinal is weak in its own right. Endingless **niht** is genitive here.
-
-<!-- item: EX-I-04-11 -->
-<!-- key: KEY-EX-I-04-11 -->
-
-**11.** **Ðæs miclan sǣs wæteru.** “The waters of the great sea.” **Ðæs miclan sǣs** is genitive masculine singular; **wæteru** is nominative neuter plural. The adjective describes the sea, not the waters. Preserve the taught singular genitive **sǣs**.
-
-<!-- item: EX-I-04-12 -->
-<!-- key: KEY-EX-I-04-12 -->
-
-**12.** **Se ōðer dæg and sēo ōðru niht.** Both heads are nominative singular. **Ōðer** stays strong after the article; selected feminine **ōðru** agrees with **niht**. **Sēo ōðer niht** and **sēo ōðeru niht** are documented alternatives. The original **(80)** is Cook’s grammatical reference, not part of the phrase to translate.
-
-<!-- item: EX-I-04-13 -->
-<!-- key: KEY-EX-I-04-13 -->
-
-**13.** **Ðæs ōðres gēares ðridda dæg.** The limiting genitive **ðæs ōðres gēares** is neuter singular, “of the second year”; **ðridda dæg** is nominative masculine singular, “the third day”. **Ōðres** is strong, while **ðridda** is weak even without an article immediately before it. **Se ðridda dæg ðæs ōðres gēares** is valid Old English, but its postposed genitive misses the requested positioning convention.
-
-<!-- item: EX-I-04-14 -->
-<!-- key: KEY-EX-I-04-14 -->
-
-**14.** **Ðæs fīftan mannes męte.** The ordinal is weak genitive masculine singular with **mannes**. **Męte**, “food”, is the nominative masculine head; its final **-e** does not make it dative here.
-
-<!-- item: EX-I-04-15 -->
-<!-- key: KEY-EX-I-04-15 -->
-
-**15.** **Ðæs siextan ǣfenes lēoht.** **Siextan** agrees with genitive neuter singular **ǣfenes**. The head **lēoht** is nominative neuter singular in the mass sense “light”, not a plurality of luminaries.
-
-<!-- item: EX-I-04-16 -->
-<!-- key: KEY-EX-I-04-16 -->
-
-**16.** **Ðāra styriendlicra gesceafta weorc.** The phrase **ðāra styriendlicra gesceafta** is genitive feminine plural; **weorc** is the nominative neuter plural head. Selected weak-adjective genitive **styriendlicra** has **-ra**. **Styriendlic**, “moving”, is the taught lexical adjective; no independently recalled participle is required. Documented ordinary weak-genitive alternatives remain valid, but the model shows the selected ending.
-
-<!-- item: EX-I-04-17 -->
-<!-- key: KEY-EX-I-04-17 -->
-
-**17.** **Ðæs ǣrestan dæges morgen.** **Ǣrestan** is weak genitive masculine singular with **dæges**; **morgen** is the nominative masculine head. The selected ordinal **ǣresta** means “first”. The source reading’s supplied **męrgen** is a documented variant, but **morgen** remains the ordinary selected production form.
+Keep the small dwelling first and make it the subject of the comparison. Both groups with **hof** stand in the nominative. In the old man’s own words “his” becomes “my”. **Mīnum** agrees with the dative plural **fuglum**, the recipients. **Męte** is the accusative object. Other wording is possible if it preserves these relationships and the direct quotation.
 
 ## Source notes
 

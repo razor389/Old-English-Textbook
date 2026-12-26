@@ -2,7 +2,7 @@
 
 ## Practice revision · 26 December 2026
 
-[Unit 2](typesetting/ch02/README.md) is complete in standalone form. [Independent review](docs/revisions/practice-2026-12/ch02-review.md) covers 61 tasks and 34 pages. The next checkpoint will integrate Units 2 and 3 in both volumes and the glossary inventories.
+[Unit 2](typesetting/ch02/README.md) is complete in standalone form. [Independent review](docs/revisions/practice-2026-12/ch02-review.md) covers 61 tasks and 34 pages. [Unit 3](typesetting/ch03/README.md) is complete in standalone form. Its [independent review](docs/revisions/practice-2026-12/ch03-review.md) covers 70 tasks and 52 pages. The next checkpoint will integrate both units in the volumes and glossary inventories.
 
 ## Editorial audit · 26 December 2026
 

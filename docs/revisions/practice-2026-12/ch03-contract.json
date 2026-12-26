@@ -1,0 +1,2387 @@
+{
+  "id": "practice-2026-12-ch03",
+  "base": "ef7103b",
+  "issue": "oec-tgpr",
+  "chapter": "ch03",
+  "scope": "Move adjective practice next to its models, build sentences from A7, teach comparison before P5, vary later transfer and align both reading sequences. Preserve Cook I.4.1–17, all 78 paradigm records, historical evidence and taught milestones.",
+  "date": "2026-12-26",
+  "before": {
+    "chapters/ch03/student.md": "0c00a1f1d96fe7a4cbc11b9b633021a9c0cb7a73c1296e44a0d74a7d3da28b49",
+    "chapters/ch03/answer-key.md": "94c8b7ac365046bcf304f966d166673189ef8a88ebde024c8d8dbaae46aa0ee9",
+    "typesetting/ch03/chapter-03.tex": "2f956a0b777c2eecf48ea49e482230478df98f4c4e7f3791baa04c418f7d3337",
+    "typesetting/ch03/answer-key.tex": "29a49aa657326e7fdf85750675564552a89275058106b83d2272a665f5f45136",
+    "chapters/ch03/coverage.json": "c00fa61ca73df2b9aa6f456636dacc5400d6494b80723f04a5df80075127df37",
+    "typesetting/ch03/chapter-03.pdf": "bdd95bb5443071dd021750d0219e5c759c4e783bf0a7c5c5d736824c2184dd28",
+    "typesetting/ch03/answer-key.pdf": "eb40fc270f1b460acbd21c624ef9e3402f3951637ec97aebdaeea49fcb7cad0c",
+    "lexicon/entries.json": "7acbd1731c257981f420d330e2b123d32fda9601a85a0df062baa08ac4bfe16d",
+    "curriculum/grammar.json": "8abaca721f393a6c885184eb283230d72cd27548a767b868d346cd5a26258875"
+  },
+  "evidence": [
+    "Lambdin 2006, 8A–C and 11C, print 33–34 and 49–50. See docs/audits/course-2026-12/lambdin.md for the page checks and limits of the analogy. The new tasks use Old English forms and examples.",
+    "Cook, selected 1895 second edition, print 38–41, 50, 78–79, 99 (one-based PDF 54–57, 66, 94–95, 115), §§55, 58, 60, 84, 138, 179. Strong, weak, possessive and predicative forms. Wright 1914 §421, print 206 (PDF 226), plural predicate þā menn sindon gōde.",
+    "Cook §83 print 50 (PDF 66) and Fulk 2020 §35 print 22 (PDF 34), Sē wæs betere þonne iċ! Parallel nominatives in P5 and X3. Course ðonne retained.",
+    "Cook §§51.1, 55, 60, 63, 66, print 35, 38, 40–43 (PDF 51, 54, 56–59), lexicon wyrt print 324 (PDF 340). Feminine wyrt and weak comparative agreement in X2. Neuter predicate in X3.",
+    "Cook print 125 (PDF 141), fourth day, editorial lines 12–14. Both appositions to twā miclu lēoht are accusative. Support only in R3. All new questions and models are original teaching material."
+  ],
+  "assignment": {
+    "n": 70,
+    "source_ids": [
+      "EX-I-04-01",
+      "EX-I-04-02",
+      "EX-I-04-03",
+      "EX-I-04-04",
+      "EX-I-04-05",
+      "EX-I-04-06",
+      "EX-I-04-07",
+      "EX-I-04-08",
+      "EX-I-04-09",
+      "EX-I-04-10",
+      "EX-I-04-11",
+      "EX-I-04-12",
+      "EX-I-04-13",
+      "EX-I-04-14",
+      "EX-I-04-15",
+      "EX-I-04-16",
+      "EX-I-04-17"
+    ],
+    "readings": 1,
+    "paradigms": 78
+  },
+  "practice": [
+    "Put A1 after §3 and A2–5 after §4. Keep A6–10 after §5. A7 reuses the tree example as a guide, then A8 requires fresh predication and tense changes.",
+    "Put P5 and P6 between the ðonne example and C1 in §7. Use P2 and P4 as references in P6.",
+    "Keep Cook numbering and English. In the key place Cook before the two readings and final review, as in the lesson.",
+    "Vary the final review. Recognize an apposition with local help in R3. Do not ask learners to produce it."
+  ],
+  "changes": {
+    "NEW-U03-A01": {
+      "prompt": "Decline gōd strong in all three genders, singular and plural. Label the nominative, genitive, dative and accusative even where forms coincide. Which forms describe several birds as subject and one bird as direct object?",
+      "target_specification": "Complete strong positive NGDA. Select the masculine nominative plural and accusative singular from the same paradigm.",
+      "application": "Select forms by function immediately after §3. The noun is given in English."
+    },
+    "NEW-U03-A07": {
+      "prompt": "Translate these nominative groups. Add the definite article to each, making any necessary change in the adjective. Keep the same number. Use the tree in §2 as a model. (a) gōd fugol  (b) gōd wyrt  (c) gōd trēo  (d) gōde fuglas",
+      "application": "Guided transformation for the tree. Apply the same rule to the other three groups. The translations concern the bare groups.",
+      "tested_form_ids": [
+        "se-m-nom-sg",
+        "god-adjective-nom-m-sg-weak",
+        "fugol-nom-sg",
+        "se-f-nom-sg",
+        "god-adjective-nom-f-sg-weak",
+        "wyrt-nom-sg",
+        "se-all-nom-pl",
+        "god-adjective-nom-m-pl-weak",
+        "fugol-nom-pl",
+        "god-adjective-nom-m-sg-strong",
+        "god-adjective-nom-f-sg-strong",
+        "god-adjective-nom-n-sg",
+        "god-adjective-nom-m-pl-strong"
+      ],
+      "supplied_form_ids": [
+        "se-n-nom-sg",
+        "god-adjective-nom-n-sg-weak",
+        "treo-nom-sg"
+      ],
+      "notes": "In (c) the definite tree group is modelled in §2. Credit the translation of the bare group, with its strong adjective. Score independent conversion in (a), (b) and (d)."
+    },
+    "NEW-U03-A08": {
+      "prompt": "Turn each definite group in A7 into a statement that the subject is good. Give all four in the present. Put the two statements about birds in the past. Finally translate “The good birds are in the dwelling.” Explain why the two plural adjective endings differ.",
+      "target_specification": "Four present predicates and two past ones. Contrast strong predicate and weak attributive masculine plural in the same vocabulary. Retain dative location.",
+      "required_form_ids": [
+        "se-m-nom-sg",
+        "fugol-nom-sg",
+        "wesan-pres-3-sg",
+        "god-adjective-nom-m-sg-strong",
+        "se-f-nom-sg",
+        "wyrt-nom-sg",
+        "god-adjective-nom-f-sg-strong",
+        "se-n-nom-sg",
+        "treo-nom-sg",
+        "god-adjective-nom-n-sg",
+        "se-all-nom-pl",
+        "fugol-nom-pl",
+        "wesan-pres-3-pl",
+        "god-adjective-nom-m-pl-strong",
+        "wesan-pret-3-sg",
+        "wesan-pret-3-pl",
+        "god-adjective-nom-m-pl-weak",
+        "on-invariant",
+        "se-n-dat-sg",
+        "hof-dat-sg"
+      ],
+      "tested_form_ids": [
+        "se-m-nom-sg",
+        "fugol-nom-sg",
+        "wesan-pres-3-sg",
+        "god-adjective-nom-m-sg-strong",
+        "se-f-nom-sg",
+        "wyrt-nom-sg",
+        "god-adjective-nom-f-sg-strong",
+        "se-n-nom-sg",
+        "treo-nom-sg",
+        "god-adjective-nom-n-sg",
+        "se-all-nom-pl",
+        "fugol-nom-pl",
+        "wesan-pres-3-pl",
+        "god-adjective-nom-m-pl-strong",
+        "wesan-pret-3-sg",
+        "wesan-pret-3-pl",
+        "god-adjective-nom-m-pl-weak",
+        "on-invariant",
+        "se-n-dat-sg",
+        "hof-dat-sg"
+      ],
+      "required_sense_ids": [
+        "se-the",
+        "fugol-1",
+        "wesan-be",
+        "god-adjective-1",
+        "wyrt-1",
+        "treo-1",
+        "on-1",
+        "hof-1"
+      ],
+      "tested_sense_ids": [
+        "se-the",
+        "fugol-1",
+        "wesan-be",
+        "god-adjective-1",
+        "wyrt-1",
+        "treo-1",
+        "on-1",
+        "hof-1"
+      ],
+      "target_sequences": [
+        {
+          "forms": [
+            {
+              "form_id": "se-m-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "se",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "m"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "fugol-nom-sg",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fugol",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-sg-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōd",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-f-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "sēo",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "f"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wyrt-nom-sg",
+              "sense_id": "wyrt-1",
+              "lemma_id": "wyrt",
+              "form": "wyrt",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "feminine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-f-sg-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōd",
+              "analysis": {
+                "case": "nom",
+                "gender": "f",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-n-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðæt",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "n"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "treo-nom-sg",
+              "sense_id": "treo-1",
+              "lemma_id": "treo",
+              "form": "trēo",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "neuter"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-n-sg",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōd",
+              "analysis": {
+                "case": "nom",
+                "gender": "n",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-all-nom-pl",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðā",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "all"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "fugol-nom-pl",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fuglas",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-pl",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "sindon",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "plural"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-pl-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōde",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "pl",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-m-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "se",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "m"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "fugol-nom-sg",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fugol",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pret-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "wæs",
+              "analysis": {
+                "tense": "preterite",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-sg-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōd",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-all-nom-pl",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðā",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "all"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "fugol-nom-pl",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fuglas",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pret-3-pl",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "wǣron",
+              "analysis": {
+                "tense": "preterite",
+                "mood": "indicative",
+                "person": 3,
+                "number": "plural"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-pl-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōde",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "pl",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-all-nom-pl",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðā",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "all"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-pl-weak",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōdan",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "pl",
+                "declension": "weak",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "fugol-nom-pl",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fuglas",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-pl",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "sindon",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "plural"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "on-invariant",
+              "sense_id": "on-1",
+              "lemma_id": "on",
+              "form": "on",
+              "analysis": {
+                "inflection": "invariant"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "se-n-dat-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðǣm",
+              "analysis": {
+                "case": "dative",
+                "number": "singular",
+                "gender": "n"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "hof-dat-sg",
+              "sense_id": "hof-1",
+              "lemma_id": "hof",
+              "form": "hofe",
+              "analysis": {
+                "case": "dative",
+                "number": "singular",
+                "gender": "neuter"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            }
+          ]
+        }
+      ],
+      "target_form_records": [
+        {
+          "form_id": "se-m-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "se",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "m"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "fugol-nom-sg",
+          "sense_id": "fugol-1",
+          "lemma_id": "fugol",
+          "form": "fugol",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-3-sg",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "is",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-m-sg-strong",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōd",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "se-f-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "sēo",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "f"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wyrt-nom-sg",
+          "sense_id": "wyrt-1",
+          "lemma_id": "wyrt",
+          "form": "wyrt",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "feminine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-f-sg-strong",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōd",
+          "analysis": {
+            "case": "nom",
+            "gender": "f",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "se-n-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðæt",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "n"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "treo-nom-sg",
+          "sense_id": "treo-1",
+          "lemma_id": "treo",
+          "form": "trēo",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "neuter"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-n-sg",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōd",
+          "analysis": {
+            "case": "nom",
+            "gender": "n",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "se-all-nom-pl",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðā",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "all"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "fugol-nom-pl",
+          "sense_id": "fugol-1",
+          "lemma_id": "fugol",
+          "form": "fuglas",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "masculine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-3-pl",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "sindon",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-m-pl-strong",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōde",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "pl",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "wesan-pret-3-sg",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "wæs",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pret-3-pl",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "wǣron",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-m-pl-weak",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōdan",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "pl",
+            "declension": "weak",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "on-invariant",
+          "sense_id": "on-1",
+          "lemma_id": "on",
+          "form": "on",
+          "analysis": {
+            "inflection": "invariant"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "se-n-dat-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðǣm",
+          "analysis": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "n"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "hof-dat-sg",
+          "sense_id": "hof-1",
+          "lemma_id": "hof",
+          "form": "hofe",
+          "analysis": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "neuter"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      "application": "Use the outputs of A7. Change tense without changing adjective agreement, then restore the weak form inside a definite group."
+    },
+    "NEW-U03-A10": {
+      "prompt": "In the strong table of gōd find a masculine nominative plural and two instrumental singular forms that look alike. Which genders share the instrumental? Repeat with glæd.",
+      "application": "Find the syncretism in the paradigms. No instrumental construction is requested."
+    },
+    "NEW-U03-P05": {
+      "prompt": "Translate separately. (a) “His birds live in my dwelling.” The owner is a man. (b) “Their dwelling is greater than our dwelling.” Here “our” includes three or more speakers.",
+      "application": "After the first example of ðonne with nominative subjects. Independent contexts for the owners. Contrast plural with dual."
+    },
+    "NEW-U03-P06": {
+      "prompt": "Take the words for “my birds” in P2 as a subject. Does the spelling change? Compare them with uncer fugol as a subject and the words for “your dwelling” after on in P4. Give each owner’s person and number and each noun’s gender, number and case. What does the possessive stem tell you? What does the ending tell you?",
+      "application": "Recognition from the learner’s two earlier answers. Nominative and accusative masculine plural coincide."
+    },
+    "NEW-U03-C01": {
+      "prompt": "Give the masculine nominative singular in all three degrees of lēof, eald, gōd, micel, lȳtel and yfel. Use the strong positive, the comparative and the weak superlative.",
+      "application": "Name the selected declensions so that the key has a determinate target."
+    },
+    "NEW-U03-R03": {
+      "notes": "Complete local source support remains available. Do not grade a unique accusative/dative decision for source ofer eorðan; both analyses fit its spelling. Identify the two singular noun groups as appositions to the counted object in the local help."
+    },
+    "NEW-U03-X02": {
+      "prompt": "Correct the four starred forms. The sentences should mean “The second day was good. My birds live in the great dwelling. The herb is smaller.” Se *ōðra dæg wæs gōd. *Mīn fuglas libbað on ðǣm *micel hofe. Sēo wyrt is *lǣssa.",
+      "target_specification": "Strong ōðer, plural mīne, weak dative miclan and weak feminine comparative lǣsse. Stars flag errors.",
+      "required_form_ids": [
+        "se-m-nom-sg",
+        "other-nom-m-sg-strong",
+        "daeg-nom-sg",
+        "wesan-pret-3-sg",
+        "god-adjective-nom-m-sg-strong",
+        "min-poss-nom-m-pl-strong",
+        "fugol-nom-pl",
+        "libban-pres-3-pl",
+        "on-invariant",
+        "se-n-dat-sg",
+        "micel-dat-n-sg-weak",
+        "hof-dat-sg",
+        "se-f-nom-sg",
+        "wyrt-nom-sg",
+        "wesan-pres-3-sg",
+        "lytel-comp-nom-f-sg-weak"
+      ],
+      "tested_form_ids": [
+        "se-m-nom-sg",
+        "other-nom-m-sg-strong",
+        "daeg-nom-sg",
+        "wesan-pret-3-sg",
+        "god-adjective-nom-m-sg-strong",
+        "min-poss-nom-m-pl-strong",
+        "fugol-nom-pl",
+        "libban-pres-3-pl",
+        "on-invariant",
+        "se-n-dat-sg",
+        "micel-dat-n-sg-weak",
+        "hof-dat-sg",
+        "se-f-nom-sg",
+        "wyrt-nom-sg",
+        "wesan-pres-3-sg",
+        "lytel-comp-nom-f-sg-weak"
+      ],
+      "required_sense_ids": [
+        "se-the",
+        "other-1",
+        "daeg-1",
+        "wesan-be",
+        "god-adjective-1",
+        "min-poss-1",
+        "fugol-1",
+        "libban-1",
+        "on-1",
+        "micel-1",
+        "hof-1",
+        "wyrt-1",
+        "lytel-comp-1"
+      ],
+      "tested_sense_ids": [
+        "se-the",
+        "other-1",
+        "daeg-1",
+        "wesan-be",
+        "god-adjective-1",
+        "min-poss-1",
+        "fugol-1",
+        "libban-1",
+        "on-1",
+        "micel-1",
+        "hof-1",
+        "wyrt-1",
+        "lytel-comp-1"
+      ],
+      "required_feature_ids": [
+        "u03-ordinal-other",
+        "u03-possessive-agreement",
+        "u03-determiner-conditions",
+        "u03-comparative-weak",
+        "on-dative-location",
+        "u02-libban-location",
+        "u03-agreement"
+      ],
+      "tested_feature_ids": [
+        "u03-ordinal-other",
+        "u03-possessive-agreement",
+        "u03-determiner-conditions",
+        "u03-comparative-weak",
+        "on-dative-location",
+        "u02-libban-location",
+        "u03-agreement"
+      ],
+      "target_sequences": [
+        {
+          "forms": [
+            {
+              "form_id": "se-m-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "se",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "m"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "other-nom-m-sg-strong",
+              "sense_id": "other-1",
+              "lemma_id": "other",
+              "form": "ōðer",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "ordinal"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "daeg-nom-sg",
+              "sense_id": "daeg-1",
+              "lemma_id": "daeg",
+              "form": "dæg",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pret-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "wæs",
+              "analysis": {
+                "tense": "preterite",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "god-adjective-nom-m-sg-strong",
+              "sense_id": "god-adjective-1",
+              "lemma_id": "god-adjective",
+              "form": "gōd",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "min-poss-nom-m-pl-strong",
+              "sense_id": "min-poss-1",
+              "lemma_id": "min-poss",
+              "form": "mīne",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "pl",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "fugol-nom-pl",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fuglas",
+              "analysis": {
+                "case": "nominative",
+                "number": "plural",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "libban-pres-3-pl",
+              "sense_id": "libban-1",
+              "lemma_id": "libban",
+              "form": "libbað",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "plural"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "on-invariant",
+              "sense_id": "on-1",
+              "lemma_id": "on",
+              "form": "on",
+              "analysis": {
+                "inflection": "invariant"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "se-n-dat-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðǣm",
+              "analysis": {
+                "case": "dative",
+                "number": "singular",
+                "gender": "n"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "micel-dat-n-sg-weak",
+              "sense_id": "micel-1",
+              "lemma_id": "micel",
+              "form": "miclan",
+              "analysis": {
+                "case": "dat",
+                "gender": "n",
+                "number": "sg",
+                "declension": "weak",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "hof-dat-sg",
+              "sense_id": "hof-1",
+              "lemma_id": "hof",
+              "form": "hofe",
+              "analysis": {
+                "case": "dative",
+                "number": "singular",
+                "gender": "neuter"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-f-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "sēo",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "f"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wyrt-nom-sg",
+              "sense_id": "wyrt-1",
+              "lemma_id": "wyrt",
+              "form": "wyrt",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "feminine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "lytel-comp-nom-f-sg-weak",
+              "sense_id": "lytel-comp-1",
+              "lemma_id": "lytel-comp",
+              "form": "lǣsse",
+              "analysis": {
+                "case": "nom",
+                "gender": "f",
+                "number": "sg",
+                "declension": "weak",
+                "degree": "comparative"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        }
+      ],
+      "target_form_records": [
+        {
+          "form_id": "se-m-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "se",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "m"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "other-nom-m-sg-strong",
+          "sense_id": "other-1",
+          "lemma_id": "other",
+          "form": "ōðer",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "ordinal"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "daeg-nom-sg",
+          "sense_id": "daeg-1",
+          "lemma_id": "daeg",
+          "form": "dæg",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pret-3-sg",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "wæs",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "god-adjective-nom-m-sg-strong",
+          "sense_id": "god-adjective-1",
+          "lemma_id": "god-adjective",
+          "form": "gōd",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "min-poss-nom-m-pl-strong",
+          "sense_id": "min-poss-1",
+          "lemma_id": "min-poss",
+          "form": "mīne",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "pl",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "fugol-nom-pl",
+          "sense_id": "fugol-1",
+          "lemma_id": "fugol",
+          "form": "fuglas",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "masculine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "libban-pres-3-pl",
+          "sense_id": "libban-1",
+          "lemma_id": "libban",
+          "form": "libbað",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "on-invariant",
+          "sense_id": "on-1",
+          "lemma_id": "on",
+          "form": "on",
+          "analysis": {
+            "inflection": "invariant"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "se-n-dat-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðǣm",
+          "analysis": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "n"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "micel-dat-n-sg-weak",
+          "sense_id": "micel-1",
+          "lemma_id": "micel",
+          "form": "miclan",
+          "analysis": {
+            "case": "dat",
+            "gender": "n",
+            "number": "sg",
+            "declension": "weak",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "hof-dat-sg",
+          "sense_id": "hof-1",
+          "lemma_id": "hof",
+          "form": "hofe",
+          "analysis": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "neuter"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "se-f-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "sēo",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "f"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wyrt-nom-sg",
+          "sense_id": "wyrt-1",
+          "lemma_id": "wyrt",
+          "form": "wyrt",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "feminine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-3-sg",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "is",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "lytel-comp-nom-f-sg-weak",
+          "sense_id": "lytel-comp-1",
+          "lemma_id": "lytel-comp",
+          "form": "lǣsse",
+          "analysis": {
+            "case": "nom",
+            "gender": "f",
+            "number": "sg",
+            "declension": "weak",
+            "degree": "comparative"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        }
+      ],
+      "application": "Carry the masculine comparative in C7 over to a feminine subject."
+    },
+    "NEW-U03-X03": {
+      "prompt": "Write four connected sentences in the present. Introduce a small dwelling and a large one, in that order. Say that the small one is smaller than the large one. An old man has three birds. Quote him directly as he says that he gives his birds food. Use an agreeing possessive in the quotation.",
+      "target_specification": "Simultaneous control of predicate and attributive adjectives, neuter comparison with ðonne, a counted object and direct speech with first-person agreeing possessive.",
+      "required_form_ids": [
+        "an-nom-n-sg-strong",
+        "hof-nom-sg",
+        "wesan-pres-3-sg",
+        "lytel-nom-n-sg-strong",
+        "and-invariant",
+        "micel-nom-n-sg-strong",
+        "se-n-nom-sg",
+        "lytel-nom-n-sg-weak",
+        "lytel-comp-nom-n-sg-weak",
+        "thonne-invariant",
+        "micel-nom-n-sg-weak",
+        "eald-nom-m-sg-strong",
+        "mann-nom-sg",
+        "habban-pres-3-sg",
+        "thrie-acc-m-pl",
+        "fugol-acc-pl",
+        "he-m-nom-sg",
+        "secgan-pres-3-sg",
+        "ic-nom-sg",
+        "sellan-pres-1-sg",
+        "min-poss-dat-m-pl-strong",
+        "fugol-dat-pl",
+        "mete-acc-sg"
+      ],
+      "tested_form_ids": [
+        "an-nom-n-sg-strong",
+        "hof-nom-sg",
+        "wesan-pres-3-sg",
+        "lytel-nom-n-sg-strong",
+        "and-invariant",
+        "micel-nom-n-sg-strong",
+        "se-n-nom-sg",
+        "lytel-nom-n-sg-weak",
+        "lytel-comp-nom-n-sg-weak",
+        "thonne-invariant",
+        "micel-nom-n-sg-weak",
+        "eald-nom-m-sg-strong",
+        "mann-nom-sg",
+        "habban-pres-3-sg",
+        "thrie-acc-m-pl",
+        "fugol-acc-pl",
+        "he-m-nom-sg",
+        "secgan-pres-3-sg",
+        "ic-nom-sg",
+        "sellan-pres-1-sg",
+        "min-poss-dat-m-pl-strong",
+        "fugol-dat-pl",
+        "mete-acc-sg"
+      ],
+      "required_sense_ids": [
+        "an-1",
+        "hof-1",
+        "wesan-be",
+        "lytel-1",
+        "and-1",
+        "micel-1",
+        "se-the",
+        "lytel-comp-1",
+        "thonne-than",
+        "eald-1",
+        "mann-1",
+        "habban-1",
+        "thrie-1",
+        "fugol-1",
+        "he-1",
+        "secgan-1",
+        "ic-personal",
+        "sellan-give",
+        "min-poss-1",
+        "mete-1"
+      ],
+      "tested_sense_ids": [
+        "an-1",
+        "hof-1",
+        "wesan-be",
+        "lytel-1",
+        "and-1",
+        "micel-1",
+        "se-the",
+        "lytel-comp-1",
+        "thonne-than",
+        "eald-1",
+        "mann-1",
+        "habban-1",
+        "thrie-1",
+        "fugol-1",
+        "he-1",
+        "secgan-1",
+        "ic-personal",
+        "sellan-give",
+        "min-poss-1",
+        "mete-1"
+      ],
+      "required_feature_ids": [
+        "u03-agreement",
+        "u03-determiner-conditions",
+        "u03-predicate-adjective",
+        "u03-possessive-agreement",
+        "u03-possessor-reference",
+        "u03-comparison-thonne",
+        "u03-comparative-weak",
+        "u03-cardinal-one",
+        "u03-cardinal-two-three",
+        "u03-cardinal-counting",
+        "article-agreement",
+        "u02-active-agreement",
+        "u02-direct-object",
+        "u02-giving-recipient",
+        "u02-direct-quotation",
+        "u02-personal-pronouns",
+        "u02-clause-coordination",
+        "subject-agreement"
+      ],
+      "tested_feature_ids": [
+        "u03-agreement",
+        "u03-determiner-conditions",
+        "u03-predicate-adjective",
+        "u03-possessive-agreement",
+        "u03-possessor-reference",
+        "u03-comparison-thonne",
+        "u03-comparative-weak",
+        "u03-cardinal-one",
+        "u03-cardinal-two-three",
+        "u03-cardinal-counting",
+        "article-agreement",
+        "u02-active-agreement",
+        "u02-direct-object",
+        "u02-giving-recipient",
+        "u02-direct-quotation",
+        "u02-personal-pronouns",
+        "u02-clause-coordination",
+        "subject-agreement"
+      ],
+      "target_sequences": [
+        {
+          "forms": [
+            {
+              "form_id": "an-nom-n-sg-strong",
+              "sense_id": "an-1",
+              "lemma_id": "an",
+              "form": "ān",
+              "analysis": {
+                "case": "nom",
+                "gender": "n",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "hof-nom-sg",
+              "sense_id": "hof-1",
+              "lemma_id": "hof",
+              "form": "hof",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "neuter"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "lytel-nom-n-sg-strong",
+              "sense_id": "lytel-1",
+              "lemma_id": "lytel",
+              "form": "lȳtel",
+              "analysis": {
+                "case": "nom",
+                "gender": "n",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "and-invariant",
+              "sense_id": "and-1",
+              "lemma_id": "and",
+              "form": "and",
+              "analysis": {
+                "inflection": "invariant"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "an-nom-n-sg-strong",
+              "sense_id": "an-1",
+              "lemma_id": "an",
+              "form": "ān",
+              "analysis": {
+                "case": "nom",
+                "gender": "n",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "hof-nom-sg",
+              "sense_id": "hof-1",
+              "lemma_id": "hof",
+              "form": "hof",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "neuter"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "micel-nom-n-sg-strong",
+              "sense_id": "micel-1",
+              "lemma_id": "micel",
+              "form": "micel",
+              "analysis": {
+                "case": "nom",
+                "gender": "n",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "se-n-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðæt",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "n"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "lytel-nom-n-sg-weak",
+              "sense_id": "lytel-1",
+              "lemma_id": "lytel",
+              "form": "lȳtle",
+              "analysis": {
+                "case": "nom",
+                "gender": "n",
+                "number": "sg",
+                "declension": "weak",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "hof-nom-sg",
+              "sense_id": "hof-1",
+              "lemma_id": "hof",
+              "form": "hof",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "neuter"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "wesan-pres-3-sg",
+              "sense_id": "wesan-be",
+              "lemma_id": "wesan",
+              "form": "is",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "lytel-comp-nom-n-sg-weak",
+              "sense_id": "lytel-comp-1",
+              "lemma_id": "lytel-comp",
+              "form": "lǣsse",
+              "analysis": {
+                "case": "nom",
+                "gender": "n",
+                "number": "sg",
+                "declension": "weak",
+                "degree": "comparative"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "thonne-invariant",
+              "sense_id": "thonne-than",
+              "lemma_id": "thonne",
+              "form": "ðonne",
+              "analysis": {
+                "type": "invariant"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "se-n-nom-sg",
+              "sense_id": "se-the",
+              "lemma_id": "se",
+              "form": "ðæt",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "n"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "micel-nom-n-sg-weak",
+              "sense_id": "micel-1",
+              "lemma_id": "micel",
+              "form": "micle",
+              "analysis": {
+                "case": "nom",
+                "gender": "n",
+                "number": "sg",
+                "declension": "weak",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "hof-nom-sg",
+              "sense_id": "hof-1",
+              "lemma_id": "hof",
+              "form": "hof",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "neuter"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "eald-nom-m-sg-strong",
+              "sense_id": "eald-1",
+              "lemma_id": "eald",
+              "form": "eald",
+              "analysis": {
+                "case": "nom",
+                "gender": "m",
+                "number": "sg",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "mann-nom-sg",
+              "sense_id": "mann-1",
+              "lemma_id": "mann",
+              "form": "mann",
+              "analysis": {
+                "case": "nominative",
+                "number": "singular",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "habban-pres-3-sg",
+              "sense_id": "habban-1",
+              "lemma_id": "habban",
+              "form": "hæfð",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "thrie-acc-m-pl",
+              "sense_id": "thrie-1",
+              "lemma_id": "thrie",
+              "form": "ðrīe",
+              "analysis": {
+                "case": "acc",
+                "gender": "m",
+                "number": "pl"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "fugol-acc-pl",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fuglas",
+              "analysis": {
+                "case": "accusative",
+                "number": "plural",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            }
+          ]
+        },
+        {
+          "forms": [
+            {
+              "form_id": "he-m-nom-sg",
+              "sense_id": "he-1",
+              "lemma_id": "he",
+              "form": "hē",
+              "analysis": {
+                "person": 3,
+                "number": "singular",
+                "gender": "m",
+                "case": "nominative"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "secgan-pres-3-sg",
+              "sense_id": "secgan-1",
+              "lemma_id": "secgan",
+              "form": "sægð",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 3,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "ic-nom-sg",
+              "sense_id": "ic-personal",
+              "lemma_id": "ic",
+              "form": "ic",
+              "analysis": {
+                "person": 1,
+                "number": "singular",
+                "gender": null,
+                "case": "nominative"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "sellan-pres-1-sg",
+              "sense_id": "sellan-give",
+              "lemma_id": "sellan",
+              "form": "sęlle",
+              "analysis": {
+                "tense": "present",
+                "mood": "indicative",
+                "person": 1,
+                "number": "singular"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "min-poss-dat-m-pl-strong",
+              "sense_id": "min-poss-1",
+              "lemma_id": "min-poss",
+              "form": "mīnum",
+              "analysis": {
+                "case": "dat",
+                "gender": "m",
+                "number": "pl",
+                "declension": "strong",
+                "degree": "positive"
+              },
+              "form_status": "new_production",
+              "sense_status": "new_production"
+            },
+            {
+              "form_id": "fugol-dat-pl",
+              "sense_id": "fugol-1",
+              "lemma_id": "fugol",
+              "form": "fuglum",
+              "analysis": {
+                "case": "dative",
+                "number": "plural",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            },
+            {
+              "form_id": "mete-acc-sg",
+              "sense_id": "mete-1",
+              "lemma_id": "mete",
+              "form": "męte",
+              "analysis": {
+                "case": "accusative",
+                "number": "singular",
+                "gender": "masculine"
+              },
+              "form_status": "previously_taught",
+              "sense_status": "previously_taught"
+            }
+          ]
+        }
+      ],
+      "target_form_records": [
+        {
+          "form_id": "an-nom-n-sg-strong",
+          "sense_id": "an-1",
+          "lemma_id": "an",
+          "form": "ān",
+          "analysis": {
+            "case": "nom",
+            "gender": "n",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "hof-nom-sg",
+          "sense_id": "hof-1",
+          "lemma_id": "hof",
+          "form": "hof",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "neuter"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-3-sg",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "is",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "lytel-nom-n-sg-strong",
+          "sense_id": "lytel-1",
+          "lemma_id": "lytel",
+          "form": "lȳtel",
+          "analysis": {
+            "case": "nom",
+            "gender": "n",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "and-invariant",
+          "sense_id": "and-1",
+          "lemma_id": "and",
+          "form": "and",
+          "analysis": {
+            "inflection": "invariant"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "micel-nom-n-sg-strong",
+          "sense_id": "micel-1",
+          "lemma_id": "micel",
+          "form": "micel",
+          "analysis": {
+            "case": "nom",
+            "gender": "n",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "se-n-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðæt",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "n"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "lytel-nom-n-sg-weak",
+          "sense_id": "lytel-1",
+          "lemma_id": "lytel",
+          "form": "lȳtle",
+          "analysis": {
+            "case": "nom",
+            "gender": "n",
+            "number": "sg",
+            "declension": "weak",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "lytel-comp-nom-n-sg-weak",
+          "sense_id": "lytel-comp-1",
+          "lemma_id": "lytel-comp",
+          "form": "lǣsse",
+          "analysis": {
+            "case": "nom",
+            "gender": "n",
+            "number": "sg",
+            "declension": "weak",
+            "degree": "comparative"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "thonne-invariant",
+          "sense_id": "thonne-than",
+          "lemma_id": "thonne",
+          "form": "ðonne",
+          "analysis": {
+            "type": "invariant"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "micel-nom-n-sg-weak",
+          "sense_id": "micel-1",
+          "lemma_id": "micel",
+          "form": "micle",
+          "analysis": {
+            "case": "nom",
+            "gender": "n",
+            "number": "sg",
+            "declension": "weak",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "eald-nom-m-sg-strong",
+          "sense_id": "eald-1",
+          "lemma_id": "eald",
+          "form": "eald",
+          "analysis": {
+            "case": "nom",
+            "gender": "m",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "mann-nom-sg",
+          "sense_id": "mann-1",
+          "lemma_id": "mann",
+          "form": "mann",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "habban-pres-3-sg",
+          "sense_id": "habban-1",
+          "lemma_id": "habban",
+          "form": "hæfð",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "thrie-acc-m-pl",
+          "sense_id": "thrie-1",
+          "lemma_id": "thrie",
+          "form": "ðrīe",
+          "analysis": {
+            "case": "acc",
+            "gender": "m",
+            "number": "pl"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "fugol-acc-pl",
+          "sense_id": "fugol-1",
+          "lemma_id": "fugol",
+          "form": "fuglas",
+          "analysis": {
+            "case": "accusative",
+            "number": "plural",
+            "gender": "masculine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "he-m-nom-sg",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hē",
+          "analysis": {
+            "person": 3,
+            "number": "singular",
+            "gender": "m",
+            "case": "nominative"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "secgan-pres-3-sg",
+          "sense_id": "secgan-1",
+          "lemma_id": "secgan",
+          "form": "sægð",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "ic-nom-sg",
+          "sense_id": "ic-personal",
+          "lemma_id": "ic",
+          "form": "ic",
+          "analysis": {
+            "person": 1,
+            "number": "singular",
+            "gender": null,
+            "case": "nominative"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "sellan-pres-1-sg",
+          "sense_id": "sellan-give",
+          "lemma_id": "sellan",
+          "form": "sęlle",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 1,
+            "number": "singular"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "min-poss-dat-m-pl-strong",
+          "sense_id": "min-poss-1",
+          "lemma_id": "min-poss",
+          "form": "mīnum",
+          "analysis": {
+            "case": "dat",
+            "gender": "m",
+            "number": "pl",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "fugol-dat-pl",
+          "sense_id": "fugol-1",
+          "lemma_id": "fugol",
+          "form": "fuglum",
+          "analysis": {
+            "case": "dative",
+            "number": "plural",
+            "gender": "masculine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "mete-acc-sg",
+          "sense_id": "mete-1",
+          "lemma_id": "mete",
+          "form": "męte",
+          "analysis": {
+            "case": "accusative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      "application": "Reverse the direction of comparison used in L5. Keep the four sentences connected and the choice of wording open."
+    },
+    "NEW-U03-L05": {
+      "required_feature_ids": [
+        "u03-agreement",
+        "u03-determiner-conditions",
+        "u03-predicate-adjective",
+        "u03-comparison-thonne",
+        "u03-comparative-weak",
+        "u03-cardinal-one",
+        "u03-cardinal-two-three",
+        "u02-weak-I-irregular",
+        "copula-indicative",
+        "u02-active-agreement",
+        "u02-giving-recipient"
+      ],
+      "tested_feature_ids": [
+        "u03-agreement",
+        "u03-determiner-conditions",
+        "u03-predicate-adjective",
+        "u03-comparison-thonne",
+        "u03-comparative-weak",
+        "u03-cardinal-one",
+        "u03-cardinal-two-three",
+        "u02-weak-I-irregular",
+        "copula-indicative",
+        "u02-active-agreement",
+        "u02-giving-recipient"
+      ]
+    },
+    "NEW-U03-R04": {
+      "tested_form_ids": [
+        "se-n-acc-sg"
+      ],
+      "tested_sense_ids": [
+        "se-the"
+      ],
+      "required_feature_ids": [
+        "u03-light-count-sense",
+        "u03-source-purpose",
+        "u03-source-see-content",
+        "article-agreement"
+      ],
+      "tested_feature_ids": [
+        "article-agreement"
+      ],
+      "notes": "Credit identification and analysis of the articles. The other two occurrences are located by their following words. The clause notes supply both constructions. Counted light is context for the noun phrases."
+    }
+  },
+  "coverage_before_prose_sha256": "ac0ee6c43ac6ea6939a62315819235bc41d0e5bdbf4ec4c5da31dd07a1045a62",
+  "amendments": [
+    {
+      "reason": "Independent solutions confirmed the models. In L1 clarify that ūre identifies the builders including the speaker. Remove possessives from L5, credit R4 for the articles and treat the given definite tree group as guided in A7. Retain contextual witnesses.",
+      "before_sha256": "ac0ee6c43ac6ea6939a62315819235bc41d0e5bdbf4ec4c5da31dd07a1045a62",
+      "after_sha256": "cc191f5980fc42563acd747bd6c85778daa1d52ce4ff245220f8882a5638879c"
+    }
+  ]
+}
