@@ -1,10 +1,10 @@
 # Unit 8. Questions and relative clauses
 
-This unit gives direct questions, the remaining selected pronoun and pronominal-adjective paradigms, and ordinary relative clauses. The additional verb systems and lexical constructions prepare the complete Cook I.8 exercise and two connected readings.
+In “Who has the ship?” we ask for the name of a person. In “the man who has the ship” we already have a noun for the person. English uses **who** in both. Compare the interrogative in §1 with the relatives in §5.
 
-Tables distinguish singular and plural, masculine, neuter and feminine, and nominative, genitive, dative and accusative. In verb tables, **1**, **2** and **3** mean first, second and third person. A row labelled **1–3 sg.** or **1–3 pl.** includes every person in that number. Dual subjects take plural finite forms. Forms labelled **reference** are for recognition; their display does not require independent use of a new construction. Preserve vowel length and the distinction between e and ę.
+The cases are nominative, genitive, dative and accusative. In the verb tables **1–3 sg.** and **1–3 pl.** include all three persons. A dual subject takes a plural verb. Tables marked **reference** are for reading. Distinguish e from ę and observe vowel length.
 
-The examples and “The ship and the fish” are new teaching material. The merchant dialogue is an exact source excerpt with separate local help and original notes.
+The examples and the dialogue about the ship are new. The merchant’s dialogue is from Cook.
 
 ## 1. Direct questions
 
@@ -12,7 +12,7 @@ The examples and “The ship and the fish” are new teaching material. The merc
 
 <!-- teaching: NEW-U08-GRAM-u08-clause-order -->
 
-A direct **yes/no question** commonly begins with its finite verb, followed by the subject. The verb retains the person, number and tense required by that subject. Old English does not need an added verb corresponding to the English question auxiliary “do”.
+To ask a question admitting the answer “yes” or “no,” place the finite verb before the subject. English may add “do” or “does.” Old English needs no such auxiliary.
 
 <!-- example: NEW-U08-EXAMPLE-01 -->
 
@@ -20,9 +20,9 @@ Hæfð se mann scip?
 
 Does the man have a ship?
 
-A question word or phrase commonly stands early, often before the finite verb. A question word that is itself the subject needs no second subject. These are common orders, not an exceptionless rule requiring one fixed arrangement. A phrase such as “whose ship” is one constituent, even though it contains two words.
+A question word commonly comes first. If a noun goes with it, as in “whose ship,” put the whole phrase first. The verb commonly follows. If the question word itself is the subject, no further subject is needed.
 
-More generally, the finite verb commonly stands early in an independent clause and later, often finally, in a dependent clause. The relative clauses below illustrate that tendency. The case endings and the meaning of the clause remain essential when the order varies. This unit uses direct questions; indirect questions and general content complements come later.
+The verb often stands early in an independent clause and late in a dependent clause. These are usual positions. Where the order varies, look to the endings and the sense. For the present we shall use direct questions.
 
 ### Who? What?
 
@@ -32,7 +32,7 @@ More generally, the finite verb commonly stands early in an independent clause a
 
 <!-- teaching: NEW-U08-GRAM-u08-interrogative-case -->
 
-**Hwā** asks about a person; **hwæt** asks about a thing. Their paradigm is singular only. Masculine and feminine share one personal series; there is no separate feminine or plural paradigm. Choose the case from the interrogative’s own function: nominative subject, genitive possessor, accusative direct object, or dative recipient or other governed complement.
+**Hwā** “who?” has one set of forms for both masculine and feminine. **Hwæt** “what?” is neuter. Both are singular. Choose the case as you would for the noun that answers the question.
 
 <!-- teaching: NEW-U08-PAR-HWA -->
 
@@ -53,7 +53,7 @@ Hwā hæfð ðæt scip? Hwone siehð se mann?
 
 Who has that ship? Whom does the man see?
 
-Hwā is the subject of hæfð. Hwone is the object of siehð; se mann remains the nominative subject. English “whom” corresponds here to an accusative because “see” has an accusative object.
+**Subject.** Hwā is nominative. **Object.** Hwone is accusative. In the second question se mann is the subject.
 
 <!-- example: NEW-U08-EXAMPLE-03 -->
 
@@ -61,9 +61,9 @@ Hwǣm sęlst ðū ðone fisc? Hwæs scip siehst ðū?
 
 To whom do you give that fish? Whose ship do you see?
 
-Hwǣm is the dative recipient of the fish. Hwæs is genitive because it asks whose ship is seen; scip itself is the accusative object of siehst. The possessor and the possessed noun have different functions within that phrase.
+**Recipient.** The person to whom the fish is given is in the dative. **Possessor.** In hwæs scip the ship is the object of siehst. The question concerns its owner, hence the genitive hwæs.
 
-**Hwǣm** is the selected dative in this unit. Cook also gives **hwām** as a valid alternative. The distinct instrumental forms below are reference forms; learning them does not introduce general instrumental syntax.
+Use **hwǣm** in giving the paradigm. Cook also gives **hwām**. The instrumentals below are for recognition.
 
 #### hwā reference variants and instrumentals
 
@@ -84,7 +84,7 @@ Hwǣm is the dative recipient of the fish. Hwæs is genitive because it asks who
 
 <!-- teaching: NEW-U08-GRAM-u08-interrogative-adverbs -->
 
-**Hū** asks about manner; **hwȳ** asks for a reason. Both are invariant question words in the following use. Lexical hwȳ “why?” can be used without constructing a general instrumental phrase.
+**Hū** asks how, **hwȳ** why. Both are fixed adverbs.
 
 #### Question adverbs
 
@@ -101,15 +101,15 @@ Hwæt hæfð se mann? Hū swimð hē? Hwȳ swimð hē?
 
 What does the man have? How does he swim? Why does he swim?
 
-Hwæt is the accusative thing possessed. Hū and hwȳ ask different questions about the same swimming: how it is done, and why it is done.
+Hwæt is accusative. Which question could you answer with “very well”?
 
 ## 2. Interrogative adjectives
 
 <!-- teaching: NEW-U08-GRAM-u08-interrogative-adjectives -->
 
-**Hwilc** means “which?” or “of what kind?”; **hwæðer**, “which of two?”; **hūlic**, “of what sort?”. They have strong adjective inflection and agree with their noun or referent in gender, number and case. No weak interrogative-adjective paradigm is needed here.
+**Hwilc** “which? of what kind?”, **hwæðer** “which of two?” and **hūlic** “of what sort?” agree like strong adjectives in gender, number and case.
 
-The strong endings are the familiar adjective endings: masculine and neuter singular genitive -es and dative -um, masculine accusative -ne, feminine genitive and dative -re; plural genitive -ra and dative -um. The tables give the complete forms, including the nominative and accusative distinctions. Feminine plural -a is selected consistently; the previously noted feminine plural alternative -e remains valid.
+In the feminine nominative and accusative plural we use -a. The variant -e also occurs.
 
 <!-- teaching: NEW-U08-VOC-hwilc -->
 
@@ -137,7 +137,7 @@ The strong endings are the familiar adjective endings: masculine and neuter sing
 | Dative | hwilcum | hwilcum | hwilcum |
 | Accusative | hwilce | hwilc | hwilca |
 
-Keep the stem hwilc- before these endings. Hwelc and hwylc are documented spellings; expanded forms such as hwilcere and hwilcera also occur. The tables give the selected forms for recall.
+The stem is hwilc-. Compare hwelc, hwylc and genitive plural hwilcera.
 
 <!-- teaching: NEW-U08-VOC-hulic -->
 
@@ -165,7 +165,7 @@ Keep the stem hwilc- before these endings. Hwelc and hwylc are documented spelli
 | Dative | hūlicum | hūlicum | hūlicum |
 | Accusative | hūlice | hūlic | hūlica |
 
-Hūlic keeps hūlic- throughout. Cook marks the first vowel long; this chapter retains that notation. The separately documented spelling hūlīc does not change the selected table.
+Add the endings to hūlic-. We follow Cook in marking the first vowel long. Compare the spelling hūlīc.
 
 <!-- teaching: NEW-U08-VOC-hwaether -->
 
@@ -193,11 +193,11 @@ Hūlic keeps hūlic- throughout. Cook marks the first vowel long; this chapter r
 | Dative | hwæðrum | hwæðrum | hwæðrum |
 | Accusative | hwæðre | hwæðer | hwæðra |
 
-Hwæðer loses its unstressed e before the ordinary vowel endings: hwæðres, hwæðrum, hwæðre, hwæðra. It retains e before the consonantal endings in hwæðerne, hwæðerre and hwæðerra. Its feminine nominative singular and neuter nominative/accusative plural are hwæðer. Do not copy the ōðru cells of ōðer into this paradigm. Attested alternatives include hwæðeres and feminine hwæðere.
+Hwæðer loses the second e before a vowel in hwæðres, hwæðrum, hwæðre and hwæðra. It keeps the e in hwæðerne, hwæðerre and hwæðerra. Observe hwæðer in the feminine nominative singular and neuter nominative and accusative plural. Compare ōðru. Variants include hwæðeres and feminine hwæðere.
 
-Hwæðer always distinguishes **two alternatives** in the use taught here. A singular noun can name one of two people or objects; plural morphology can distinguish two explicitly plural groups. It does not turn the choice into one among an unlimited number. The conjunction “whether” is a separate later use.
+Use **hwæðer** for a choice between two. A singular noun may name one of two men, a plural noun one of two groups. The use of hwæðer as a conjunction, “whether,” will be taken up separately.
 
-In the second question below, two men are being compared.
+In the second question only two men are in view.
 
 <!-- example: NEW-U08-EXAMPLE-05 -->
 
@@ -205,13 +205,13 @@ Hwilc mann hæfð ðæt scip? Hwæðer mann hæfð ðæt scip? Hūlic is ðæt s
 
 Which man has that ship? Which of the two men has that ship? What sort of ship is that?
 
-Hwilc and hwæðer modify nominative masculine singular mann. Hūlic is the strong neuter singular predicate referring to scip. The question word’s English meaning does not remove ordinary adjective agreement.
+Both hwilc and hwæðer agree with mann. Hūlic is a predicate adjective agreeing with the neuter singular scip.
 
 ## 3. Some, any, each, and such
 
 <!-- teaching: NEW-U08-GRAM-u08-indefinites -->
 
-The following words also take complete strong adjective inflection. **Sum** means “a certain” in the singular and “some” in the plural. **Ǣnig** means “any” in the ordinary direct questions used here. **Gehwilc** means “each, every”; its ordinary use in this unit is with a singular noun. **Swilc** means “such”, referring to a kind already understood from the context.
+The following four words take strong endings. Use **sum** for “a certain” or, in the plural, “some.” Use **ǣnig** for “any” in a direct question. With **gehwilc** “each, every” use a singular noun. **Swilc** means “such,” of a kind already understood.
 
 <!-- teaching: NEW-U08-VOC-sum -->
 
@@ -239,7 +239,7 @@ The following words also take complete strong adjective inflection. **Sum** mean
 | Dative | sumum | sumum | sumum |
 | Accusative | sume | sumu | suma |
 
-Short-stem sum has -u in feminine nominative singular and neuter nominative/accusative plural: sumu. The genitive and dative endings still mark their ordinary functions.
+The stem of sum is short. Hence sumu in the feminine nominative singular and neuter nominative and accusative plural.
 
 <!-- example: NEW-U08-EXAMPLE-06 -->
 
@@ -247,7 +247,7 @@ Sum mann hæfð scip. Sume męnn habbað scipu.
 
 A certain man has a ship. Some men have ships.
 
-Sum mann is singular, with hæfð; sume męnn is plural, with habbað. The object likewise distinguishes scip from plural scipu. Sum supplies “a certain”; the earlier cardinal ān still means “one”.
+Compare sum mann with sume męnn, hæfð with habbað, scip with scipu. To specify the number “one” use the numeral ān.
 
 <!-- teaching: NEW-U08-VOC-aenig -->
 
@@ -275,7 +275,7 @@ Sum mann is singular, with hæfð; sume męnn is plural, with habbað. The objec
 | Dative | ǣnigum | ǣnigum | ǣnigum |
 | Accusative | ǣnige | ǣnigu | ǣniga |
 
-The selected ǣnig forms retain i: ǣniges, ǣnigum, ǣnigre, ǣnigra. The listed -u cells are ǣnigu; analogical ǣnig without -u is a documented alternative. Syncope in disyllabic adjectives varies, so do not mechanically contract every -ig adjective by analogy with another word. These questions teach a bounded use of “any”; they do not establish its distribution in every negative or conditional construction.
+Retain i in ǣniges, ǣnigum, ǣnigre and ǣnigra. Adjectives in -ig vary in the loss of this vowel. Where the tables give ǣnigu, the corresponding form ǣnig without -u is also accepted.
 
 <!-- teaching: NEW-U08-VOC-gehwilc -->
 
@@ -303,7 +303,7 @@ The selected ǣnig forms retain i: ǣniges, ǣnigum, ǣnigre, ǣnigra. The liste
 | Dative | gehwilcum | gehwilcum | gehwilcum |
 | Accusative | gehwilce | gehwilc | gehwilca |
 
-Gehwilc follows the same strong pattern as hwilc. A singular noun meaning “each man” or “each companion” takes a singular verb. Its complete plural morphology is given for form analysis, but the plural table does not make gehwilc a general substitute for eall “all” in every context. Partitive expressions such as “each of” come later.
+Decline gehwilc like hwilc. With the singular “each man” the verb too is singular. The plural forms are given for analysis. Use eall for “all.” We shall take up “each of” later.
 
 <!-- example: NEW-U08-EXAMPLE-07 -->
 
@@ -311,7 +311,7 @@ Hæfst ðū ǣnigne fisc? Gehwilc mann hæfð scip.
 
 Do you have any fish? Each man has a ship.
 
-Ǣnigne agrees with singular masculine accusative fisc; the English “any fish” here asks about a fish, not an Old English plural. Gehwilc mann is nominative singular.
+The masculine accusative ǣnigne shows that fisc is singular. In the second sentence gehwilc mann is nominative singular.
 
 <!-- teaching: NEW-U08-VOC-swilc -->
 
@@ -339,7 +339,7 @@ Do you have any fish? Each man has a ship.
 | Dative | swilcum | swilcum | swilcum |
 | Accusative | swilce | swilc | swilca |
 
-Swilc keeps zero ending in feminine nominative singular and neuter nominative/accusative plural, as do hwilc, hūlic and gehwilc. In the selected indefinite use, a following ordinary descriptive adjective is strong. Its case, gender and number still agree with the same noun.
+Like hwilc, hūlic and gehwilc, swilc has no ending in the feminine nominative singular or the neuter nominative and accusative plural. A descriptive adjective following swilc in an indefinite phrase also takes strong endings.
 
 <!-- example: NEW-U08-EXAMPLE-10 -->
 
@@ -347,7 +347,7 @@ Swilc mann is gōd. Swilce męnn sindon gōde.
 
 Such a man is good. Such men are good.
 
-Here swilce is an inflected masculine plural adjective modifying męnn. The earlier **swilce “likewise”** is an invariant adverb. Identical spelling does not make the two uses grammatically identical.
+Swilce here agrees with męnn. Change męnn to mann and the adjective changes too. The adverb **swilce** “likewise” remains the same.
 
 ## 4. Other, same, and self
 
@@ -355,7 +355,7 @@ Here swilce is an inflected masculine plural adjective modifying męnn. The earl
 
 <!-- teaching: NEW-U08-GRAM-u08-other-sense -->
 
-The earlier **ōðer “second”** also means **“other, another”**. Context determines the sense. Its strong forms are retained even after an article; this lexical pattern does not acquire a new weak declension.
+**Ōðer** “second” also means **“other, another.”** In both senses it keeps the strong endings even after the article.
 
 <!-- teaching: NEW-U08-PAR-OTHER -->
 
@@ -381,13 +381,13 @@ The earlier **ōðer “second”** also means **“other, another”**. Context
 | Dative | ōðrum | ōðrum | ōðrum |
 | Accusative | ōðre | ōðru | ōðra |
 
-Retain ōðr- before the ordinary vowel endings, but ōðer- in ōðerne, ōðerre and ōðerra. In particular, feminine nominative singular and neuter nominative/accusative plural are ōðru. The complete earlier morphology is reused with the new sense.
+Observe ōðr- before the usual vowel endings, but ōðer- in ōðerne, ōðerre and ōðerra. Learn ōðru for the feminine nominative singular and the neuter nominative and accusative plural.
 
 <!-- teaching: NEW-U08-VOC-ilca -->
 
 <!-- teaching: NEW-U08-GRAM-u08-ilca -->
 
-**Ilca “same” is weak only.** It ordinarily follows the article. Any following ordinary descriptive adjective is also weak in that definite phrase. Ilca has no strong declension.
+**Ilca** “same” is always weak. It commonly follows the article. A descriptive adjective in the same definite phrase is weak also.
 
 <!-- teaching: NEW-U08-PAR-ILCA-WEAK -->
 
@@ -413,7 +413,7 @@ Retain ōðr- before the ordinary vowel endings, but ōðer- in ōðerne, ōðer
 | Dative | ilcum | ilcum | ilcum |
 | Accusative | ilcan | ilcan | ilcan |
 
-The stem ilc- takes masculine nominative singular -a; feminine/neuter nominative singular and neuter accusative singular -e; the remaining singular endings are -an. Plural nominative and accusative have -an, genitive -ra and dative -um.
+Add -a to ilc- in the masculine nominative singular, -e in the feminine and neuter nominative singular and the neuter accusative singular, and -an elsewhere in the singular. The plural has -an, -ra, -um, -an.
 
 <!-- example: NEW-U08-EXAMPLE-08 -->
 
@@ -421,13 +421,13 @@ Se ōðer mann hæfð ōðer scip. Se ilca mann hæfð ðæt scip.
 
 The other man has another ship. The same man has that ship.
 
-The first sentence distinguishes another man and another ship; it need not place them second in a numbered series. The second identifies the same man again. Both ōðer and ilca agree with the masculine nominative singular mann, but each follows its own declensional pattern.
+In the first sentence ōðer distinguishes one man from another without numbering them. Compare the strong ōðer after se with the weak ilca in the second sentence.
 
 <!-- teaching: NEW-U08-VOC-self -->
 
 <!-- teaching: NEW-U08-GRAM-u08-self -->
 
-**Self** emphasizes or reinforces the person or thing referred to. It agrees with that referent in case, number and gender; it is not an invariant ending mechanically attached to an English-style pronoun compound. Both strong and weak forms occur. Strong self is used in the ordinary personal emphasis illustrated below; the weak system is retained separately, with the familiar weak endings.
+**Self** emphasizes a noun or pronoun and agrees with it in case, number and gender. Both strong and weak forms occur. Use the strong forms with the personal pronouns in the following exercises.
 
 <!-- teaching: NEW-U08-PAR-SELF-STRONG -->
 
@@ -483,7 +483,7 @@ Hē self geseah ðæt scip.
 
 He himself saw that ship.
 
-Self is strong nominative masculine singular, emphasizing the subject hē. A personal pronoun can already have reflexive reference without self. Adding self reinforces it: an accusative reflexive takes accusative agreement, and a dative reflexive takes dative agreement. For a male accusative referent the strong form is selfne; the first-person form mē can therefore be reinforced by selfne when the speaker is male. Do not choose self’s case from the English translation “myself” alone.
+Self is masculine nominative singular like hē. A personal pronoun may by itself refer back to the subject. If self is added for emphasis it agrees with that pronoun. Thus, when “myself” is a direct object, use the accusative of self with mē. For a dative object use the dative.
 
 ### Reference forms and limits
 
@@ -491,7 +491,7 @@ Self is strong nominative masculine singular, emphasizing the subject hē. A per
 
 <!-- teaching: NEW-U08-GRAM-u08-gehwa-reference -->
 
-**Gehwā / gehwæt** is an indefinite ge-compound of the interrogative pattern: “each one, everyone / everything”. Recognize the following complete singular paradigm. Its independent indefinite, partitive and distributive uses are reserved for later work; no plural is supplied.
+**Gehwā** “each one, everyone” and **gehwæt** “everything” have the singular forms of hwā and hwæt with ge- prefixed. Learn to recognize them.
 
 <!-- teaching: NEW-U08-REF-GEHWA -->
 
@@ -506,7 +506,7 @@ Self is strong nominative masculine singular, emphasizing the subject hē. A per
 | Dative | gehwǣm | gehwǣm |
 | Accusative | gehwone | gehwæt |
 
-The distinct strong instrumental forms below are also for recognition. Weak instrumental forms coincide with dative forms. These reference tables do not introduce productive instrumental constructions.
+The distinct strong instrumentals are for recognition. In the weak declension the instrumental has the same form as the dative.
 
 <!-- teaching: NEW-U08-REF-HWILC-INSTR -->
 
@@ -542,7 +542,7 @@ The distinct strong instrumental forms below are also for recognition. Weak inst
 | self | selfe | selfe |
 | ōðer | ōðre | ōðre |
 
-The ordinary uses above leave several related systems for Unit 15: indefinite ān “a certain”, negative pronouns such as nān and nǣnig, either/neither families, indeclinable “anything/nothing” words, -hwega compounds, indefinite hwā “anyone”, and swā-hwā/swā-hwilc free-choice clauses. The impersonal use of man “one” is also separate from the count noun mann already learned. The earlier meanings and limits of eall, ǣlc and the possessives remain in force; sīn is not added here.
+For the present distinguish the count noun mann “man” from impersonal man “one.” Unit 15 deals with indefinite ān “a certain” and hwā “anyone,” the negatives nān and nǣnig, words for “either,” “neither,” “anything” and “nothing,” compounds in -hwega, and the expressions with swā-hwā and swā-hwilc.
 
 ## 5. Relative clauses
 
@@ -556,7 +556,7 @@ The ordinary uses above leave several related systems for Unit 15: indefinite ā
 
 <!-- teaching: NEW-U08-GRAM-u08-relative-internal-case -->
 
-A **relative clause** identifies or describes an antecedent in another clause. Old English can introduce it with invariant **ðe**, with an inflected member of **se/sēo/ðæt** alone, or with that inflected member followed by **ðe**. English often uses “who”, “which” or “that”; an English personal relative does not require the Old English interrogative hwā.
+The noun or pronoun to which a **relative clause** refers is called its **antecedent**. For “who,” “which” and “that” in such a clause use **ðe**, an inflected form of **se, sēo, ðæt**, or the inflected form followed by **ðe**. Reserve hwā for a question.
 
 #### Invariant relative particle
 
@@ -566,7 +566,7 @@ A **relative clause** identifies or describes an antecedent in another clause. O
 | --- | --- |
 | Who / which / that, with role determined inside the clause | ðe |
 
-Ðe does not change its spelling for gender, number or case. Determine its role from the relative clause itself.
+**Ðe** is invariable. In each example find the subject and the object of hæfð.
 
 <!-- example: NEW-U08-EXAMPLE-11 -->
 
@@ -574,7 +574,7 @@ Se mann, ðe ðæt scip hæfð, is mīn gefēra.
 
 The man who has that ship is my companion.
 
-Ðe is the subject of hæfð; the ship is its accusative object. The antecedent se mann is the subject of the main clause is mīn gefēra.
+**Subject.** The man has the ship. Ðe refers to se mann and supplies the subject of hæfð. Ðæt scip is its object.
 
 <!-- example: NEW-U08-EXAMPLE-12 -->
 
@@ -582,9 +582,9 @@ Ic geseah ðæt scip, ðe se mann hæfð.
 
 I saw the ship that the man has.
 
-Here ðe is the object of hæfð, while se mann is the relative clause’s own nominative subject. The antecedent ðæt scip is the object of the main verb geseah. Invariant spelling does not erase these different functions.
+**Object.** The man still has the ship. Here se mann is expressed in the relative clause, and ðe stands for the ship. In English we may also say “I saw the ship the man has.”
 
-The inflected relative reuses the complete demonstrative forms. Its **gender and number** normally follow the antecedent. In the ordinary pattern used for composition here, its **case** follows its function inside the relative clause. The antecedent has the case required by its separate function in the main clause.
+An **inflected relative** ordinarily takes the gender and number of its antecedent. To find its case, consider its function in the relative clause alone. Find the case of the antecedent separately in the main clause.
 
 <!-- teaching: NEW-U08-PAR-RELATIVE-SE -->
 
@@ -616,7 +616,7 @@ Ic sęlle ðone fisc ðǣm męnn, se ðe mē healp.
 
 I give the fish to the man who helped me.
 
-Ðǣm męnn is dative, the recipient of sęlle. The relative se is nominative, the subject of healp. The person helped is dative mē. The antecedent’s dative does not make the relative subject dative.
+**Nominative.** To whom do I give the fish? Ðǣm męnn, dative. Who helped me? Se, nominative. Mē is the dative of the person helped.
 
 <!-- example: NEW-U08-EXAMPLE-14 -->
 
@@ -624,7 +624,7 @@ Ic geseah ðone mann, ðǣm ðe ic healp.
 
 I saw the man whom I helped.
 
-Ðone mann is accusative after geseah. Within the relative, ic is subject and helpan governs dative ðǣm. The relative’s gender and number still refer to the masculine singular man.
+**Dative.** Whom did I see? Ðone mann, accusative. Whom did I help? Ðǣm, dative with helpan. In each clause the subject is ic.
 
 <!-- example: NEW-U08-EXAMPLE-16 -->
 
@@ -632,11 +632,11 @@ Se mann, ðæs scip ic geseah, is gōd.
 
 The man whose ship I saw is good.
 
-Ðæs is genitive, expressing possession inside the relative: **whose ship**. Its antecedent mann is masculine singular and nominative in the main clause. Scip is neuter singular but accusative, the object of geseah; ic is the subject. The possessor’s antecedent determines the relative’s gender and number, not the possessed ship. A possessive relative therefore does not force its possessed noun into the genitive.
+**Genitive.** Whose ship? Ðæs refers to the man. The man is the subject of is. Within the relative clause ic is the subject of geseah and scip its accusative object. Only the word denoting the owner is genitive.
 
 <!-- teaching: NEW-U08-GRAM-u08-relative-person-agreement -->
 
-When a relative subject refers to a personal-pronoun antecedent, its verb can retain that antecedent’s person. In the selected second-person clauses, use the second-person verb form; the English word “who” does not automatically make the Old English verb third person.
+**Person of the verb.** When the antecedent is a personal pronoun and the relative is the subject, the verb may have the person of the antecedent. Observe the two verbs in the following address.
 
 <!-- example: NEW-U08-EXAMPLE-15 -->
 
@@ -644,15 +644,17 @@ When a relative subject refers to a personal-pronoun antecedent, its verb can re
 
 You, who helped me, give me that fish.
 
-Hulpe is second-person singular preterite, agreeing with the antecedent ðū. Sęle is the singular command addressed to that person. With a plural antecedent the relative verb and the command must both change where their forms require it.
+The speaker addresses one person. Hulpe “you helped” is second singular preterite. Sęle “give” is the singular imperative. In addressing several people put both verbs in the plural.
 
 <!-- teaching: NEW-U08-GRAM-u08-relative-case-attraction -->
 
 <!-- teaching: NEW-U08-GRAM-u08-relative-personal-reference -->
 
-**Recognition notes.** An inflected relative sometimes takes its antecedent’s case instead of the case expected from its own role. This is **case attraction**, an attested exception; it does not replace the ordinary internal-case pattern required in this unit’s compositions. A less common strategy uses ðe together with a personal pronoun whose inflection marks the internal function. Recognize that strategy when explained in a text; independent composition with it comes later. Neither note changes the earlier limits on personal genitives or instrumental syntax.
+**For reading.** An inflected relative sometimes takes the case of its antecedent. This is called **case attraction**. In composition use the case required within the relative clause.
 
-## 6. Additional verb systems and lexical constructions
+More rarely a personal pronoun after ðe refers back to the antecedent. In Cook’s example about a stone (§87c), **ðe hine** means “which.” Hine stands for the stone and marks it as the object. A pronoun naming someone else in the clause has its ordinary use. Learn to recognize the distinction.
+
+## 6. Verbs and their uses
 
 <!-- teaching: NEW-U08-VOC-aeteowian -->
 
@@ -662,9 +664,9 @@ Hulpe is second-person singular preterite, agreeing with the antecedent ðū. S�
 
 ### Ætēowian: appear
 
-**Ætēowian** is weak class II and **intransitive**: the thing appearing is the nominative subject. It is distinct from transitive ætīewan “reveal, display”. The complete present and preterite indicative and subjunctive are given below.
+**Ætēowian** “appear” is intransitive and belongs to weak class II. The thing that appears is the subject. Compare transitive ætīewan “reveal, display.”
 
-Keep the lexical stem ætēow-. The present indicative has first-singular -ie, second-singular -ast, third-singular -að and plural -iað. The weak preterite has -ode, -odest, -ode and plural -odon. For the subjunctive, add singular -e or plural -en to the present stem ætēowi- or the preterite stem ætēowod-, giving the exact spellings shown.
+To ætēow- add -ie, -ast, -að, -iað in the present indicative and -ode, -odest, -ode, -odon in the preterite. For the subjunctive add -e or -en to ætēowi- in the present and to ætēowod- in the preterite.
 
 <!-- teaching: NEW-U08-PAR-AETEOWIAN-FINITE -->
 
@@ -688,7 +690,7 @@ Keep the lexical stem ætēow-. The present indicative has first-singular -ie, s
 | 1–3 sg. | ætēowie | ætēowode |
 | 1–3 pl. | ætēowien | ætēowoden |
 
-The present subjunctive can express “let … appear” in the wish or direction already learned. No separate lǣtan is needed for that meaning. Cook’s actual form in the Creation text is **ætēowie**, without g. The documented weak-II i/ig(e)/g variation does not replace the selected i spellings in these tables.
+To express the wish “let … appear” use the present subjunctive alone. Cook has **ætēowie** in the Creation reading. Of the variants i, ig(e) and g in weak class II, the tables here use i.
 
 #### ætēowian reference citations
 
@@ -699,7 +701,7 @@ The present subjunctive can express “let … appear” in the wish or directio
 | Dictionary infinitive | ætēowian |
 | Past-participle citation | ætēowod |
 
-The infinitive and past participle in this small table are dictionary reference forms. This unit’s new productive system is finite indicative and subjunctive; it does not add commands or new nonfinite constructions of ætēowian.
+The infinitive and past participle are for reference. Practice the indicative and subjunctive.
 
 ### Scīnan: subjunctive
 
@@ -707,7 +709,7 @@ The infinitive and past participle in this small table are dictionary reference 
 
 <!-- teaching: NEW-U08-GRAM-u08-scinan-subj -->
 
-The indicative of strong-I **scīnan “shine”** is familiar. Its complete subjunctive uses present scīn- and the preterite plural stem scin-. The long ī belongs to the present; the past subjunctive has short i, not the scān- of the preterite indicative singular.
+**Scīnan** “shine” is a strong verb of class I. For the present subjunctive use scīn- with long ī. For the past use the stem of the preterite plural, scin- with short i. Compare first and third singular scān in the past indicative.
 
 <!-- teaching: NEW-U08-PAR-SCINAN-SUBJ -->
 
@@ -720,7 +722,7 @@ The indicative of strong-I **scīnan “shine”** is familiar. Its complete sub
 | 1–3 sg. | scīne | scine |
 | 1–3 pl. | scīnen | scinen |
 
-Each singular or plural row covers all three persons, in both tenses. The subject and the clause determine the person; the subjunctive ending itself distinguishes the two numbers.
+The ending distinguishes number. The subject tells you the person.
 
 ### Geblētsian: commands
 
@@ -728,7 +730,7 @@ Each singular or plural row covers all three persons, in both tenses. The subjec
 
 <!-- teaching: NEW-U08-GRAM-u08-gebletsian-imperative -->
 
-Weak-II **geblētsian “bless”** has singular imperative -a and plural -iað. Retain the prefix ge-. The number of people being blessed is the object’s number; the command form depends on the number of people addressed.
+The commands of **geblētsian** “bless” have the weak class II endings -a and -iað. Keep the prefix ge-. Count the people addressed. One person may be told to bless many.
 
 <!-- teaching: NEW-U08-PAR-GEBLETSIAN-IMP -->
 
@@ -749,7 +751,7 @@ Weak-II **geblētsian “bless”** has singular imperative -a and plural -iað.
 
 <!-- teaching: NEW-U08-GRAM-u08-cognate-accusative -->
 
-Neuter **līf “life”** can name an individual life, with the ordinary plural “lives”. Its long stem has no ending in nominative or accusative plural. The full declension is repeated here for this use.
+Neuter **līf** may denote an individual life. As with other long-stemmed neuters the nominative and accusative plural have no ending.
 
 <!-- teaching: NEW-U08-PAR-LIF -->
 
@@ -764,33 +766,35 @@ Neuter **līf “life”** can name an individual life, with the ordinary plural
 | Dative | līfe | līfum |
 | Accusative | līf | līf |
 
-**Libban** can take the related noun līf as a **cognate accusative**: “live one’s life”, “live our lives”. The object names the life being lived; it is not a locative phrase. In “our lives”, the possessive is neuter accusative plural **ūru**, agreeing with plural līf. This is a particular construction of libban with līf, not a rule permitting an arbitrary object after every intransitive verb. Cook I.8.8 refers to his §168.1.
+In “to live one’s life” the noun **līf** repeats the idea of the verb **libban**. Such an object is called a **cognate accusative**. Several persons may each live a life. With a possessive adjective, its ending may then show the plural where the noun itself cannot. See Cook §168.1.
 
-### Fill; have in one’s control
+### Filling and having in one’s control
 
 <!-- teaching: NEW-U08-VOC-gefyllan -->
 
 <!-- teaching: NEW-U08-GRAM-u08-gefyllan-fill -->
 
-**Gefyllan**, weak I, now also has the ordinary active sense **“fill”**, with the thing or place filled in the accusative. Keep this sense distinct from the earlier “finish, accomplish”, as in finishing a work. The already learned finite and imperative forms serve both senses; no new endings are required.
+**Gefyllan** (weak I) means “fill” as well as “finish, accomplish.” Compare finishing a work with filling a vessel. In either sense the object is accusative.
 
 <!-- teaching: NEW-U08-VOC-on -->
 
 <!-- teaching: NEW-U08-GRAM-u08-control-on -->
 
-**Habban + accusative controlled entity + on + dative possessive/gewealde** means “have in one’s control”. Geweald is neuter; its dative singular is **gewealde**. An agreeing possessive takes dative neuter singular: for one addressee, **ðīnum**. The invariant possessor **his** keeps its form. This is the established control expression, not a spatial translation of English “under”. The controlled persons or things remain the accusative object of habban.
+For “to have in one’s control” use **habban** with the accusative of the person or thing controlled and **on** with the dative **gewealde**. Geweald is neuter. A possessive adjective agrees with gewealde, as in on ðīnum gewealde “in your control.” The genitive his remains unchanged.
 
 ## 7. Practice with forms and clauses
 
-Use the selected table forms when a task requests a paradigm. In composition, preserve the stated person, number, tense and construction. The questions and relatives use the ordinary case patterns explained above.
+Give the forms used in the tables for A. In the remaining exercises translate the English sentences into Old English unless otherwise directed.
 
 ### Practice A. Complete forms
+
+Label the forms. Give the cases in the order used in the tables.
 
 **A1.**
 
 <!-- item: NEW-U08-A01 -->
 
-Give the nominative, genitive, dative and accusative singular of hwā and hwæt. Label each form and distinguish the common personal column from the neuter column.
+Decline hwā and hwæt in the singular. Give the personal and neuter forms side by side.
 
 **A2.**
 
@@ -808,7 +812,7 @@ Give the strong masculine accusative singular, feminine dative singular, neuter 
 
 <!-- item: NEW-U08-A04 -->
 
-Give the complete masculine singular and neuter plural declension of ilca. Explain why a strong alternative is not the model assigned here.
+Decline ilca in the masculine singular and neuter plural. Why is there only one set of forms?
 
 **A5.**
 
@@ -826,7 +830,7 @@ Give the strong masculine accusative singular, feminine genitive singular, neute
 
 <!-- item: NEW-U08-A07 -->
 
-Give the complete singular and plural declension of līf. Explain why the plural in “our lives” is an ordinary contextual plural in this unit.
+Decline līf in both numbers. What tells you the number of the noun in “their lives”?
 
 **A8.**
 
@@ -846,37 +850,37 @@ Give the singular and plural present and preterite subjunctive of scīnan, stati
 
 <!-- item: NEW-U08-Q01 -->
 
-Turn each statement into a yes/no question: Hē hæfð scip. Ðā męnn sindon gōde. Ðū gesāwe ðæt scip. Preserve person, number and tense.
+Make each statement a yes/no question. Hē hæfð scip. Ðā męnn sindon gōde. Ðū gesāwe ðæt scip.
 
 **Q2.**
 
 <!-- item: NEW-U08-Q02 -->
 
-Translate into Old English: Who has that ship? Whom does the man see? What does the man have? State the case of each interrogative.
+Who saw the man? Whom did the man see? What did he see? Give the case of each interrogative.
 
 **Q3.**
 
 <!-- item: NEW-U08-Q03 -->
 
-Translate into Old English: To whom do you (sing.) give that fish? Whose ship do you (sing.) see? Explain what governs each interrogative case.
+To whom do the men give that fish? Whose ship did they see? Account for the two interrogative forms.
 
 **Q4.**
 
 <!-- item: NEW-U08-Q04 -->
 
-Two men are being compared. Ask “Which of the two men has that ship?” using attributive hwæðer with singular mann. Then ask “What sort of ship is that?” using hūlic.
+Which of the two companions has that fish? What sort of men are they? Use hwæðer with singular gefēra and hūlic with plural męnn.
 
 **Q5.**
 
 <!-- item: NEW-U08-Q05 -->
 
-Translate Hū swimð se mann? and Hwȳ swimð se mann? Explain the difference in the information requested.
+Translate Hū swimmað ðā męnn? and Hwȳ swimmað ðā męnn? What would an answer to each tell you?
 
 **Q6.**
 
 <!-- item: NEW-U08-Q06 -->
 
-Ask “Do you (sing.) have any fish?” using ǣnig and singular fisc. A learner adds dōn because English uses do; explain why that addition is unnecessary.
+Do the men have any ships? Use ǣnig. Ask again about a single ship. How is the question formed?
 
 ### Practice N. Pronouns and agreement
 
@@ -884,93 +888,95 @@ Ask “Do you (sing.) have any fish?” using ǣnig and singular fisc. A learner
 
 <!-- item: NEW-U08-N01 -->
 
-Translate Sum mann hæfð scip and Sume męnn habbað scipu. Identify the subject and object forms and explain the change in number.
+Translate Sum gefēra hæfð fisc. Make the subject plural, leaving the object singular. Now make the object plural too.
 
 **N2.**
 
 <!-- item: NEW-U08-N02 -->
 
-Translate: Each man sees a ship. Use gehwilc and singular mann. Then replace “each man” with “each companion” without changing the meaning of the verb.
+Each man sees a ship. Use gehwilc with singular mann. Repeat with “each companion.”
 
 **N3.**
 
 <!-- item: NEW-U08-N03 -->
 
-Translate: The other man has another ship. Use ōðer twice. Explain why “other/another” is not automatically “second” here.
+The other men have another fish. Use ōðer twice. Give the case and number of each form.
 
 **N4.**
 
 <!-- item: NEW-U08-N04 -->
 
-Translate: I saw the same man. I give the fish to the same man. Use ilca and give the case of each complete noun phrase.
+I saw the same man. I give the fish to the same man. Use ilca. Give the case of each noun phrase.
 
 **N5.**
 
 <!-- item: NEW-U08-N05 -->
 
-Translate Hē self geseah ðæt scip. Then translate “I save myself,” spoken by a man, using mē selfne. Distinguish emphasis on the subject from a reflexive object.
+Translate Hīe selfe gesāwon ðæt scip, of men. Give “I save myself” first as a man and then as a woman. Use strong self throughout. Which forms refer to the object?
 
 **N6.**
 
 <!-- item: NEW-U08-N06 -->
 
-Translate Swilce męnn sindon gōde. Explain how the inflected word swilce differs from the invariant adverb swilce “likewise.”
+I saw such birds. I saw the birds likewise. Use swilc in the first sentence and the adverb swilce in the second. Repeat both sentences with one bird.
 
 **N7.**
 
 <!-- item: NEW-U08-N07 -->
 
-Give a full Old English noun phrase for each: of some men (genitive); to any companion (dative); that same ship (accusative); such little birds (accusative). Label the case and relevant agreement.
+Give the phrases “of some men” (genitive), “to any companion” (dative, in a question about giving), “that same ship” (accusative) and “such little birds” (accusative). Show how each modifier agrees.
 
 ### Practice L. Relative clauses
+
+In L1–4 translate the two sentences and join them in Old English. Keep the first as the main clause. Give the case of the antecedent and the function of the relative. Use ðe alone in L1–2 and an inflected form followed by ðe in L3–4.
 
 **L1.**
 
 <!-- item: NEW-U08-L01 -->
 
-Join Se mann is gōd and Se mann hæfð ðæt scip into one sentence with ðe meaning “The man who has that ship is good.” Identify the relative subject.
+Ðā męnn sindon gōde. Ðā męnn habbað ðæt scip. Who has the ship?
 
 **L2.**
 
 <!-- item: NEW-U08-L02 -->
 
-Join Ic geseah ðæt scip and Se mann hæfð ðæt scip into one sentence with ðe. Retain “I saw” as the main clause.
+Wē gesāwon ðā scipu. Se mann hæfð ðā scipu. Who has the ships?
 
 **L3.**
 
 <!-- item: NEW-U08-L03 -->
 
-Combine Ic sęlle ðone fisc ðǣm męnn and Se mann mē healp. Use an inflected demonstrative followed by ðe for the relative. Label the antecedent case and relative case separately.
+Ic sęlle ðone fisc ðǣm mannum. Ðā męnn mē hulpon.
 
 **L4.**
 
 <!-- item: NEW-U08-L04 -->
 
-Combine Ic geseah ðone mann and Ic healp ðǣm męnn. Use an inflected demonstrative followed by ðe. Explain why the two references to the man have different cases.
+Wē gesāwon ðone gefēran. Ðū hulpe ðǣm gefēran.
 
 **L5.**
 
 <!-- item: NEW-U08-L05 -->
 
-Translate: You (sing.), who helped me, give me that fish. Use ðe and the preterite of helpan; identify the relative verb’s person and the command’s person.
+You (sing.), who saw the ship, give us that fish. Use ðe. Give the person and number of both verbs.
 
 **L6.**
 
 <!-- item: NEW-U08-L06 -->
 
-Change the addressee of your L5 sentence to two or more people. Change every affected pronoun and finite verb, keeping the fish singular.
+Address several people in L5. Keep one ship and one fish.
 
 **L7.**
 
 <!-- item: NEW-U08-L07 -->
 
-In Se mann, ðe ðæt scip hæfð, is mīn gefēra and Ic geseah ðæt scip, ðe se mann hæfð, identify each antecedent and each relative role. Does ðe itself change its spelling to show those roles? Then translate Se mann, ðæs scip ic geseah, is gōd and explain the case and function of ðæs and scip.
+Translate both sentences. Whose ship or ships did I see? Give the case and number of the relative and of the object of geseah in each. Ðā męnn, ðāra scip ic geseah, sindon gōde. Se mann, ðæs scipu ic geseah, is gōd.
 
 **L8.**
 
 <!-- item: NEW-U08-L08 -->
 
-A learner says that an inflected relative must always have the same case as its antecedent. Correct that rule using L3 or L4. State the ordinary production target and the limited exception noted in the lesson.
+Must the relative agree in case with its antecedent? Illustrate from L3 or L4. Name the exception. In ðe hine, hine refers back to the antecedent. Does ðū in your answer to L4 do the same?
 
 ### Practice C. Lexical constructions
 
@@ -978,29 +984,29 @@ A learner says that an inflected relative must always have the same case as its 
 
 <!-- item: NEW-U08-C01 -->
 
-Translate: They finish the work. They fill the waters. Use gefyllan in both sentences and explain the difference of sense.
+They finish the work. They fill the waters. Use gefyllan twice. How do the meanings differ?
 
 **C2.**
 
 <!-- item: NEW-U08-C02 -->
 
-Translate: The man has all the animals in his control. Use on with the appropriate form of geweald and an invariant possessor. Then make it a command to one person, “Have all the animals in your control.”
+The man has all the animals in his control. Use on with geweald. Address the man directly and tell him to have all the animals in his control. Use habban in both sentences.
 
 **C3.**
 
 <!-- item: NEW-U08-C03 -->
 
-Translate: I live my life. We live our lives. State the case and number of each object and explain why libban can have that object here.
+I live my life. Change “I” first to “he,” then to “they,” each with a life of his own. Give the case and number of each object.
 
 **C4.**
 
 <!-- item: NEW-U08-C04 -->
 
-Translate: Dry land appears. Let dry land appear. Use ætēowian and identify the mood of each verb.
+The ships appear. Let the ships appear. Use ætēowian. Give the mood of each verb.
 
 ## 8. Cook I.8
 
-Translate into Old English. Cook’s complete exercise follows, with its original wording, parentheses and brackets. Where the English leaves an addressee’s number or the number of “fish” unspecified, a consistent defensible choice is possible. Retain an explicitly specified singular or plural.
+Translate into Old English. Cook’s wording and hints are retained throughout. Where he leaves the number of persons addressed or of fish unspecified, choose a number and keep it throughout the sentence.
 
 **I.8.1.**
 
@@ -1086,7 +1092,7 @@ Place (gesęte) the fish in the sea.
 
 <!-- teaching: NEW-U08-GRAM-u08-supplied-placement -->
 
-**Supplied help for I.8.13.** Gesęte is the exact supplied singular command of weak-I gesęttan “set, place”. Use it as printed. For this placement, the thing placed is accusative and the location uses **on + dative**. Cook’s comparable placement in heaven has a dative location. This local help supplies the prefixed command and this bounded frame; its unaided recall is not required.
+**Help for I.8.13.** Cook gives gesęte, the singular command of gesęttan “set, place” (weak I). Use it as printed, with the thing placed in the accusative. Express the place here by **on** with the dative, as in Cook’s account of the placing of the lights in heaven.
 
 **I.8.14.**
 
@@ -1144,11 +1150,11 @@ In the answer beginning Ic sęlle, explain the roles and cases of hine, ðǣm m�
 
 <!-- item: NEW-U08-D04 -->
 
-Rewrite the final answer so that the man has two little ships which you (sing.) saw. Preserve its relative construction and change all necessary forms.
+Rewrite the final answer with two little ships which you (sing.) saw. Keep the same kind of relative.
 
 ## 10. The merchant and his merchandise
 
-This exact four-turn opening is from Cook’s *First Book*, “Trades and Occupations”, printed pp. 129–130 / one-based PDF pp. 145–146. Page 129 has three unnumbered dialogue lines, counted editorially as 1–3; page 130 supplies printed lines 1–7. The original English speaker labels are retained.
+Cook, *First Book*, “Trades and Occupations,” pp. 129–130 / PDF pp. 145–146. We count the three unnumbered lines on p. 129 as 1–3. On p. 130 the excerpt covers lines 1–7, with 5 printed in the margin. The English speaker labels are Cook’s.
 
 <!-- source: FB-TRADES-MERCHANT-OPENING -->
 
@@ -1160,13 +1166,13 @@ This exact four-turn opening is from Cook’s *First Book*, “Trades and Occupa
 
 **Merchant.** Ic āstīge mīn scip mid hlæstum mīnum, and rōwe ofer sǣlice dǣlas, and cīepe mīn ðing, and bycge ðing dēorwierðu, ðā on ðissum lande ne bēoð ācęnnede, and ic hit tōgelǣde ēow hider mid miclum plihte ofer sǣ, and hwīlum forlidennesse ic ðolie, mid lyre ealra ðinga mīnra, unēaðe cwic ætberstende.
 
-The excerpt ends with the merchant’s escape from shipwreck. The following question, “Hwilc ðing gelǣdst ðū ūs?”, and its goods catalogue are outside this selection.
+The selection ends here, before the question about the merchant’s goods.
 
 ### Local help
 
 <!-- teaching: NEW-U08-SOURCE-HELPS -->
 
-All twelve groups below are supplied for the source-reading tasks. They give the unfamiliar words and constructions in their actual forms. The stated noun gender and verb or adjective class identify the headword; they do not require an unprinted complete paradigm for independent use. The question words and ordinary relative relation are learned material within these supported clauses.
+Use the following notes throughout the exercises on the merchant. The unfamiliar words and constructions are given for this passage only.
 
 **H1. mangere**
 
@@ -1176,9 +1182,9 @@ All twelve groups below are supplied for the source-reading tasks. They give the
 
 <!-- teaching: NEW-U08-GRAM-u08-source-vocative -->
 
-**Mangere**, masculine strong noun in -e: “merchant”.
+**Mangere** “merchant” is a masculine strong noun in -e.
 
-mangere, masculine, merchant; the nominative form is used in addressing him.
+The nominative serves as a form of address.
 
 **H2. ðæt behēfe ic eom; And hū?**
 
@@ -1194,9 +1200,9 @@ mangere, masculine, merchant; the nominative form is used in addressing him.
 
 <!-- teaching: NEW-U08-GRAM-u08-source-elliptical-how -->
 
-**Behēfe**, strong adjective with nominative -e: “useful”. **Ðæt** here is the supplied content conjunction.
+**Behēfe** “useful” is a strong adjective with nominative -e. It takes the dative of the person to whom one is useful.
 
-I say that I am useful. This ðæt introduces a content clause; it is not the neuter demonstrative or a relative. behēfe means useful and takes the dative people to whom the merchant is useful. The next question And hū? abbreviates And how [are you useful]?; its omitted predicate is recovered from this answer. That exact ellipsis is supplied here, without teaching unrestricted question ellipsis.
+“I say that I am useful.” Ðæt introduces the statement that follows sęcge. Supply the words left out of the teacher’s next question from the merchant’s reply. “And how [are you useful]?”
 
 **H3. ge cyninge and ealdormannum, and weligum, and eallum folce**
 
@@ -1216,9 +1222,9 @@ I say that I am useful. This ðæt introduces a content clause; it is not the ne
 
 <!-- teaching: NEW-U08-GRAM-u08-source-substantival-weligum -->
 
-**Cyning**, masculine a-stem: “king”; **ealdormann**, masculine compound of mann: “leader, noble”; **welig**, strong adjective: “wealthy”; **folc**, neuter a-stem: “people”. **Ge … and** is the supplied correlative “both … and”.
+**Cyning** “king” is a masculine a-stem, **ealdormann** “leader, noble” a compound of mann, **welig** “wealthy” a strong adjective, and **folc** “people” a neuter a-stem.
 
-ge ... and coordinates the recipients: both to the king and to nobles, and to wealthy people, and to all the people. cyninge is dative singular; ealdormannum and weligum are dative plural; folce is dative singular. weligum is an adjective used substantivally.
+**Ge … and** means “both … and.” All four terms depend on behēfe. Cyninge and folce are dative singular, ealdormannum and weligum dative plural. The adjective weligum is used as a noun, “wealthy people.”
 
 **H4. āstīge mīn scip mid hlæstum mīnum**
 
@@ -1232,9 +1238,9 @@ ge ... and coordinates the recipients: both to the king and to nobles, and to we
 
 <!-- teaching: NEW-U08-GRAM-u08-source-board-cargo -->
 
-**Āstīgan**, strong I, here “go aboard, board”; **hlæst**, neuter a-stem, plural here: “wares, cargo”. **Mid** means “with” in the locally supplied phrases.
+**Āstīgan** (strong I) here means “go aboard.” **Hlæst** “cargo, wares” is a neuter a-stem.
 
-I board my ship with my cargo. āstīge is first singular present; scip is accusative, the thing boarded. mid governs dative hlæstum mīnum here. hlæst is neuter and is plural in this cargo expression.
+“I board my ship with my cargo.” Āstīge is first singular present. Scip is accusative. Mid “with” takes the dative plural hlæstum mīnum.
 
 **H5. rōwe ofer sǣlice dǣlas**
 
@@ -1248,9 +1254,9 @@ I board my ship with my cargo. āstīge is first singular present; scip is accus
 
 <!-- teaching: NEW-U08-GRAM-u08-source-nautical-motion -->
 
-**Rōwan**, reduplicating strong verb: “row”; **sǣlic**, strong adjective: “of the sea”; **dǣl**, masculine a-stem: “part”.
+**Rōwan** “row” is a reduplicating strong verb. **Sǣlic** “of the sea” is a strong adjective and **dǣl** “part” a masculine a-stem.
 
-I row over sea regions / across stretches of sea. rōwe is first singular present; sǣlice dǣlas is accusative masculine plural after spatial ofer.
+“I row across stretches of sea.” Rōwe is first singular present. Ofer here takes the masculine accusative plural sǣlice dǣlas.
 
 **H6. cīepe mīn ðing, and bycge ðing dēorwierðu**
 
@@ -1264,9 +1270,9 @@ I row over sea regions / across stretches of sea. rōwe is first singular presen
 
 <!-- teaching: NEW-U08-GRAM-u08-source-buy-sell -->
 
-**Cīepan**, weak I: “sell”; **bycgan**, irregular weak I: “buy”; **dēorwierðe**, strong adjective with nominative -e: “precious, valuable”.
+**Cīepan** “sell” belongs to weak class I. **Bycgan** “buy” is irregular in that class. **Dēorwierðe** “precious, valuable” is a strong adjective with nominative -e.
 
-I sell my goods and buy valuable things. cīepe and bycge are first singular presents. Both ðing phrases are accusative plural; mīn and dēorwierðu agree with neuter plural ðing.
+“I sell my goods and buy valuable things.” Cīepe and bycge are first singular presents. Mīn and dēorwierðu agree with neuter accusative plural ðing.
 
 **H7. ðā on ðissum lande ne bēoð ācęnnede**
 
@@ -1278,9 +1284,9 @@ I sell my goods and buy valuable things. cīepe and bycge are first singular pre
 
 <!-- teaching: NEW-U08-GRAM-u08-source-produced-passive -->
 
-**Land**, neuter a-stem: “land, country”; **ācęnnan**, weak I: “produce, bring forth”. The entire negative passive **ne bēoð ācęnnede** is supplied here as “are not produced”.
+**Land** “land, country” is a neuter a-stem. **Ācęnnan** “produce, bring forth” belongs to weak class I.
 
-which are not produced in this land. The target relative ðā is nominative neuter plural, the subject inside its clause; its antecedent ðing is accusative in the main clause. lande is dative singular, neuter land. ācęnnede is a plural predicate past participle, are produced; its exact form is supplied, without assigning the whole verb or a general participial declension.
+Take **ne bēoð ācęnnede** together, “are not produced.” Ācęnnede is a plural past participle. On ðissum lande “in this country” has the dative singular.
 
 **H8. ic hit tōgelǣde ēow hider**
 
@@ -1294,9 +1300,9 @@ which are not produced in this land. The target relative ðā is nominative neut
 
 <!-- teaching: NEW-U08-GRAM-u08-source-collective-hit -->
 
-**Tōgelǣdan**, weak I: “bring”; **hider**, direction adverb: “hither, here”.
+**Tōgelǣdan** “bring” belongs to weak class I. **Hider** is an adverb of direction, “hither, here.”
 
-I bring it/the goods here to you. tōgelǣde is first singular present. ēow is dative plural recipient. hit is the actual neuter singular object used collectively for the merchandise; translate its reference, not as a new unrelated object. hider expresses movement hither.
+“I bring it here to you.” Tōgelǣde is first singular present. The dative plural ēow names the recipients. The merchant uses the neuter singular hit of his goods taken together.
 
 **H9. mid miclum plihte ofer sǣ**
 
@@ -1306,9 +1312,9 @@ I bring it/the goods here to you. tōgelǣde is first singular present. ēow is 
 
 <!-- teaching: NEW-U08-GRAM-u08-source-risk -->
 
-**Pliht**, masculine a-stem: “peril, risk”. Mid introduces the supplied circumstance of risk here.
+**Pliht** “peril, risk” is a masculine a-stem.
 
-at great risk across the sea. mid has a supplied circumstance use here and governs dative masculine singular miclum plihte. In ofer sǣ, sǣ has the same singular form in the accusative and dative. Across the sea motivates an accusative extent interpretation in this context, but the written form does not prove that case. No unique accusative answer is required from this surface alone; the task concerns the meaning across the sea.
+“At great risk across the sea.” Mid takes the dative singular miclum plihte. The idea of crossing suggests the accusative in ofer sǣ. The form sǣ alone could equally well be dative.
 
 **H10. hwīlum forlidennesse ic ðolie**
 
@@ -1322,9 +1328,9 @@ at great risk across the sea. mid has a supplied circumstance use here and gover
 
 <!-- teaching: NEW-U08-GRAM-u08-source-shipwreck -->
 
-**Hwīlum**, adverb: “sometimes”; **forlidennes**, feminine -nes noun: “shipwreck”; **ðolian**, weak II: “endure, experience”.
+**Hwīlum** is an adverb, “sometimes.” **Forlidennes** “shipwreck” is a feminine noun in -nes. **Ðolian** “endure, experience” belongs to weak class II.
 
-sometimes I suffer shipwreck. hwīlum is a frequency adverb; forlidennesse is accusative feminine singular, the object of first singular present ðolie.
+“Sometimes I suffer shipwreck.” Forlidennesse is the accusative singular object of ðolie, first singular present.
 
 **H11. mid lyre ealra ðinga mīnra**
 
@@ -1334,9 +1340,9 @@ sometimes I suffer shipwreck. hwīlum is a frequency adverb; forlidennesse is ac
 
 <!-- teaching: NEW-U08-GRAM-u08-source-loss-genitive -->
 
-**Lyre**, masculine strong noun in -e: “loss”. Mid introduces the supplied circumstance of loss.
+**Lyre** “loss” is a masculine strong noun in -e.
 
-with the loss of all my things. lyre is dative masculine singular after mid; ealra ðinga mīnra is a genitive plural dependent of loss.
+“With the loss of all my goods.” Lyre is dative singular after mid. The genitive plural ealra ðinga mīnra depends on lyre.
 
 **H12. unēaðe cwic ætberstende**
 
@@ -1350,11 +1356,11 @@ with the loss of all my things. lyre is dative masculine singular after mid; eal
 
 <!-- teaching: NEW-U08-GRAM-u08-source-escape-participle -->
 
-**Unēaðe**, adverb: “with difficulty, barely”; **cwic**, regular strong adjective: “alive”; **ætberstan**, strong III: “escape”. Cwic is related to the earlier irregular source form cucu, but retains its own actual spelling and analysis here.
+**Unēaðe** is an adverb, “with difficulty, barely.” **Cwic** “alive” is a strong adjective. Compare the earlier form cucu. **Ætberstan** “escape” belongs to strong class III.
 
-barely escaping alive. unēaðe means with difficulty/barely; cwic is nominative masculine singular referring to the merchant; ætberstende is a nominative singular present participle expressing his accompanying circumstance. The construction and exact forms are supplied.
+“Barely escaping alive.” Cwic is masculine nominative singular and refers to the merchant. The present participle ætberstende is also nominative singular and describes what happens to him at the time of the wreck.
 
-**Source presentation.** The Old English words, spelling, quantities and punctuation are retained. Printed line wrapping is joined, and the original note cues are moved to the page-qualified list below. The speaker labels remain the source’s English labels. In the notes, typographical emphasis is represented as plain text and line-end word divisions are joined; the continuation of p. 129 note 5 is reunited with its beginning.
+**Cook’s text.** Spelling, vowel length and punctuation are retained. We have joined printed lines and moved the note numbers to the list below. The notes are in plain type, with divided words rejoined and the two parts of p. 129 note 5 reunited.
 
 ### Cook’s original notes
 
@@ -1440,7 +1446,7 @@ Identify the direct questions in the excerpt and explain what each asks. Use the
 
 <!-- item: NEW-U08-R03 -->
 
-In ðā on ðissum lande ne bēoð ācęnnede, identify the antecedent, the role of ðā and the number of the passive auxiliary. Use the supplied participle meaning.
+Compare ðā in ðā on ðissum lande ne bēoð ācęnnede with the relative ðā in your answer to D4. What does each stand for? Give its case and identify the subject of each verb. Use the help for the passive.
 
 **R4.**
 
@@ -1458,48 +1464,50 @@ Identify two expressions for dangers in the final answer, and explain the contri
 
 ### Practice X. Questions, reference and clause relations
 
+Translate X1–5 into Old English.
+
 **X1.**
 
 <!-- item: NEW-U08-X01 -->
 
-Translate: Which men have the ships that you (sing.) saw? Use hwilc and ðe. Label the interrogative, antecedent and relative roles.
+Which men have the ships that you (sing.) saw? Use hwilc and ðe. Give the roles of the interrogative, the antecedent and the relative.
 
 **X2.**
 
 <!-- item: NEW-U08-X02 -->
 
-Translate: I give another fish to the same man who helped me. Use ōðer, ilca and an inflected demonstrative followed by ðe.
+I give another fish to the same man who helped me. Use ōðer, ilca and an inflected relative followed by ðe.
 
 **X3.**
 
 <!-- item: NEW-U08-X03 -->
 
-Translate: Do you (sing.) see any little birds? Use ǣnig with plural fugol and the appropriate form of lȳtel.
+Do you (sing.) see any little birds? Use ǣnig, plural fugol and lȳtel.
 
 **X4.**
 
 <!-- item: NEW-U08-X04 -->
 
-Translate: Each companion himself saw that ship. Use gehwilc and strong self. Then make the whole statement a direct yes/no question.
+Each companion himself saw that ship. Use gehwilc and strong self. Turn the statement into a yes/no question.
 
 **X5.**
 
 <!-- item: NEW-U08-X05 -->
 
-Translate: The man who has the ship says, “Let dry land appear.” Use ðe and retain a direct quotation.
+The man who has the ship says, “Let the ship appear.” Use ðe and retain a direct quotation.
 
 **X6.**
 
 <!-- item: NEW-U08-X06 -->
 
-Explain the different functions of ðæt in ðæt scip and ðæt ðe ðū gesāwe in the account. Does their identical spelling make both conjunctions meaning “that”?
+Compare ðæt scip and ðæt ðe ðū gesāwe in the ship dialogue. What is the function of ðæt in each?
 
 ## Source and editorial notes
 
 The principal sources are Albert S. Cook, *A First Book in Old English: Grammar, Reader, Notes, and Vocabulary*, second edition, revised and enlarged (Ginn, 1895), and *Exercises in Old English* (Ginn, 1895). The complete I.8 prompts are printed on Exercises p. 4 / PDF p. 12. The original reader is the opening of “The Merchant and his Merchandise” on First Book pp. 129–130 / PDF pp. 145–146. No historical author is claimed for the sixteen teaching examples or the new ship dialogue.
 
-The pronoun systems and relative strategies follow Cook §§86–89, with the strong and weak endings in §§57–60; the supporting checks include Wright §§463–464 and 468–471 and Fulk §§35 and 77. The selected tables are complete paradigms built from checked lexical stems and inflection rules, not claims that every cell is individually attested in this excerpt. The bounded recognition note on case attraction qualifies the ordinary internal-case rule.
+For the pronouns and relatives see Cook §§86–89, Wright §§463–464 and 468–471 and Fulk §§35 and 77. Compare Cook §§57–60 for the endings. The tables apply these endings to the stems in the vocabulary. Some forms occur outside the readings. The example ðe hine is from Cook §87c, p. 52 / PDF p. 68.
 
 The additional systems use Cook’s weak-II account in §§118–119, strong-I scīnan in §102, and the subjunctive endings in §§93–95. Cook §168.1 supplies the cognate accusative of libban. The source appearance form is ætēowie on First Book p. 124 / PDF p. 140, with note 20 directing the reader to ætēowian; the dictionary entry is on p. 275 / PDF p. 291. The contrasting transitive ætīewan is a different entry. The placement witness is p. 125 / PDF p. 141, printed line 15; the have-in-control witness is p. 127 / PDF p. 143, printed line 9. These short witnesses support the particular frames taught or supplied here; they do not assign the surrounding Creation passages.
 
-Dictionary compound hyphens are omitted in the displayed headwords ealdormann, āstīgan, dēorwierðe, ācęnnan, tōgelǣdan, forlidennes, unēaðe, ætberstan, ætēowian and gesęttan. Their running source spellings and quantities remain unchanged. Cook’s hūlic is retained beside the separately documented hūlīc spelling. All PDF pages cited here are one-based: the selected First Book scan uses printed page +16 and the Exercises scan +8; Wright uses +20 and Fulk +12.
+We omit dictionary hyphens in behēfe, ealdormann, āstīgan, dēorwierðe, ācęnnan, tōgelǣdan, forlidennes, unēaðe, ætberstan, ætēowian and gesęttan. Running text retains Cook’s spelling and quantities. Compare Cook’s hūlic with hūlīc in Bosworth–Toller. The PDF pages are counted from 1. Add 16 to the printed page for the *First Book*, 8 for the *Exercises*, 20 for Wright and 12 for Fulk.

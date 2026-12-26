@@ -229,7 +229,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6, 7) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4, 5, 6, 7, 8) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "revision": "relatives-2026-12",
+  "status": "accepted",
+  "prior_checkpoint": "b5eabad",
+  "issues": [
+    "oec-ky4d"
+  ],
+  "volumes": {
+    "learner": {
+      "pdf": "typesetting/full-book/book.pdf",
+      "sha256": "37a1159e4cdf08a9099f99c81e578ed225bee6c40e7362b68b9deaa6adfb9d33",
+      "pages": 971,
+      "front_matter_pages": 12,
+      "index_first_physical": 955
+    },
+    "key": {
+      "pdf": "typesetting/full-book/answer-key.pdf",
+      "sha256": "a4fea9a20d9d3b17c563e48e54a49e03becc8e04e15abb17cf282af12e3f2e95",
+      "pages": 488,
+      "front_matter_pages": 4,
+      "index_first_physical": null
+    }
+  },
+  "scope": "Unit 8 practice in asking questions and choosing relative case, number and person. Preserve the readings, task identifiers and teaching milestones.",
+  "index_destination_review": {
+    "changed_subheading": "inflected relative with or without ðe",
+    "volume": "learner",
+    "printed_page": 214,
+    "target": "bk-ch08-learner-287d30ac3868",
+    "paragraph_line": 559,
+    "prior_candidate_sha256": "15b24e60f4a7bf16f26bc1eb6325ec14ed1cab46119a6be39aa491fc33e61e77",
+    "evidence_note": "Use the second paragraph for the note on ðe with a personal pronoun on p. 216. The shared heading covers two paragraphs.",
+    "unchanged_pages_after_link_correction": 1459,
+    "unchanged_proofs_after_link_correction": 198
+  },
+  "prior_tex_checkout_line_endings": [
+    {
+      "path": "typesetting/ch08/answer-key.tex",
+      "previous_crlf_sha256": "89b0ee3b251b2c1155e58fbdcb580ec38c314aded5ff781106faef6890808499",
+      "git_lf_sha256": "1b57ee08cd6674aec88a9e3d21b41c0cf7e4d9be82c8896b45d107645a779619",
+      "current_lf_sha256": "b8f5b83704eadcf56a694a9ca25824231fd12c9f65abc753e5957c650c65c89a"
+    },
+    {
+      "path": "typesetting/ch08/chapter-08.tex",
+      "previous_crlf_sha256": "a56dd4b5f1f538b123b3274825d540160c4f823d313d1444b17da169d0421a6c",
+      "git_lf_sha256": "77fab82e127294b21f2394106972a69cd2d7bfd0c2261499d70ef71309edf304",
+      "current_lf_sha256": "60081dda5b629aa7a453cf003952bdf50f2e7e0a3183ce3580cc918ec4e7d077"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "book/contents.json",
+      "sha256": "d425e342fc4b74187e9a8f62ed79329b61922e288b39467130b5962ab37dd0ae"
+    },
+    {
+      "path": "book/proposals/relatives-components.json",
+      "sha256": "e7e6258b120c3158fe20cd0edc66a8f2e5b4948feef1bd5ea09adce7d1bd01a1"
+    },
+    {
+      "path": "book/preservation.json",
+      "sha256": "b2bdd8f7ab459740bb4f37b14b316bbde306655aea8cc8d18c9ae56a1deb8dd4"
+    },
+    {
+      "path": "book/grammar-index.json",
+      "sha256": "0d89378235d1bf75df1a6210f96a44b52b45de0f29dc2ebdabb14019c0699cfa"
+    },
+    {
+      "path": "scripts/render_full_book.py",
+      "sha256": "1ad9dbc584de2abdee6b17293950113ecc33d76a8da62475ec7a33f32e51d208"
+    },
+    {
+      "path": "scripts/check_course_exports.py",
+      "sha256": "a919dcca80118404a4e50b8c60d0ab8a44c1e57b71b0e16079452ce9de361270"
+    },
+    {
+      "path": "scripts/check_full_book.py",
+      "sha256": "1f11fd3f2f41bb17ebf8cf547de13ce7443763466cae3fb3f222f0157778334e"
+    },
+    {
+      "path": "scripts/build_full_book.py",
+      "sha256": "d6f5988ef118b49b9a448ee1c256d77e00e5d674fb9e7d3da186b9d05253dbb8"
+    },
+    {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "fc8b3826848d0b8fa68f8f823ef84a4fa062f3562e83a21c589d01eaed4eb4b8"
+    },
+    {
+      "path": "glossaries/exercise-lookup.json",
+      "sha256": "f14a434d3a84c6ce11d2ce8462c4c9cc5e9815bc5aaddf9623971e58fb36e339"
+    },
+    {
+      "path": "glossaries/coverage.json",
+      "sha256": "a1c4073f24f2c27e0d9c090ab0bebc67b57b875beb04d2475ac0b7f5b449a060"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/glossary-supplement.json",
+      "sha256": "789ad65223b3d40e884d7e5b490558fb4c93f9e9e36ecaeb3b08fa3363da68a4"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/ch08-edition.json",
+      "sha256": "e9280d16863d442cba05b6b944ed0b19dd1c4cc19d31dfc7088eb14d0fe82b9d"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/ch08-contract.json",
+      "sha256": "9bf082e6060f7701045a0f527746d65060ddfd07dfd833b1318260774e4a5514"
+    },
+    {
+      "path": "glossaries/entries.json",
+      "sha256": "74ed9d6ca1da44d538024a495eb6f8d4d7e15ddb743ce9958b62f96ca1fa3438"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "typesetting/full-book/content-map.json",
+      "sha256": "ba26525792ae2146a02f709656627f30e40d2159c57665bcbb29494b93cec61e"
+    },
+    {
+      "path": "typesetting/full-book/pagination.json",
+      "sha256": "090a041a8a71bfd473646c8a01722651a7414f427380033d5fc664efb300ef53"
+    },
+    {
+      "path": "typesetting/full-book/text-parity.json",
+      "sha256": "02d6b8a4de2070626f2d7f975539728eaade0dfd33833d8d990c5850a8aa6d43"
+    },
+    {
+      "path": "typesetting/full-book/navigation.json",
+      "sha256": "94d5f72019215bcefd76264292836ba7e13f5a95f00f39fad21336080cfad5b4"
+    },
+    {
+      "path": "typesetting/full-book/index-locations.json",
+      "sha256": "c9338d0289e152878f18142741506a55fc7ddd9f786ff27122bb2618c7fc7346"
+    },
+    {
+      "path": "typesetting/full-book/checks.json",
+      "sha256": "509453ed01e57c955837c159ebcc479649399a4c230cd369206072502605e595"
+    },
+    {
+      "path": "typesetting/full-book/raster-comparison.json",
+      "sha256": "afb7ce93b90a23133bd81f0d41eec4af2b77823a86c0ff1718888539916dbf95"
+    },
+    {
+      "path": "typesetting/full-book/relatives-2026-12-proofs.json",
+      "sha256": "fb860a1a3d5e55d80425ec988595fe212d97a9f7339ad3f4516cda933597df65"
+    },
+    {
+      "path": "typesetting/full-book/subjunctive-2026-12-proofs.json",
+      "sha256": "65d6ecfd20be364e710ce90493b55deb7df7a399577a3a08d48d34aa15dbdc96"
+    },
+    {
+      "path": "typesetting/full-book/subjunctive-2026-12-export-review.json",
+      "sha256": "716f592481a68728d9ca704e6b1cefab2306ddded020b594b2680d52327ec9a5"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/glossary-check.json",
+      "sha256": "167aae138545e9e5b0daa038a6082a101c5df1b2ca0b786a2fbf84573fdd1e5f"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/ch08-check.json",
+      "sha256": "95da7b29bf18598d23fd59c702bdbc5d52836f502b441b3f5771e05a4855d747"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "path": "docs/revisions/relatives-2026-12/ch08-review.md",
+      "sha256": "e001bafe6264a007ff5803b147a1d75f057db69d5a344a9482e4a9a99c8b2806"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/source-review.md",
+      "sha256": "119654ac2e1386356a7968b2ceea2d7bc861f1ff22bb6665f0fc856db484957c"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/curriculum-review.md",
+      "sha256": "a90d92686f2f1b7897b3d59028ea88cfa55d7740a3772f1a054cde4429831f4f"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/volume-review.md",
+      "sha256": "f17ede9937b1347abcc44944472c1a62532fced0a82c7b4a5ce0444baa4d5717"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/navigation-review.md",
+      "sha256": "59fdcff8ebfde9911ef5e52ba2122b9a5c9ab0e7bf4ba3e91d780c47a38c1b54"
+    },
+    {
+      "path": "docs/revisions/relatives-2026-12/sheets-review.md",
+      "sha256": "648f5da768c47485cd8594f63e881fccc29af003843da48069c45a50d153e0ec"
+    }
+  ],
+  "checks": {
+    "retained_status": "passed",
+    "protected_files": 221,
+    "protected_changes": 12,
+    "component_sources": 123,
+    "index": {
+      "semantic_sha256": "0d89378235d1bf75df1a6210f96a44b52b45de0f29dc2ebdabb14019c0699cfa",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 502,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 788,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20504,
+        "numeric_annotations_checked_one_for_one": 502,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "totals": {
+      "accepted_sources": 41,
+      "source_pages": 1415,
+      "combined_pages": 1459,
+      "retained_pages": 1415,
+      "exact_body_header_matches": 1415,
+      "mismatches": 0,
+      "new_pages": 44,
+      "guard_flags": 0
+    },
+    "all_component_text_pages": 1415,
+    "pixel_self_test": true,
+    "glossaries": {
+      "oe_entries": 1305,
+      "english_entries": 2054,
+      "surfaces": 5589,
+      "cross_references": 300,
+      "tasks": 1417,
+      "register_senses": 1690,
+      "protected_files": 137
+    },
+    "assignment_links_changed": {
+      "ch08": 909
+    },
+    "assignment_link_audit": {
+      "required_form_ids": {
+        "links": 1122,
+        "distinct": 323,
+        "changes": 189
+      },
+      "tested_form_ids": {
+        "links": 605,
+        "distinct": 284,
+        "changes": 349
+      },
+      "required_sense_ids": {
+        "links": 838,
+        "distinct": 119,
+        "changes": 72
+      },
+      "tested_sense_ids": {
+        "links": 408,
+        "distinct": 88,
+        "changes": 187
+      },
+      "required_feature_ids": {
+        "links": 500,
+        "distinct": 89,
+        "changes": 49
+      },
+      "tested_feature_ids": {
+        "links": 292,
+        "distinct": 72,
+        "changes": 63
+      }
+    },
+    "assignment_review": "Checked all required and assessed task and example links against the registers. The 909 changes cover 538 form, 259 sense and 112 feature links. L8 asks for recognition of case attraction and a pronoun referring back after ðe. All production dependencies have a milestone by Unit 8. All 27 paradigms, the readings, original IDs and Cook prompts remain intact."
+  },
+  "page_inspection": {
+    "standalone_reviewed": 53,
+    "combined_unit_pages_reviewed": 53,
+    "unchanged_full_page_images": 1400,
+    "changed_body_pages": 53,
+    "changed_navigation_pages": 6,
+    "changed_page_accounting": {
+      "key": {
+        "identical": 464,
+        "changed_physical_pages": [
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180
+        ],
+        "changed_navigation": [],
+        "changed_components": [
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180
+        ],
+        "other": []
+      },
+      "learner": {
+        "identical": 936,
+        "changed_physical_pages": [
+          6,
+          7,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          955,
+          959,
+          966,
+          967
+        ],
+        "changed_navigation": [
+          6,
+          7,
+          955,
+          959,
+          966,
+          967
+        ],
+        "changed_components": [
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243
+        ],
+        "other": []
+      }
+    },
+    "proof_counts": {
+      "contact": 92,
+      "folio": 62,
+      "full_size": 44
+    },
+    "earlier_combined_render_manifest_sha256": "91be233dc5da6266b603725273fa19665d33065030dd3755953bfcfc7b6b9c74",
+    "current_combined_render_manifest_sha256": "7cff3471c3767a9f070538ecb0c274ccb69afcbf178624cde819aea6f63d0791",
+    "proof_differences": {
+      "changed": {
+        "contact": [
+          "learner-contact-001.png",
+          "learner-contact-014.png",
+          "learner-contact-015.png",
+          "learner-contact-016.png",
+          "learner-contact-060.png",
+          "learner-contact-061.png",
+          "key-contact-010.png",
+          "key-contact-011.png",
+          "key-contact-012.png"
+        ],
+        "folio": [],
+        "full_size": [
+          "learner-page-0006.png",
+          "learner-page-0007.png",
+          "learner-page-0955.png",
+          "learner-page-0959.png",
+          "learner-page-0966.png",
+          "learner-page-0967.png"
+        ]
+      },
+      "dropped": []
+    },
+    "folio_sheets_identical": 62,
+    "method": "Compared each 150 dpi page image with the same physical page in the prior edition. Independent reviewers inspected the whole unit in both volumes, contents, all 17 index pages and every changed proof sheet. Unchanged sheets match the earlier reviewed proofs by filename and image digest."
+  },
+  "observations": [
+    "Unit 8 occupies printed learner pp. 203–231 and key pp. 153–176. No component boundary moved.",
+    "All 29 links to Unit 8 reach the 19 targets on 13 lesson pages.",
+    "Refresh 67 first occurrences. Keep the existing routes for all 5,589 current spellings. Archive two earlier mentions.",
+    "Refresh 66 Unit 8 exercise records, including 17 changes to English entry references.",
+    "The original marginal numbering of the merchant passage is distinguished from the editorial count. Both dialogues, all 15 original notes and all 12 reading helps remain."
+  ],
+  "unresolved_material_findings": [],
+  "retained_copy_verification": {
+    "schema_version": 1,
+    "status": "passed",
+    "protected_files": 221,
+    "component_sources": 123,
+    "components": 41,
+    "retained_body_pages_compared": 1415,
+    "volumes": {
+      "learner": {
+        "pdf": "typesetting/full-book/book.pdf",
+        "sha256": "37a1159e4cdf08a9099f99c81e578ed225bee6c40e7362b68b9deaa6adfb9d33",
+        "pages": 971,
+        "front_matter_pages": 12,
+        "index_first_physical": 955
+      },
+      "key": {
+        "pdf": "typesetting/full-book/answer-key.pdf",
+        "sha256": "a4fea9a20d9d3b17c563e48e54a49e03becc8e04e15abb17cf282af12e3f2e95",
+        "pages": 488,
+        "front_matter_pages": 4,
+        "index_first_physical": null
+      }
+    },
+    "index": {
+      "semantic_sha256": "0d89378235d1bf75df1a6210f96a44b52b45de0f29dc2ebdabb14019c0699cfa",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 502,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 788,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20504,
+        "numeric_annotations_checked_one_for_one": 502,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "errors": []
+  }
+}

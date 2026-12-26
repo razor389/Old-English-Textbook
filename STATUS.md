@@ -1,6 +1,12 @@
 # Status
 
-## Unit 7 · 26 December 2026
+## Unit 8 · 26 December 2026
+
+The [revised Unit 8](docs/revisions/relatives-2026-12/README.md) occupies printed pp. 203–231 of the [Learner’s Book](typesetting/full-book/book.pdf#page=215) and pp. 153–176 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=157). The student now combines clauses about different people and possessions, changes the number of people addressed and compares the relative **ðā** in the two readings. Case attraction and the use of a personal pronoun referring back after **ðe** remain reading skills throughout the course.
+
+The [source review](docs/revisions/relatives-2026-12/source-review.md) checks Cook, Fulk and the selected dictionaries. The [curriculum review](docs/revisions/relatives-2026-12/curriculum-review.md) compares Lambdin’s sequence and traces prerequisites. The [independent review](docs/revisions/relatives-2026-12/ch08-review.md) covers the 66 solutions and all 53 standalone pages. Both readings, all 27 paradigms and Cook’s 17 prompts remain intact. The [glossary check](docs/revisions/relatives-2026-12/glossary-check.json) covers 5,589 spellings and 1,417 tasks. The [preservation record](book/preservation.json) lists the 12 changes since `b5eabad`. The [export review](typesetting/full-book/relatives-2026-12-export-review.json) covers both books and 502 printed index links.
+
+## Unit 7 at b5eabad · 26 December 2026
 
 The [revised Unit 7](docs/revisions/subjunctive-2026-12/README.md) occupies printed pp. 163–201 of the [Learner’s Book](typesetting/full-book/book.pdf#page=175) and pp. 123–152 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=127). The learner and key follow the same sequence, with matching labels on all 46 original exercises. Students change the subject and verb together, compare open and tentative conditions, and turn a command into a quoted wish. All 34 Cook prompts, both readings and the 82 paradigms are intact.
 
