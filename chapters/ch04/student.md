@@ -1,8 +1,8 @@
 # Unit 4. Strong verbs I–III
 
-Strong verbs form their preterite chiefly by changing the stem vowel. This unit gives the complete selected present and preterite indicative of Classes I–III, with the stem changes needed to use them. The noun, pronoun, adjective and weak-verb systems of Units 1–3 remain in use.
+Compare hīere “I hear”, hīerde “I heard” with drīfe “I drive”, drāf “I drove”. The weak verb adds a dental. The strong verb changes its stem vowel.
 
-In the tables, **1**, **2** and **3** denote first, second and third person; **sg.** and **pl.** denote singular and plural. A row labelled **1–3 pl.** gives the same form for all three plural persons. Dual pronoun subjects also take these plural forms. Use the selected forms when requested; the documented alternatives remain valid Old English. Macrons and the distinction between e and ę are retained.
+The tables give the present and preterite indicative. The row **1–3 pl.** serves all three plural persons and both dual subjects. Keep the marks of length and distinguish e from ę. Use the selected forms when requested. All examples and exercises are new unless a source is named.
 
 ## 1. Principal parts and finite stems
 
@@ -12,7 +12,7 @@ In the tables, **1**, **2** and **3** denote first, second and third person; **s
 
 <!-- teaching: NEW-U04-GRAM-INDICATIVE-SCOPE -->
 
-The weak verbs already learned add a dental element in the preterite. A strong verb instead has a series of stems: the vowel of its present, singular preterite and plural preterite may differ. The **four principal parts** identify this series. They are conventionally listed as infinitive, singular preterite, plural preterite and past participle.
+Three classes of strong verbs follow. Learn each verb with its **four principal parts**. From these you can tell which stem to use.
 
 <!-- table: U04-PRINCIPAL-PART-POSITIONS -->
 
@@ -23,9 +23,9 @@ The weak verbs already learned add a dental element in the preterite. A strong v
 | 3. Plural preterite | Identifies the stem used in all plural persons and in the second singular. |
 | 4. Past participle | Completes the cited stem series; its syntax is not yet required. |
 
-Thus drīfan, drāf, drifon, drifen display the Class I sequence ī : ā : i : i. Drāf and drifon are finite indicative forms. The infinitive and participle columns are **supplied citations**: they may be consulted, and their independent recall or use in infinitive, participial, perfect or passive constructions is not required here. A principal-part entry identifies a stem; the complete tables below identify the person and number.
+Compare the four forms drīfan, drāf, drifon, drifen. The vowels give the Class I series ī, ā, i, i. Consult the infinitive and participle columns as needed. You will use only the finite forms in sentences.
 
-Present indicative forms state present actions or conditions; preterite indicative forms state past actions or conditions. Every finite table in this unit covers those two tenses and all three persons in singular and plural. The two rare reference verbs in §5 are for recognition only.
+Use the present for present actions and states, the preterite for past ones. Each paradigm gives both tenses in full. The two verbs in §5 are for recognition only.
 
 ## 2. Endings and stem changes
 
@@ -42,7 +42,7 @@ Present indicative forms state present actions or conditions; preterite indicati
 | 3 sg. | -ð, with the listed stem changes | singular preterite stem; no added ending |
 | 1–3 pl. | -að | plural preterite stem + -on |
 
-Contracted verbs have the special present forms printed in their tables. The strong **second singular preterite** uses the plural stem, not the ordinary first/third singular stem: drife belongs with drifon, while drāf is the first/third singular. Findan has an additional third-singular exception, given in §4. The indicative tables keep every person explicit.
+In the past, “you” (one) takes the stem of the plural. Replace the -on of drifon by -e to get drife. Compare drāf for “I” or “he”. For the special third singular of findan see §4. The contracted verbs have special present endings.
 
 <!-- teaching: NEW-U04-GRAM-PRESENT-CONSONANTS -->
 
@@ -50,9 +50,9 @@ Contracted verbs have the special present forms printed in their tables. The str
 
 The second and third singular present often lose the vowel of older -est and -eð endings. The resulting consonant groups change. Dental d or t before ð gives tt, sometimes written t; d before st gives tst. Stem-final s combines with either ending as st. A stem-final ð may disappear before st, and doubled ð may be reduced. Doubled consonants may also simplify before a consonantal ending. The selected forms below show the result for each verb.
 
-Some verbs change a consonant between their principal-part stems: snīðan and sēoðan have d in their plural-based preterites, while cēosan has r. Such alternation belongs to the particular verb and stem position. Likewise, g/h alternatives occur in the stated environments after a long vowel or a liquid; they are not interchangeable throughout a paradigm.
+The stem consonant may change too. In the plural preterite snīðan and sēoðan have d, cēosan has r. The second singular shares these changes. After a long vowel or a liquid, g and h may vary in certain forms. Learn the alternatives with each verb.
 
-Full -est/-eð forms also occur. Their vowels may retain an older change or follow another part of the paradigm by analogy. The notes list documented alternatives; the selected tables do not license automatic manufacture of every possible full-ending spelling.
+Full -est and -eð also occur. Some such forms keep a changed vowel, others follow the rest of the paradigm. The notes give the alternatives for particular verbs.
 
 ## 3. Classes I and II
 
@@ -60,7 +60,7 @@ Full -est/-eð forms also occur. Their vowels may retain an older change or foll
 
 <!-- teaching: NEW-U04-GRAM-CLASS-I -->
 
-The ordinary Class I series is **ī : ā : i : i**. The long ī remains in the selected present stem; the preterite singular has ā, and the plural-based preterite has short i. The fourth vowel belongs to the supplied participle citation.
+Class I has **ī : ā : i : i**. Distinguish the long ī of the present from the short i of the plural preterite.
 
 <!-- teaching: NEW-U04-VOC-drifan -->
 
@@ -97,7 +97,7 @@ The ordinary Class I series is **ī : ā : i : i**. The long ī remains in the s
 | snīðan | cut | snāð | snidon | sniden |
 | wrēon | cover; clothe | wrāh | wrigon | wrigen |
 
-¹ The infinitive and participle are supplied citations in every principal-part table. The two middle columns identify finite preterite stems; their person assignments are given below.
+¹ Use the first and last columns for reference throughout. The two middle columns give the preterite stems.
 
 <!-- teaching: NEW-U04-PAR-drifan -->
 
@@ -152,6 +152,66 @@ In rīdan and wrītan, the selected present second singular ends in -tst and the
 <!-- teaching: NEW-U04-GRAM-CONTRACT-I -->
 
 Wrēon has a contracted present: wrēo, wrīhst, wrīhð, wrēoð. Its preterite uses wrāh beside plural-based wrige and wrigon. The h/g contrast is part of this pattern. The table selects its Class I series; documented analogical Class II forms are not mixed into that selection. See source note 2.
+
+### Principal parts — P1
+
+**P1.**
+
+<!-- item: NEW-U04-P01 -->
+
+Consult the entry for drīfan. Name the four positions in order. In which two can you identify a tense and number? Which forms are supplied for reference?
+
+<!-- teaching: NEW-U04-GRAM-DIRECT-OBJECTS -->
+
+<!-- teaching: NEW-U04-GRAM-INTRANSITIVE-ACTIONS -->
+
+Rīdan “ride” may stand alone. With drīfan “drive” put the animal or person driven in the accusative.
+
+<!-- example: NEW-U04-EXAMPLE-01 -->
+
+Ic drīfe ðā nīetenu.
+
+I drive the cattle.
+
+Nīetenu is the accusative plural object. The singular first-person subject takes drīfe.
+
+### Class I — A1–A6
+
+**A1.**
+
+<!-- item: NEW-U04-A01 -->
+
+Give the complete selected present and preterite indicative of drīfan. Label all three persons in the singular and plural even where forms coincide.
+
+**A2.**
+
+<!-- item: NEW-U04-A02 -->
+
+With rīdan and wrītan give the present for “I”, “you” (one) and “he”. Put the first two forms of each verb in the past. Then give the past for “they”. Where do the dental endings obscure the difference between the stems?
+
+**A3.**
+
+<!-- item: NEW-U04-A03 -->
+
+Give the forms of rīsan and snīðan for “you” (one) and “he” in the present. Which verb leaves the person in doubt? Now give the past for one addressee and for “they”. Where does ð change to d?
+
+**A4.**
+
+<!-- item: NEW-U04-A04 -->
+
+Give the complete selected present and preterite indicative of wrēon. Keep its contracted present forms distinct from its preterite stems.
+
+**A5.**
+
+<!-- item: NEW-U04-A05 -->
+
+Translate “I rode. You rode. He rode. We rode.” Address one person in the second sentence. Then give the four corresponding present-tense sentences.
+
+**A6.**
+
+<!-- item: NEW-U04-A06 -->
+
+In the sentence about the cattle change “I” successively to “we”, “you” (one) and “he”. Keep the object. Then put all four sentences in the past, beginning with “I”. Which two subjects now have the same verb?
 
 ### Class II
 
@@ -254,6 +314,44 @@ Drēogan selects drīegst/drīegð in the present; drīehst/drīehð are documen
 
 Tēon “draw, pull” is the contracted Class II verb here. Its present is tēo, tīehst, tīehð, tēoð; the preterite has tēah beside tuge and tugon. Its similar infinitive ending does not give it the Class I preterite of wrēon. The meaning identifies the assigned verb; no other homographic verb is included.
 
+### Class II — B1–B6
+
+**B1.**
+
+<!-- item: NEW-U04-B01 -->
+
+Give the complete selected present and preterite indicative of bēodan. Identify the present forms whose vowel differs from that of the infinitive citation.
+
+**B2.**
+
+<!-- item: NEW-U04-B02 -->
+
+Give the forms of būgan for “I”, “you” (one) and “he” in the present. Give the past for “you” (one) and “they”. Compare the two present vowels with those of bēodan.
+
+**B3.**
+
+<!-- item: NEW-U04-B03 -->
+
+Give the forms of cēosan for “you” (one) and “he” in the present. Can the verb alone tell you which is meant? Give the past for “I”, “you” (one) and “they”. Where do you need r?
+
+**B4.**
+
+<!-- item: NEW-U04-B04 -->
+
+With sēoðan and drēogan give the present forms for “you” (one) and “he”. Give the past for “I”, “you” (one) and “they”. In which verb does the change of subject bring a change of stem consonant?
+
+**B5.**
+
+<!-- item: NEW-U04-B05 -->
+
+Give the complete selected present and preterite indicative of tēon, “draw”. Use the Class II verb assigned in this unit.
+
+**B6.**
+
+<!-- item: NEW-U04-B06 -->
+
+For each meaning, “cover” and “draw”, give the verb for “I” in the present and past. In the past change “I” to “you” (one), then to “they”. Consult the entries for wrēon and tēon. How can you tell the classes apart?
+
 ## 4. Class III
 
 <!-- teaching: NEW-U04-GRAM-CLASS-III-NASAL -->
@@ -332,7 +430,7 @@ Metathesis is a change in the order of sounds. In the berstan family, r and the 
 | --- | --- | --- | --- | --- |
 | bindan | bind; tie | band | bundon | bunden |
 | helpan | help | healp | hulpon | holpen |
-| gieldan | yield | geald | guldon | golden |
+| gieldan | pay, render (tribute) | geald | guldon | golden |
 | weorpan | throw | wearp | wurpon | worpen |
 | berstan | burst | bærst | burston | borsten |
 | weorðan | become | wearð | wurdon | worden |
@@ -429,7 +527,51 @@ Findan has selected present fintst/fint. Its first singular preterite is **fand*
 
 <!-- teaching: NEW-U04-GRAM-PREFIXED-INTRANSITIVE -->
 
-Tōberstan “break up, go to pieces” follows berstan; forweorðan “perish” follows weorðan. Both are used intransitively in the source reading: the ship breaks up and the companions perish. Their complete forms and whole-word meanings are learned separately. The prefixes do not by themselves supply a general rule for creating other verbs or predicting their meanings. Forwierðst is valid beside selected forwierst.
+Tōberstan “break up, go to pieces” follows berstan. Forweorðan “perish” follows weorðan. Neither takes an object in the reading. Learn each whole verb with its meaning. Forwierðst is also found beside forwierst.
+
+### Class III — C1–C7
+
+**C1.**
+
+<!-- item: NEW-U04-C01 -->
+
+Give the complete selected present and preterite indicative of bindan. Explain the selected second- and third-person singular present forms.
+
+**C2.**
+
+<!-- item: NEW-U04-C02 -->
+
+Choose between helpan and gieldan for “help” and “pay tribute”. Give just the verb forms for “you” (one) and “he” in the present. Give the past for “I”, “you” (one) and “they”. Which verb changes its vowel within the present?
+
+**C3.**
+
+<!-- item: NEW-U04-C03 -->
+
+Give the forms of weorpan and berstan for “you” (one) and “he” in the present. Give the past for “I”, “you” (one) and “they”. Which two present forms coincide? Compare the vowels before r in the singular past.
+
+**C4.**
+
+<!-- item: NEW-U04-C04 -->
+
+Give the complete selected present and preterite indicative of weorðan. Identify the cells with ð and those with d.
+
+**C5.**
+
+<!-- item: NEW-U04-C05 -->
+
+Give the complete selected present and preterite indicative of findan. State the ordinary third-person singular preterite selected here and its documented alternative. Then give the second- and third-person singular present and plural preterite of winnan.
+
+**C6.**
+
+<!-- item: NEW-U04-C06 -->
+
+Give the forms of drincan and singan for “you” (one) and “he” in the present. Give the past for “I”, “you” (one) and “they”. Which Class III pattern accounts for the vowels?
+
+**C7.**
+
+<!-- item: NEW-U04-C07 -->
+
+Give the complete selected present and preterite indicative of tōberstan and forweorðan. Identify the base pattern used by each, and give the separately learned meaning of each whole verb.
 
 ## 5. Complete recognition references
 
@@ -482,6 +624,34 @@ Bregdan loses g and lengthens the vowel in selected brītst/brītt; brīt is als
 
 Fēolan has the exceptional selected present filhst/filhð beside fēole/fēolað. Its preterite uses fealh, fulge and fulgon; fǣlon is a documented plural alternative. The participle citation is Cook’s folen. Wright records folgen and fōlen separately. Preserve these distinctions rather than adding or removing a length mark. This complete reference combines the sources described in note 3.
 
+### Reference — C8
+
+**C8.**
+
+<!-- item: NEW-U04-C08 -->
+
+Consult the complete reference tables of bregdan and fēolan. Identify their third-person singular present and plural preterite entries and the special changes noted with them. These are recognition reference forms.
+
+### Principal parts and tense — P2–P4
+
+**P2.**
+
+<!-- item: NEW-U04-P02 -->
+
+From the third principal parts of rīdan, bēodan and bindan form the past for a single addressee. Give the class of each verb. What replaces the plural ending?
+
+**P3.**
+
+<!-- item: NEW-U04-P03 -->
+
+A fragment has only drāf. What can you tell about its subject? Give every possibility for person and number. Repeat with drifon. Can you do the same with drifen? Explain.
+
+**P4.**
+
+<!-- item: NEW-U04-P04 -->
+
+Compare ðū ride and ðū hīerdest. Give the person, number and tense of each verb, and explain the different formation of their preterites.
+
 ## 6. Four nouns
 
 <!-- teaching: NEW-U04-GRAM-NEW-NOUNS -->
@@ -531,21 +701,25 @@ Fēolan has the exceptional selected present filhst/filhð beside fēole/fēola�
 
 Scip has a short stem syllable and therefore nominative/accusative plural scipu. The initial sc does not make the vowel syllable heavy: both consonants precede the vowel. Wind and strand retain their ordinary strong masculine stems. Gefēra has the weak oblique singular and nominative/accusative plural gefēran, but genitive plural gefērena and dative plural gefērum. The same written form gefēran can have several analyses; its clause supplies the choice.
 
+### Nouns — N1–N2
+
+**N1.**
+
+<!-- item: NEW-U04-N01 -->
+
+Give the nominative, genitive, dative and accusative singular and plural of scip and wind. Explain their different nominative and accusative plural endings.
+
+**N2.**
+
+<!-- item: NEW-U04-N02 -->
+
+Give the nominative, genitive, dative and accusative singular and plural of strand and gefēra. Explain why gefēran alone does not identify a unique case and number.
+
 ## 7. Ordinary clauses
 
-<!-- teaching: NEW-U04-GRAM-DIRECT-OBJECTS -->
+Bindan takes the being bound as its accusative object, cēosan and findan the person or thing chosen or found, and drincan the liquid drunk. Compare the object of drīfan in §3.
 
-The following selected uses take an **accusative object**: drīfan with the being driven, bindan with the being bound, cēosan with the person or thing chosen, findan with the person or thing found, and drincan with the liquid drunk. The verb’s particular use determines its construction. These object patterns do not follow merely from membership in a strong class.
-
-The eight examples in this section are newly composed teaching material. The other verbs in the tables may be practised as labelled finite forms without assuming additional object or complement constructions.
-
-<!-- example: NEW-U04-EXAMPLE-01 -->
-
-Ic drīfe ðā nīetenu.
-
-I drive the cattle.
-
-Nīetenu is the accusative plural object. The singular first-person subject takes drīfe.
+Learn the construction with each meaning. Where a question calls for verb forms alone, give only those forms.
 
 <!-- example: NEW-U04-EXAMPLE-03 -->
 
@@ -563,9 +737,7 @@ The companion drank water.
 
 The companion is the subject; wæter is the accusative object. Dranc is the third singular preterite.
 
-<!-- teaching: NEW-U04-GRAM-INTRANSITIVE-ACTIONS -->
-
-Rīdan “ride” and singan “sing” may stand without a nominal object. A familiar adverb may qualify the action. Riding here has its ordinary horseback sense; these clauses introduce no direction or means phrase.
+Like rīdan, singan may stand without an object. An adverb may qualify either action.
 
 <!-- example: NEW-U04-EXAMPLE-02 -->
 
@@ -585,7 +757,7 @@ The dual subject takes the plural preterite sungon. Wel qualifies the singing.
 
 <!-- teaching: NEW-U04-GRAM-HELPAN-DATIVE -->
 
-The selected construction of **helpan** puts the recipient of help in the **dative**. A person or another being helped can occupy this position. The genitive also occurs with this verb; it is valid Old English but differs from the dative construction requested here. The use with birds in the cumulative practice is an ordinary application of the same helping sense.
+Give the person or creature helped by **helpan** in the **dative**. A genitive construction also occurs. Use the dative in these exercises.
 
 <!-- example: NEW-U04-EXAMPLE-05 -->
 
@@ -597,7 +769,7 @@ Męnn is dative singular, marked also by ðǣm. It is the recipient of help, not
 
 <!-- teaching: NEW-U04-GRAM-BECOME-PREDICATE -->
 
-Ordinary **weorðan** means “become”. Its predicate adjective is nominative and agrees with the subject in gender and number, as a predicate with the copula does. This ordinary use is distinct from the passive expressions previously supplied in readings.
+With **weorðan** “become”, use a nominative predicate adjective agreeing with the subject in gender and number. Compare the same agreement with “be”. The passive phrases in earlier readings were supplied separately.
 
 <!-- example: NEW-U04-EXAMPLE-06 -->
 
@@ -609,7 +781,7 @@ Glæd is strong masculine nominative singular, agreeing with gefēra. Wearð is 
 
 <!-- teaching: NEW-U04-GRAM-SIMPLE-NEGATION -->
 
-Place **ne** before the noncontracting strong finite forms used here, just as before the ordinary weak forms already learned. The form of the verb otherwise keeps its person, number and tense. Contracted negative copulas and other negative systems are not part of this rule.
+Put **ne** immediately before the strong verbs used here. Keep the same person, number and tense.
 
 <!-- example: NEW-U04-EXAMPLE-07 -->
 
@@ -619,175 +791,9 @@ I do not find the ship.
 
 Ne negates the first singular present finde. The object remains accusative.
 
-## 8. Practice
+## 8. Practice in sentences
 
-All exercises in this unit are new teaching material. Principal-part citations and the two reference paradigms remain available where the prompt calls for them. Other production tasks use the selected forms and the ordinary constructions taught above.
-
-### Principal parts — P1–P4
-
-**P1.**
-
-<!-- item: NEW-U04-P01 -->
-
-The printed entry gives drīfan, drāf, drifon, drifen. Label the four principal-part positions. Which two entries are finite indicative forms, and which two are nonfinite citations?
-
-**P2.**
-
-<!-- item: NEW-U04-P02 -->
-
-Using the printed principal-part table, identify the strong class of rīdan, bēodan and bindan. For each verb give the second-person singular preterite and state which principal-part stem it uses.
-
-**P3.**
-
-<!-- item: NEW-U04-P03 -->
-
-Give every person and number represented by the finite forms drāf and drifon in the selected indicative paradigm. Explain why the supplied citation drifen is not another person of that paradigm.
-
-**P4.**
-
-<!-- item: NEW-U04-P04 -->
-
-Compare ðū ride and ðū hīerdest. Give the person, number and tense of each verb, and explain the different formation of their preterites.
-
-### Class I — A1–A6
-
-**A1.**
-
-<!-- item: NEW-U04-A01 -->
-
-Give the complete selected present and preterite indicative of drīfan. Label all three persons in the singular and plural even where forms coincide.
-
-**A2.**
-
-<!-- item: NEW-U04-A02 -->
-
-For rīdan and wrītan, give the first-, second- and third-person singular present, then the first- and second-person singular preterite and the plural preterite. Explain the selected present dental forms.
-
-**A3.**
-
-<!-- item: NEW-U04-A03 -->
-
-For rīsan and snīðan, give the second- and third-person singular present and the second-person singular and plural preterite. Identify the consonant change in snīðan.
-
-**A4.**
-
-<!-- item: NEW-U04-A04 -->
-
-Give the complete selected present and preterite indicative of wrēon. Keep its contracted present forms distinct from its preterite stems.
-
-**A5.**
-
-<!-- item: NEW-U04-A05 -->
-
-Translate “I rode. You rode. He rode. We rode.” Address one person in the second sentence. Then give the four corresponding present-tense sentences.
-
-**A6.**
-
-<!-- item: NEW-U04-A06 -->
-
-With drīfan, give the present forms agreeing with ic, wē, ðū and hē. Then give the corresponding preterite forms. Keep the person and number of each subject unchanged.
-
-### Class II — B1–B6
-
-**B1.**
-
-<!-- item: NEW-U04-B01 -->
-
-Give the complete selected present and preterite indicative of bēodan. Identify the present forms whose vowel differs from that of the infinitive citation.
-
-**B2.**
-
-<!-- item: NEW-U04-B02 -->
-
-For būgan, give the first-, second- and third-person singular present and the second-person singular and plural preterite. Contrast its present vowel change with bēodan.
-
-**B3.**
-
-<!-- item: NEW-U04-B03 -->
-
-For cēosan, give the second- and third-person singular present, the first- and second-person singular preterite and the plural preterite. Explain where the selected s and r occur.
-
-**B4.**
-
-<!-- item: NEW-U04-B04 -->
-
-For sēoðan and drēogan, give the second- and third-person singular present, the first- and second-person singular preterite and the plural preterite. Keep the two verbs’ consonant patterns distinct.
-
-**B5.**
-
-<!-- item: NEW-U04-B05 -->
-
-Give the complete selected present and preterite indicative of tēon, “draw”. Use the Class II verb assigned in this unit.
-
-**B6.**
-
-<!-- item: NEW-U04-B06 -->
-
-Compare the assigned wrēon and tēon tables. Give each verb’s first-person singular present, first-person singular preterite, second-person singular preterite and plural preterite. Explain why the similar infinitive endings do not make them members of the same strong class.
-
-### Class III — C1–C8
-
-**C1.**
-
-<!-- item: NEW-U04-C01 -->
-
-Give the complete selected present and preterite indicative of bindan. Explain the selected second- and third-person singular present forms.
-
-**C2.**
-
-<!-- item: NEW-U04-C02 -->
-
-For helpan and gieldan, give the second- and third-person singular present, the first- and second-person singular preterite and the plural preterite. Preserve each verb’s selected stem vowels.
-
-**C3.**
-
-<!-- item: NEW-U04-C03 -->
-
-For weorpan and berstan, give the second- and third-person singular present, the first- and second-person singular preterite and the plural preterite. Explain the difference between their first preterite stems.
-
-**C4.**
-
-<!-- item: NEW-U04-C04 -->
-
-Give the complete selected present and preterite indicative of weorðan. Identify the cells with ð and those with d.
-
-**C5.**
-
-<!-- item: NEW-U04-C05 -->
-
-Give the complete selected present and preterite indicative of findan. State the ordinary third-person singular preterite selected here and its documented alternative. Then give the second- and third-person singular present and plural preterite of winnan.
-
-**C6.**
-
-<!-- item: NEW-U04-C06 -->
-
-For drincan and singan, give the second- and third-person singular present, the first- and second-person singular preterite and the plural preterite. State which Class III pattern they follow.
-
-**C7.**
-
-<!-- item: NEW-U04-C07 -->
-
-Give the complete selected present and preterite indicative of tōberstan and forweorðan. Identify the base pattern used by each, and give the separately learned meaning of each whole verb.
-
-**C8.**
-
-<!-- item: NEW-U04-C08 -->
-
-Consult the complete reference tables of bregdan and fēolan. Identify their third-person singular present and plural preterite entries and the special changes noted with them. These are recognition reference forms.
-
-### Nouns — N1–N3
-
-**N1.**
-
-<!-- item: NEW-U04-N01 -->
-
-Give the nominative, genitive, dative and accusative singular and plural of scip and wind. Explain their different nominative and accusative plural endings.
-
-**N2.**
-
-<!-- item: NEW-U04-N02 -->
-
-Give the nominative, genitive, dative and accusative singular and plural of strand and gefēra. Explain why gefēran alone does not identify a unique case and number.
+Use the constructions of §§3 and 7. Keep the distinction between a direct object and the recipient of help.
 
 **N3.**
 
@@ -807,7 +813,7 @@ Translate “The companions choose the small dwelling. We choose the great ship.
 
 <!-- item: NEW-U04-D02 -->
 
-Translate “The man found the good man’s ship. He bound the animal.” Put the limiting genitive before its head noun.
+Translate “The man found the good man’s ship. He bound the animal.” The finder binds the animal. Put the limiting genitive before its head noun.
 
 **D3.**
 
@@ -819,13 +825,13 @@ Translate “We two drank the water, and you two sang well.” Retain both dual 
 
 <!-- item: NEW-U04-D04 -->
 
-Change the subjects to the corresponding plurals and make the verbs agree: Se mann bint ðæt dēor. Se fugol singð wel. Keep the object of the first sentence singular.
+Make both subjects plural and change the verbs to agree. Keep the animal singular. (a) Se gefēra bint ðæt dēor. (b) Se fugol singð wel.
 
 **D5.**
 
 <!-- item: NEW-U04-D05 -->
 
-Change Ic rīde wīde and finde ān hof to the preterite. Preserve the first-person subject, the object and the coordination.
+Put Ic rīde wīde and finde ān hof in the past. Retain the single subject and the same object. Which of the two verbs has a different usual form with “he” in the past?
 
 **D6.**
 
@@ -837,7 +843,7 @@ Here hē and the companion are different people. Change Hē sang wel, and se gef
 
 <!-- item: NEW-U04-D07 -->
 
-Translate “The companion became glad. The companions become glad.” Explain the case and number of the predicate adjectives.
+Translate “The companion becomes glad. The companions became glad.” Put the second statement in the present. In which change does the adjective alter? Give its case and number each time.
 
 **D8.**
 
@@ -861,7 +867,7 @@ Translate “You did not drink the water. You drink water.” Address one person
 
 <!-- teaching: NEW-U04-GRAM-PAST-NARRATION -->
 
-This account is newly composed. The two companions are the two men of the account; one speaks to the other at the end. Its preterites narrate the successive actions. The quotation shifts to present statements and to the speaker’s first person and addressee’s second person.
+In the following account each preterite carries the story forward or describes a past state. The two companions are men. At the end one speaks to the other. Notice the change of tense in his words.
 
 <!-- composition: NEW-U04-TEXT-COMPANIONS-01 -->
 
@@ -879,7 +885,7 @@ Translate the complete new account “Two companions choose a dwelling”. Prese
 
 <!-- item: NEW-U04-L02 -->
 
-List the strong finite verbs in the account. Give each verb’s headword, class, person, number and tense.
+Find the strong finite verbs in the account. Use §§3–4 for the headwords. Give the class, person, number and tense of each occurrence.
 
 **L3.**
 
@@ -907,7 +913,7 @@ Replace the closing quotation with “We have a good dwelling. We sing, and you 
 
 ## 10. Source reading: The shipwreck and the survivor
 
-This original extract from **Apollonius of Tyre** gives a complete storm-to-shore episode. The two Class III forms tōbærst and forwurdon use the systems learned here. The additional words and constructions are supplied in the local help and may be consulted throughout these tasks.
+Read the following passage from **Apollonius of Tyre**. Use the notes throughout. Two of the preterites belong to the prefixed verbs of §4.
 
 **Setting.** Apollonius has embarked for Cyrene. A sudden storm has already disturbed the sea.
 
@@ -943,7 +949,7 @@ The case analyses below apply to the actual phrases. The four supplied preterite
 
 <!-- teaching: NEW-U04-SUPPORT-U04-SRC-HELP02 -->
 
-Cōmon is third-person plural preterite, “came”. Ēastnorðerne means “northeasterly” and is masculine nominative plural, agreeing with windas. The winds are the subject.
+Cōmon is third-person plural preterite, “came”. Ēastnorðerne means “northeasterly”. It agrees with windas.
 
 **se angrīslica sūðwesterna wind him ongēan stōd**
 
@@ -967,7 +973,7 @@ Cōmon is third-person plural preterite, “came”. Ēastnorðerne means “nor
 
 <!-- teaching: NEW-U04-SUPPORT-U04-SRC-HELP03 -->
 
-“The fierce southwest wind stood against them.” Angrīslica “fierce” and sūðwesterna “southwestern” are weak masculine nominative singular after se. Stōd is third-person singular preterite, “stood”. Ongēan follows its dative pronoun him. The guiding interpretation takes him as the preceding northeast winds; its spelling can also be masculine or neuter singular, so the form alone does not settle its reference.
+“The fierce southwest wind stood against them.” Angrīslica and sūðwesterna are weak adjectives after se. Stōd is third-person singular preterite, “stood”. Ongēan follows its dative pronoun him. The preceding winds give a likely reference for him. The same form can be masculine or neuter singular.
 
 **ðæt scip eall**
 
@@ -979,7 +985,7 @@ Cōmon is third-person plural preterite, “came”. Ēastnorðerne means “nor
 
 <!-- teaching: NEW-U04-SUPPORT-U04-SRC-HELP04 -->
 
-“The whole ship; all the ship.” Eall is strong neuter nominative singular and follows the noun phrase. Its morphology remains the recognition material of Unit 3; this whole-ship expression is supplied here.
+“The whole ship.” Eall follows the noun group. Use this expression as given. The forms of eall were for recognition in Unit 3.
 
 **on ðisse ęgeslican hrēohnesse**
 
@@ -997,7 +1003,7 @@ Cōmon is third-person plural preterite, “came”. Ēastnorðerne means “nor
 
 <!-- teaching: NEW-U04-SUPPORT-U04-SRC-HELP05 -->
 
-“In this terrible tempest.” Hrēohnesse is feminine dative singular; ęgeslican “terrible” is weak after the demonstrative. Here on describes the surrounding circumstance in which the ship breaks up.
+“In this terrible tempest.” Hrēohnesse is feminine dative singular. Ęgeslican “terrible” is weak after the demonstrative. On gives the circumstances of the action.
 
 **Apollonius gefēran ealle**
 
@@ -1013,7 +1019,7 @@ Cōmon is third-person plural preterite, “came”. Ēastnorðerne means “nor
 
 <!-- teaching: NEW-U04-SUPPORT-U04-SRC-HELP06 -->
 
-“All Apollonius’s companions.” The first Apollonius is genitive, despite its ending; Cook explicitly identifies its case. Gefēran is nominative plural. Ealle “all” is strong masculine nominative plural and follows the noun. The all-quantifier phrase is supplied, while the noun and its plural agreement use the paradigms already available.
+“All the companions of Apollonius.” Cook identifies the first Apollonius as a genitive. Ealle “all” follows the noun it qualifies. Use this order as given.
 
 **forwurdon tō dēaðe**
 
@@ -1029,7 +1035,7 @@ Cōmon is third-person plural preterite, “came”. Ēastnorðerne means “nor
 
 <!-- teaching: NEW-U04-SUPPORT-U04-SRC-HELP07 -->
 
-“Perished to death”; naturally, “died” or “perished”. Forwurdon is the taught third-person plural preterite. Dēaðe “death” is masculine dative singular. The whole tō phrase gives the endpoint or result and is supplied here.
+Tō dēaðe means literally “to death”. Dēaðe is masculine dative singular. English can express the whole phrase with a single verb. Use §4 for forwurdon.
 
 **Apollonius āna becōm mid sunde**
 
@@ -1095,7 +1101,7 @@ Cōmon is third-person plural preterite, “came”. Ēastnorðerne means “nor
 
 <!-- teaching: NEW-U04-SUPPORT-U04-SRC-HELP10 -->
 
-“There he came up onto the shore.” Ðǣr means “there”; ūpēode is the actual third-person singular preterite, “went/came up”. Apollonius remains the understood subject. Strande is dative singular in the printed expression, even though a natural English translation describes movement.
+Ðǣr means “there”. Ūpēode is third-person singular preterite, “went up, came up”. Strande is dative singular in this phrase, although the English translation describes movement.
 
 ### Source reading — R1–R5
 
@@ -1109,25 +1115,25 @@ Translate the complete source passage “The shipwreck and the survivor”, usin
 
 <!-- item: NEW-U04-R02 -->
 
-Analyse tōbærst and forwurdon: give each whole verb’s headword, class, person, number and tense, and identify its subject in the passage.
+For tōbærst and forwurdon find the whole headword in §4. Give the class, person, number and tense. Which word is the subject of each verb? How does the verb help you decide?
 
 **R3.**
 
 <!-- item: NEW-U04-R03 -->
 
-Using the proper-name note, distinguish the first Apollonius from the second. Explain why gefēran takes plural forwurdon rather than a singular verb.
+Use Cook’s proper-name note to distinguish the two occurrences of Apollonius. Could gefēran here name just one companion? Use the form of the verb as evidence.
 
 **R4.**
 
 <!-- item: NEW-U04-R04 -->
 
-Identify windas, wind, scip, gefēran and strande in their clauses. Give each noun’s case and number; use the supplied phrase notes wherever the construction is new.
+Give the case and number of windas, wind, scip and gefēran. Which verbs confirm your analysis? For strande report the case and number supplied in the notes.
 
 **R5.**
 
 <!-- item: NEW-U04-R05 -->
 
-How does Apollonius reach land, and where does the passage leave him? Explain the contribution of the supplied āna without treating it as an ordinary cardinal “one”.
+How does Apollonius reach land? What does āna add? Who is the unexpressed subject of ūpēode, and where does the passage leave him?
 
 ## 11. Cumulative review
 
@@ -1143,7 +1149,7 @@ Correct the three marked finite forms: Ðū *drāf. Hīe *cēas ðæt scip. Se m
 
 <!-- item: NEW-U04-X02 -->
 
-Write four connected Old English sentences about two companions: they ride, find two ships, choose the small ship, and drink water. Narrate all four actions in the preterite and retain the same two people as subjects.
+You and one companion rode, found two ships, chose the small ship and drank water. Tell your companion what you did together. Write four sentences in the past. Use the pronoun for “we two” in each.
 
 **X3.**
 
@@ -1155,11 +1161,11 @@ Translate “The old companion helps my birds. My birds sing well. We found his 
 
 <!-- item: NEW-U04-X04 -->
 
-Analyse Hē funde, Ðū funde and Hīe fundon. Which finite forms distinguish number? What identifies the different persons in the two singular clauses?
+Supply the selected past form of findan with (a) hē, (b) ðū, (c) hīe “they”. Give person and number in each case. Which distinction can you hear in the verb alone? Which requires the subject?
 
 ## 12. Source and variant notes
 
-1. The principal-part, indicative and stem rules follow Cook, **A First Book in Old English**, §§92–95 and 101–104, printed pp.54–55 and 58–63. The selected tables preserve the edition’s quantities. Full finite cells formed from a checked stem and the ordinary endings are transparent applications of the pattern; the tables do not claim a separate surviving quotation for every person.
+1. The four stems and indicative endings follow Cook, **A First Book in Old English**, §§92–95 and 101–104, pp.53–55 and 58–63. The tables apply these endings to the selected stems. In §104, p.61, Cook gives “yield” for gieldan. Compare Fulk §91(c), p.61, and 7.148, p.170, for payment of tribute. For a tree yielding fruit see Cook, **Exercises**, I.6.9 and vocabulary p.68 under “yield”.
 
 2. Wright’s **Old English Grammar** corroborates the selected stem series and recorded alternatives. In particular, its Class III discussion permits first- as well as third-person funde. Its discussion of contracted Class I verbs records analogical movement into Class II; the wrēon table here consistently selects Cook’s Class I pattern. Alternatives in the notes are available for recognition and comparison, not additional independent-recall requirements.
 

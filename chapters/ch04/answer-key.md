@@ -2,20 +2,20 @@
 
 ## Using the key
 
-The models use the lesson's selected forms. A documented alternative can be valid Old English while differing from an explicitly requested selected form. In particular, **findan** has selected first-singular preterite **fand** and third-singular **funde**; first-singular **funde** and third-singular **fand** are also valid. **Helpan** allows a genitive as well as a dative, although the lesson selects the dative construction. Do not confuse a missed target with impossible language.
+The models give the selected forms. Other documented spellings and inflections are possible. Where a particular form is requested, distinguish that choice from the range of valid Old English.
 
-Preserve vowel length and the distinction between **i/ī**, **ie/īe** and **ea/ēa**. The tables label every requested person and number. A column headed “1/2/3pl” includes all three plural persons; dual subjects use these plural forms. Word order may vary when cases, agreement, reference and meaning remain clear. Where a task requests a limiting genitive before its head, a grammatical postposed genitive still misses that positioning request.
+Preserve the distinctions **i/ī**, **ie/īe** and **ea/ēa**. One plural row serves all three persons and both dual subjects. In the form exercises the tables supply the answers in grammatical order.
 
 Infinitive and past participle columns are supplied citations. **Bregdan** and **fēolan** remain recognition references. The source reading's local help remains available; neither its harder verb forms nor its source-only constructions become independent-recall requirements. The answers and translations below are newly prepared models, not Cook's own answer key.
 
-## Principal parts and tense
+## Principal parts — P1
 
 **P1.**
 
 <!-- item: NEW-U04-P01 -->
 <!-- key: KEY-NEW-U04-P01 -->
 
-The four positions are:
+The four positions in the entry for **drīfan** follow.
 
 | Position | Form | Description |
 |---|---|---|
@@ -25,37 +25,6 @@ The four positions are:
 | 4 | drifen | Past participle citation |
 
 **Drāf** and **drifon** are finite indicative forms. **Drīfan** and **drifen** are nonfinite citations; neither identifies a person and number in the indicative. The table does not by itself teach an infinitive clause, perfect or passive. [1]
-
-**P2.**
-
-<!-- item: NEW-U04-P02 -->
-<!-- key: KEY-NEW-U04-P02 -->
-
-| Verb | Class | Second singular preterite | Stem used |
-|---|---|---|---|
-| rīdan | I | ride | rid-, as in ridon |
-| bēodan | II | bude | bud-, as in budon |
-| bindan | III | bunde | bund-, as in bundon |
-
-Each takes the plural-preterite stem plus **-e**. The singular principal parts **rād, bēad, band** do not supply the requested second-person stems. [1]
-
-**P3.**
-
-<!-- item: NEW-U04-P03 -->
-<!-- key: KEY-NEW-U04-P03 -->
-
-**Drāf** is first- or third-person singular preterite indicative. **Drifon** is first-, second- or third-person plural preterite indicative. A dual subject also takes the plural verb form; there is no separate dual ending.
-
-**Drifen** is the supplied past participle. Its **-en** is not another personal ending of the finite paradigm. Do not treat the resemblance to **drifon** as identity of function.
-
-**P4.**
-
-<!-- item: NEW-U04-P04 -->
-<!-- key: KEY-NEW-U04-P04 -->
-
-Both verbs are second-person singular preterite indicative: “you rode” and “you heard.” **Ride** has the short **i** of **ridon**, plus **-e**. The strong verb changes its stem vowel and adds no dental preterite marker. **Hīerdest** is the weak preterite of **hīeran**, with the dental **-d-** and second-singular **-est**.
-
-Quantity matters: preterite **ride** has short **i**, unlike present **rīde**.
 
 ## Class I
 
@@ -95,7 +64,7 @@ Stem-final **d** with **-st** gives **-tst**; **t** with **-st** likewise gives 
 | rīsan | rīst | rīst | rise | rison |
 | snīðan | snīst | snīð | snide | snidon |
 
-In **snīðan**, **ð** changes to **d** in the plural-preterite stem and therefore in **snide** and **snidon**. The first/third singular **snāð** retains **ð**. This lexical alternation is distinct from the present ending combinations. **Rīsan** retains **s** in the forms shown. Documented third-singular **rīsð** and **snīðð** are valid alternatives to the selected forms. [2]
+With **rīsan**, **rīst** may have either subject. With **snīðan**, distinguish **snīst** from **snīð**. Past **snide** and **snidon** have **d**, where first and third singular **snāð** retain **ð**. [2]
 
 **A4.**
 
@@ -137,7 +106,7 @@ The second singular past uses **ride**, not **rād**. Present **rīt** is a vali
 | ðū | drīfst | drife |
 | hē | drīfð | drāf |
 
-Keep **wē** plural in both tenses. The change to the preterite does not change the subject's person or number, and the second singular requires the plural-based stem.
+After each pair of subject and verb in the table read **ðā nīetenu**. Thus **Wē drīfað ðā nīetenu** becomes **Wē drifon ðā nīetenu**. In the past **ic** and **hē** both take **drāf**. Use the plural stem for **ðū drife**. The original **Ic drīfe ðā nīetenu** is the model.
 
 ## Class II
 
@@ -241,7 +210,7 @@ In selected **bintst**, stem-final **d** combines with **-st** as **-tst**. In *
 | helpan | hilpst | hilpð | healp | hulpe | hulpon |
 | gieldan | gieltst | gielt | geald | gulde | guldon |
 
-**Helpan** has present **e/i**, while **gieldan** has selected **ie** in these present forms. Both have short **ea** in the first/third singular preterite and short **u** in the plural-based forms. The dental contractions in **gieltst/gielt** belong to the present; keep **gulde/guldon** for the plural-based past. [4]
+**Helpan** “help” has **e/i** in the present. **Gieldan** “pay, render” keeps **ie**. Tribute is something paid. Only the verb forms are requested. Both verbs have short **ea** in the first and third singular past and **u** in the second singular and plural. Distinguish present **gieltst/gielt** from past **gulde/guldon**. [4]
 
 **C3.**
 
@@ -253,7 +222,7 @@ In selected **bintst**, stem-final **d** combines with **-st** as **-tst**. In *
 | weorpan | wierpst | wierpð | wearp | wurpe | wurpon |
 | berstan | bierst | bierst | bærst | burste | burston |
 
-The first/third preterite of **weorpan** has short **ea**. The metathesized **berst-** pattern has short **æ**, giving **bærst**. Both use short **u** for the plural-based preterite. The **ie** in **wierpst/wierpð/bierst** is short, unlike Class II **īe**. [4]
+Both present subjects take **bierst**. With **weorpan**, short **ea** precedes **r** in **wearp**. With **berstan**, **æ** precedes **r** in **bærst**. Both have short **u** in the second singular **wurpe, burste** and the plural **wurpon, burston**. [4]
 
 **C4.**
 
@@ -344,6 +313,39 @@ It uses the **weorðan** pattern, including the **ð/d** alternation. **Forwier�
 
 **Fēolan** has a contracted present citation, short **i** with retained **h** in **filhð**, and **g** in plural preterite **fulgon**. Cook also gives plural **fǣlon**. Its complete reference table combines Cook's parts with the dictionary present entries and ordinary finite endings; it is not a verbatim full paradigm printed by Cook. The dictionary's **þ** in **filhþ** is explicitly represented by **ð** here. Cook's supplied participle **folen** remains distinct from Wright's **folgen/fōlen** alternatives. These are supported reference observations, not an unaided production demand. [4, 8]
 
+## Principal parts and tense — P2–P4
+
+**P2.**
+
+<!-- item: NEW-U04-P02 -->
+<!-- key: KEY-NEW-U04-P02 -->
+
+| Verb | Class | Second singular preterite | Stem used |
+|---|---|---|---|
+| rīdan | I | ride | rid-, as in ridon |
+| bēodan | II | bude | bud-, as in budon |
+| bindan | III | bunde | bund-, as in bundon |
+
+In each verb replace **-on** by **-e**. The stem comes from the plural preterite. Compare the different singular stems in **rād, bēad, band**. [1]
+
+**P3.**
+
+<!-- item: NEW-U04-P03 -->
+<!-- key: KEY-NEW-U04-P03 -->
+
+**Drāf** is first- or third-person singular preterite indicative. **Drifon** is first-, second- or third-person plural preterite indicative. A dual subject also takes the plural verb form; there is no separate dual ending.
+
+**Drifen** is the supplied past participle. Its **-en** is not another personal ending of the finite paradigm. Do not treat the resemblance to **drifon** as identity of function.
+
+**P4.**
+
+<!-- item: NEW-U04-P04 -->
+<!-- key: KEY-NEW-U04-P04 -->
+
+Both verbs are second-person singular preterite indicative: “you rode” and “you heard.” **Ride** has the short **i** of **ridon**, plus **-e**. The strong verb changes its stem vowel and adds no dental preterite marker. **Hīerdest** is the weak preterite of **hīeran**, with the dental **-d-** and second-singular **-est**.
+
+Quantity matters: preterite **ride** has short **i**, unlike present **rīde**.
+
 ## Nouns
 
 **N1.**
@@ -401,7 +403,7 @@ Both subjects are plural and require **cēosað**. The things chosen are accusat
 
 **Se mann funde ðæs gōdan mannes scip. Hē band ðæt dēor.**
 
-**Se mann** is the finder and binder. **Ðæs gōdan mannes** identifies the ship's owner and precedes **scip**, the accusative object. **Hē** continues the first man's reference; **ðæt dēor** is the singular accusative object of **band**. Third-singular **fand** is a valid alternative to selected **funde**. Postposing the limiting genitive would miss this task's positioning request even if the sentence remained grammatical.
+**Se mann** found the ship and **hē** refers to this finder. **Ðæs gōdan mannes** identifies the owner and precedes the accusative object **scip**. A postposed genitive would miss the requested order. Third singular **fand** is also valid. The object of **band** is accusative singular. Both **ðæt dēor** and **ðæt nīeten** mean “the animal”.
 
 **D3.**
 
@@ -417,9 +419,9 @@ Both subjects are plural and require **cēosað**. The things chosen are accusat
 <!-- item: NEW-U04-D04 -->
 <!-- key: KEY-NEW-U04-D04 -->
 
-**Ðā męnn bindað ðæt dēor. Ðā fuglas singað wel.**
+**Ðā gefēran bindað ðæt dēor. Ðā fuglas singað wel.**
 
-Only the subjects become plural: **męnn** and **fuglas**, with plural **bindað/singað**. **Ðæt dēor** remains the singular object. Its noun spelling alone could also occur in the plural, but the unchanged article **ðæt** marks the intended singular phrase.
+The subjects **gefēran** and **fuglas** take the plural verbs **bindað** and **singað**. The animal remains singular. **Ðæt** marks the number of **dēor** here.
 
 **D5.**
 
@@ -428,7 +430,7 @@ Only the subjects become plural: **męnn** and **fuglas**, with plural **bindað
 
 **Ic rād wīde and fand ān hof.**
 
-The shared subject **ic** governs both first-singular preterites. **Ān hof** remains the accusative object of “found”; **wīde** modifies the riding. **Funde** is a documented first-singular alternative to selected **fand**, so it is not inherently ungrammatical.
+The single subject **ic** governs **rād** and **fand**. **Ān hof** remains an accusative object and **wīde** modifies the riding. With **hē**, **rād** stays the same but the usual form of **findan** is **funde**. Third singular **fand** and first singular **funde** also occur. [4]
 
 **D6.**
 
@@ -444,9 +446,9 @@ The shared subject **ic** governs both first-singular preterites. **Ān hof** re
 <!-- item: NEW-U04-D07 -->
 <!-- key: KEY-NEW-U04-D07 -->
 
-**Se gefēra wearð glæd. Ðā gefēran weorðað glade.**
+**Se gefēra wierð glæd. Ðā gefēran wurdon glade. Ðā gefēran weorðað glade.**
 
-The predicates agree with their subjects: **glæd** is strong masculine nominative singular; **glade** is strong masculine nominative plural. The subject's article does not make the separate predicate adjective weak. **Wearð/weorðað** mean “became/become”; there is no passive participle here. [6]
+The predicate is nominative throughout. With one companion use masculine singular **glæd**, with several masculine plural **glade**. Changing only the tense replaces **wurdon** by **weorðað** and leaves **glade** unchanged. A weak ending after the subject’s article would be misplaced here.
 
 **D8.**
 
@@ -574,7 +576,7 @@ This translation is independently prepared from the exact Old English passage. T
 | tōbærst | tōberstan | III | Third singular | Preterite indicative | ðæt scip eall, the whole ship |
 | forwurdon | forweorðan | III | Third plural | Preterite indicative | Apollonius gefēran ealle, all Apollonius's companions |
 
-The ship “broke apart”; the companions “perished.” Neither clause has a direct object. Give the whole prefixed headword, preserving its separately learned meaning.
+Singular **tōbærst** goes with **scip**. Plural **forwurdon** requires a plural subject, **gefēran**. Its ending alone would also allow several singular cases. The ship broke apart and the companions perished. Neither verb has a direct object. Give the complete prefixed headwords.
 
 **R3.**
 
@@ -605,7 +607,7 @@ The first **Apollonius**, before **gefēran**, is genitive: “Apollonius's comp
 <!-- item: NEW-U04-R05 -->
 <!-- key: KEY-NEW-U04-R05 -->
 
-He reaches Pentapolis, the Cyrenian land, **by swimming**, and the passage leaves him **on the shore**. The supplied **mid sunde** expresses the means; **sunde** is a dative noun, not an infinitive.
+Apollonius reaches Pentapolis **by swimming**. The phrase **mid sunde** gives the means. The second **Apollonius** is the subject of **becōm** and remains the subject of **ūpēode** after **and**. The account leaves him **on the shore**.
 
 **Āna** means “alone”: Apollonius survives without the companions, who have all perished. It is the supplied weak masculine nominative singular form in this particular sense, not simply a count of “one Apollonius.”
 
@@ -631,11 +633,11 @@ The two first clauses stay past, and the third stays present. Documented **binde
 
 One model:
 
-**Twēgen gefēran ridon. Hīe fundon twā scipu. Hīe curon ðæt lȳtle scip. Hīe druncon wæter.**
+**Wit ridon. Wit fundon twā scipu. Wit curon ðæt lȳtle scip. Wit druncon wæter.**
 
-Essential meaning: the same two companions rode, found two ships, chose the small ship, and drank water, in that order. All four actions are narrated with plural preterites. **Twā scipu** is accusative plural; **ðæt lȳtle scip** is accusative singular with the weak adjective after the article.
+“We two rode. We found two ships. We chose the small ship. We drank water.” The speaker includes the person addressed. The dual **wit** takes a plural verb each time. The form **twā** agrees with neuter accusative plural **scipu**.
 
-This is an open composition. Repeating the subject noun phrase instead of using **hīe**, or choosing another clear word order within the taught constructions, is acceptable. Require the four connected past actions, two consistent subjects and the stated objects, not one mandatory string. A singular verb, a present verb, or the choice of both ships would change a requested meaning.
+Other word orders are possible. Keep the same pair throughout, the four past actions in order and the change from two ships to one. **Wē** would give a plural subject but would miss the requested dual.
 
 **X3.**
 
@@ -661,17 +663,17 @@ The model uses the taught dative **helpan** construction. A documented genitive 
 | Ðū funde. | Second-person singular preterite indicative | You, one person, found. |
 | Hīe fundon. | Third-person plural preterite indicative | They found. |
 
-**Funde** versus **fundon** distinguishes singular from plural in these clauses. The identical singular finite form does not distinguish the two persons: **hē** marks third person and **ðū** second person. The additional documented first-singular use of **funde** reinforces the point that the form alone does not identify a unique person. **Fundon** likewise admits all three plural persons, with **hīe** selecting the third here.
+The verb distinguishes singular **funde** from plural **fundon**. The two singular subjects distinguish third person from second. With **hē**, **fand** is also possible. First singular **funde** is attested as well. The ending of **fundon** alone allows any plural person. [4]
 
 ## Source notes
 
-[1] Cook, **A First Book in Old English**, second edition (1895), §§92–95, printed pp.54–55 / PDF70–71: four stems, finite indicative endings, the plural-based second-singular preterite and the special word-order condition for present plural **-e**. The ordinary subject-before-verb models here retain **-að** where prescribed.
+[1] Cook, **A First Book in Old English**, second edition (1895), §§92–95, printed pp.53–55 / PDF69–71: four stems, finite indicative endings, the plural-based second-singular preterite and the special word-order condition for present plural **-e**. The ordinary subject-before-verb models here retain **-að** where prescribed.
 
 [2] Cook §§101–102, printed pp.58–60 / PDF74–76, with consonant rules §§28–37, pp.22–25 / PDF38–41. Wright and Wright, **Old English Grammar**, second edition (1914), §§491–492, p.255 / PDF275, corroborates the Class I stem relationships and contractions.
 
 [3] Cook §103, printed pp.60–61 / PDF76–77. Wright §§493–496, pp.256–257 / PDF276–277, records the Class II alternatives. Cook also permits **ī** for **īe**; the models keep the selected **īe** spellings.
 
-[4] Cook §104, printed pp.61–63 / PDF77–79. Wright §§497–502, pp.257–259 / PDF277–279, supplies the cited exceptional variants, including first-singular **funde**. A rule-derived finite cell is not a claim that every cell is individually printed in a source.
+[4] Cook §104, printed pp.61–63 / PDF77–79. Wright §§497–502, pp.257–259 / PDF277–279, supplies the cited exceptional variants, including first-singular **funde**. A rule-derived finite cell is not a claim that every cell is individually printed in a source. For **gieldan** “pay, render (tribute)” see Fulk §91(c), p.61 / PDF73, 7.148, p.170 / PDF182 and vocabulary p.278 / PDF290.
 
 [5] Cook §§43, 47, 53, printed pp.28, 32, 37 / PDF44, 48, 53; dictionary entries **scip**, p.311 / PDF327, **wind**, p.322 / PDF338, **strand**, p.314 / PDF330, and **ge-fēra**, p.291 / PDF307. The full noun tables apply these class patterns to the checked lexical entries.
 

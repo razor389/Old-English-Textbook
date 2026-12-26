@@ -1,10 +1,16 @@
 # Status
 
-## Practice revision · 26 December 2026
+## Unit 4 · 26 December 2026
+
+The [Learner’s Book](typesetting/full-book/book.pdf) and [Answer Key](typesetting/full-book/answer-key.pdf) now include [Unit 4 on strong verbs I–III](docs/revisions/strong-verbs-2026-12/README.md). The learner unit occupies printed pp. 89–110 and the key pp. 55–72. All later units start on their earlier pages. Both glossaries distinguish *gieldan* “pay, render (tribute)” from the use of “yield” for fruit in Cook I.6.9.
+
+The [independent review](docs/revisions/strong-verbs-2026-12/ch04-review.md) covers 52 tasks and 40 standalone pages. The [glossary review](docs/revisions/strong-verbs-2026-12/lexical-review.md) covers the sources and all 18 changed dictionary pages. The [volume review](typesetting/full-book/strong-verbs-2026-12-export-review.json) records 1,414 exact component matches and all 501 numerical index links. The [book boundary](book/preservation.json) records 20 changes since `9911be0`. The remaining exercise-order flag is Unit 7 I.7.17.
+
+## Practice revision at 9911be0 · 26 December 2026
 
 The [Learner’s Book](typesetting/full-book/book.pdf) and [Answer Key](typesetting/full-book/answer-key.pdf) now include the [revised Units 2 and 3](docs/revisions/practice-2026-12/README.md). They keep the previous 971 and 488 pages. The [Unit 2](docs/revisions/practice-2026-12/ch02-review.md) and [Unit 3](docs/revisions/practice-2026-12/ch03-review.md) reviews cover all 131 tasks and 86 standalone pages. All 644 Cook prompts, reading texts and teaching milestones remain unchanged.
 
-The [export review](typesetting/full-book/practice-2026-12-export-review.json) covers 1,413 matching body pages, 501 printed index links to 368 targets, and an independent inspection of the changed pages. The [glossary check](docs/revisions/practice-2026-12/glossary-check.json) covers 1,417 tasks. The 19 current changes to the [book boundary](book/preservation.json) are measured from `28f840f`. The earlier acceptance records below apply to their own checkpoints.
+The [export review](typesetting/full-book/practice-2026-12-export-review.json) covers 1,413 matching body pages, 501 printed index links to 368 targets, and an independent inspection of the changed pages. The [glossary check](docs/revisions/practice-2026-12/glossary-check.json) covers 1,417 tasks. The 19 changes at that checkpoint to the [book boundary](book/preservation.json) are measured from `28f840f`. The earlier acceptance records below apply to their own checkpoints.
 
 ## Editorial audit · 26 December 2026
 

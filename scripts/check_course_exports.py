@@ -163,7 +163,27 @@ def check_table_cells(doc,groups,error):
 
 
 def practice_tables(doc):
-    """Apply the one declared P4 row permutation after checking the original map."""
+    """Apply declared editorial changes after checking the original table map."""
+    if doc['path'] == 'chapters/ch04/student.md':
+        table = doc['tables'][9]
+        block, = table['output_blocks']
+        row = block['rows'][2]
+        if row != ['gieldan', 'yield', 'geald', 'guldon', 'golden']:
+            raise ValueError('Unexpected original gieldan entry')
+        row[1] = 'pay, render (tribute)'
+        block['raw'] = table['revised'] = block['raw'].replace(
+            '| gieldan | yield |', '| gieldan | pay, render (tribute) |')
+        return
+    if doc['path'] == 'chapters/ch04/answer-key.md':
+        # P2 follows C8 in both revised masters. Keep its rendering and
+        # logical cells together when deriving the physical page sequence.
+        if doc['tables'][1]['output_blocks'][0]['headers'][:2] != ['Verb', 'Class']:
+            raise ValueError('Unexpected original principal parts table')
+        for sequence in (doc['tables'], doc['rendering']['tables']):
+            sequence.insert(23, sequence.pop(1))
+        for number, table in enumerate(doc['tables']):
+            table['original_index_zero_based'] = number
+        return
     if doc['path'] != 'chapters/ch02/answer-key.md':
         return
     table = doc['tables'][1]
@@ -188,7 +208,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

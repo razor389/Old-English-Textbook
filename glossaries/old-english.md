@@ -2734,7 +2734,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-gieldan -->
 
-**gieldan** (v. strong); pret. 1 sg. geald; pret. pl. guldon; past ptcp. golden. yield.
+**gieldan** (v. strong); pret. 1 sg. geald; pret. pl. guldon; past ptcp. golden. pay, render (tribute).
 
 <!-- entry: OE-gieman -->
 

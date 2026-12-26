@@ -5284,7 +5284,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-9350872d712a -->
 
-**pay** — **forgieldan** (v.). pay; repay; requite. Dative recipient, accusative thing repaid in the selected frame.
+**pay** — **forgieldan** (v.). pay; repay; requite. Dative recipient, accusative thing repaid in the selected frame. **gieldan** (v.). pay, render (tribute).
 
 <!-- entry: EN-c2e10c20bf46 -->
 
@@ -5884,7 +5884,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-887270d0cbc5 -->
 
-**render** — **dōn** (v.). make; render. Accusative object with agreeing object predicate. **geręccan** (v.). explain; render. **gewyrcean** (v.). make; render. Accusative object with an agreeing predicate noun/adjective.
+**render** — **dōn** (v.). make; render. Accusative object with agreeing object predicate. **geręccan** (v.). explain; render. **gewyrcean** (v.). make; render. Accusative object with an agreeing predicate noun/adjective. **gieldan** (v.). pay, render (tribute).
 
 <!-- entry: EN-2996395f154e -->
 
@@ -8216,7 +8216,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-8bbcba42d48d -->
 
-**yield** — **gieldan** (v.).  **wyrcean** (v.). yield; produce. Accusative fruit in the taught/source expression. Accusative fruit; birð wæstm is a recognized lexical alternative in the key.
+**yield** — **gieldan** (v.). pay, render (tribute). **wyrcean** (v.). yield, produce, with fruit as accusative object. In I.6.9 the key also accepts **birð wæstm**.
 
 <!-- entry: EN-bb0347a468d9 -->
 
