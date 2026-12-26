@@ -1,6 +1,12 @@
 # Status
 
-## Unit 5 · 26 December 2026
+## Unit 6 · 26 December 2026
+
+The [revised Unit 6](docs/revisions/irregular-verbs-2026-12/README.md) occupies printed pp. 137–162 of the [Learner’s Book](typesetting/full-book/book.pdf#page=149) and pp. 95–121 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=99). The 55 differing exercise labels now agree. Practice moves from choosing the verb by meaning to changing the tense, number, speaker or audience. Both readings and all 101 paradigms remain.
+
+The [source review](docs/revisions/irregular-verbs-2026-12/source-review.md) checks Cook against Fulk and the other selected references. The [independent review](docs/revisions/irregular-verbs-2026-12/ch06-review.md) covers all 72 tasks and 53 standalone pages. The [glossary check](docs/revisions/irregular-verbs-2026-12/glossary-check.json) covers 5,591 spellings and 1,417 tasks. The [book boundary](book/preservation.json) records 13 changes since `c2ad677`. The [export receipt](typesetting/full-book/irregular-verbs-2026-12-export-review.json) covers both volumes and all 502 numerical index links. The remaining exercise-order flag concerns Unit 7, Cook I.7.17.
+
+## Unit 5 at c2ad677 · 26 December 2026
 
 The [revised Unit 5](docs/revisions/strong-verbs-ii-2026-12/README.md) occupies printed pp. 111–136 of the [Learner’s Book](typesetting/full-book/book.pdf) and pp. 73–94 of the [Answer Key](typesetting/full-book/answer-key.pdf). The final key page replaces a blank verso. Unit 6 still starts on pp. 137 and 95 respectively.
 

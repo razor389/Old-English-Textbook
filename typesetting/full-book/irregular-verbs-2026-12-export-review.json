@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "revision": "irregular-verbs-2026-12",
+  "status": "accepted",
+  "prior_checkpoint": "c2ad677",
+  "issues": [
+    "oec-9bvw"
+  ],
+  "volumes": {
+    "learner": {
+      "pdf": "typesetting/full-book/book.pdf",
+      "sha256": "c253297b337a0bb4dc90266d68c12903d8daf55d1e24183e9c9d64caf400ccf1",
+      "pages": 971,
+      "front_matter_pages": 12,
+      "index_first_physical": 955
+    },
+    "key": {
+      "pdf": "typesetting/full-book/answer-key.pdf",
+      "sha256": "6a3299932560d7a6eae5d620742e779ba9c56de65e82383c7812fb6413406bfd",
+      "pages": 488,
+      "front_matter_pages": 4,
+      "index_first_physical": null
+    }
+  },
+  "scope": "Unit 6 short labels and practice in changing person, tense and audience, with the same readings, task identifiers and teaching milestones.",
+  "prior_tex_checkout_line_endings": [
+    {
+      "path": "typesetting/ch06/answer-key.tex",
+      "previous_crlf_sha256": "902ca82d7ea6740654e964c0673450d0d4f2572a5584d36639740643909a4b1f",
+      "git_lf_sha256": "2c5f72c8ade6987f917c05bb9a176d7eac588e7930945abbf9d5dd6b8668e736",
+      "current_lf_sha256": "90a92cc0195bf7de359aca2f6f1d6e5b5aca6b93e6dcc5219027d565caba6890"
+    },
+    {
+      "path": "typesetting/ch06/chapter-06.tex",
+      "previous_crlf_sha256": "5fdb79e4620559e0561090823b81ffc987888351e10ff9676cdc7d1f5c5229a1",
+      "git_lf_sha256": "9a7646bc67293dda87b9926160d0bf9266d353517568de67b0110d50f743c2d2",
+      "current_lf_sha256": "3684724f6eeff02c6595e41a2c00adb583447cb9cba3d549ee12c35551ee1125"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "book/contents.json",
+      "sha256": "48e6b758f7fc3759a4ed26a07cd5aa991e0be1303998dd925326545a5a782224"
+    },
+    {
+      "path": "book/proposals/irregular-verbs-components.json",
+      "sha256": "2b9f29eb2bc802556457cf869677a259c4537de0098724ce2541e3e6ed3100b9"
+    },
+    {
+      "path": "book/preservation.json",
+      "sha256": "33f05f79b4b9467abbed705b488749bcdcf4ed6fcd8e93386bb8aec3eb5d8abe"
+    },
+    {
+      "path": "book/grammar-index.json",
+      "sha256": "f346839610b7f5b70e9a15faa3fcac7b07b1ae268424164357887691e447b44f"
+    },
+    {
+      "path": "scripts/render_full_book.py",
+      "sha256": "1ad9dbc584de2abdee6b17293950113ecc33d76a8da62475ec7a33f32e51d208"
+    },
+    {
+      "path": "scripts/check_course_exports.py",
+      "sha256": "8e5d297d8740b0d71515058809a956739d963aacb3f3e403351a99408c385a11"
+    },
+    {
+      "path": "scripts/check_full_book.py",
+      "sha256": "1f11fd3f2f41bb17ebf8cf547de13ce7443763466cae3fb3f222f0157778334e"
+    },
+    {
+      "path": "scripts/build_full_book.py",
+      "sha256": "d6f5988ef118b49b9a448ee1c256d77e00e5d674fb9e7d3da186b9d05253dbb8"
+    },
+    {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "d7ee40b8e14993db095b261ebb609a7dfc723410361adcfc71901a7b59cf6e36"
+    },
+    {
+      "path": "glossaries/exercise-lookup.json",
+      "sha256": "d11498ab72ad5478e1566ce01d82a01c115e98049de09d1b9b0ed621ce4cfd7d"
+    },
+    {
+      "path": "glossaries/coverage.json",
+      "sha256": "b59ad76c55a86729a2a80c4be9faa6704a58364e590b884c5d0cd70fdfe22efd"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/glossary-supplement.json",
+      "sha256": "17416bc27532e11b27ab68636a4c8b9bbaf97eecb7f442c99771ec2bf7bcfc23"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/ch06-edition.json",
+      "sha256": "e28ca0bbd3fb23cc3726da73b3a1ad7bee8c817d979d4c35c0507a8befb3a656"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/ch06-contract.json",
+      "sha256": "8a328f5f236fcb43ab0f0487474f77489771fda6c84d599216de43bfb269a1ab"
+    },
+    {
+      "path": "glossaries/entries.json",
+      "sha256": "74ed9d6ca1da44d538024a495eb6f8d4d7e15ddb743ce9958b62f96ca1fa3438"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "typesetting/full-book/content-map.json",
+      "sha256": "3c4cc4e3a67d6916b4d2cfd724d6e15fbf915e469893dd17fbed4aa7ea4c6cfa"
+    },
+    {
+      "path": "typesetting/full-book/pagination.json",
+      "sha256": "51402cea5bf3f1a54c3e9af56d57e2e2cce50789c7efa846859d9fd80bce5240"
+    },
+    {
+      "path": "typesetting/full-book/text-parity.json",
+      "sha256": "d7a3b4f77a5189b2a678287aebacaa52a8ba4755c502e385336f1cb93d29d026"
+    },
+    {
+      "path": "typesetting/full-book/navigation.json",
+      "sha256": "01f9817cccf9cef3b8b45aaa1b3dda199b0a493f6695c2dabb65f7c06aabb607"
+    },
+    {
+      "path": "typesetting/full-book/index-locations.json",
+      "sha256": "41f18a0e8e1fddda50254564968490d7b01ec69f055fcdf7f7765c1def4be82e"
+    },
+    {
+      "path": "typesetting/full-book/checks.json",
+      "sha256": "b83d3021eb6911ea219f6f1d80d3c7f4c628cd2c37308f3093b6e91bc15d9a91"
+    },
+    {
+      "path": "typesetting/full-book/raster-comparison.json",
+      "sha256": "8e3563b47f10cf126ce98cd28e142c0fab406b30824f4d4c4465a322208dbde8"
+    },
+    {
+      "path": "typesetting/full-book/irregular-verbs-2026-12-proofs.json",
+      "sha256": "a5df2f87005cefb1e45bbebc677016d5ff612964204d000d5fd71f76c3b64f19"
+    },
+    {
+      "path": "typesetting/full-book/strong-verbs-ii-2026-12-proofs.json",
+      "sha256": "1fea1144a400827992eeb6c18c8bf9c653fe0dd32826c2c62f5242d3731c8c74"
+    },
+    {
+      "path": "typesetting/full-book/strong-verbs-ii-2026-12-export-review.json",
+      "sha256": "b76048e30d7b0fa1e59c871e47ef5634420ac17cdf995ab64b11b55c85eb0cc7"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/glossary-check.json",
+      "sha256": "3a13ec3f737c88e46cef0fa2e1160256830a95e3e3a90f7bd9471181df1a0de6"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/ch06-check.json",
+      "sha256": "8d257713d9b159d3e71f9157c883efe1a70d4710582033e67ade34772167eaa7"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/ch06-review.md",
+      "sha256": "ee71fe363c8d61002b1736b6c6c6930fbea9e9e12e93256ba143b2edcab2b5ab"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/source-review.md",
+      "sha256": "0fae3f59c25a376b33ae1fe4f28c0a369f1ca82aa36dfff6093557018909c720"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/curriculum-review.md",
+      "sha256": "1f81b31bf5e0e3029f8deb11b88c97ddd807f17970e5b47edaff8ebe005c4d9d"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/volume-review.md",
+      "sha256": "d719d2d5205a9a89a611f930e484b3c41fbaf8a6fb05a59aec81c493dcded643"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/navigation-review.md",
+      "sha256": "2735f5b874c289173831eef714f50b84cc49de85ba7d8ce278e387c09bd74c09"
+    },
+    {
+      "path": "docs/revisions/irregular-verbs-2026-12/sheets-review.md",
+      "sha256": "dcc680a62cd3bf86b9e05d86d2cd91deb30b3110c071b0cdbafd6ffb3f1ce1ee"
+    }
+  ],
+  "checks": {
+    "retained_status": "passed",
+    "protected_files": 221,
+    "protected_changes": 13,
+    "component_sources": 123,
+    "index": {
+      "semantic_sha256": "f346839610b7f5b70e9a15faa3fcac7b07b1ae268424164357887691e447b44f",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 502,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 788,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20504,
+        "numeric_annotations_checked_one_for_one": 502,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "totals": {
+      "accepted_sources": 41,
+      "source_pages": 1415,
+      "combined_pages": 1459,
+      "retained_pages": 1415,
+      "exact_body_header_matches": 1415,
+      "mismatches": 0,
+      "new_pages": 44,
+      "guard_flags": 0
+    },
+    "all_component_text_pages": 1415,
+    "pixel_self_test": true,
+    "glossaries": {
+      "oe_entries": 1305,
+      "english_entries": 2054,
+      "surfaces": 5591,
+      "cross_references": 300,
+      "tasks": 1417,
+      "register_senses": 1690,
+      "protected_files": 137
+    },
+    "assignment_links_changed": {
+      "ch06": 686
+    },
+    "assignment_review": "Checked 303 form, 196 sense and 187 feature links against the registers. All additional tests have production milestones by Unit 6. Keep supplied reading support out of assessment. The readings, 101 paradigms, ten examples, original task IDs and assignment order agree with the previous edition."
+  },
+  "page_inspection": {
+    "standalone_reviewed": 53,
+    "combined_unit_pages_reviewed": 53,
+    "unchanged_full_page_images": 1401,
+    "changed_body_pages": 53,
+    "changed_navigation_pages": 5,
+    "changed_page_accounting": {
+      "key": {
+        "identical": 461,
+        "changed_physical_pages": [
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125
+        ],
+        "changed_navigation": [],
+        "changed_components": [
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125
+        ],
+        "other": []
+      },
+      "learner": {
+        "identical": 940,
+        "changed_physical_pages": [
+          6,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          958,
+          961,
+          962,
+          969
+        ],
+        "changed_navigation": [
+          6,
+          958,
+          961,
+          962,
+          969
+        ],
+        "changed_components": [
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174
+        ],
+        "other": []
+      }
+    },
+    "proof_counts": {
+      "contact": 92,
+      "folio": 62,
+      "full_size": 44
+    },
+    "earlier_combined_render_manifest_sha256": "2fe80c9a3cc35ae6011736f97e59c28790815b93152694817022f2cb712878aa",
+    "current_combined_render_manifest_sha256": "2921059458c7c07f7078bb203468f9c136c548a88ad61090e00d06550751532b",
+    "proof_differences": {
+      "changed": {
+        "contact": [
+          "learner-contact-001.png",
+          "learner-contact-010.png",
+          "learner-contact-011.png",
+          "learner-contact-060.png",
+          "learner-contact-061.png",
+          "key-contact-007.png",
+          "key-contact-008.png"
+        ],
+        "folio": [],
+        "full_size": [
+          "learner-page-0006.png",
+          "learner-page-0958.png",
+          "learner-page-0961.png",
+          "learner-page-0962.png",
+          "learner-page-0969.png"
+        ]
+      },
+      "dropped": []
+    },
+    "folio_sheets_identical": 62,
+    "method": "Compared each 150 dpi page image with the same physical page in the prior edition. Independent reviewers inspected the whole unit in both volumes, contents, all 17 index pages and every changed proof sheet. Unchanged sheets match the earlier reviewed proofs by filename and image digest."
+  },
+  "observations": [
+    "Unit 6 still occupies learner pp. 137–162 and key pp. 95–121. No component boundary moved.",
+    "All 21 Unit 6 destinations now refer to the revised texts. The imperative j-present singulars now have two distinct page numbers, pp. 147 and 148, giving 502 numerical links in all.",
+    "The printed dictionaries are unchanged. Both spellings of the two inflected infinitives in the Cook and Fulk readings remain accessible."
+  ],
+  "unresolved_material_findings": [],
+  "retained_copy_verification": {
+    "schema_version": 1,
+    "status": "passed",
+    "protected_files": 221,
+    "component_sources": 123,
+    "components": 41,
+    "retained_body_pages_compared": 1415,
+    "volumes": {
+      "learner": {
+        "pdf": "typesetting/full-book/book.pdf",
+        "sha256": "c253297b337a0bb4dc90266d68c12903d8daf55d1e24183e9c9d64caf400ccf1",
+        "pages": 971,
+        "front_matter_pages": 12,
+        "index_first_physical": 955
+      },
+      "key": {
+        "pdf": "typesetting/full-book/answer-key.pdf",
+        "sha256": "6a3299932560d7a6eae5d620742e779ba9c56de65e82383c7812fb6413406bfd",
+        "pages": 488,
+        "front_matter_pages": 4,
+        "index_first_physical": null
+      }
+    },
+    "index": {
+      "semantic_sha256": "f346839610b7f5b70e9a15faa3fcac7b07b1ae268424164357887691e447b44f",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 502,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 788,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20504,
+        "numeric_annotations_checked_one_for_one": 502,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "errors": []
+  }
+}

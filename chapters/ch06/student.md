@@ -1,12 +1,12 @@
 # Unit 6. Frequent irregular verbs, infinitives, and commands
 
-This unit adds frequent irregular indicative systems, commands addressed to one or more people, and infinitives used after modals or to express purpose.
+A verb may have a present tense like **wāt** “I know” and a past like **wiste** “I knew”. Learn the two sets of forms together.
 
-In the tables, **1**, **2**, and **3** mean first, second, and third person; **sg.** and **pl.** mean singular and plural. **1–3 pl.** gives the same form for all three plural persons. Dual subjects take plural finite verbs. Preserve vowel length and the distinction between e and ę. Examples and exercises are new teaching material unless a source is explicitly identified.
+In the tables **1**, **2** and **3** indicate person. **1–3 pl.** gives the form for all three persons, including subjects in the dual. Distinguish e and ę and observe vowel length.
 
 ## 1. Words and meanings
 
-The verb labels in the first column identify systems. Some are conventional dictionary labels rather than usable infinitives; §2 explains the distinction. Learn the meanings given here with their stated constructions.
+The first column names the verb. For the use of these names as infinitives see §2.
 
 <!-- teaching: NEW-U06-VOC-witan -->
 
@@ -47,7 +47,7 @@ The verb labels in the first column identify systems. Some are conventional dict
 | ðing, neuter | thing; a fact or matter known | the earlier noun forms, with this additional meaning |
 | tō | to | before an inflected infinitive |
 
-The new sense of **ðing** includes a matter known or discussed. It does not replace the earlier sense of a thing or object. No new noun declension is needed. Infinitival tō is distinguished from locally supplied destination phrases in the source reading.
+Here **ðing** can denote a matter already discussed. Its declension is unchanged.
 
 ## 2. Complete indicative systems
 
@@ -55,9 +55,9 @@ The new sense of **ðing** includes a matter known or discussed. It does not rep
 
 ### Preterite-present verbs
 
-These verbs have present forms inherited from an older strong preterite. Thus **wāt** and **cann** resemble strong past forms but have present meaning. Their own preterites have a dental element, as weak preterites do. The historical name **preterite-present** does not make their present tense past in translation.
+The forms **wāt** and **cann** look like strong preterites. They have present meaning. Verbs of this kind are called **preterite-present verbs**. They form their past with a dental consonant, like weak verbs.
 
-The first and third singular present coincide. The second singular has its own form, and all three plural persons share another. Learn the singular/plural stem changes and the dental preterite together.
+The first and third singular present are alike. Compare each with the second singular and the plural.
 
 **Present indicative.**
 
@@ -109,19 +109,17 @@ The first and third singular present coincide. The second singular has its own f
 | 3 sg. | sceolde | meahte | mōste |
 | 1–3 pl. | sceoldon | meahton | mōston |
 
-For each verb, the present and preterite tables give all twelve person–number–tense cells. In the preterite, the first and third singular end in **-e**; the second singular adds **-st**, and the plural changes **-e** to **-on**. Keep each verb’s printed stem. The second singular here does not follow the strong-preterite pattern learned in Units 4–5.
+For the past, take the first singular, drop final **-e** and add **-est** for the second singular or **-on** for the plural. The third singular is like the first. Thus **wiste, wistest, wiston**. Notice the difference from the strong second singular past of Unit 5.
 
-**Selected forms and alternatives.** This course selects witan, witon, and wiste. Wieton/wioton and the wisse-series are documented alternatives. Cook also gives can beside cann and scolde beside sceolde. For mugan, the tables select meaht and meahte; Wright records miht and mehte/mihte. Use the selected forms when an exercise asks for them; the alternatives are not errors merely because they differ.
+**Variants.** Witon also appears as wieton or wioton. The past has an alternative series in wisse. Cook gives can beside cann and scolde beside sceolde. Compare the plurals scoldon and sceoldon. Wright records miht for meaht and mehte or mihte for meahte. Use the forms in the tables when a particular spelling is requested.
 
 <!-- teaching: NEW-U06-GRAM-DEFECTIVE-REFERENCE -->
 
-**Citation labels and missing forms.** Cook’s **mugan** and the common label **magan** name the same system. Fulk marks the conventional infinitives *durran, *sculan, *mōtan, and *magan as unattested. Cook marks several labels as doubtful. A label ending in -an is therefore not sufficient evidence for an infinitive that can be put into a sentence. Do not make an inflected infinitive or a command by adding ordinary endings to these labels.
+**Citation labels and missing forms.** **Mugan** and **magan** name the same verb. Fulk marks the infinitives *durran, *sculan, *mōtan and *magan as unattested. Cook prints sculan and marks several other forms as doubtful. Use these names for reference. Do not form commands or infinitives from them.
 
-The labels witan, cunnan, and ðurfan are attested uninflected infinitives, but their infinitival uses and complete command systems are not taught here. Learn the finite systems above and the selected infinitive pairs below. A missing cell is different from two genuine cells that happen to share a spelling, such as the first and third singular wāt.
+The plain infinitives witan, cunnan and ðurfan do occur. Here learn only their finite indicative forms. A missing form differs from a form with two uses. Thus wāt occurs in both the first and the third singular.
 
-Cook and Wright call certain witan forms commands; Fulk describes such preterite-present command uses as subjunctive substitutes. They do not establish an ordinary imperative pair for every modal. These substitutes and first- or third-person wishes are outside this unit’s command practice.
-
-**Sources.** Albert S. Cook, **A First Book in Old English: Grammar, Reader, Notes, and Vocabulary**, second edition (1895), §§125–137, pp.76–78 / PDF pp.92–94. R. D. Fulk, **An Introductory Grammar of Old English with an Anthology of Readings**, corrected 2020 reprint, §123, pp.89–90 / PDF pp.101–102, distinguishes unattested labels and command substitutes. Joseph and Elizabeth Mary Wright, **Old English Grammar**, second edition (1914), gives the corroborating witan and magan variants; see the precise variant references in §9.
+Cook and Wright call certain forms of witan commands. Fulk treats them as subjunctives used for commands. Learn the commands in §4.
 
 ### Dōn, gān, and willan
 
@@ -131,7 +129,7 @@ Cook and Wright call certain witan forms commands; Fulk describes such preterite
 
 <!-- teaching: NEW-U06-GRAM-WILLAN-INDICATIVE -->
 
-Learn each present with its preterite. **Dōn** changes ō to ē in dēst and dēð, and has the past dyde. **Gān** changes ā to ǣ in gǣst and gǣð; its past **ēode** comes from a different stem. **Willan** has wille in both the first and third singular present, with wilt in the second singular. Do not add an ordinary third-singular -ð to wille.
+In **dōn** and **gān** compare dēst, dēð and gǣst, gǣð with their first singulars. The pasts are dyde and ēode. **Willan** has wille in both the first and third singular, wilt in the second.
 
 **Present indicative.**
 
@@ -161,15 +159,13 @@ Learn each present with its preterite. **Dōn** changes ō to ē in dēst and d�
 | 3 sg. | dyde | ēode | wolde |
 | 1–3 pl. | dydon | ēodon | woldon |
 
-Cook also gives **wile** beside wille. The table selects the spelling with double l. The negative contracted companions are not additional paradigms to learn in this unit.
-
-**Sources.** Cook §§138–141, pp.78–80 / PDF pp.94–96. Fulk §134, p.102 / PDF p.114, corroborates the complete dōn, gān, and willan indicative systems.
+Cook gives both **wille** and **wile**. Here use wille for both the first and third singular. The contracted negative forms are reserved for later study.
 
 ### The alternative bēo present
 
 <!-- teaching: NEW-U06-GRAM-BEON-INDICATIVE -->
 
-The following alternative present series belongs with the earlier verb “be.” Both present series share the familiar preterite: wæs in the first and third singular, wǣre in the second singular, and wǣron in all plural persons. There is no separate bēon past to construct.
+The verb “be” has a second series of present forms. Both series have the same past, **wæs, wǣre, wæs**, plural **wǣron**.
 
 <!-- teaching: NEW-U06-PAR-wesan-beon -->
 
@@ -184,97 +180,97 @@ The following alternative present series belongs with the earlier verb “be.”
 
 <!-- teaching: NEW-U06-GRAM-BEON-USE -->
 
-The bēo series can describe an expected later state. The predicate still follows the agreement already learned. In the following example the ship’s readiness is expected later.
+The **bēo** series often describes a state expected later. The predicate adjective agrees with its subject as before.
 
 <!-- example: NEW-U06-EXAMPLE-09 -->
 
 Ðæt scip bið gearu.
 
-The ship will be ready, in an explicitly expected later situation.
+The ship will be ready.
 
-Bēo forms also occur with habitual or general truths. Context matters: the two present series are not an absolute division into “now” and “future,” and every bið need not be translated “will be.” The exercises here give an explicit expected-later context.
+A general truth or habitual state can also take a bēo form. Translate **bið** according to the context.
 
-**Sources.** Cook §138, pp.78–79 / PDF pp.94–95; Fulk §52, p.33 / PDF p.45.
+### Practice A. Indicative forms
 
-### Practice A. Indicative systems and citation labels
+In A1–10 give only the finite verbs in Old English. Choose each verb by its meaning in §1. Give both forms first for “I”, then for “you” (one), “he”, “we”, “you” (several) and “they”. Label each pair, even where the forms coincide. Use the spellings in the tables.
 
 **A1.**
 
 <!-- item: NEW-U06-A01 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of witan. Use the selected course forms and label every cell even where spellings coincide.
+I know a fact. I knew a fact.
 
 **A2.**
 
 <!-- item: NEW-U06-A02 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of cunnan. Use the selected course forms and label every cell even where spellings coincide.
+I know how. I knew how.
 
 **A3.**
 
 <!-- item: NEW-U06-A03 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of ðurfan. Use the selected course forms and label every cell even where spellings coincide.
+I need to. I needed to.
 
 **A4.**
 
 <!-- item: NEW-U06-A04 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of durran. Use the selected course forms and label every cell even where spellings coincide.
+I dare. I dared.
 
 **A5.**
 
 <!-- item: NEW-U06-A05 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of sculan. Use the selected course forms and label every cell even where spellings coincide.
+I must. I had to.
 
 **A6.**
 
 <!-- item: NEW-U06-A06 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of mugan. Use the selected course forms and label every cell even where spellings coincide.
+I am able. I was able.
 
 **A7.**
 
 <!-- item: NEW-U06-A07 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of mōtan. Use the selected course forms and label every cell even where spellings coincide.
+I am allowed. I was allowed.
 
 **A8.**
 
 <!-- item: NEW-U06-A08 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of dōn. Use the selected course forms and label every cell even where spellings coincide.
+I do. I did.
 
 **A9.**
 
 <!-- item: NEW-U06-A09 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of gān. Use the selected course forms and label every cell even where spellings coincide.
+I go. I went.
 
 **A10.**
 
 <!-- item: NEW-U06-A10 -->
 
-Give all six person-and-number cells of the present indicative and all six of the preterite indicative of willan. Use the selected course forms and label every cell even where spellings coincide.
+I want to. I wanted to.
 
 **A11.**
 
 <!-- item: NEW-U06-A11 -->
 
-Give all six person-and-number cells of the bēo present indicative series. Then give the corresponding earlier eom series. Does bēo supply a separate past-tense paradigm?
+I shall be. I am. Make the same changes of subject. Use the bēo series for the expected state and the eom series for the present state. Is there a separate past for each?
 
 **A12.**
 
 <!-- item: NEW-U06-A12 -->
 
-Compare wāt and wiste; cann and cūðe; gǣð and ēode; dēð and dyde. Using a third-person singular subject, identify the tense of each. Which forms can also serve a first-person singular subject? Explain why wāt and cann are not translated as past-tense forms.
+Compare wāt and wiste, cann and cūðe, gǣð and ēode, dēð and dyde. Give the tense of each with a third person singular subject. Which forms can also serve for the first person singular? Why do wāt and cann have present meaning?
 
 **A13.**
 
 <!-- item: NEW-U06-A13 -->
 
-The reference notes mark some modal infinitive citations as unattested or uncertain. Explain why a dictionary label such as mugan does not authorize you to create an infinitive or a command for every modal verb. Distinguish a missing paradigm cell from two attested cells with the same spelling.
+Does the label mugan establish a usable infinitive or command? How does a missing form differ from two forms with the same spelling?
 
 ## 3. Infinitives and their uses
 
@@ -282,23 +278,23 @@ The reference notes mark some modal infinitive citations as unattested or uncert
 
 <!-- teaching: NEW-U06-INF-MARKER -->
 
-An **infinitive** names an action without marking person or number. The **plain infinitive** normally ends in -an or -ian, with contracted forms such as gān and dōn. In earlier units many infinitives were printed only to name verbs. The forms in this unit’s tables are now learned for the stated uses.
+The **plain infinitive** names the action. It usually ends in -an or -ian. Some verbs have contracted infinitives, e.g. gān and dōn. The infinitives in §§3–4 may now be used in the constructions illustrated below.
 
-The **inflected infinitive** follows the separate word **tō**. For the selected -an forms, replace -an with **-anne**; -ian consequently gives **-ianne**. Keep the stem consonants: doubled consonants remain doubled in the inflected infinitive. Contracted forms ending in -n add -ne, giving **-nne**: the complete forms appear in §4. The infinitive is not conjugated for the subject’s person or number.
+The **inflected infinitive** follows **tō**. Replace **-an** by **-anne** and **-ian** by **-ianne**. Keep double consonants in the stem. In contracted verbs add **-ne** to the final **-n**. See §4.
 
-The tables select **-anne**. **-enne** is also a documented ending; it is a valid variant, although an exercise expressly requesting the selected -anne form still asks for that form. Infinitive formation does not supply missing modal forms or teach participles, perfects, or passives.
+Beside **-anne** the ending **-enne** also occurs. Neither infinitive changes with the person or number of the subject.
 
 ### A finite modal with a plain infinitive
 
 <!-- teaching: NEW-U06-GRAM-PLAIN-INFINITIVE-COMPLEMENT -->
 
-In the constructions below, the finite verb agrees with the subject and marks present or past. The plain infinitive expresses the action performed by that same subject. It takes neither personal endings nor tō in this construction. Two or more people, including a dual-pronoun subject, take a plural finite verb; the infinitive itself stays unchanged.
+The finite verb gives the person, number and tense. The plain infinitive names the action of the same subject. It takes no **tō**. A dual subject requires a plural finite verb.
 
 <!-- teaching: NEW-U06-GRAM-MODAL-CUNNAN -->
 
 <!-- teaching: NEW-U06-GRAM-MODAL-MAGAN -->
 
-**Cunnan** expresses knowing how through learning or skill. **Mugan** expresses capability: the subject is able to perform the action. English “can” can represent either, so select the intended sense from the context.
+**Cunnan** expresses a skill one has learned. **Mugan** expresses ability in the circumstances. English “can” may translate either.
 
 <!-- example: NEW-U06-EXAMPLE-01 -->
 
@@ -306,7 +302,7 @@ Ic cann swimman. Hē mæg ðæt wæter beran.
 
 I know how to swim. He can carry the water.
 
-For the skill statements, learn these additional infinitive pairs. No imperative pair for either verb is required here.
+For the two skills in these exercises learn the following infinitives. Their commands are omitted.
 
 <!-- teaching: NEW-U06-NONFINITE-singan -->
 
@@ -327,9 +323,9 @@ For the skill statements, learn these additional infinitive pairs. No imperative
 
 <!-- teaching: NEW-U06-GRAM-MODAL-MOTAN -->
 
-**Ðurfan** expresses need to do something; **durran**, daring to do it. **Sculan** expresses obligation or necessity in the selected use. **Mōtan** expresses permission, “be allowed to.” A past form can describe actual past need, daring, obligation, or permission: the morphology alone does not make the statement hypothetical.
+**Ðurfan** expresses need, **durran** daring, **sculan** obligation and **mōtan** permission. Any of these may refer to an actual past situation.
 
-In particular, selected **mōste** can mean “was allowed to”; it need not mean modern English “must.” Other senses occur in the language, but the exercises state the sense required here.
+In the sense used here, **mōste** means “was allowed to”. Compare **sceolde** “had to”.
 
 <!-- example: NEW-U06-EXAMPLE-02 -->
 
@@ -341,7 +337,7 @@ We must perform the work.
 
 <!-- teaching: NEW-U06-GRAM-FARAN-INTRANSITIVE -->
 
-**Willan** expresses wishing or wanting. Its preterite **wolde** can state past desire. **Faran** is used intransitively for going or travelling; it can name the desired action without an expressed object or destination.
+**Willan** expresses desire. **Faran**, “travel, go”, can stand without a destination.
 
 <!-- example: NEW-U06-EXAMPLE-03 -->
 
@@ -349,25 +345,25 @@ Hē wolde faran.
 
 He wanted to travel.
 
-Wanting to travel does not by itself assert that the journey occurred. Do not translate every wolde as hypothetical “would,” or treat willan as an automatic future-tense auxiliary.
+Wanting to travel does not mean that the journey took place. **Wolde** here expresses a past wish.
 
 <!-- teaching: NEW-U06-GRAM-MODAL-NEGATION -->
 
-The familiar negative **ne** precedes the finite verb. Use this ordinary pattern with the selected durran and mugan clauses. Contracted negative paradigms and negative concord are not needed.
+To deny ability or daring put **ne** before the finite verb. Use the uncontracted forms in this unit.
 
 ### Witan with a noun object
 
 <!-- teaching: NEW-U06-GRAM-WITAN-OBJECT -->
 
-**Witan**, “know,” takes an accusative nominal object for the matter known. The following “things” are facts or matters already discussed. The noun’s form is familiar; its fact/matter meaning is new here.
+**Witan** takes the accusative of the thing known. Here ðing refers to matters already discussed.
 
 <!-- example: NEW-U06-EXAMPLE-10 -->
 
 Ic wāt ðā ðing.
 
-I know those things, referring to matters already discussed.
+I know those things.
 
-This is knowledge of something, whereas cunnan with an infinitive describes knowing how to do something. The object here is a noun phrase; no finite “that” clause is required.
+Compare **witan** with a noun and **cunnan** with an infinitive. The first tells what someone knows, the second what someone knows how to do.
 
 ### Ordinary action and purpose
 
@@ -377,11 +373,11 @@ This is knowledge of something, whereas cunnan with an infinitive describes know
 
 <!-- teaching: NEW-U06-GRAM-CUMAN-INTRANSITIVE -->
 
-Use **dōn**, “do; perform,” with an accusative work or thing done. Use **gān**, “go,” and **cuman**, “come,” in ordinary intransitive clauses. These uses do not require a destination phrase and do not establish a general rule for motion prepositions.
+**Dōn** takes the accusative of the work done. **Gān**, “go”, and **cuman**, “come”, may stand alone.
 
 <!-- teaching: NEW-U06-GRAM-PURPOSE-INFINITIVE -->
 
-After **cuman**, **tō + inflected infinitive** can state the purpose of coming. The person or people who come are also the understood performers of the infinitive’s action.
+After **cuman** an inflected infinitive with **tō** can express purpose. The subject of cuman is also the person who intends to act.
 
 <!-- example: NEW-U06-EXAMPLE-07 -->
 
@@ -389,37 +385,35 @@ Hē cōm tō helpanne.
 
 He came to help.
 
-Here he came, and he intended to help. The infinitive names the purpose; it does not assert that the helping was completed. This is the purpose construction practised below. Old English also permits certain bare infinitives after motion verbs, so it would be wrong to say that every grammatical purpose must have tō. When an exercise requests the inflected construction, provide that target.
+He came. Whether he helped is left open. A plain infinitive of purpose also occurs with verbs of motion. In the exercises use **tō** with the inflected infinitive to express purpose.
 
 <!-- teaching: NEW-U06-GRAM-INFINITIVE-GOVERNMENT -->
 
-An infinitive keeps the object relations of its verb. Carrying, taking, and eating can have accusative objects; **helpan** takes the person helped in the dative. Giving has an accusative thing and a dative recipient. Adding a modal or changing to an inflected infinitive does not turn those datives into accusatives.
-
-**Sources.** Cook §§199–200, pp.105–106 / PDF pp.121–122; Fulk §58, p.38 / PDF p.50. Cook §200 provides cuman with an inflected purpose infinitive; §199.1 also records bare infinitives with motion and purpose. The modal distinctions follow **Bosworth–Toller, An Anglo-Saxon Dictionary**, main dictionary (1898): CUNNAN II, p.174b; MAGAN III(1), p.665a; ÞURFAN II(1), p.1076b; DURRAN, p.219b; SCULAN II(1), pp.843b–844; MÓTAN I, p.699a–b; WILLAN II(a), p.1226b. Ordinary DÓN is at p.208b, GÁN at p.360b, and FARAN I at p.270b. Witan’s nominal object is evidenced in Cook Reader XII, p.173 / PDF p.189; the known-fact sense of þing appears under WITAN I(6)(a), Bosworth–Toller p.1244b. Cuman is glossed in Cook’s vocabulary, p.282 / PDF p.298.
+The infinitive keeps the case required by its verb. The thing carried, taken or eaten is accusative. In these exercises use the dative of the person helped with **helpan**. Giving takes the accusative of the gift and the dative of the recipient.
 
 ## 4. Commands and complete model tables
 
 <!-- teaching: NEW-U06-GRAM-IMPERATIVE-USE -->
 
-The **imperative** directly addresses the person who is to act. Use the second singular for one addressee and the second plural for two or more. There is no separate dual imperative ending. The subject may be omitted; an expressed subject can precede the verb. The commands used here omit it unless the exercise states otherwise.
+Use the **imperative** to give a command. Use the singular for one person and the plural for two or more. The subject may be expressed, but is usually omitted in these exercises.
 
 <!-- example: NEW-U06-EXAMPLE-04 -->
 
 Nim ðone męte. Nimað ðone męte.
 
-Take the food, one addressee. Take the food, several addressees.
+Take the food. The first command addresses one person, the second several.
 
-The number of the command identifies the addressees, not the number of its object. A command concerning the same food may address one person or several.
+Only the number of listeners has changed. The object remains singular.
 
-The following tables give each complete command pair beside its complete plain/inflected infinitive pair. **The last column is used after separate tō.** Learn every form printed here. Most plural commands match the present indicative plural; that shared spelling does not make their uses identical.
+Learn the commands in pairs. The plural usually has the same form as the present indicative plural. The last two columns give the infinitives. Put **tō** before the form in the last column.
 
 ### Weak I
 
 <!-- teaching: NEW-U06-GRAM-WEAK-IMPERATIVE-FORMS -->
 
-The heavy-stem model has no final -e in the singular command: **hīer**. The short and geminate patterns have **-e**, with the singular consonant pattern shown in **sęle, sęte, gefręme, nęre**. In nęre the i of nęrian is absent; it remains in the plural nęriað. **Gierwan** has **giere**, without w, beside gierwað.
+The heavy stem has no ending in the singular command **hīer**. Compare **sęle, sęte, gefręme, nęre** with single consonant and final **-e**. The i of nęrian disappears in nęre but remains in nęriað. In giere the w of gierwan disappears. Compare gierwað.
 
-Learn **cys** and **gefyl** with a single final consonant, beside cyssað and gefyllað. Their selected final simplification does not turn them into the -e type. Conversely, sęttan has sęte; its double consonant is not a reason to use the cys pattern. Final consonant simplification is frequent, not a claim that all unsimplified final spellings are impossible.
+**Cys** and **gefyl** have single final consonants beside cyssað and gefyllað. Compare sęte beside sęttað. Double consonants in the infinitive thus give more than one kind of singular command. Unsimplified spellings also occur.
 
 <!-- teaching: NEW-U06-IMP-sellan -->
 
@@ -470,7 +464,7 @@ Learn **cys** and **gefyl** with a single final consonant, beside cyssað and ge
 
 Weak II changes **-ian** to **-a** for the singular command and retains **-iað** in the plural: lufa/lufiað. Its inflected infinitive has -ianne.
 
-The four learned weak-III verbs require their own singular forms: **hafa, leofa, saga, hoga**. Their plural commands use the familiar present-plural stems. Form habbanne from habban; the command stem hafa is different.
+Learn the four weak III singulars separately, **hafa, leofa, saga, hoga**. The plurals have the stems of the present indicative plural. Compare the command hafa with the infinitives habban and habbanne.
 
 <!-- teaching: NEW-U06-IMP-lufian -->
 
@@ -504,13 +498,11 @@ The four learned weak-III verbs require their own singular forms: **hafa, leofa,
 
 Cook also gives **sęge** beside saga and **lifiað** beside libbað, and optional e in **sęcg(e)að** and **hycg(e)að**. The tables select saga, libbað, sęcgað, and hycgað. The earlier recognition-only negative companion nabban receives no new command requirement.
 
-**Sources for the weak forms.** Cook §§112–124, pp.68–76 / PDF pp.84–92. Final-geminate simplification is described in §35, pp.24–25 / PDF pp.40–41; cys and gefyl apply that rule to the heavy weak-I pattern, rather than being separate continuous-text quotations. Wright §§521–525 and 529–530, pp.266–268 and 270–271 / PDF pp.286–288 and 290–291, corroborates the short, geminate, and gierwan patterns.
-
 ### Strong I–III
 
 <!-- teaching: NEW-U06-GRAM-STRONG-IMPERATIVE-FORMS -->
 
-The ordinary singular command uses the present stem without the infinitive ending. Do not import the changed vowel of the indicative second or third singular into it. The ordinary plural command matches the present indicative plural.
+Use the present stem for the ordinary singular command. The vowel change of the second and third singular indicative does not apply here. The plural has the form of the present indicative plural.
 
 Contracted verbs need a separate singular command in **-h**. Class I wrēon gives **wrīh**, with long ī; Class II tēon gives **tēoh**, with long ēo. Their plurals and infinitives stay contracted. In the table, drīfan and wrēon belong to Class I; bēodan and tēon to II; bindan, helpan, and drincan to III.
 
@@ -556,7 +548,7 @@ Contracted verbs need a separate singular command in **-h**. Class I wrēon give
 
 ### Strong IV–V
 
-Beran, niman, and cuman are Class IV. The remaining verbs in this table are Class V. The ordinary singular **cum** retains u, unlike the changed indicative singular vowel.
+Beran, niman, and cuman are Class IV. The remaining verbs in this table are Class V. **Cum** keeps the u of cume. Compare cymst and cymð.
 
 The strong j-present verbs have singular commands in **-e**, like the short weak-I pattern: **bide, lige, site**. Gemination is absent in these singulars. Licgan has g in lige, beside cg in licgað. Contracted sēon has **seoh**, with short eo, beside long ēo in sēoð.
 
@@ -614,7 +606,7 @@ The strong j-present verbs have singular commands in **-e**, like the short weak
 
 Faran, standan, slēan, hębban, scieppan, and swęrian are Class VI. Hātan, healdan, weaxan, lǣtan, and fōn are Class VII.
 
-The j-present singulars are **hęfe, sciepe, swęre**. Hębban changes bb to f in the singular command. Swęrian has swęre beside swęriað. Contracted slēan gives **sleah**, with short ea; fōn gives **fōh**, with long ō. Keep these quantities distinct from those in the corresponding infinitives.
+The j-present singulars are **hęfe, sciepe, swęre**. Hębban changes bb to f in the singular command. Swęrian has swęre beside swęriað. Slēan shortens its diphthong in **sleah**. Fōn keeps long ō in **fōh**.
 
 <!-- teaching: NEW-U06-IMP-hatan -->
 
@@ -676,15 +668,13 @@ The j-present singulars are **hęfe, sciepe, swęre**. Hębban changes bb to f i
 | lǣtan | lǣt | lǣtað | lǣtan | lǣtanne |
 | fōn | fōh | fōð | fōn | fōnne |
 
-**Sources for the strong forms.** Cook §§93–95, pp.54–55 / PDF pp.70–71; §§100–101, pp.57–59 / PDF pp.73–75; §§106–107, pp.64–65 / PDF pp.80–81. Wright §§478 and 480, pp.250–251 / PDF pp.270–271, corroborates imperative endings and inflected infinitives. Fulk §127, pp.93–94 / PDF pp.105–106, corroborates the j-present singulars and their consonant alternations. Wrīh applies Cook’s stated Class I contracted pattern to wrēon; the model-derived form is not presented as a separate prose quotation.
-
 ### Dōn, gān, wesan, and bēon
 
 <!-- teaching: NEW-U06-GRAM-ANOMALOUS-IMPERATIVE-FORMS -->
 
 Learn **dō/dōð**, **gā/gāð**, **wes/wesað**, and **bēo/bēoð** as complete pairs. Their contracted infinitives keep the contracted stem before -nne. Wesan has the ordinary -anne form.
 
-These second-person commands are distinct from an indicative or a supplied third-person wish that may share a spelling. Neither willan nor the preterite-present verbs receives a regular command pair by analogy with them.
+These second-person commands are distinct from an indicative or a supplied third-person wish that may share a spelling. Do not form commands for willan or the preterite-present verbs by analogy with these pairs.
 
 <!-- teaching: NEW-U06-IMP-wesan -->
 
@@ -717,15 +707,13 @@ Gā. Dō ðæt weorc wel.
 
 Go. Do the work well, one addressee.
 
-Some verbs remain form models for uses not yet learned. A full command or infinitive row does not by itself teach a new object, a causative complement, or a naming construction. Keep the earlier limits on such models as gierwan and hycgan, and on the complement uses of hātan, lǣtan, bēodan, and biddan.
+A command pair gives the two forms only. The earlier limits on the uses of gierwan and hycgan still apply. New complements of hātan, lǣtan, bēodan and biddan are left for later study.
 
-**Reference variant.** Cook records a shortened plural **-e** immediately before a following subject pronoun. Use the full plural forms above when the subject is omitted or precedes the verb. The positional variant is supplied for reference here, not an additional free choice of ending or a first-/third-person command system.
-
-**Sources.** Cook §§138–141, pp.78–80 / PDF pp.94–96; Fulk §134, p.102 / PDF p.114. The postposed-pronoun variant is Cook §95, p.55 / PDF p.71. Inflected -anne/-enne is also described by Wright §480, p.251 / PDF p.271, and Fulk §58, p.38 / PDF p.50.
+**Reference variant.** Immediately before a following subject pronoun Cook also gives a shortened plural in **-e**. Use the full forms when the subject precedes the verb or is omitted.
 
 ### Objects, negative commands, and quoted speech
 
-Commands retain the verb’s familiar government. Giving still has a dative recipient and an accusative thing; helpan still takes the dative person helped.
+Commands take the same cases as other forms of the verb. Keep the dative of the recipient and of the person helped.
 
 <!-- example: NEW-U06-EXAMPLE-05 -->
 
@@ -745,263 +733,267 @@ Do not drink the water, one addressee.
 
 <!-- teaching: NEW-U06-GRAM-DIRECT-QUOTATION -->
 
-A quotation introduced by **cweðan** may now contain these direct commands. Within the quotation, “I,” “me,” and “you” belong to the speaker’s and addressee’s situation. The quotation is not an indirect command and does not require a new dependent mood.
-
-**Sources.** Cook §198, p.105 / PDF p.121, gives commands with or without an expressed second-person subject. The negative imperative is directly evidenced in Reader XII, p.183 / PDF p.199, editorial line 7, and quoted in §§156h and 159a, pp.92–93 / PDF pp.108–109. These citations support the construction; their additional vocabulary is not needed for the exercises.
+After a form of **cweðan** a direct quotation may contain a command. In the quotation “I” and “my” refer to the speaker. The number of the command depends on the listeners.
 
 ## 5. Practice in clauses and forms
 
-All exercises are new teaching material. Unless an exercise asks for a supplied reference, use the forms and constructions learned in this and earlier units. Preserve the stated modal sense. When a particular course form or construction is requested, distinguish that target from another valid expression.
+Translate the English sentences into Old English. Use the dative with helpan. Use tō and the inflected infinitive for the purpose of coming. Keep the sense of each modal clear.
 
-### Practice M. Meanings and infinitive complements
+### Practice M. Meaning and tense
+
+For M1–2 distinguish learned skill from present or past ability. For M3–7 choose among ðurfan, durran, mōtan, sculan and willan.
 
 **M1.**
 
 <!-- item: NEW-U06-M01 -->
 
-Translate “I know how to swim. We know how to sing.” Use cunnan for learned ability.
+You know how to swim. We know how to sing. Address one person. Put both statements in the past as well.
 
 **M2.**
 
 <!-- item: NEW-U06-M02 -->
 
-Translate “He can carry the water. They can help the man.” Use mugan for ability.
+He can help the man. They can carry the water. Give both statements in the past as well. Use the dative of the person helped.
 
 **M3.**
 
 <!-- item: NEW-U06-M03 -->
 
-Translate “I need to go. We needed to go.” Use ðurfan.
+I need to go. We needed to go.
 
 **M4.**
 
 <!-- item: NEW-U06-M04 -->
 
-Translate “You dare to go. You dared to go.” Address one person and use durran.
+You dare to go. You dared to go. Address one person.
 
 **M5.**
 
 <!-- item: NEW-U06-M05 -->
 
-Translate “We must do the work. They had to do the work.” Use sculan for obligation.
+We must do the work. They had to do the work. Use dōn for “do”.
 
 **M6.**
 
 <!-- item: NEW-U06-M06 -->
 
-Translate “You are allowed to eat the food. You were allowed to eat the food.” Address one person and use mōtan.
+You are allowed to eat the food. You were allowed to eat the food. Address one person.
 
 **M7.**
 
 <!-- item: NEW-U06-M07 -->
 
-Translate “He wants to give the birds water. They wanted to give the birds water.” Use willan for desire.
+He wants to give the birds water. They wanted to give the birds water.
 
 **M8.**
 
 <!-- item: NEW-U06-M08 -->
 
-Translate “I did not dare to go. We cannot carry the ship.” Use the taught simple ne construction.
+I did not dare to go. We cannot carry the ship. Use ne.
 
 **M9.**
 
 <!-- item: NEW-U06-M09 -->
 
-Translate “We two know how to swim. You two must help us two.” Keep the two-person references.
+We two know how to swim. You two must help us two.
 
 **M10.**
 
 <!-- item: NEW-U06-M10 -->
 
-Translate “He wanted to go. He went.” Explain why the first sentence alone does not assert that he went.
+He wanted to go. He went. Use gān. What does the second sentence tell us that the first leaves open?
 
 **M11.**
 
 <!-- item: NEW-U06-M11 -->
 
-Translate the printed pairs Ic cann swimman and Ic mæg swimman using the unit’s stated difference between learned ability and present capability. Identify the finite verb and the infinitive in each. Do not claim that one English word always represents only one Old English modal.
+Translate Ic cann swimman and Ic mæg swimman. Which expresses skill? Now use “we” for both. The speakers know how to swim but lack the strength to swim now. Negate the second statement.
 
 **M12.**
 
 <!-- item: NEW-U06-M12 -->
 
-Translate “The ship will be ready.” Use the bēo-series indicative to describe the expected later state. Then contrast the earlier eom-series sentence “The ship is ready.” Do not infer that every bēo-series occurrence must be future.
+The ships were ready. My ship will be ready. The companions will be ready. Use the bēo series for both forecasts. Compare the three forms of “ready”.
 
 **M13.**
 
 <!-- item: NEW-U06-M13 -->
 
-The “things” here are matters already discussed. Translate “I know those things. He knew those things.” Use witan. Explain how this knowledge construction differs from cunnan followed by an infinitive.
+You know that matter. They knew those matters. They knew how to swim. Address one person. What follows each verb meaning “knew”?
 
-### Practice I. Complete command pairs and instructions
+### Practice I. Commands
+
+For I1–13 give the commands first to one person, then to two. Use the forms of §4. In I14–17 translate the sentences and change the listeners as directed.
 
 **I1.**
 
 <!-- item: NEW-U06-I01 -->
 
-Give the second-person singular and plural imperatives of hīeran, nęrian and gefręmman. Label both numbers.
+hīeran, nęrian, gefręmman. Which singular has no final -e?
 
 **I2.**
 
 <!-- item: NEW-U06-I02 -->
 
-Give the second-person singular and plural imperatives of cyssan, gefyllan, sęttan, gierwan and sęllan. Label both numbers.
+cyssan, gefyllan, sęttan, gierwan, sęllan. Which singular loses w?
 
 **I3.**
 
 <!-- item: NEW-U06-I03 -->
 
-Give the second-person singular and plural imperatives of lufian, habban and libban. Label both numbers.
+lufian, habban, libban. Compare the three singular stems.
 
 **I4.**
 
 <!-- item: NEW-U06-I04 -->
 
-Give the second-person singular and plural imperatives of sęcgan and hycgan. Label both numbers.
+sęcgan, hycgan. Which consonant group is common to the two plurals?
 
 **I5.**
 
 <!-- item: NEW-U06-I05 -->
 
-Give the second-person singular and plural imperatives of drīfan, bēodan, bindan, helpan and drincan. Label both numbers.
+drīfan, bēodan, bindan, helpan, drincan. Which two command stems have long vowels or diphthongs?
 
 **I6.**
 
 <!-- item: NEW-U06-I06 -->
 
-Give the second-person singular and plural imperatives of wrēon and tēon. Label both numbers.
+wrēon, tēon. Compare the vowels before final h.
 
 **I7.**
 
 <!-- item: NEW-U06-I07 -->
 
-Give the second-person singular and plural imperatives of beran, niman and cuman. Label both numbers.
+beran, niman, cuman. Does the singular of cuman have y?
 
 **I8.**
 
 <!-- item: NEW-U06-I08 -->
 
-Give the second-person singular and plural imperatives of giefan, biddan, sittan, licgan and etan. Label both numbers.
+giefan, biddan, sittan, licgan, etan. Which singulars end in -e?
 
 **I9.**
 
 <!-- item: NEW-U06-I09 -->
 
-Give the second-person singular and plural imperatives of sēon, slēan and fōn. Label both numbers.
+sēon, slēan, fōn. Which singular keeps a long vowel?
 
 **I10.**
 
 <!-- item: NEW-U06-I10 -->
 
-Give the second-person singular and plural imperatives of hębban, scieppan and swęrian. Label both numbers.
+hębban, scieppan, swęrian. Where do f and bb alternate?
 
 **I11.**
 
 <!-- item: NEW-U06-I11 -->
 
-Give the second-person singular and plural imperatives of faran, standan and healdan. Label both numbers.
+faran, standan, healdan. Do the vowels change with the number of listeners?
 
 **I12.**
 
 <!-- item: NEW-U06-I12 -->
 
-Give the second-person singular and plural imperatives of weaxan, hātan and lǣtan. Label both numbers.
+weaxan, hātan, lǣtan. Which singulars have long vowels?
 
 **I13.**
 
 <!-- item: NEW-U06-I13 -->
 
-Give the second-person singular and plural imperatives of dōn, gān and both command series of wesan/bēon. Label both numbers.
+dōn, gān, wesan, bēon. Give both ways of saying “be”.
 
 **I14.**
 
 <!-- item: NEW-U06-I14 -->
 
-Translate “Take the food and carry it.” First address one person, then several. Identify what “it” refers to and preserve its grammatical gender.
+Take the fish and carry it. There is one fish. Address one person and then several. What determines the form of “it”?
 
 **I15.**
 
 <!-- item: NEW-U06-I15 -->
 
-Translate “Help me. Give me the water.” First address one person, then exactly two people. Explain the verb number used for the two addressees.
+Help the man. Do not give him the water. Use sęllan. Address one person and then two. Give the case of “the man” and “him”.
 
 **I16.**
 
 <!-- item: NEW-U06-I16 -->
 
-Translate “Do not drink the water. Sit and eat.” Address several people.
+Tell one person, “Sit and eat. Do not drink the water.” Now tell several people to sit and drink the water, but forbid them to eat. Give direct commands.
 
 **I17.**
 
 <!-- item: NEW-U06-I17 -->
 
-Translate “The man said: ‘Go and do the work well.’” The man addresses one companion.
+Translate “The man said, ‘Go and do my work well.’” He addresses one companion. Repeat with two listeners. Whose work is it in each case?
 
-### Practice N. Infinitives and purpose
+### Practice N. Infinitives
+
+For N1–5 give the plain infinitive and the form with tō for each verb. Use the endings in §4. For N6–10 distinguish the purpose of coming from the action governed by a modal or willan.
 
 **N1.**
 
 <!-- item: NEW-U06-N01 -->
 
-Give the plain infinitive and the selected inflected infinitive after tō for bindan, beran and sęllan. Use the course’s -anne forms where the table selects them.
+bindan, beran, sęllan. What happens to ll?
 
 **N2.**
 
 <!-- item: NEW-U06-N02 -->
 
-Give the plain infinitive and the selected inflected infinitive after tō for hīeran, cyssan, nęrian, gefręmman and gierwan. Use the course’s -anne forms where the table selects them.
+hīeran, cyssan, nęrian, gefręmman, gierwan. Which infinitives keep an i or w lost in the singular command?
 
 **N3.**
 
 <!-- item: NEW-U06-N03 -->
 
-Give the plain infinitive and the selected inflected infinitive after tō for lufian, habban, libban, sęcgan and hycgan. Use the course’s -anne forms where the table selects them.
+lufian, habban, libban, sęcgan, hycgan. Which one has -ianne? Does the stem of the singular command of habban appear in either infinitive?
 
 **N4.**
 
 <!-- item: NEW-U06-N04 -->
 
-Give the plain infinitive and the selected inflected infinitive after tō for wrēon, tēon, sēon, slēan and fōn. Use the course’s -anne forms where the table selects them.
+wrēon, tēon, sēon, slēan, fōn. Do the infinitives have the h of the singular command?
 
 **N5.**
 
 <!-- item: NEW-U06-N05 -->
 
-Give the plain infinitive and the selected inflected infinitive after tō for gān, dōn and both wesan/bēon series. Use the course’s -anne forms where the table selects them.
+gān, dōn, wesan, bēon. Which one takes the same ending as beran?
 
 **N6.**
 
 <!-- item: NEW-U06-N06 -->
 
-Translate “He wants to eat. He came to eat.” Use the taught plain-infinitive complement in the first sentence and the taught purpose construction in the second.
+He wants to eat. He came to eat. Does either sentence tell us that he ate?
 
 **N7.**
 
 <!-- item: NEW-U06-N07 -->
 
-Translate “The companions came to help the man.” Use the inflected infinitive for their purpose. Identify the person doing the helping and the case of the person helped.
+The companions came to help the man. Who is to help whom? Give the case of “the man”.
 
 **N8.**
 
 <!-- item: NEW-U06-N08 -->
 
-Translate “The man came to give food to the birds.” Use the inflected infinitive for the purpose.
+The man came to give food to the birds. Name the giver, the gift and the recipients.
 
 **N9.**
 
 <!-- item: NEW-U06-N09 -->
 
-In Hīe sculon ðæt weorc dōn and Hīe cōmon tō dōnne ðæt weorc, identify each finite verb, each infinitive, and the construction that selects the infinitive form. Translate both sentences.
+Translate Hīe sculon ðæt weorc dōn and Hīe cōmon tō dōnne ðæt weorc. Which verbs are finite? Account for the two forms of “do”.
 
 **N10.**
 
 <!-- item: NEW-U06-N10 -->
 
-Complete the taught modal construction “We can carry the food” using mugan and beran. Then make the subject “I”. Explain which verb changes for person and number.
+We can carry the food. Change “we” to “you” addressing one person. Then say “You came to carry the food.” Which words change?
 
 ## 6. Food and water for the journey
 
-The following connected account is new teaching material. Read its statements and instructions together. A command requests an action; the later narrative reports what occurred.
+This account is new. Read the speeches and compare the commands with what the companions did.
 
 <!-- composition: NEW-U06-TEXT-A -->
 
@@ -1013,43 +1005,43 @@ Se mann cwæð: ‘Ic wille faran. Mīn scip is gearu. Cumað and helpað mē.�
 
 <!-- item: NEW-U06-C01 -->
 
-Read “Food and water for the journey”. Who asks for help, how many companions come, and what is their stated purpose? Answer in English.
+Who asks for help? How many companions come? What do they come to do? Cite the words for their number and their purpose.
 
 **C2.**
 
 <!-- item: NEW-U06-C02 -->
 
-List every imperative in the controlled text and give its addressee number. For each, give the singular command form taught in the tables.
+Find the commands. How many people are addressed? Give each command to one person.
 
 **C3.**
 
 <!-- item: NEW-U06-C03 -->
 
-In the controlled text, identify the antecedent and case of hine, the recipient of the water, and what the companions subsequently eat. Distinguish what is explicit from what the context suggests.
+What does hine refer to? Give its case. Who receives the water? What do the companions eat? Does ǣton have an expressed object?
 
 **C4.**
 
 <!-- item: NEW-U06-C04 -->
 
-Identify wille, mæg and sculon in the controlled text by person, number, tense and stated sense. Give the infinitive governed by each.
+Who is ic each time it occurs? Give the person, number, tense and meaning of wille, mæg and sculon. Which infinitive goes with each?
 
 **C5.**
 
 <!-- item: NEW-U06-C05 -->
 
-Translate the whole controlled text. Preserve the distinctions among a wish to travel, ability to carry, obligation, commands and completed past actions.
+Translate the whole account. Which actions are requested or intended, and which does the narrative report as completed?
 
 **C6.**
 
 <!-- item: NEW-U06-C06 -->
 
-Rewrite the man’s first quoted commands, Cumað and helpað mē, as commands to one companion. Separately, put the first sentence of the original narrative into the present, keeping its original quotation unchanged.
+Rewrite the opening through helpað mē. Two men now speak together to one companion. Begin “Two men say”. Use “we two”, “our” and “us two”. There is still one ship.
 
 ## 7. The fisherman’s gift and first direction
 
 **Editorial context.** Apollonius survived the earlier storm, encountered an old fisherman, and asked for help.
 
-This excerpt continues with the fisherman’s care and gift, ending after his first complete spoken direction. It is from Cook’s Reader XII, **Apollonius**, printed p.167 / one-based PDF p.183, editorial prose lines 3–10. The edition has printed marginal anchors at 5 and 10; the intervening line numbers are editorial. The speech continues in the source. A closing quotation mark is added at this excerpt’s boundary; the Old English wording and spellings are retained.
+Cook, Reader XII, **Apollonius**, p. 167 / PDF 183, lines 3–10. Only 5 and 10 are numbered in the margin. The excerpt ends after the first direction. The final quotation mark is editorial.
 
 <!-- source: FB-XII-APOLLONIUS-FISHERMAN-GIFT-01 -->
 
@@ -1057,7 +1049,7 @@ This excerpt continues with the fisherman’s care and gift, ending after his fi
 
 ### Local help
 
-These ten groups of help remain available during the reading exercises. Their unfamiliar forms and constructions are supplied for this passage; they are not independent-recall vocabulary or general construction patterns. The learned finite verbs, commands, and infinitive morphology can still be identified within the supported clauses.
+Use these ten notes throughout Practice R. The unfamiliar phrases are supplied for this passage. Identify the familiar forms within them.
 
 **1. Ðā, sōna swā se fiscere geseah ðæt se geonga mann æt his fōtum læg,**
 
@@ -1101,7 +1093,7 @@ These ten groups of help remain available during the reading exercises. Their un
 
 Then, as soon as the fisherman saw that the young man was lying at his feet.
 
-**Ðā** means “then”; **sōna swā**, “as soon as.” Fiscere is nominative singular, “fisherman”; geonga is the weak masculine nominative singular adjective, “young.” The temporal clause contains the whole content clause introduced by ðæt, “that.” Its finite verb læg means “lay; was lying.” In æt his fōtum, “at his feet,” fōtum is dative plural. The feet are the fisherman’s. Both nested clause relations and the prepositional phrase are supplied as a whole.
+**Ðā**, “then”. **Sōna swā**, “as soon as”, introduces the whole clause through læg. Fiscere is nominative singular. In the clause after ðæt “that”, geonga is weak masculine nominative singular and læg means “lay, was lying”. **Æt his fōtum** has dative plural fōtum. The feet are the fisherman’s.
 
 **2. hē mid mildheortnesse hine ūpāhōf,**
 
@@ -1121,7 +1113,7 @@ Then, as soon as the fisherman saw that the young man was lying at his feet.
 
 He compassionately lifted him up.
 
-**Mid mildheortnesse**, “with compassion,” is a supplied manner phrase with dative mildheortnesse. **Ūpāhōf** means “lifted up”: it is the supplied third-singular preterite of a prefixed verb, not the unprefixed hębban form. Hē is the fisherman; hine is Apollonius.
+**Mid mildheortnesse**, “with compassion”, has the dative. **Ūpāhōf** is the third singular past of a prefixed verb. Hē is the fisherman and hine is Apollonius.
 
 **3. and lǣdde hine mid him tō his hūse,**
 
@@ -1137,9 +1129,9 @@ He compassionately lifted him up.
 
 <!-- teaching: NEW-U06-SUPSENSE-hus-house-source -->
 
-And led him with him to his house.
+And took him along to his house.
 
-**Mid him** means “with him,” here accompanying the fisherman. **Tō his hūse** means “to his house”; hūse is the supplied dative singular of hūs, “house.” In this clause hine is Apollonius, while him and his refer contextually to the fisherman. The accompaniment and destination phrases are supplied locally. Tō before the noun phrase is distinct from tō before an inflected infinitive.
+**Lǣdde** means “led”. **Hine** refers to Apollonius. In **mid him**, “with him”, and **tō his hūse**, “to his house”, him and his refer to the fisherman. Hūse is the dative singular of hūs.
 
 **4. and ðā ēstas him beforan lęgde ðe hē him tō bēodanne hæfde.**
 
@@ -1169,7 +1161,7 @@ And set before him the provisions that he had to offer him.
 
 **Ēstas** is supplied masculine accusative plural, “provisions; food”; **lęgde** is a supplied third-singular preterite, “placed; set.” **Him beforan** means “before him,” with the dative person. The following **ðe** is an object-relative referring to the provisions: “that/which he had to offer him.”
 
-Here “had to offer” means **had available for offering**, not “was obliged to offer.” Tō bēodanne has the learned inflected-infinitive form; bēodan’s “offer” meaning is familiar. The whole availability construction, its relative clause, and its offered-object/recipient relation remain supplied. Both occurrences of him refer to Apollonius; the second is not a reflexive “himself.”
+The fisherman had food available to offer. Both occurrences of **him** refer to Apollonius. Take the whole relative clause with this meaning. Compare the form after tō in group 9.
 
 **5. Ðā gīet hē wolde, be his mihte, māran ārfæstnesse him gecȳðan;**
 
@@ -1197,7 +1189,7 @@ Here “had to offer” means **had available for offering**, not “was obliged
 
 He still wanted, according to his ability, to show him greater kindness.
 
-**Gīet** means “still; further.” **Be his mihte**, “according to his ability,” contains dative singular mihte from the noun miht, “ability; power.” It is not a modal verb here. **Ārfæstnesse** is accusative singular, “kindness”; māran agrees with it as the comparative “greater.” **Gecȳðan** is a supplied plain infinitive, “show.” In this exact use the thing shown is accusative and its recipient is dative him, Apollonius. The finite wolde expresses the fisherman’s past desire. The prefixed verb and its local government are supplied, not a rule for forming new prefixed verbs.
+**Gīet**, “still, further”. In **be his mihte** the dative mihte is a noun, “ability, power”. **Māran** is a comparative agreeing with accusative singular **ārfæstnesse**, “kindness”. The plain infinitive **gecȳðan**, “show”, takes the accusative of the thing shown and dative him of the recipient, Apollonius.
 
 **6. tōslāt ðā his wǣfels on twā,**
 
@@ -1219,7 +1211,7 @@ He still wanted, according to his ability, to show him greater kindness.
 
 He then tore his cloak in two.
 
-**Tōslāt** is the supplied third-singular preterite, “tore.” **Wǣfels** is the accusative singular object, “cloak.” The fisherman remains the subject without a repeated pronoun. Keep **on twā**, “in two,” as a whole supplied expression. Its usual analysis takes twā as neuter accusative, but that spelling also occurs in feminine forms; it does not identify an unexpressed noun or establish a general rule for motion with on.
+**Tōslāt** is third singular past. Its subject is still the fisherman. **Wǣfels** is the accusative singular object. Learn **on twā**, “in two”, as a phrase. Twā is usually taken as neuter accusative here. The same spelling occurs in the feminine.
 
 **7. and sealde Apollonie ðone healfan dǣl,**
 
@@ -1239,7 +1231,7 @@ He then tore his cloak in two.
 
 And gave Apollonius one half.
 
-**Apollonie** is the supplied dative singular name, “to Apollonius.” **Ðone healfan dǣl** means “one half,” literally “the half part.” Dǣl, “part,” is accusative singular; healfan is the weak masculine accusative singular of healf, “half.” This is the familiar giving construction with its recipient and thing given. No second object has to be added.
+**Apollonie** is the dative singular of the name. **Ðone healfan dǣl** means literally “the half part”. Dǣl is accusative singular. Healfan is the weak masculine accusative singular of healf, “half”.
 
 **8. ðus cweðende:**
 
@@ -1255,7 +1247,7 @@ And gave Apollonius one half.
 
 Saying thus.
 
-**Ðus** means “thus.” **Cweðende**, “saying,” is a supplied present participle accompanying the fisherman’s action. It introduces his words without serving as a finite past or an imperative. Compare its role with the familiar finite cwæð; no productive participial construction is required here.
+**Ðus**, “thus”. **Cweðende**, “saying”, is a present participle. It describes the fisherman as he gives Apollonius half of the cloak. Compare the finite past cwæð.
 
 **9. “Nim ðæt ic ðē tō sęllanne hæbbe,**
 
@@ -1265,9 +1257,9 @@ Saying thus.
 
 Take what I have to give you.
 
-**Nim** is a singular command. Supply the whole following phrase **ðæt ic ðē tō sęllanne hæbbe**, “what I have to give you.” Here ðæt introduces a definite free relative, “what/that which”; it is not merely the article before an omitted noun in an independently learned rule.
+Take **ðæt ic ðē tō sęllanne hæbbe** together, “what I have to give you”. Here ðæt introduces a free relative, “what, that which”.
 
-“Have to give” again means **have available to give**, not obligation. The fisherman is ic; Apollonius is the dative recipient ðē. Sęllanne has the learned inflected-infinitive form. Hæbbe is read here as the familiar first-singular indicative, but its isolated spelling is also shared with subjunctive forms: the letters alone do not uniquely identify its mood. The whole relative and availability construction remains supplied.
+The speaker is ic. Apollonius is the dative recipient ðē. As in group 4, the gift is available to give. Read **hæbbe** as first singular indicative here. Its spelling alone does not settle the mood, since it also occurs in the subjunctive.
 
 **10. and gā intō ðǣre ceastre.”**
 
@@ -1283,9 +1275,9 @@ Take what I have to give you.
 
 And go into the town.
 
-**Gā** is a singular command. **Intō ðǣre ceastre** is supplied as “into the town.” Ceastre is dative singular, with matching feminine dative ðǣre. Preserve this actual phrase; the presence of motion does not justify changing it to an accusative or deriving a general rule for every destination. This completes the first spoken direction; do not add the continuation.
+**Intō ðǣre ceastre**, “into the town”, has dative singular ceastre with feminine dative ðǣre. Keep the case in this phrase even though the verb expresses motion.
 
-**Source note.** The excerpt is Cook Reader XII, p.167 / PDF p.183, editorial lines 3–10. The source has **læg** without a length mark and **gīet** with long ī. Line breaks are joined and the attached note cues are moved below. The final closing quotation mark marks the editorial stopping point; it is not printed there in the continuing speech.
+**Source note.** Cook prints **læg** without a length mark and **gīet** with long ī. The lines have been joined and the note numbers moved below. Cook’s text continues after ceastre.
 
 ### Cook’s original notes
 
@@ -1305,106 +1297,122 @@ The numbered references below are Cook’s, not sections of this unit. The local
 
 ### Practice R. The original excerpt
 
-Use all the printed local help. Identification of learned forms does not require independent recall of the supplied clauses.
+Use the local help in all eight exercises. Retain the wording of Cook’s text when citing forms.
 
 **R1.**
 
 <!-- item: NEW-U06-R01 -->
 
-Read “The fisherman’s gift and first direction”, using its local support. What prompts the fisherman’s action, what does he divide, and what does he give Apollonius?
+What does the fisherman see? What does he divide, and who receives a share? Give the word for “gave”.
 
 **R2.**
 
 <!-- item: NEW-U06-R02 -->
 
-Find wolde and its plain infinitive in the source. Parse wolde and explain the fisherman’s intention. Use the supplied meaning of gecȳðan.
+Find wolde and the infinitive that depends on it. Parse wolde. What did the fisherman intend, and which action shows his intention?
 
 **R3.**
 
 <!-- item: NEW-U06-R03 -->
 
-Identify tō bēodanne and tō sęllanne. Give the familiar plain infinitive behind each. Explain the source’s “have to offer/give” phrases using the printed support; do not translate them as modern English “must”.
+Give the plain infinitives corresponding to tō bēodanne and tō sęllanne. Compare hæfde and hæbbe. What is available in each passage? Would “must” give the sense?
 
 **R4.**
 
 <!-- item: NEW-U06-R04 -->
 
-Find the source’s two singular commands. Parse each and give its plural command form from the taught system.
+Which two commands does the fisherman give? Parse them. How would he address several people?
 
 **R5.**
 
 <!-- item: NEW-U06-R05 -->
 
-Use the notes to distinguish the participial cweðende from the finite past cwæð and the command gā. Which form introduces the fisherman’s actual words?
+Compare cweðende, cwæð and gā. Which introduces the fisherman’s words? Which would report speech as a past action on its own? Which calls for action?
 
 **R6.**
 
 <!-- item: NEW-U06-R06 -->
 
-What does the fisherman say he has, and what first direction does he give? Explain the force of the phrase translated “what I have” using the local support.
+In the fisherman’s speech who are ic and ðē? What is Apollonius to take and where is he to go? Explain “what I have” with the help of group 9 of the local help.
 
 **R7.**
 
 <!-- item: NEW-U06-R07 -->
 
-Identify the source’s tō phrases that contain an inflected infinitive and distinguish them from tō his hūse and intō ðǣre ceastre. State the locally supplied meanings of the destination phrases without deriving a general motion-preposition rule.
+Group tō his hūse, tō bēodanne, tō sęllanne and intō ðǣre ceastre by what follows the preposition or marker. Translate each expression in its own context.
 
 **R8.**
 
 <!-- item: NEW-U06-R08 -->
 
-Translate the whole 76-word source excerpt with its supports. Stop after the fisherman’s first direction; do not add the continuation of his speech.
+Translate the excerpt through ceastre. Does the passage say whether Apollonius follows the instructions?
 
 ## 8. Cumulative practice
 
 ### Practice X. Combining the constructions
 
-The final task admits more than one coherent answer. Keep to its lexical bank and the constructions taught here; the four sentences should form a connected account.
+Translate X1–3 into Old English. Use the dative with helpan and the inflected infinitive for purpose. More than one account is possible in X5.
 
 **X1.**
 
 <!-- item: NEW-U06-X01 -->
 
-Translate “We two wanted to give our food to the birds. We two gave it to them.” Retain the two-person possessor and the grammatical gender of “food”.
+Translate “We two wanted to give our food to the birds. We two gave it to them.” Keep the dual reference throughout.
 
 **X2.**
 
 <!-- item: NEW-U06-X02 -->
 
-Translate “The old man cannot carry the great ship. Help him.” Address several companions in the command.
+Translate “The old man cannot carry the great ship. Help him.” Address several companions. Which action does ne affect?
 
 **X3.**
 
 <!-- item: NEW-U06-X03 -->
 
-Translate “He came to help us. We wanted to give him food. He sat and ate.” Use the taught elementary purpose and volitional constructions.
+Translate “He came to help us. We wanted to give him food. He sat and ate.” Distinguish the purpose from the expressed wish.
 
 **X4.**
 
 <!-- item: NEW-U06-X04 -->
 
-Compare the statement Gē gāð with the command Gāð. Explain the shared spelling and the difference in use. Then compare Hē dēð ðæt weorc with Dō ðæt weorc.
+Turn Gē gāð into a command to several people. Turn Hē dēð ðæt weorc into a command to one. Explain the difference. Now say “They do the work. They did the work.”
 
 **X5.**
 
 <!-- item: NEW-U06-X05 -->
 
-Write four connected Old English sentences about a man and two companions: one past arrival with an explicitly stated purpose, one statement of willingness, one direct command addressed to both companions, and one completed past action. Use cuman, helpan, willan and beran, with mann, gefēra and męte and any needed taught articles, numerals or pronouns. Label the three new constructions.
+Write four connected sentences about a man and two companions. Describe a past arrival and its purpose, express willingness, address both companions with one command, then report a completed action. Use cuman, helpan, willan, beran, mann, gefēra and męte. Add articles, numerals and pronouns as needed. Mark the purpose, the expression of willingness and the command.
 
 ## 9. Sources and form choices
 
-The core forms follow Albert S. Cook, **A First Book in Old English: Grammar, Reader, Notes, and Vocabulary**, second edition, revised and enlarged (Ginn, 1895). The compact tables explicitly identify the three persons covered by each shared plural row and apply the given endings to the selected stems. Such paradigm completion is not a claim that each cell is separately quoted in continuous prose.
+The tables follow Cook’s **A First Book in Old English**, second edition (1895). The endings are applied to the stems shown. Examples and exercises are original unless identified as excerpts.
 
-Joseph Wright and Elizabeth Mary Wright, **Old English Grammar**, second edition (Oxford, 1914), corroborates the forms and variants; the precise witan and magan variant locators follow below. R. D. Fulk, **An Introductory Grammar of Old English with an Anthology of Readings**, author-corrected open-access reprint (2020), supplies the cited distinctions concerning defects, j-presents, the bēon series, and infinitival use. **Bosworth–Toller, An Anglo-Saxon Dictionary**, main dictionary (1898), supplies the individually cited lexical senses and constructions; page letters a and b identify columns.
+Comparisons are with Joseph and Elizabeth Mary Wright, **Old English Grammar**, second edition (1914), R. D. Fulk, **An Introductory Grammar of Old English with an Anthology of Readings**, corrected reprint (2020), and Bosworth–Toller, **An Anglo-Saxon Dictionary** (1898).
 
-All PDF page numbers in this unit are one-based. In the selected Cook scan the PDF page is printed page +16; in Wright, +20; in Fulk, +12. Dictionary facsimiles are cited by printed page and column rather than by an invented PDF position.
+PDF references are one-based. Add 16 to the printed page in Cook, 20 in Wright and 12 in Fulk. The dictionary references give printed pages and columns.
 
-The examples and “Food and water for the journey” are new compositions. The original fisherman excerpt preserves its source wording, with only the declared closing quotation mark added. Its supplied nouns, participle, prepositions, and clause constructions remain local help. Earlier participles and other reference-only forms do not become command or infinitive systems through resemblance in spelling.
+**§2. Preterite-present forms.** Cook §§125–137, pp. 76–78 / PDF 92–94. Compare Fulk §123, pp. 89–90 / PDF 101–102, on unattested infinitives and the subjunctive in commands. For witan and magan variants see Wright §§540, 544–545, pp. 283, 285 / PDF 303, 305.
 
-**Local reading help.** Compare Cook §§87a and 87d, pp.51–52 / PDF pp.67–68, for relatives; §164b, p.94 / PDF p.110, for offering and giving; and §§194–200, pp.104–106 / PDF pp.120–122, for the verbal forms and uses. The availability and relative phrases in the reading remain supplied as a whole.
+**Dōn, gān and willan.** Cook §§138–141, pp. 78–80 / PDF 94–96. Cook §139 allows wil(l)e in both the first and third singular. Fulk §134, p. 102 / PDF 114, prints wille in the first and wile in the third.
 
-The supplied lexical help follows the corresponding entries in Cook’s **Vocabulary**, whose headword spellings are retained in these references: æt (p.274 / PDF p.290); ār-fæstnes (p.276 / PDF p.292); be (p.277 / PDF p.293); be-foran; bēodan (p.278 / PDF p.294); ceaster (p.281 / PDF p.297); dǣl; cuman (p.282 / PDF p.298); ēst (p.285 / PDF p.301); fiscere (p.287 / PDF p.303); fōt (p.289 / PDF p.305); ge-cȳðan (p.291 / PDF p.307); geong (p.293 / PDF p.309); gīet (p.296 / PDF p.312); healf (p.298 / PDF p.314); hūs (p.300 / PDF p.316); in-tō (p.301 / PDF p.317); lęcgean (p.302 / PDF p.318); mid; miht; mild-heortnes (p.305 / PDF p.321); sōna (p.313 / PDF p.329); tō; tō-slītan (p.316 / PDF p.332); ðus (p.319 / PDF p.335); ūp-ā-hębban; wǣfels (p.320 / PDF p.336).
+**Bēon.** Cook §138, pp. 78–79 / PDF 94–95. Fulk §52, p. 33 / PDF 45, calls the second series future and notes habitual and general uses. For gearu and gearwe in M12 see Wright §435, p. 215 / PDF 235.
 
-**Witan variants.** Wright, §540, printed p.283 / PDF p.303.
+**§3. Infinitives.** Cook §§199–200, pp. 105–106 / PDF 121–122. Cook §200 gives cuman with the inflected infinitive of purpose. See §199.1 for a plain infinitive of purpose after motion verbs. Compare Fulk §58, p. 38 / PDF 50.
 
-**Magan variants.** Wright, §§544–545, printed p.285 / PDF p.305.
+**Verb senses.** Bosworth–Toller, CUNNAN II, p. 174b, MAGAN III(1), p. 665a, ÞURFAN II(1), p. 1076b, DURRAN, p. 219b, SCULAN II(1), pp. 843b–844a, MÓTAN I, p. 699a–b, WILLAN II(a), p. 1226b, DÓN, p. 208b, GÁN, p. 360b, and FARAN I, p. 270b. For þing “matter” see WITAN I(6)(a), p. 1244b, and Cook, Reader XII, p. 173 / PDF 189. See Cook, p. 282 / PDF 298, for cuman.
+
+**Helpan.** Bosworth–Toller, p. 527b, records both dative and genitive. Fulk’s glossary, p. 282 / PDF 294, gives the genitive. We continue the dative of Unit 4.
+
+**§4. Weak commands.** Cook §§112–124, pp. 68–76 / PDF pp. 84–92. Final-geminate simplification is described in §35, pp. 24–25 / PDF pp. 40–41. Cys and gefyl apply that rule to the heavy weak-I pattern. Wright §§521–525 and 529–530, pp. 266–268 and 270–271 / PDF pp. 286–288 and 290–291, corroborates the short, geminate, and gierwan patterns.
+
+**Strong commands.** Cook §§93–95, pp. 54–55 / PDF pp. 70–71; §§100–101, pp. 57–59 / PDF pp. 73–75; §§106–107, pp. 64–65 / PDF pp. 80–81. Wright §§478 and 480, pp. 250–251 / PDF pp. 270–271, corroborates imperative endings and inflected infinitives. Fulk §127, pp. 93–94 / PDF pp. 105–106, corroborates the j-present singulars and their consonant alternations. Wrīh applies Cook’s stated Class I contracted pattern to wrēon.
+
+**Irregular commands and infinitives.** Cook §§138–141, pp. 78–80 / PDF pp. 94–96; Fulk §134, p. 102 / PDF p. 114. The postposed-pronoun variant is Cook §95, p. 55 / PDF p. 71. Inflected -anne/-enne is also described by Wright §480, p. 251 / PDF p. 271, and Fulk §58, p. 38 / PDF p. 50.
+
+**Command syntax.** Cook §198, p. 105 / PDF p. 121, gives commands with or without an expressed second-person subject. The negative imperative is directly evidenced in Reader XII, p. 183 / PDF p. 199, editorial line 7, and quoted in §§156h and 159a, pp. 92–93 / PDF pp. 108–109.
+
+**§7. The fisherman.** Cook, p. 167 / PDF 183. Compare Fulk, p. 69 / PDF 81, who prints tō bēodenne and tō sellenne. The excerpt retains Cook’s tō bēodanne and tō sęllanne. Only the closing quotation mark has been added.
+
+**Local reading help.** Compare Cook §§87a and 87d, pp. 51–52 / PDF pp. 67–68, for relatives; §164b, p. 94 / PDF p. 110, for offering and giving; and §§194–200, pp. 104–106 / PDF pp. 120–122, for the verbal forms and uses. The availability and relative phrases in the reading remain supplied as a whole.
+
+The following references retain Cook’s spellings in the **Vocabulary**. æt (p. 274 / PDF p. 290); ār-fæstnes (p. 276 / PDF p. 292); be (p. 277 / PDF p. 293); be-foran; bēodan (p. 278 / PDF p. 294); ceaster (p. 281 / PDF p. 297); dǣl; cuman (p. 282 / PDF p. 298); ēst (p. 285 / PDF p. 301); fiscere (p. 287 / PDF p. 303); fōt (p. 289 / PDF p. 305); ge-cȳðan (p. 291 / PDF p. 307); geong (p. 293 / PDF p. 309); gīet (p. 296 / PDF p. 312); healf (p. 298 / PDF p. 314); hūs (p. 300 / PDF p. 316); in-tō (p. 301 / PDF p. 317); lęcgean (p. 302 / PDF p. 318); mid; miht; mild-heortnes (p. 305 / PDF p. 321); sōna (p. 313 / PDF p. 329); tō; tō-slītan (p. 316 / PDF p. 332); ðus (p. 319 / PDF p. 335); ūp-ā-hębban; wǣfels (p. 320 / PDF p. 336).
