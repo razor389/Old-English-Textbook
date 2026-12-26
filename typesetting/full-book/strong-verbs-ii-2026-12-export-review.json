@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "revision": "strong-verbs-ii-2026-12",
+  "status": "accepted",
+  "prior_checkpoint": "a0d974e",
+  "issues": [
+    "oec-7we9"
+  ],
+  "volumes": {
+    "learner": {
+      "pdf": "typesetting/full-book/book.pdf",
+      "sha256": "cf2be4e800bfb2597ca668f83f8bb0da0a42a8dfa76b3b80f1245a0998158b20",
+      "pages": 971,
+      "front_matter_pages": 12,
+      "index_first_physical": 955
+    },
+    "key": {
+      "pdf": "typesetting/full-book/answer-key.pdf",
+      "sha256": "10cf6dd701c31c12913b53e38ce12d63f48a20d8ad475f8168db05a4de194a05",
+      "pages": 488,
+      "front_matter_pages": 4,
+      "index_first_physical": null
+    }
+  },
+  "scope": "Unit 5 practice after each class, contrasts in person, number and tense, explicit genitive order in Cook I.5.5 and I.5.12, and reading support. Preserve all prompts from Cook, task identifiers, readings and teaching milestones.",
+  "prior_tex_checkout_line_endings": [
+    {
+      "path": "typesetting/ch05/answer-key.tex",
+      "previous_crlf_sha256": "d9be53fc1cde8832e40b0250a8841d847ef33e1319377b71ad3232be4c836d9b",
+      "git_lf_sha256": "5f3c9f51357e329c34c7be533fee9c04405c95b505f0534be28ffad052d049b6",
+      "current_lf_sha256": "8ffb3de766f7ccb44d7407cbe1fe924fd2c1312a3edc27d97f9f32a7aa20c8b9"
+    },
+    {
+      "path": "typesetting/ch05/chapter-05.tex",
+      "previous_crlf_sha256": "26a1402072b7cdc8f07c1290929d93c79a19b36a8a74dd7dfe809cd3b6263e6f",
+      "git_lf_sha256": "9c4e607de6b8c50fadeab86cb1ef9ccf68ef96d5ca2438174025670cd3a29e75",
+      "current_lf_sha256": "942075bc19a3ad8ba779983ba54e87240eb3fe3b9ba1cef2882b47a36ffe20d9"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "book/contents.json",
+      "sha256": "2832c0c1559ab4b46f718617ff31a917c8c15a9557b115d747961290470daa11"
+    },
+    {
+      "path": "book/proposals/strong-verbs-ii-components.json",
+      "sha256": "8985eea7e62e5e1029f81b6d998087adb45d823741b6db2377931d9e91dd4c64"
+    },
+    {
+      "path": "book/preservation.json",
+      "sha256": "0d034cd3a5dad6fc1bdd68ddc41155ae7323dc0ce7fddc2085ed6f6916dc0fb0"
+    },
+    {
+      "path": "book/grammar-index.json",
+      "sha256": "db9c6c37f806e62fc75dc693fb5327e534c65375f747e12c8d3546267244ab4e"
+    },
+    {
+      "path": "scripts/render_full_book.py",
+      "sha256": "1ad9dbc584de2abdee6b17293950113ecc33d76a8da62475ec7a33f32e51d208"
+    },
+    {
+      "path": "scripts/check_course_exports.py",
+      "sha256": "6f0a99d4268d4a490d101e29cbbb480bb07523a5b7401847ca0f3fcb07bfffbb"
+    },
+    {
+      "path": "scripts/check_full_book.py",
+      "sha256": "1f11fd3f2f41bb17ebf8cf547de13ce7443763466cae3fb3f222f0157778334e"
+    },
+    {
+      "path": "scripts/build_full_book.py",
+      "sha256": "d6f5988ef118b49b9a448ee1c256d77e00e5d674fb9e7d3da186b9d05253dbb8"
+    },
+    {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "57ab020fe3d1888f4806c17c4bd2d526d09e381bf40ea5805810ff89b89c9372"
+    },
+    {
+      "path": "glossaries/exercise-lookup.json",
+      "sha256": "fd8fbc5fbfdb89504f2e79abf89079cda05380bf45ce12476e12e76f38d07c5b"
+    },
+    {
+      "path": "glossaries/coverage.json",
+      "sha256": "058e6980bf1421d3620fb70f185d0c90fb38a5b5dbc109cb1f51cc31d46b107b"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/glossary-supplement.json",
+      "sha256": "3f04b151909815d4e7e8d411a9319bfebf9587f0471aa7621eefd9a48c81dd99"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/ch05-edition.json",
+      "sha256": "1d7a497b5ec5b3fd58f54dc1e4776c90be80a5971a37b547522fd6343b7b4fa6"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/ch05-contract.json",
+      "sha256": "90bc71f9ca1e5afb39148e4fc3c1dc31dabab43f06dc563620fd8e9a40adc587"
+    },
+    {
+      "path": "glossaries/entries.json",
+      "sha256": "619b95457f7486febfe687cc1743c88030c8032688a0415ec028242768b545e4"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "typesetting/full-book/content-map.json",
+      "sha256": "cb26310b7f1fd8ccf6af50aa472ac8f186e5eb174e2bc07ed2f01fb03038befe"
+    },
+    {
+      "path": "typesetting/full-book/pagination.json",
+      "sha256": "266bb6c72e71952d82bb361789966a3b7c60eef9f7f923dd77b2925f2c83f4a7"
+    },
+    {
+      "path": "typesetting/full-book/text-parity.json",
+      "sha256": "44d952ff566cdb2a0bdc7e23fbf2510ffb13f01e0be69e1466019fad9ea86e5c"
+    },
+    {
+      "path": "typesetting/full-book/navigation.json",
+      "sha256": "541e1b4eca29a05a300d48f38ad55f6c9f85174db0a02597f791451b18e7e34c"
+    },
+    {
+      "path": "typesetting/full-book/index-locations.json",
+      "sha256": "4569c0dddcd3a849509a6d623a065c77c9cfbf6b3569da02d303bb8279ece78d"
+    },
+    {
+      "path": "typesetting/full-book/checks.json",
+      "sha256": "f417d7dab3787145a7325ad1cdfdb575361594dbbabefa3d29e94cc9f7ee9dc0"
+    },
+    {
+      "path": "typesetting/full-book/raster-comparison.json",
+      "sha256": "a6d69d815a7cb599eb01da3f8e7ab289a8842e1575fe656ddbbd55d52e8b673a"
+    },
+    {
+      "path": "typesetting/full-book/strong-verbs-ii-2026-12-proofs.json",
+      "sha256": "1fea1144a400827992eeb6c18c8bf9c653fe0dd32826c2c62f5242d3731c8c74"
+    },
+    {
+      "path": "typesetting/full-book/strong-verbs-2026-12-proofs.json",
+      "sha256": "d2be381c9a01aeb171d6e2d089fcda9d376131c036cb5da8e85d48a15c725194"
+    },
+    {
+      "path": "typesetting/full-book/strong-verbs-2026-12-export-review.json",
+      "sha256": "43098763730df9afbf9c7d0767ca6e647ff5f402a3c4c457807a560242b2cf47"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/glossary-check.json",
+      "sha256": "eb40526b39c1e585771113aec779dd86860c053e0c73e775a9399fb8e1af0dc9"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/ch05-check.json",
+      "sha256": "10cba7b5e68c2d5fa78b0c3ae14f428f7c41c328a9bc634e5628ad31e0dcabc4"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/ch05-review.md",
+      "sha256": "22836f436f61994a59fc4fc15ba0c297b0001c0a282922770d7e61617721b2c8"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/source-review.md",
+      "sha256": "152f5316bf12122a041fce2d606851ca01d4fb50a75c063cd5b896075fadd96a"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/volume-review.md",
+      "sha256": "f2bf5f2ede98f324c8d558788af958bff467d00849fbd9ddae9b48983bc84e74"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/navigation-review.md",
+      "sha256": "18918d81792383d6aeb3c4100596b5ecc03b273d90bddaeb458723fe864c8b53"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/sheets-review.md",
+      "sha256": "6d807d419ea410e8f5d58ac216d7e99ad133f6486a97a652738a244fa2c0e377"
+    }
+  ],
+  "checks": {
+    "retained_status": "passed",
+    "protected_files": 221,
+    "protected_changes": 13,
+    "component_sources": 123,
+    "index": {
+      "semantic_sha256": "db9c6c37f806e62fc75dc693fb5327e534c65375f747e12c8d3546267244ab4e",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 501,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 787,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20500,
+        "numeric_annotations_checked_one_for_one": 501,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "totals": {
+      "accepted_sources": 41,
+      "source_pages": 1415,
+      "combined_pages": 1459,
+      "retained_pages": 1415,
+      "exact_body_header_matches": 1415,
+      "mismatches": 0,
+      "new_pages": 44,
+      "guard_flags": 0
+    },
+    "all_component_text_pages": 1415,
+    "pixel_self_test": true,
+    "glossaries": {
+      "oe_entries": 1305,
+      "english_entries": 2054,
+      "surfaces": 5589,
+      "cross_references": 300,
+      "tasks": 1417,
+      "register_senses": 1690,
+      "protected_files": 137
+    },
+    "assignment_links_changed": {
+      "ch05": 177
+    },
+    "assignment_review": "Compared 90 form, 46 sense and 41 feature links with both registers and per-chapter records. All new independent tests have a production milestone by Unit 5. P1 and P4 use the recognition skill of identifying the principal parts from Unit 4. Supplied forms are excluded from testing. All 33 paradigms, the wording and locators of both readings, the 16 Cook assignments and all 67 task identifiers agree with the prior edition."
+  },
+  "page_inspection": {
+    "standalone_reviewed": 48,
+    "combined_unit_pages_reviewed": 48,
+    "unchanged_full_page_images": 1405,
+    "changed_body_pages": 46,
+    "changed_navigation_pages": 8,
+    "changed_page_accounting": {
+      "key": {
+        "identical": 466,
+        "changed_physical_pages": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98
+        ],
+        "changed_navigation": [],
+        "changed_components": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98
+        ],
+        "other": []
+      },
+      "learner": {
+        "identical": 939,
+        "changed_physical_pages": [
+          5,
+          123,
+          124,
+          125,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          958,
+          959,
+          960,
+          965,
+          968,
+          969,
+          970
+        ],
+        "changed_navigation": [
+          5,
+          958,
+          959,
+          960,
+          965,
+          968,
+          969,
+          970
+        ],
+        "changed_components": [
+          123,
+          124,
+          125,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147
+        ],
+        "other": []
+      }
+    },
+    "proof_counts": {
+      "contact": 92,
+      "folio": 62,
+      "full_size": 44
+    },
+    "earlier_combined_render_manifest_sha256": "e2304cd5d1ddd9f11c36132d2c329dd91355b9e1f732ae19236496eb1c0897f8",
+    "current_combined_render_manifest_sha256": "2fe80c9a3cc35ae6011736f97e59c28790815b93152694817022f2cb712878aa",
+    "proof_differences": {
+      "changed": {
+        "contact": [
+          "learner-contact-001.png",
+          "learner-contact-008.png",
+          "learner-contact-009.png",
+          "learner-contact-010.png",
+          "learner-contact-060.png",
+          "learner-contact-061.png",
+          "key-contact-005.png",
+          "key-contact-006.png",
+          "key-contact-007.png"
+        ],
+        "folio": [
+          "key-folio-005.png"
+        ],
+        "full_size": [
+          "learner-page-0005.png",
+          "learner-page-0958.png",
+          "learner-page-0959.png",
+          "learner-page-0960.png",
+          "learner-page-0965.png",
+          "learner-page-0968.png",
+          "learner-page-0969.png",
+          "learner-page-0970.png"
+        ]
+      },
+      "dropped": [
+        "key-page-0098.png"
+      ]
+    },
+    "folio_sheets_identical": 61,
+    "method": "Compared each 150 dpi page image with the same physical page in the prior edition. Independent reviewers inspected the whole unit in both volumes, contents, all 17 index pages and every changed proof sheet. The sole removed full-page proof was a blank key verso. Unchanged sheets match the earlier reviewed proofs by filename and image digest."
+  },
+  "observations": [
+    "The final key page replaces the former blank verso on printed p. 94. Unit 6 still begins on learner p. 137 and key p. 95.",
+    "The final proofs resolve the three isolated references on separate key pp. 3, 4 and 16 and the wording and spacing on pp. 9, 21 and 22.",
+    "The final index sends readers to the prefix paragraph on p. 112 and the explanations of giving and posture on p. 124. All 23 Unit 5 references were rechecked against 19 destinations."
+  ],
+  "unresolved_material_findings": [],
+  "retained_copy_verification": {
+    "schema_version": 1,
+    "status": "passed",
+    "protected_files": 221,
+    "component_sources": 123,
+    "components": 41,
+    "retained_body_pages_compared": 1415,
+    "volumes": {
+      "learner": {
+        "pdf": "typesetting/full-book/book.pdf",
+        "sha256": "cf2be4e800bfb2597ca668f83f8bb0da0a42a8dfa76b3b80f1245a0998158b20",
+        "pages": 971,
+        "front_matter_pages": 12,
+        "index_first_physical": 955
+      },
+      "key": {
+        "pdf": "typesetting/full-book/answer-key.pdf",
+        "sha256": "10cf6dd701c31c12913b53e38ce12d63f48a20d8ad475f8168db05a4de194a05",
+        "pages": 488,
+        "front_matter_pages": 4,
+        "index_first_physical": null
+      }
+    },
+    "index": {
+      "semantic_sha256": "db9c6c37f806e62fc75dc693fb5327e534c65375f747e12c8d3546267244ab4e",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 501,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 787,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20500,
+        "numeric_annotations_checked_one_for_one": 501,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "errors": []
+  }
+}

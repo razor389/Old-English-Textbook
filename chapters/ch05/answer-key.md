@@ -2,15 +2,15 @@
 
 ## Using the key
 
-The models use the lesson's selected forms. In a form exercise, the target is the stated verb, tense, person and number; a documented variant can be valid Old English while differing from the selected table. In a translation, preserve the people, number, tense, objects, possessors and other stated relations. Word order may vary when those relations remain clear. The notes identify the main targets and likely errors; they do not make each model the only acceptable string.
+Models use the forms selected in the lesson. A documented variant may be good Old English even where the exercise calls for a particular form. In translation keep the sense, participants and time of each action. Accept other natural word orders except where the exercise specifies the order to practise.
 
-The present second and third singular often change the stem vowel or consonants. The preterite second singular uses the plural-preterite stem plus **-e**; all three plural persons use **-on**. A dual subject also takes a plural verb. Preserve quantity: **æ/ǣ**, **ea/ēa**, **ie/īe** and **e/ē** are not interchangeable. All requested finite forms below are indicative. [1]
+In the past the second singular takes **-e** on the plural stem. The plural ends in **-on** and serves also for dual subjects. Keep **æ/ǣ**, **ea/ēa**, **ie/īe** and **e/ē** distinct. [1]
 
-Infinitives and participles printed in four-part entries remain supplied citations. Identifying a citation does not require producing an infinitive clause, perfect or passive. Likewise, the reading's local help remains available for wishes, naming, relative and content clauses, passive or resultative phrases, and the other supplied uses. Exercise I.5.6 supplies its whole **eall ðā ðing** phrase; no independent quantifier production is required.
+The infinitives and participles in the entries are supplied. Use the notes for the wishes, naming, relative and content clauses and passive and resultative expressions in the readings. In I.5.6 the whole phrase **eall ðā ðing** is supplied.
 
-Both **sēon/gesēon** are separately taught for ordinary seeing, and both **scieppan/gescieppan** for creating. Either member can satisfy an unqualified English prompt in the appropriate finite form. A task that explicitly names one verb still has that lexical target. These checked pairs do not authorize arbitrary prefix addition or removal. The answers and translations are newly prepared teaching models, not a transcription of Cook's answer key.
+Both **sēon** and **gesēon** can mean “see”. Both **scieppan** and **gescieppan** can mean “create”. Use the named verb where one is specified. The translations and explanations are new.
 
-## Principal parts
+## Class IV — P1, P3 and F1–F3
 
 **P1.**
 
@@ -24,14 +24,7 @@ Both **sēon/gesēon** are separately taught for ordinary seeing, and both **sci
 | Third | bǣron | Preterite plural principal part: first, second or third person |
 | Fourth | boren | Past participle citation |
 
-**Bær** and **bǣron** are finite indicative forms. **Beran** and **boren** are nonfinite citations and do not specify indicative person and number. The entry distinguishes the singular and plural past stems; neither the infinitive ending **-an** nor participial **-en** is another personal ending. [1]
-
-**P2.**
-
-<!-- item: NEW-U05-P02 -->
-<!-- key: KEY-NEW-U05-P02 -->
-
-**Geaf**, from **giefan**, is strong Class V: the preterite is marked by the changed stem vowel, without a dental preterite suffix. **Sealde**, from **sęllan**, is weak: it contains the dental preterite marker **-d-**. Each can be first- or third-person singular preterite indicative when given without a subject. Their common English meaning, “gave,” does not determine their conjugation.
+**Bær** and **bǣron** are finite. **Beran** and **boren** name the infinitive and the participle. Neither of the last two forms specifies a person. [1]
 
 **P3.**
 
@@ -45,20 +38,7 @@ Both **sēon/gesēon** are separately taught for ordinary seeing, and both **sci
 | He | bær |
 | We | bǣron |
 
-**Bǣre** and **bǣron** use the plural-preterite stem **bǣr-**. First and third singular use short **æ** in **bær**. A second-singular answer made from that short-vowel stem misses both the required stem and the distinction in quantity.
-
-**P4.**
-
-<!-- item: NEW-U05-P04 -->
-<!-- key: KEY-NEW-U05-P04 -->
-
-“You, singular, created” is **gescēope**; “we created” is **gescēopon**. Both use the supplied plural stem **gescēop-**, with **-e** and **-on** respectively. **Gesceapen** is the supplied past participle, not a finite preterite. Its final **-en** does not identify a plural subject.
-
-The separately documented **ō** series is valid, but this task asks the learner to use the printed **ēo** entry. Its nonfinite citations may remain in view. [4]
-
-## Finite forms
-
-For F1–F24, each table gives exactly the requested cells. The explanation identifies the relevant stem or ending; the shared notes above apply to all rows. A response in another person, number or tense changes the requested grammatical meaning even when it is a valid form elsewhere in the paradigm.
+**Bǣre** and **bǣron** share the stem **bǣr-**. Compare the short vowel of first and third singular **bær**.
 
 **F1.**
 
@@ -69,7 +49,7 @@ For F1–F24, each table gives exactly the requested cells. The explanation iden
 |---|---|---|
 | birst | bær | bǣre |
 
-The present has selected **i**; **bierst** is a documented alternative. The past second singular has long **ǣ**, unlike first-singular **bær**. [2]
+The second singular present has **i** in **birst**, with **bierst** also attested. The past has short **æ** in the first singular and long **ǣ** in the second. [2]
 
 **F2.**
 
@@ -80,7 +60,7 @@ The present has selected **i**; **bierst** is a documented alternative. The past
 |---|---|---|
 | nimð | nōm | nōmon |
 
-The selected past has long **ō** in both singular and plural. It does not use the ordinary **bær/bǣron** vowel series. Documented **nam/nāmon** belong to an alternative past series and differ from the selected target. [2]
+Both **nōm** and **nōmon** have long **ō**. The alternatives **nam** and **nāmon** belong to a different series. [2]
 
 **F3.**
 
@@ -91,7 +71,16 @@ The selected past has long **ō** in both singular and plural. It does not use t
 |---|---|---|---|
 | cume | cymst | cymð | cōmon |
 
-Present **u** becomes **y** in the second and third singular. The preterite has long **ō**. **Cwōmon** is a documented alternative to selected **cōmon**; it is not a reason to insert **w** in every form. [2]
+Compare first singular **cume** with **cymst** and **cymð**. The plural past **cōmon** also occurs as **cwōmon**. [2]
+
+## Class V — P2 and F4–F12
+
+**P2.**
+
+<!-- item: NEW-U05-P02 -->
+<!-- key: KEY-NEW-U05-P02 -->
+
+**Geaf** is strong Class V, from **giefan**. The vowel changes. In **sealde**, from weak **sęllan**, the **d** marks the past. Each form can be first or third singular.
 
 **F4.**
 
@@ -102,7 +91,7 @@ Present **u** becomes **y** in the second and third singular. The preterite has 
 |---|---|---|
 | spricst | spricð | sprǣce |
 
-The present second and third singular have **i**. The past second singular uses the long-**ǣ** plural stem, not the short-**æ** singular principal part **spræc**. [3]
+The present second and third singular have **i**. For the past second singular use the **ǣ** of **sprǣcon**. [3]
 
 **F5.**
 
@@ -113,7 +102,7 @@ The present second and third singular have **i**. The past second singular uses 
 |---|---|---|
 | cwist | cwið | cwǣdon |
 
-The second-singular present loses stem **ð** before **-st**. The plural preterite has **d**, together with long **ǣ**. Do not carry the first/third-singular **cwæð** stem unchanged into the plural. [3]
+Compare present **cwist** and **cwið**. Past plural **cwǣdon** has **d** before **-on** where singular **cwæð** has **ð**. [3]
 
 **F6.**
 
@@ -124,7 +113,7 @@ The second-singular present loses stem **ð** before **-st**. The plural preteri
 |---|---|---|---|
 | giefst | giefð | geaf | gēafon |
 
-The selected present retains **ie**. Short **ea** in singular **geaf** contrasts with long **ēa** in plural **gēafon**; the **g**-initial spelling does not remove that quantity distinction. [3]
+The present keeps **ie**. The past has short **ea** in **geaf** and long **ēa** in **gēafon**. [3]
 
 **F7.**
 
@@ -135,7 +124,7 @@ The selected present retains **ie**. Short **ea** in singular **geaf** contrasts
 |---|---|---|
 | bidde | bitt | bǣde |
 
-The first singular preserves **dd**. The third singular has the selected dental outcome **tt**; documented **bit** is also valid. Past **bǣde** uses the long-**ǣ** stem and is strong, despite its stem-final **d**. [3]
+Only **bidde** keeps **dd** here. **Bit** also occurs for **bitt**. The **d** of **bǣde** belongs to the strong stem. [3]
 
 **F8.**
 
@@ -146,7 +135,7 @@ The first singular preserves **dd**. The third singular has the selected dental 
 |---|---|---|
 | ligst | ligð | lǣgon |
 
-The selected present has **g**, not the **cg** of the citation **licgan**. Cook's **līst/līð** are documented contracted alternatives, with long **ī**. Wright also records past plural **lāgon**; the selected table uses **lǣgon**. [3]
+The second and third singular present have single **g**. Cook also gives **līst/līð** with long **ī**. Wright records past plural **lāgon** beside **lǣgon**. [3]
 
 **F9.**
 
@@ -157,7 +146,7 @@ The selected present has **g**, not the **cg** of the citation **licgan**. Cook'
 |---|---|---|
 | sitt | sæt | sǣte |
 
-Present **sit** is a documented alternative to selected **sitt**. The past first singular has short **æ**; second-singular **sǣte** uses the plural stem with long **ǣ**. [3]
+The third singular also occurs as **sit**. First singular **sæt** has short **æ**. Second singular **sǣte** has long **ǣ** from the plural stem. [3]
 
 **F10.**
 
@@ -168,7 +157,7 @@ Present **sit** is a documented alternative to selected **sitt**. The past first
 |---|---|---|---|
 | itst | itt | ǣt | ǣte |
 
-The present has **i** and dental combinations. Selected past **ǣt** is long even in the singular; do not impose the short-vowel pattern of **sæt** on this verb. Short **æt** and third-singular present **it** are documented alternatives in their respective positions. [3]
+The second and third singular present have **i**. Both **ǣt** and **ǣte** have long **ǣ** in the selected past. Compare **sæt** and **sǣte** in F9. Short past **æt** and present **it** also occur. [3]
 
 **F11.**
 
@@ -179,7 +168,7 @@ The present has **i** and dental combinations. Selected past **ǣt** is long eve
 |---|---|---|
 | sēo | siehst | sēoð |
 
-The contracted first singular and plural have **ēo**, without an added ordinary **-e/-að**. Second-singular **siehst** has short **ie**. Long **īe** would confuse this selected seeing system with a different vowel pattern. [3]
+The first singular and plural have **ēo**. Second singular **siehst** has short **ie**. [3]
 
 **F12.**
 
@@ -190,7 +179,18 @@ The contracted first singular and plural have **ēo**, without an added ordinary
 |---|---|---|
 | gesiehð | gesāwe | gesāwon |
 
-Present **ie** is short. The plural-based past has long **ā** and **w**; **geseah** is the first/third singular past and does not supply the requested second-singular stem. Keep the separately learned **ge-** of the named verb. [3]
+The present third singular has short **ie**. The second person in the past uses **gesāw-** with **-e** for one addressee and **-on** for several. Keep **ge-** in both. [3]
+
+## Class VI — P4 and F13–F18
+
+**P4.**
+
+<!-- item: NEW-U05-P04 -->
+<!-- key: KEY-NEW-U05-P04 -->
+
+**Gescēope**, “you created”, and **gescēopon**, “we created”, both use **gescēop-**. Replace plural **-on** by **-e** for one addressee. The participle **gesceapen** cannot serve as either verb.
+
+The entry supplies the plural and the participle. The **ō** series is also attested. Here the model follows the **ēo** entry. [4]
 
 **F13.**
 
@@ -201,7 +201,7 @@ Present **ie** is short. The plural-based past has long **ā** and **w**; **gese
 |---|---|---|
 | færst | færð | fōron |
 
-The present singular mutation is **a → æ**. Class VI past **ō** is long and is shared by the singular and plural past stems. [4]
+Compare **a** in **faran** with **æ** in both **færst** and **færð**. The past has long **ō** throughout. [4]
 
 **F14.**
 
@@ -212,7 +212,7 @@ The present singular mutation is **a → æ**. Class VI past **ō** is long and 
 |---|---|---|---|
 | slēa | sliehst | slēað | slōge |
 
-The contracted present first singular is **slēa**, and the plural is **slēað**. **Sliehst** has short **ie** and **h**; plural-based past **slōge** has long **ō** and **g**. The documented first/third-singular past alternative **slōh** does not replace the required **g** in this second singular. [4]
+Compare the **h** of **sliehst** with the **g** of **slōge**. The variant **slōh** belongs to the first and third singular. [4]
 
 **F15.**
 
@@ -223,7 +223,7 @@ The contracted present first singular is **slēa**, and the plural is **slēað*
 |---|---|---|
 | stęntst | stęnt | stōd |
 
-The present singular has mutated **ę** and the dental combinations **-tst/-t**. The past loses **n** and has long **ō**: **stōd**. Adding a weak dental suffix to **stand-** would not produce this strong preterite. [4]
+Present **stęntst** and **stęnt** have mutated **ę** and keep the nasal. In past **stōd** the **n** disappears. [4]
 
 **F16.**
 
@@ -234,7 +234,7 @@ The present singular has mutated **ę** and the dental combinations **-tst/-t**.
 |---|---|---|
 | hębbe | hęfð | hōfon |
 
-The present alternates **bb** with **f** before the selected third-singular ending. The past uses **hōf-**, not the present vowel or doubled consonant. [4]
+The **bb** of **hębbe** gives way to **f** in **hęfð**. The past uses **hōf-**. [4]
 
 **F17.**
 
@@ -246,7 +246,7 @@ The present alternates **bb** with **f** before the selected third-singular endi
 | scieppan | scieppe | sciepst | scēop | — |
 | gescieppan | — | — | — | gescēopon |
 
-The doubled **pp** remains before the vowel ending in **scieppe** but is reduced before **-st**. Selected past **ēo** is long. Cook also records **scōp/scōpon**; the corresponding prefixed **gescōp/gescōpon** series is a documented grammatical expansion. These are valid alternatives, while the task selects the **ēo** series. The dashes mark cells not requested here. [4]
+Compare **scieppe** with **sciepst**. Keep the prefix in **gescēopon**. Cook also records **scōp/scōpon**, with corresponding prefixed forms **gescōp/gescōpon**. The dashes mark cells left unasked. [4]
 
 **F18.**
 
@@ -257,7 +257,9 @@ The doubled **pp** remains before the vowel ending in **scieppe** but is reduced
 |---|---|---|---|
 | swęrie | swęrest | swęreð | swōre |
 
-The present follows the explicitly taught **-ie/-est/-eð** pattern; it is not made by keeping **-i-** before every ending. The preterite is strong, with **swōr-** and second-singular **-e**, not a weak dental past. [4]
+Second singular **swęrest** keeps **-est**, third singular **swęreð** keeps **-eð**. The past second singular adds **-e** to **swōr-**. [4]
+
+## Class VII — F19–F22
 
 **F19.**
 
@@ -270,7 +272,7 @@ The present follows the explicitly taught **-ie/-est/-eð** pattern; it is not m
 | healdan | hielt | — |
 | weaxan | wiext | wēoxon |
 
-All three present forms have short **ie** from short **ea**. **Fielð** reduces doubled **ll**; **hielt** has the dental outcome; **wiext** combines stem **x** with the ending as **xt**. The past **ēo** of **wēoxon** is long. [5]
+Only **wiext** serves for both persons. Compare **fielst/fielð** and **hieltst/hielt**. All three verbs have short **ie** here. In **wiext** the stem ends in **x**. The past of **weaxan** has long **ēo**. [5]
 
 **F20.**
 
@@ -282,7 +284,7 @@ All three present forms have short **ie** from short **ea**. **Fielð** reduces 
 | cnāwan | cnǣwst | cnēowe |
 | wēpan | wēpst | wēope |
 
-**Cnāwan** changes present **ā** to **ǣ** in the requested present singular. **Wēpan** already has **ē** in the present; do not manufacture an additional changed vowel there. Both requested preterites use **ēo** plus the second-singular **-e**. [5]
+The present second singular has **ǣ** in **cnǣwst** and **ē** in **wēpst**. Both past forms have **ēo** followed by **w** or **p** and the ending **-e**. [5]
 
 **F21.**
 
@@ -294,7 +296,7 @@ All three present forms have short **ie** from short **ea**. **Fielð** reduces 
 | hēawan | hīewst | hēowe |
 | flōwan | flēwst | flēowe |
 
-Long present **ēa → īe** in **hīewst** contrasts with **ō → ē** in **flēwst**. Both past forms have long **ēo**. Shortening **īe** in **hīewst** would erase the quantity distinction taught with these present changes. [5]
+Compare **ēa → īe** in **hīewst** with **ō → ē** in **flēwst**. Both past forms have long **ēo**. [5]
 
 **F22.**
 
@@ -307,7 +309,9 @@ Long present **ēa → īe** in **hīewst** contrasts with **ō → ē** in **fl
 | hātan | hǣtt | — |
 | fōn | fēhð | fēnge |
 
-Selected **lǣtt/hǣtt** have the double dental; **lǣt/hǣt** are documented alternatives. **Hǣtt** belongs to the active indicative and is not the separate **hātte** system. Contracted **fōn** has present **h** and plural-based past **ng**: **fēnge**. [5]
+**Lǣt** and **hǣt** also occur for **lǣtt** and **hǣtt**. The latter is active here. In **fēnge** a nasal **n** stands before **g**. Compare present **fēhð**. [5]
+
+## Classes I–III — F23–F24
 
 **F23.**
 
@@ -319,7 +323,7 @@ Selected **lǣtt/hǣtt** have the double dental; **lǣt/hǣt** are documented al
 | geswīcan | geswīcð | geswice |
 | scīnan | scīnð | scine |
 
-These Class I verbs keep long **ī** in the present but use short **i** in the plural-based past. **Geswāc/scān** are first/third singular past forms, not second singular. Learning an earlier class pattern did not make these new lexical forms previously taught. [6]
+Both second singular past forms have short **i**. Compare first and third singular **geswāc** and **scān**. [6]
 
 **F24.**
 
@@ -331,7 +335,7 @@ These Class I verbs keep long **ī** in the present but use short **i** in the p
 | flēogan | flīehð | flugon |
 | swimman | swimð | swummon |
 
-Class II **flēogan** has long **īe** in the selected present singular and short **u** in the plural past. **Flīegð** is a documented present alternative. Class III **swimman** reduces **mm** before the present consonantal ending, but preserves it in plural past **swummon**. The documented **swommon** alternative differs from the selected **a/u** past series. [6]
+Third singular **flīehð** has long **īe**, plural past **flugon** short **u**. The alternative **flīegð** follows the g pattern. Compare **swimð** with **swummon**. Past plural **swommon** also occurs. [6]
 
 ## Clauses
 
@@ -340,36 +344,36 @@ Class II **flēogan** has long **īe** in the selected present singular and shor
 <!-- item: NEW-U05-C01 -->
 <!-- key: KEY-NEW-U05-C01 -->
 
-**Ðū birst ðone męte, and ic nime ðone fisc.**
+**Ðū birst ðone fisc, and ic nime ðone męte.** **Ðū bǣre ðone fisc, and ic nōm ðone męte.**
 
-The first subject is one addressee, with second-singular **birst**; the second is the speaker, with first-singular **nime**. Food and fish are accusative masculine singular. **Bierst** is a documented alternative to **birst**. Plural verbs would change the requested subjects, and a dative object would miss the taught carry/take constructions. [7]
+Both objects are accusative masculine singular. For **ðū** the past takes **bǣr-** from **bǣron**. For **ic** use **nōm**. Present **bierst** and past **nam** are also possible. [2, 7]
 
 **C2.**
 
 <!-- item: NEW-U05-C02 -->
 <!-- key: KEY-NEW-U05-C02 -->
 
-**Wit gēafon ðǣm mannum uncerne męte.**
+**Wit gēafon ðǣm mannum uncerne męte.** **Ic giefe ðǣm mannum mīnne męte.**
 
-**Wit** and **uncerne** both preserve “us two.” The dual subject takes plural **gēafon**. **Ðǣm mannum** is the dative plural recipient; **uncerne męte** is the accusative masculine singular food given. The possessive ending agrees with **męte**, while its stem identifies the two possessors. Ordinary **wē** or **ūre** would lose the specified dual meaning. A grammatical sentence with **sęllan** would also miss the explicit **giefan** target. [7]
+**Wit** takes a plural verb. **Uncerne** identifies two owners and **mīnne** one. Both agree with accusative masculine singular **męte**. The recipients remain dative plural. A form of **sęllan** could express giving, though the exercise calls for **giefan**. [7]
 
 **C3.**
 
 <!-- item: NEW-U05-C03 -->
 <!-- key: KEY-NEW-U05-C03 -->
 
-**Ðā gefēran sǣton on ðǣm hofe, and se mann stōd on ðǣm strande.**
+**Ðā gefēran sǣton on ðǣm hofe, and se mann stōd on ðǣm strande.** **Se gefēra sæt on ðǣm hofe, and ðā męnn stōdon on ðǣm strande.**
 
-The companions are plural and require **sǣton**; the man is singular and requires **stōd**. Both phrases with **on** locate the posture and take the dative. They do not describe movement into the dwelling or toward the shore. **Stōd** here means ordinary “stood”; the earlier reading's opposition sense is not needed. [7]
+Compare the change of vowel in **sǣton/sæt** with the constant **ō** of **stōd/stōdon**. The subjects change number. The two places remain dative singular after **on**. [7]
 
 **C4.**
 
 <!-- item: NEW-U05-C04 -->
 <!-- key: KEY-NEW-U05-C04 -->
 
-**Ic ne ǣt ðone męte; ðū ǣte hine.**
+**Ic ne ǣt ðone męte. Ðū ǣte hine.** **Ic ete ðone męte. Ðū ne itst hine.**
 
-First-singular **ǣt** contrasts with second-singular **ǣte**. Only the first clause is negated. **Hine** is accusative masculine singular, referring to masculine **męte**; English “it” does not automatically require Old English neuter **hit**. Repeating **ðone męte** can preserve the reference, but the pronoun model demonstrates its agreement. Short singular **æt** is a documented alternative to selected **ǣt** in the first clause. [3, 7]
+Move **ne** to the second clause, immediately before its verb. Masculine **męte** calls for accusative **hine** despite English “it”. Repeating the noun preserves the reference. Short **æt** is also possible in the first sentence. [3, 7]
 
 **C5.**
 
@@ -385,31 +389,31 @@ The plural subject controls both plural preterites. Both objects also become plu
 <!-- item: NEW-U05-C06 -->
 <!-- key: KEY-NEW-U05-C06 -->
 
-**Se mann cwið: “Ic sēo ðā trēowu.”**
+**Se mann cwæð, “Ic sēo ðā trēowu.”** **Ðā męnn cwǣdon, “Wē sēoð ðā trēowu.”**
 
-**Cwið** is third-singular present, governed by **se mann**. Inside the quotation, **ic** is the man speaking and **sēo** is first-singular present; **ðā trēowu** is accusative plural. **Gesēo** is an equally acceptable separately taught seeing verb here. A past “said/saw” changes the specified tense. The task requires direct speech introduced by **cweðan**, not a newly formed indirect-speech construction. [7]
+**Cwæð** and **cwǣdon** report past speech. Within the quotation the speakers refer to themselves in the present, first **ic**, then **wē**. The trees remain accusative plural. **Gesēo** and **gesēoð** are equally possible. A past tense inside the quotation would change their words. [7]
 
 **C7.**
 
 <!-- item: NEW-U05-C07 -->
 <!-- key: KEY-NEW-U05-C07 -->
 
-**Gē geswīcað ēowres weorces.**
+**Gē geswīcað ēowres weorces.** **Wit geswicon uncres weorces.**
 
-**Gē** and **geswīcað** are second-person plural. **Geswīcan** governs the genitive of the activity ceased from: **weorces**. The agreeing possessive **ēowres** is genitive neuter singular and identifies plural addressees as possessors. English “from” is expressed by this genitive construction, without adding **fram**. [8]
+Both verbs are plural. Compare present **ī** with short past **i**. The possessors change from several addressees to the speaker and one other. Both **ēowres** and **uncres** agree with genitive neuter singular **weorces**. **Geswīcan** takes this genitive without **fram**. [8]
 
 **C8.**
 
 <!-- item: NEW-U05-C08 -->
 <!-- key: KEY-NEW-U05-C08 -->
 
-**Ðæt trēo fielð, and ðā męnn healdað ðæt scip.**
+**Ðā trēowu feallað, and se mann hielt ðæt scip.** **Ðæt trēo fēoll, and ðā męnn hēoldon ðæt scip.**
 
-The singular tree is the subject of intransitive **fielð**. The plural men are the subject of **healdað**, and the singular ship is its accusative object. Although **scip** has identical nominative and accusative singular spelling, its role here is determined by the clause. A plural ship phrase or a singular holding verb would change the requested relations. [7]
+Plural **trēowu** takes **feallað** and singular **mann** takes **hielt**. In the past use singular **fēoll** for one tree and plural **hēoldon** for several men. **Fēol** also occurs. **Ðæt scip** stays accusative singular throughout. [5, 7]
 
 ## Cook, Group I, Exercise 5
 
-The English prompts below retain Cook's wording and original item numbers, printed p.3 / PDF11. The common target is a complete translation with the correct finite tense and agreement, noun and adjective cases, and stated lexical relations. The models use the selected forms; the notes distinguish any narrower taught target from other valid language. The source has no attached item notes. [9]
+Cook’s English prompts retain their original numbers. In I.5.5 and I.5.12 the lesson asks for a preceding genitive. The models show that order. [9]
 
 **I.5.1.**
 
@@ -462,9 +466,9 @@ The object is accusative masculine plural. **Miclan** is weak after **ðā**, an
 
 He made the beasts of the earth.
 
-**Hē geworhte ðā dēor ðǣre eorðan.**
+**Hē geworhte ðǣre eorðan dēor.**
 
-**Ðā dēor** is accusative neuter plural. **Ðǣre eorðan** is the dependent genitive singular, “of the earth.” The spelling **dēor** is the same in singular and plural, so the article and intended meaning matter. The limiting genitive may instead precede its head: **Hē geworhte ðǣre eorðan dēor.** Both arrangements preserve the relation.
+**Ðǣre** belongs to genitive singular **eorðan**. The head **dēor** takes no further article. It is the accusative object. The English “beasts” fixes the number since singular and plural **dēor** look alike. **Hē geworhte ðā dēor ðǣre eorðan** is also good Old English. It gives the sense in a different order. [9]
 
 **I.5.6.**
 
@@ -546,7 +550,7 @@ The birds of the air fly.
 
 **Ðæs lyftes fuglas flēogað.**
 
-**Fuglas** is nominative plural and controls present **flēogað**. **Ðæs lyftes** is genitive singular of the selected neuter **lyft**, identifying the birds as “of the air.” **Ðā fuglas ðæs lyftes flēogað** also preserves the relation. The genitive is not an object of “fly”; this is ordinary intransitive winged flying. [7]
+**Ðæs lyftes** is the genitive of neuter **lyft**. Feminine **ðǣre lyfte** is also possible. The head **fuglas** takes no further article and as nominative plural requires **flēogað**. **Ðā fuglas ðæs lyftes flēogað** gives the sense with the genitive after its head. [7, 9]
 
 **I.5.13.**
 
@@ -557,7 +561,7 @@ The trees grew.
 
 **Ðā trēowu wēoxon.**
 
-The trees are nominative neuter plural, with the selected **trēowu**. **Wēoxon** is third-plural preterite of the taught growth verb **weaxan**, with long **ēo**. Present **weaxað** or singular past **wēox** misses a requested distinction. Cook also lists **grōwan** and explicitly assigns it the **flōwan** pattern, giving the valid alternative **grēowon** by that pattern. Its full system is not an independent-recall requirement here. It differs from the selected **weaxan** practice target, not from the English meaning. [5, 9]
+**Trēowu** is nominative neuter plural. The past of **weaxan** has long **ēo**. **Wiext** is singular present and **wēox** singular past. Cook also lists **grōwan**, with plural past **grēowon**. Accept either verb in this translation. [5, 9]
 
 **I.5.14.**
 
@@ -614,7 +618,7 @@ One man gave his food to the birds. The birds ate and flew.
 | ðone męte | Accusative singular | Thing given: the food |
 | ðā męnn | Nominative plural | Subject of gēafon: the men |
 
-**Gēafon** agrees with the plural men who give. The recipients' plurality does not control its agreement; they are dative. English “gave the companions the food” and “gave the food to the companions” express the same relations. [7]
+The givers, **ðā męnn**, control **gēafon**. The recipients are dative. The companions are the likeliest subject of **ǣton**. Since the men are plural too, **hīe** alone cannot decide between the two groups. [7]
 
 **T3.**
 
@@ -632,7 +636,7 @@ Singular past **sæt/geseah** becomes present **sitt/gesiehð**; plural past **s
 
 Two men carried food. Their companions sat in the dwelling. The men gave the companions the food, and they ate. One man did not eat. He gave his food to the birds. The birds ate and flew. The man sat on the shore and saw the fish. The fish swam in the water.
 
-This translation is independently prepared from the complete new Old English account. **Hiera** refers naturally to the two men as possessors of the companions, and **his męte** to the later man's food or share. In **and hīe ǣton**, the companions are the natural intended eaters, but the pronoun's form does not uniquely distinguish them from the men. Retain “they,” or accept a coherent contextual interpretation; do not require a uniquely determined antecedent. **Ān mann** likewise does not explicitly state whether the man belongs to the first pair or the companions.
+**Hiera** refers naturally to the two men, **his** to the man who gives his food to the birds. English “they” can preserve the uncertainty in **hīe ǣton**. The account leaves open whether **ān mann** belongs to the original pair or to the companions.
 
 The verbs report past actions; “were sitting” or “were swimming” may be natural English renderings in context. **Etan** is used without an expressed object in the eating clauses, a taught use. The food's kind and the birds' destination are not specified. Unlike the unqualified English **fish** in Cook I.5.11, the account's **ðā fiscas** is explicitly plural in both occurrences. Preserve that number and the contrast between the man who did not eat and the birds who did. [7]
 
@@ -650,7 +654,7 @@ The verbs report past actions; “were sitting” or “were swimming” may be 
 | geseah | gesēon | V | Preterite, third singular |
 | hēt | hātan | VII | Preterite, third singular |
 
-All four are indicative. The first three have **God** as their stated subject. **Hēt** continues the same divine subject, understood from the preceding clauses; the light is what God names, not the namer. The bare verb spellings can also serve first-person singular elsewhere, but the passage fixes the person here. The naming construction remains supplied. [10]
+All four are indicative. **God** is expressed with the first three. The following **hē** continues the same subject with **gedǣlde**. The subject of **hēt** is still God. The light receives a name. The forms alone could also be first singular. Use the supplied naming construction. [10]
 
 **R2.**
 
@@ -705,9 +709,9 @@ All are indicative and share **God** as their subject. In coordinated **and tōt
 <!-- item: NEW-U05-R06 -->
 <!-- key: KEY-NEW-U05-R06 -->
 
-God separates the waters **under the firmament** from those **above the firmament**. In **fram ðǣm ðe wǣron bufan ðǣre fæstnesse**, **ðǣm** is dative plural, “those,” with waters understood. It is used substantivally rather than as an article followed by an expressed noun.
+The wish makes **fæstnes** the subject of **tōtwǣme**. In the account **God**, the subject of **geworhte**, also performs the action of **tōtwǣmde**. He separates the waters below the firmament from those above it.
 
-Both relative **ðe** occurrences are subjects of their own **wǣron** clauses: the respective waters “were under” and “were above.” They are not direct objects within those relative clauses. The surrounding verb has the first group as what is separated and **fram** introduces the group separated from. The local help supplies these constructions; independent formation of relative clauses is not tested. [10]
+The wish has **fram ðǣm wæterum**. After **fram ðǣm** in the account understand the same dative plural **wæterum**. In each relative clause **ðe** has the subject role with **wǣron**. The notes supply both the wish and the relative constructions. [10]
 
 **R7.**
 
@@ -765,26 +769,26 @@ An infinitive ending in **-ian** does not by itself identify a weak verb. **Swę
 | Gē sēoð. | sēon, V | Present indicative, second plural | You, plural, see. |
 | Hē sīeð. | sēoðan, II | Present indicative, third singular | He boils. |
 
-**Sēoð** is the contracted plural of “see.” **Sīeð**, with long **īe**, is the selected third-singular present of “boil.” The third-singular seeing form is instead **siehð**, with short **ie** and **h**. Do not identify a verb from an approximate visual resemblance or ignore **gē/hē**. These are form-identification examples within the indicative; no object or other complement needs to be invented. [3, 6]
+**Hē siehð**, “he sees”, is third singular present indicative of **sēon**. Its **ie** is short and **h** precedes **ð**. In **hē sīeð**, “he boils”, the **īe** is long and no **h** intervenes. Both are third singular. The subjects alone cannot identify the verb. [3, 6]
 
 ## Source notes
 
-[1] Cook, **A First Book in Old English**, second edition (1895), §§92–95, printed pp.54–55 / PDF70–71: four principal parts, finite indicative endings, plural-based second-singular preterites and the contracted **fōn** paradigm. The models with ordinary preceding subjects use the selected plural endings, without importing the separate postposed-pronoun **-e** condition.
+[1] Cook, **A First Book in Old English**, second edition (1895), §§92–95, pp. 53–55 / PDF 69–71. The four principal parts, indicative endings and plural stem of the second singular past are given there, together with the contracted **fōn** paradigm. Here subjects precede the verb in the plural models.
 
-[2] Cook §105, printed p.63 / PDF79, with Wright and Wright, **Old English Grammar**, second edition (1914), §§503–504, pp.260–261 / PDF280–281. These supply Class IV and the particular **niman/cuman** alternatives.
+[2] Cook §105, printed p. 63 / PDF 79, with Wright and Wright, **Old English Grammar**, second edition (1914), §§503–504, pp. 260–261 / PDF 280–281. These supply Class IV and the particular **niman/cuman** alternatives.
 
-[3] Cook §106, printed pp.63–64 / PDF79–80, and Wright §§505–507, pp.261–262 / PDF281–282. Cook's consonant rules §§28–37, pp.22–25 / PDF38–41, support the stated dental combinations and contracted alternatives. Cook's dictionary **ge-sēon**, p.294 / PDF310, explicitly supports current display **gesēon**; removing the compound hyphen is declared normalization. Exact **geseah** remains short.
+[3] Cook §106, printed pp. 63–64 / PDF 79–80, and Wright §§505–507, pp. 261–262 / PDF 281–282. Cook's consonant rules §§28–37, pp. 22–25 / PDF 38–41, support the stated dental combinations and contracted alternatives. Cook's dictionary **ge-sēon**, p. 294 / PDF 310, explicitly supports current display **gesēon**; removing the compound hyphen is declared normalization. Exact **geseah** remains short.
 
-[4] Cook §107, printed pp.64–66 / PDF80–82, and Wright §§508–510, pp.262–263 / PDF282–283. The present of **swęrian** is read with Cook §§116–117, pp.71–72 / PDF87–88. Complete finite cells apply the checked stems, endings and changes; they are not all individually printed lexical attestations.
+[4] Cook §107, printed pp. 64–66 / PDF 80–82, and Wright §§508–510, pp. 262–263 / PDF 282–283. The present of **swęrian** is read with Cook §§116–117, pp. 71–72 / PDF 87–88. Complete finite cells apply the checked stems, endings and changes; they are not all individually printed lexical attestations.
 
-[5] Cook §§108–110, printed pp.66–67 / PDF82–83, and Wright §§511–519, pp.263–265 / PDF283–285. Wright §476, p.248 / PDF268, explicitly supports **fielþ** and the **x + ending → xt** result in **wiext**; **þ → ð** is the declared spelling convention in the classroom form **fielð**. Cook Exercises, vocabulary “grow,” p.50 / PDF58, and Cook's dictionary p.297 / PDF313 list **grōwan**. Its alternative past **grēowon** applies the **flōwan** pattern explicitly assigned to it in §109, p.67 / PDF83; it is not an individually printed past token on the dictionary page.
+[5] Cook §§108–110, pp. 66–67 / PDF 82–83. Wright §§511–519, pp. 263–265 / PDF 283–285, and §476, p. 248 / PDF 268, for **fielþ** (here **fielð**) and **wiext**. Fulk §102(e, g), p. 72 / PDF 84, gives **fēol** and **grēowon**. See also Cook’s **Exercises**, “grow”, p. 50 / PDF 58, and his dictionary p. 297 / PDF 313.
 
-[6] Cook §§101–104, printed pp.58–63 / PDF74–79, supply the Class I–III patterns used by the four new bridge verbs. Their specific meanings and classes are checked against Cook Exercises vocabulary and the lexical facsimiles. Bosworth–Toller, main dictionary (1898), **swimman**, p.957a, records the **o**-past alternatives; the lesson selects the Cook nasal-Class-III **a/u** series. The long **īe** of **flīehð/sīeð** must not be confused with the short **ie** of seeing **siehð**.
+[6] Cook §§101–104, pp. 58–63 / PDF 74–79. Apply the **g/h** variants of **drēogan** in §103 to **flēogan** (p. 287 / PDF 303). Wright §476, p. 248 / PDF 268, gives **flīehst, flīehþ**. The lesson writes final **ð**. Bosworth–Toller, main dictionary (1898), p. 957a, records the **o** forms of **swimman**. For **swummon** see Fulk §91(d), p. 61 / PDF 73.
 
-[7] The bounded ordinary verb uses are individually checked in Bosworth–Toller facsimiles: **beran**, Main p.88a; **niman**, p.721a–b; **giefan**, p.474b; **etan**, p.259b and Supplement (1921) p.195a; **sittan**, p.879b; **licgan**, pp.636b–637a; **standan**, p.910b; **feallan**, p.271b; **healdan**, p.517b; **sēon**, p.864b; **ge-sēon**, p.439b; **flēogan**, p.291b; **scīnan**, p.833a; and **swimman**, p.957a. Food, birds and the other classroom combinations are declared new applications of these frames, not verbatim source quotations. Prior nominal and possessive paradigms remain those taught in Units 1–4.
+[7] The bounded ordinary verb uses are individually checked in Bosworth–Toller facsimiles: **beran**, Main p. 88a; **niman**, p. 721a–b; **giefan**, p. 474b; **etan**, p. 259b and Supplement (1921) p. 195a; **sittan**, p. 879b; **licgan**, pp. 636b–637a; **standan**, p. 910b; **feallan**, p. 271b; **healdan**, p. 517b; **sēon**, p. 864b; **ge-sēon**, p. 439b; **flēogan**, p. 291b; **scīnan**, p. 833a; and **swimman**, p. 957a. Food, birds and the other classroom combinations are declared new applications of these frames, not verbatim source quotations. Prior nominal and possessive paradigms remain those taught in Units 1–4.
 
-[8] Cook §156.k, printed p.92 / PDF108, explicitly illustrates **geswīcan** with the genitive of the work ceased from. The Sabbath passage, p.128 / PDF144, confirms the construction. Its English “from” does not require a separate Old English preposition in the selected frame.
+[8] Cook §156.k, printed p. 92 / PDF 108, explicitly illustrates **geswīcan** with the genitive of the work ceased from. The Sabbath passage, p. 128 / PDF 144, confirms the construction. Its English “from” does not require a separate Old English preposition in the selected frame.
 
-[9] Cook, **Exercises in Old English** (1895), Group I, Exercise 5, printed p.3 / PDF11, items 1–16. Original prompts are preserved. Item 11 has no note constraining the number of English **fish**; item 15's **swims** supplies that constraint for its own subject. Vocabulary “create,” p.44 / PDF52, and “see,” p.61 / PDF69, are read with the independently checked prefixed and unprefixed entries.
+[9] Cook, **Exercises in Old English**, I.5, p. 3 / PDF 11. The order in 5 and 12 follows the note to I.3, p. 2 / PDF 10. Compare Cook, Reader I, p. 126, lines 17–18 and p. 127, lines 9–10 / PDF 142–143. For **lyft** see “air”, p. 38 / PDF 46, and Fulk p. 291 / PDF 303. For the two orders see Fulk §27, p. 17 / PDF 29 and the first line of p. 142 / PDF 154. Cook leaves the number of “fish” open in 11. See also “create” and “see”, pp. 44, 61 / PDF 52, 69.
 
-[10] Cook, Reader I, **The Creation of the World**, first day: printed p.123 editorial body lines1–5 through p.124 line3 / PDF139–140; second day: p.124 lines4–10 / PDF140. On p.124, these line labels expand the printed marginal 5 and 10; p.123 counts are editorial. The 34 applicable numbered source notes are p.123 nn.1–18 and p.124 nn.1–16. Cook §53, p.37 / PDF53, supports weak feminine **heofone**; §87.d, p.52 / PDF68, the relative particle; and §173, p.97 / PDF113, the supplied naming construction with two accusatives. The first day is the unchanged earlier reading revisited; the second day is its complete new continuation.
+[10] Cook, Reader I, **The Creation of the World**, first day: printed p. 123 editorial body lines 1–5 through p. 124 line 3 / PDF 139–140; second day: p. 124 lines 4–10 / PDF 140. On p. 124, these line labels expand the printed marginal 5 and 10; p. 123 counts are editorial. The 34 applicable numbered source notes are p. 123 nn. 1–18 and p. 124 nn. 1–16. Cook §53, p. 37 / PDF 53, supports weak feminine **heofone**; §87.d, p. 52 / PDF 68, the relative particle; and §173, p. 97 / PDF 113, the supplied naming construction with two accusatives. The first day is the unchanged earlier reading revisited; the second day is its complete new continuation.

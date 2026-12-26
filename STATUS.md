@@ -1,6 +1,12 @@
 # Status
 
-## Unit 4 · 26 December 2026
+## Unit 5 · 26 December 2026
+
+The [revised Unit 5](docs/revisions/strong-verbs-ii-2026-12/README.md) occupies printed pp. 111–136 of the [Learner’s Book](typesetting/full-book/book.pdf) and pp. 73–94 of the [Answer Key](typesetting/full-book/answer-key.pdf). The final key page replaces a blank verso. Unit 6 still starts on pp. 137 and 95 respectively.
+
+The [source review](docs/revisions/strong-verbs-ii-2026-12/source-review.md) covers all sixteen Cook prompts and the two Creation passages. The [independent review](docs/revisions/strong-verbs-ii-2026-12/ch05-review.md) covers all 67 tasks and 48 standalone pages. Both genitive models now follow the course direction, with alternative orders explained separately. The [lookup check](docs/revisions/strong-verbs-ii-2026-12/glossary-check.json) covers 5,589 spellings and 1,417 tasks. The [export receipt](typesetting/full-book/strong-verbs-ii-2026-12-export-review.json) covers both volumes. The [book boundary](book/preservation.json) lists 13 changes since `a0d974e`.
+
+## Unit 4 at a0d974e · 26 December 2026
 
 The [Learner’s Book](typesetting/full-book/book.pdf) and [Answer Key](typesetting/full-book/answer-key.pdf) now include [Unit 4 on strong verbs I–III](docs/revisions/strong-verbs-2026-12/README.md). The learner unit occupies printed pp. 89–110 and the key pp. 55–72. All later units start on their earlier pages. Both glossaries distinguish *gieldan* “pay, render (tribute)” from the use of “yield” for fruit in Cook I.6.9.
 
@@ -39,8 +45,8 @@ All ten opening issues are closed. The accepted integration and full-volume chec
 | 1 | [23](typesetting/ch01/chapter-01.pdf) | [14](typesetting/ch01/answer-key.pdf) | [Unit 1](typesetting/ch01/README.md) |
 | 2 | [20](typesetting/ch02/chapter-02.pdf) | [14](typesetting/ch02/answer-key.pdf) | [Unit 2](typesetting/ch02/README.md) |
 | 3 | [31](typesetting/ch03/chapter-03.pdf) | [21](typesetting/ch03/answer-key.pdf) | [Unit 3](typesetting/ch03/README.md) |
-| 4 | [21](typesetting/ch04/chapter-04.pdf) | [18](typesetting/ch04/answer-key.pdf) | [Unit 4](typesetting/ch04/README.md) |
-| 5 | [26](typesetting/ch05/chapter-05.pdf) | [21](typesetting/ch05/answer-key.pdf) | [Unit 5](typesetting/ch05/README.md) |
+| 4 | [22](typesetting/ch04/chapter-04.pdf) | [18](typesetting/ch04/answer-key.pdf) | [Unit 4](typesetting/ch04/README.md) |
+| 5 | [26](typesetting/ch05/chapter-05.pdf) | [22](typesetting/ch05/answer-key.pdf) | [Unit 5](typesetting/ch05/README.md) |
 | 6 | [26](typesetting/ch06/chapter-06.pdf) | [27](typesetting/ch06/answer-key.pdf) | [Unit 6](typesetting/ch06/README.md) |
 | 7 | [39](typesetting/ch07/chapter-07.pdf) | [30](typesetting/ch07/answer-key.pdf) | [Unit 7](typesetting/ch07/README.md) |
 | 8 | [29](typesetting/ch08/chapter-08.pdf) | [24](typesetting/ch08/answer-key.pdf) | [Unit 8](typesetting/ch08/README.md) |

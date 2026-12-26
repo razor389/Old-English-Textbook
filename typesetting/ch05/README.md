@@ -1,5 +1,20 @@
 # Unit 5 exports
 
+The revised [learner chapter](chapter-05.pdf) has **26 pages** and the [key](answer-key.pdf) **22 pages**. Practice follows Classes IV–VII and the four additions to Classes I–III. All 67 tasks are retained, including the 16 original prompts in Cook I.5. See the [learning contract](../../docs/revisions/strong-verbs-ii-2026-12/ch05-contract.json), [independent review](../../docs/revisions/strong-verbs-ii-2026-12/ch05-review.md) and [export record](../../docs/revisions/strong-verbs-ii-2026-12/ch05-edition.json).
+
+To check these files from the repository root, run the following command.
+
+```powershell
+python -B -X utf8 scripts/check_course_exports.py --chapter 5 --revision docs/revisions/strong-verbs-ii-2026-12/ch05-edition.json --retained --report build/ch05-retained-check.json
+```
+
+For a new export run LuaLaTeX twice on each complete TeX file from this directory with `-output-directory=build`. Validate the changed edition and inspect its pages before replacing the accepted files.
+
+## Prior checkpoints
+
+The instructions and page receipts below describe earlier revisions at their own checkpoints.
+
+
 The accepted table-layout revision has a complete [learner PDF](chapter-05.pdf) of **26 pages** and a separate [answer-key PDF](answer-key.pdf) of **21 pages**. The changed pages and heading repairs passed independent visual review.
 
 Current [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.

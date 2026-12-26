@@ -1,12 +1,12 @@
 # Unit 5. Strong verbs IV–VII
 
-This unit completes the principal strong-verb classes with selected present and preterite indicative systems. Four further verbs from Classes I–III provide the forms needed for the complete fifth Cook exercise.
+Compare beran “carry”, bær, bǣron with sprecan “speak”, spræc, sprǣcon. Their first three vowels agree. The participles boren and sprecen distinguish Classes IV and V.
 
-In the tables, **1**, **2** and **3** mean first, second and third person; **sg.** and **pl.** mean singular and plural. **1–3 pl.** gives the same form for all three plural persons. Dual subjects also take plural verbs. Each verb’s paired finite tables cover all six present and all six preterite indicative cells. Preserve the printed quantities and the distinction between e and ę.
+Classes IV–VII complete the strong verbs. Four additions to Classes I–III follow. All tables give the present and preterite indicative. Use **1–3 pl.** for all plural and dual subjects. Keep the vowel lengths and distinguish e from ę.
 
 ## 1. Principal parts and endings
 
-Strong verbs change their stem vowel in the preterite; the weak verbs learned earlier add a dental element. Four principal parts identify the strong stem series. The infinitive names the verb, the singular preterite gives the first/third singular stem, the plural preterite gives the plural stem, and the participle completes the cited series.
+The four principal parts are the infinitive, the first or third singular preterite, the plural preterite and the past participle. A weak verb adds a dental to form its past. Compare the changes of stem in the strong verbs below.
 
 <!-- table: U05-ENDINGS -->
 
@@ -17,21 +17,21 @@ Strong verbs change their stem vowel in the preterite; the weak verbs learned ea
 | 3 sg. | -ð or -eð, with the listed stem changes | singular preterite stem; no added ending |
 | 1–3 pl. | -að, with the listed contracted and -iað forms | plural preterite stem + -on |
 
-The **second singular preterite uses the plural stem**. Thus beran has bær for the first and third singular, but bǣre beside plural bǣron. In other verbs the singular and plural stem vowels coincide; their different endings still identify the cells.
+The **second singular preterite takes the plural stem**. Take away -on and add -e. Thus from bǣron we get bǣre. The first and third singular have bær. In some verbs the two past stems have the same vowel.
 
-The infinitive and participle columns are **supplied citations** throughout this unit. Consult them in the principal-part exercises. They do not require independent nonfinite recall or the use of infinitive, participial, perfect or passive constructions. A participle in a four-part entry is not another finite preterite.
+Infinitives and participles are given for reference. Use the entries when asked to identify these forms. Only finite forms are required in sentences.
 
-The second and third singular present often have a changed vowel and a reduced ending. Short e may appear as i; short a gives æ, short ea gives short ie, long ēa gives long īe, ā gives ǣ, and ō gives ē in the stated paradigms. These changes are lexical patterns, not an instruction to alter every similar-looking vowel. Dental combinations give forms such as -tst and -tt, and doubled stem consonants simplify before consonantal endings. The tables and notes give the resulting forms together.
+The second and third singular present often have a changed vowel and a reduced ending. Compare e and i, a and æ, ea and ie, ēa and īe, ā and ǣ, ō and ē. The tables show which verbs make each change. Notice also the dental groups -tst and -tt and the reduction of double consonants before consonantal endings.
 
 <!-- teaching: NEW-U05-GRAM-PREFIXED-LEXEMES -->
 
-**Gesēon, gescieppan and geswīcan** are learned as separate verbs. Their meanings and forms are stated explicitly. The prefix is not an instruction to create further verbs or to assign a fixed difference in meaning to every prefixed pair. The checked headword **gesēon** follows Cook’s dictionary ge-sēon, with the dictionary hyphen omitted; the preterite geseah keeps its printed spelling.
+Learn **gesēon, gescieppan and geswīcan** as separate verbs. The meaning of a new verb with ge- cannot always be predicted from the simple verb.
 
 ## 2. Class IV
 
 <!-- teaching: NEW-U05-GRAM-CLASS-IV -->
 
-The ordinary Class IV series is **e : æ : ǣ : o**. Beran shows it directly: the singular past has short æ, while the plural-based past has long ǣ. The fourth vowel belongs to the supplied participle.
+The ordinary Class IV series is **e : æ : ǣ : o**. Compare the short æ of the singular past stem with the long ǣ of the plural.
 
 <!-- teaching: NEW-U05-VOC-beran -->
 
@@ -85,15 +85,49 @@ The ordinary Class IV series is **e : æ : ǣ : o**. Beran shows it directly: th
 
 <!-- teaching: NEW-U05-GRAM-NASAL-IV -->
 
-Learn **niman** and **cuman** separately within this class. This course selects Cook’s nōm, nōme, nōmon and cōm, cōme, cōmon. Cuman changes u to y in cymst and cymð; its first singular cume and plural cumað retain u. Niman keeps i in its present forms.
+The past of **niman** has ō throughout. So has the past of **cuman**. In the present compare cume and cumað with cymst and cymð. Niman keeps i throughout the present.
 
-**Alternatives.** Beran also has bierst and bierð. Wright records nam and nāmon beside the selected nōm and nōmon. Cook gives cwōm and cwōmon beside cōm and cōmon, and the participle citation cymen beside cumen. These alternatives are available for comparison; use the selected table when a task expressly requests it.
+**Alternatives.** Beside birst and birð occur bierst and bierð. Wright also records nam and nāmon. Cook gives cwōm and cwōmon and the participle cymen.
+
+### Class IV — P1, P3 and F1–F3
+
+In P and F give only the verbs and the requested explanations. Use the forms selected in the tables. “You” addresses one person unless otherwise stated. The exercises are new.
+
+**P1.**
+
+<!-- item: NEW-U05-P01 -->
+
+Consult the entry for beran. Which two positions give finite forms? Name all four positions in order.
+
+**P3.**
+
+<!-- item: NEW-U05-P03 -->
+
+Give the verbs in “I carried, you carried, he carried, we carried”. Which singular takes the stem of the plural?
+
+**F1.**
+
+<!-- item: NEW-U05-F01 -->
+
+You carry. I carried. You carried. Which past vowel is long?
+
+**F2.**
+
+<!-- item: NEW-U05-F02 -->
+
+He takes. He took. We took. Does the past vowel change with the number of the subject?
+
+**F3.**
+
+<!-- item: NEW-U05-F03 -->
+
+I come. You come. He comes. They came. In which forms does the present vowel change?
 
 ## 3. Class V
 
 <!-- teaching: NEW-U05-GRAM-CLASS-V -->
 
-The ordinary Class V series is **e : æ : ǣ : e**. It differs from Class IV in the participle vowel. Sprecan gives the ordinary series; several other verbs require their own present or preterite changes.
+The ordinary Class V series is **e : æ : ǣ : e**. Compare the last vowel with that of Class IV. Sprecan shows the ordinary series.
 
 <!-- teaching: NEW-U05-VOC-sprecan -->
 
@@ -225,7 +259,7 @@ The ordinary Class V series is **e : æ : ǣ : e**. It differs from Class IV in 
 
 <!-- teaching: NEW-U05-GRAM-J-PRESENT-V -->
 
-**Biddan, licgan and sittan** have doubled consonants in the present first singular and plural, but a single stem consonant before the second/third singular endings. The resulting forms are bitst/bitt, ligst/ligð and sitst/sitt. Their strong pasts use bæd/bǣdon, læg/lǣgon and sæt/sǣton. These are often called **j-presents**: the label explains a present-stem pattern, not a weak preterite.
+**Biddan, licgan and sittan** have double consonants in the first singular and plural present. Before the other present endings compare bitst/bitt, ligst/ligð and sitst/sitt. The corresponding past stems appear in bæd/bǣdon, læg/lǣgon and sæt/sǣton. The term **j-present** refers to the present stem.
 
 <!-- teaching: NEW-U05-GRAM-ETAN-EXCEPTION -->
 
@@ -236,6 +270,68 @@ The ordinary Class V series is **e : æ : ǣ : e**. It differs from Class IV in 
 **Sēon** and **gesēon** have contracted presents. Their first singular ends in -o and their plural in -oð. The second and third singular have **short ie**: siehst/siehð and gesiehst/gesiehð. Their plural-based past stems have āw: sāwe/sāwon and gesāwe/gesāwon. Preserve the difference between these forms and the singular seah/geseah.
 
 **Alternatives.** Third-singular bit, sit and it occur beside selected bitt, sitt and itt. Cook gives līst and līð beside ligst and ligð, and short æt beside selected ǣt; Wright also gives lāgon beside lǣgon. For sēon, Cook gives the participle segen beside sewen, and Wright records sǣgon and sawen beside sāwon and sewen. The corresponding prefixed citation alternative is gesegen beside gesewen. These spellings do not replace the selected tables or require extra nonfinite recall.
+
+### Class V — P2 and F4–F12
+
+**P2.**
+
+<!-- item: NEW-U05-P02 -->
+
+Geaf and sealde both mean “gave”. Which is weak? How is its past formed?
+
+**F4.**
+
+<!-- item: NEW-U05-F04 -->
+
+You speak. He speaks. Put the first form in the past.
+
+**F5.**
+
+<!-- item: NEW-U05-F05 -->
+
+You say. He says. They said. What consonant stands before the plural past ending?
+
+**F6.**
+
+<!-- item: NEW-U05-F06 -->
+
+You give. He gives. I gave. We gave. Mark the length of the past vowels.
+
+**F7.**
+
+<!-- item: NEW-U05-F07 -->
+
+I ask. He asks. You asked. Which form keeps dd?
+
+**F8.**
+
+<!-- item: NEW-U05-F08 -->
+
+You lie at rest. He lies at rest. We lay at rest. Use licgan.
+
+**F9.**
+
+<!-- item: NEW-U05-F09 -->
+
+He sits. I sat. You sat. What changes in the stem of the second past form?
+
+**F10.**
+
+<!-- item: NEW-U05-F10 -->
+
+You eat. He eats. I ate. You ate. Compare the two past vowels with those in F9.
+
+**F11.**
+
+<!-- item: NEW-U05-F11 -->
+
+Use sēon for “I see”. Change “I” first to “you”, then to “they”.
+
+**F12.**
+
+<!-- item: NEW-U05-F12 -->
+
+Use gesēon for “he sees”. Then give “you saw”, addressing one person and then several.
 
 ## 4. Class VI
 
@@ -341,15 +437,59 @@ The ordinary Class VI series is **a : ō : ō : a**. Faran shows it directly. Th
 
 <!-- teaching: NEW-U05-GRAM-STANDAN-NASAL -->
 
-**Standan** keeps n in the present but loses it in the past stōd/stōdon. Its changed present singulars are stęntst and stęnt. This is the ordinary verb of standing; the earlier reading’s opposing-winds construction requires its own supplied explanation.
+**Standan** loses its n in the past. Compare standan, stōd, stōdon. The present second and third singular are stęntst and stęnt. Here the verb means “stand”.
 
 <!-- teaching: NEW-U05-GRAM-J-PRESENT-VI -->
 
 **Hębban** and **scieppan** have doubled present consonants in hębbe/hębbað and scieppe/scieppað. The selected second and third singulars have f in hęfst/hęfð and single p in sciepst/sciepð. Their strong pasts are hōf/hōfon and scēop/scēopon, with supplied participles hafen and sceapen. Gescieppan follows its separately given prefixed table.
 
-**Swęrian** has swęrie, swęrest, swęreð, swęriað, retaining full endings in the second and third singular. Its past is nevertheless strong: swōr, swōre, swōron. An infinitive in -ian does not by itself identify a weak verb. Keep the full -est and -eð in this selected present.
+**Swęrian** keeps the full endings -est and -eð. Compare swęrie, swęrest, swęreð, swęriað with the strong past swōr, swōre, swōron. A verb in -ian may be strong.
 
 **Alternatives.** Cook gives scōp/scōpon alongside scēop/scēopon. The corresponding prefix-preserving alternatives are gescōp/gescōpon. Cook also gives the participle slegen beside slægen; Wright records slōh beside singular slōg and the participle slagen. The selected cells remain those in the tables.
+
+### Class VI — P4 and F13–F18
+
+**P4.**
+
+<!-- item: NEW-U05-P04 -->
+
+Consult the four parts of gescieppan. Give the verbs in “you created” and “we created”. Which ending changes? Can the last principal part serve as either verb?
+
+**F13.**
+
+<!-- item: NEW-U05-F13 -->
+
+You travel. He travels. We travelled. Which forms have the changed present vowel?
+
+**F14.**
+
+<!-- item: NEW-U05-F14 -->
+
+I strike. Give “you strike” first for one person, then for several. Now give “you struck” to one person.
+
+**F15.**
+
+<!-- item: NEW-U05-F15 -->
+
+You stand. He stands. He stood. Where does the nasal disappear?
+
+**F16.**
+
+<!-- item: NEW-U05-F16 -->
+
+I lift. He lifts. We lifted. What replaces the double consonant in the second form?
+
+**F17.**
+
+<!-- item: NEW-U05-F17 -->
+
+Use scieppan for “I create, you create, he created”. Use gescieppan for “they created”.
+
+**F18.**
+
+<!-- item: NEW-U05-F18 -->
+
+I swear. You swear. He swears. You swore. Which forms retain the full endings -est and -eð?
 
 ## 5. Class VII
 
@@ -519,11 +659,37 @@ Cnāwan changes ā to ǣ in cnǣwst/cnǣwð; hēawan changes long ēa to long ī
 
 The hātan table is active indicative. The special passive form hātte, commands with infinitives, and the reading’s construction with an object and a name are separate matters. The naming phrases in §§11–12 remain supplied in full.
 
+### Class VII — F19–F22
+
+**F19.**
+
+<!-- item: NEW-U05-F19 -->
+
+It falls. He holds. It grows. We grew. Which present form would be unchanged with “you”?
+
+**F20.**
+
+<!-- item: NEW-U05-F20 -->
+
+You know. You knew. You weep. You wept.
+
+**F21.**
+
+<!-- item: NEW-U05-F21 -->
+
+Address first a man and then a stream. Give “you hew, you hewed” and “you flow, you flowed”.
+
+**F22.**
+
+<!-- item: NEW-U05-F22 -->
+
+Give the present with “he” for “let, name, seize”. Then give “you seized”. What consonant appears before g?
+
 ## 6. Four additions to Classes I–III
 
 <!-- teaching: NEW-U05-GRAM-BRIDGES-I-III -->
 
-The following verbs use classes already learned, but their complete lexical systems are new here. Earlier supplied occurrences do not replace learning these tables. Geswīcan and scīnan follow Class I, flēogan Class II, and swimman the nasal pattern of Class III.
+Use the Class I pattern for geswīcan and scīnan, Class II for flēogan and the nasal series of Class III for swimman.
 
 <!-- teaching: NEW-U05-VOC-geswican -->
 
@@ -584,11 +750,25 @@ The following verbs use classes already learned, but their complete lexical syst
 
 Geswīcan and scīnan have long ī in the present, long ā in the first/third singular past, and short i in the plural-based past. Flēogan has ēo in the first singular and plural present, long īe in flīehst/flīehð, and u in fluge/flugon. Swimman has short a in swamm but u in swumme/swummon; mm reduces before its present consonantal endings.
 
-**Alternatives.** Cook records flīegst and flīegð beside selected flīehst and flīehð. The dictionary also attests swimman past alternatives swom and swommon. The tables select the a/u series for swimman and the h spellings for flēogan.
+**Alternatives.** The g forms flīegst and flīegð follow the pattern of drēogan. For swimman, swom and swommon occur beside swamm and swummon.
+
+### Classes I–III — F23–F24
+
+**F23.**
+
+<!-- item: NEW-U05-F23 -->
+
+He ceases. You ceased. It shines. You shone. Which forms have short i?
+
+**F24.**
+
+<!-- item: NEW-U05-F24 -->
+
+A bird flies. Birds flew. A fish swims. Fish swam. Take the last subject as plural.
 
 ## 7. Ordinary uses
 
-The glosses in the principal-part tables identify the verbs. The constructions below supply the ordinary uses needed in sentences. For other verbs, the practice asks for labelled person, number and tense forms; a gloss alone does not specify which objects or clauses may follow.
+Use the following constructions in sentences. The gloss beside each principal part gives the meaning of the verb. Its use with a particular object must also be learned.
 
 <!-- teaching: NEW-U05-GRAM-CARRY-TAKE-OBJECTS -->
 
@@ -608,7 +788,7 @@ He takes the fish.
 
 <!-- teaching: NEW-U05-GRAM-GIVING-RECIPIENT -->
 
-With **giefan**, the thing given is accusative and the recipient is dative. English may express the recipient with “to”; Old English expresses the relation here by the case of the recipient itself.
+With **giefan** put the thing given in the accusative and the recipient in the dative.
 
 <!-- example: NEW-U05-E03 -->
 
@@ -618,7 +798,7 @@ I give the man the food.
 
 <!-- teaching: NEW-U05-GRAM-INTRANSITIVE-POSTURE -->
 
-**Sittan**, “sit,” **licgan**, “lie; be at rest,” and **standan**, “stand,” describe the subject’s posture. A locative **on + dative** phrase can state where that subject is. No object is needed for these ordinary posture uses.
+**Sittan** “sit”, **licgan** “lie, be at rest” and **standan** “stand” can take **on** with the dative of place.
 
 <!-- example: NEW-U05-E04 -->
 
@@ -636,7 +816,7 @@ The man stands on the shore.
 
 <!-- teaching: NEW-U05-GRAM-BRIDGE-INTRANSITIVE -->
 
-**Feallan**, “fall,” **weaxan**, “grow,” **flēogan**, “fly,” **scīnan**, “shine,” and **swimman**, “swim,” have ordinary intransitive uses. The growing tree, flying bird, shining star or swimming fish is the subject. A locative on-phrase may state where the swimming occurs.
+**Feallan** “fall”, **weaxan** “grow”, **flēogan** “fly”, **scīnan** “shine” and **swimman** “swim” are used here without an object. Use on with the dative for the place where a fish swims.
 
 <!-- example: NEW-U05-E06 -->
 
@@ -652,11 +832,11 @@ The tree falls.
 
 <!-- teaching: NEW-U05-GRAM-U05-CREATE-OBJECT -->
 
-**Etan**, “eat,” takes an accusative food object; it also occurs with the food understood. **Sēon** and **gesēon**, “see,” take an accusative person or thing in the use practised here. **Slēan**, “strike; smite,” and **healdan**, “hold,” likewise take an accusative object. “Strike” does not by itself say that the object is killed. **Scieppan** and **gescieppan** take the created being or thing as accusative object in the Creation sentences.
+**Etan** “eat”, **sēon**, **gesēon** “see”, **slēan** “strike” and **healdan** “hold” take an accusative object. The object of etan may be understood. A blow need not kill. With **scieppan** or **gescieppan** put the thing created in the accusative.
 
 <!-- teaching: NEW-U05-GRAM-CESSATION-GENITIVE -->
 
-**Geswīcan**, “cease,” takes the **genitive** of the work or action from which one ceases. Keep this government when English uses “cease from.” An agreeing possessive takes the case, number and gender of the work noun; the personal genitives his and hiera remain the possessor forms already learned.
+Use the **genitive** with **geswīcan** for the work or action from which one ceases. An agreeing possessive has the case, number and gender of its noun. His and hiera remain unchanged.
 
 <!-- example: NEW-U05-E07 -->
 
@@ -666,7 +846,7 @@ We cease from our work.
 
 <!-- teaching: NEW-U05-GRAM-DIRECT-QUOTATION -->
 
-**Cweðan**, “say,” can introduce direct quotation. The words inside the quotation form their own clause; a first-person pronoun there denotes the quoted speaker. Content clauses introduced by “that” remain separately supplied in the reading.
+**Cweðan** introduces direct speech. Inside the quotation a first person refers to the speaker or speakers.
 
 <!-- example: NEW-U05-E08 -->
 
@@ -676,211 +856,37 @@ The man says, “I see the bird.”
 
 <!-- teaching: NEW-U05-GRAM-SIMPLE-NEGATION -->
 
-For these ordinary indicative clauses, put **ne before the finite verb** to negate the statement. A past negative still uses the appropriate strong preterite; English “did not” does not add a separate Old English auxiliary here. Subjects in the dual take plural verb forms, while dual possessives still identify two possessors and agree with the possessed noun.
+Put **ne** before the finite verb. In the past use the preterite. English “did” has no separate equivalent here.
 
-No new productive noun pattern is needed. Continue the complete noun, adjective, article, pronoun and possessive paradigms of Units 1–4. In particular, the learned masculine heofon supplies plural “heavens”; the reading’s weak feminine heofone receives separate local help.
+A dual subject takes a plural verb. A dual possessive identifies two possessors and agrees with the thing possessed.
 
-## 8. Form and clause practice
+## 8. Practice in sentences
 
-P, F and C are new teaching exercises. **Selected** means the form in this unit’s main tables. Consult the printed principal parts where the prompt supplies them; the nonfinite entries are never independent recall targets. In translation tasks, retain each stated person, number, tense and case relation.
-
-### Principal parts — P1–P4
-
-**P1.**
-
-<!-- item: NEW-U05-P01 -->
-
-The printed entry gives beran, bær, bǣron, boren. Label the four principal-part positions. Which entries are finite, and which are nonfinite citations?
-
-**P2.**
-
-<!-- item: NEW-U05-P02 -->
-
-Compare geaf and sealde, both meaning gave. Identify the strong form and the weak form; explain the difference in preterite formation.
-
-**P3.**
-
-<!-- item: NEW-U05-P03 -->
-
-For beran, give the preterite indicative forms for I, you (singular), he, and we. Identify the forms using the preterite plural stem.
-
-**P4.**
-
-<!-- item: NEW-U05-P04 -->
-
-The printed entry gives gescieppan, gescēop, gescēopon, gesceapen. Using it, give you (singular) created and we created. Is gesceapen itself a finite preterite?
-
-### Finite forms — F1–F24
-
-**F1.**
-
-<!-- item: NEW-U05-F01 -->
-
-Give the selected indicative forms of beran: present 2sg; preterite 1sg and 2sg.
-
-**F2.**
-
-<!-- item: NEW-U05-F02 -->
-
-Give the selected indicative forms of niman: present 3sg; preterite 3sg and 1pl.
-
-**F3.**
-
-<!-- item: NEW-U05-F03 -->
-
-Give the selected indicative forms of cuman: present 1sg, 2sg and 3sg; preterite 3pl.
-
-**F4.**
-
-<!-- item: NEW-U05-F04 -->
-
-Give the selected indicative forms of sprecan: present 2sg and 3sg; preterite 2sg.
-
-**F5.**
-
-<!-- item: NEW-U05-F05 -->
-
-Give the selected indicative forms of cweðan: present 2sg and 3sg; preterite 3pl.
-
-**F6.**
-
-<!-- item: NEW-U05-F06 -->
-
-Give the selected indicative forms of giefan: present 2sg and 3sg; preterite 1sg and 1pl.
-
-**F7.**
-
-<!-- item: NEW-U05-F07 -->
-
-Give the selected indicative forms of biddan: present 1sg and 3sg; preterite 2sg.
-
-**F8.**
-
-<!-- item: NEW-U05-F08 -->
-
-Give the selected indicative forms of licgan: present 2sg and 3sg; preterite 1pl.
-
-**F9.**
-
-<!-- item: NEW-U05-F09 -->
-
-Give the selected indicative forms of sittan: present 3sg; preterite 1sg and 2sg.
-
-**F10.**
-
-<!-- item: NEW-U05-F10 -->
-
-Give the selected indicative forms of etan: present 2sg and 3sg; preterite 1sg and 2sg.
-
-**F11.**
-
-<!-- item: NEW-U05-F11 -->
-
-Give the selected indicative forms of sēon: present 1sg, 2sg and 3pl.
-
-**F12.**
-
-<!-- item: NEW-U05-F12 -->
-
-Give the selected indicative forms of gesēon: present 3sg; preterite 2sg and 2pl.
-
-**F13.**
-
-<!-- item: NEW-U05-F13 -->
-
-Give the selected indicative forms of faran: present 2sg and 3sg; preterite 1pl.
-
-**F14.**
-
-<!-- item: NEW-U05-F14 -->
-
-Give the selected indicative forms of slēan: present 1sg, 2sg and 2pl; preterite 2sg.
-
-**F15.**
-
-<!-- item: NEW-U05-F15 -->
-
-Give the selected indicative forms of standan: present 2sg and 3sg; preterite 3sg.
-
-**F16.**
-
-<!-- item: NEW-U05-F16 -->
-
-Give the selected indicative forms of hębban: present 1sg and 3sg; preterite 1pl.
-
-**F17.**
-
-<!-- item: NEW-U05-F17 -->
-
-Give the selected indicative forms of scieppan and gescieppan: scieppan: present 1sg and 2sg, preterite 3sg; gescieppan: preterite 3pl.
-
-**F18.**
-
-<!-- item: NEW-U05-F18 -->
-
-Give the selected indicative forms of swęrian: present 1sg, 2sg and 3sg; preterite 2sg.
-
-**F19.**
-
-<!-- item: NEW-U05-F19 -->
-
-Give the selected indicative forms of feallan, healdan and weaxan: present 3sg of each; preterite 1pl of weaxan.
-
-**F20.**
-
-<!-- item: NEW-U05-F20 -->
-
-Give the selected indicative forms of cnāwan and wēpan: present 2sg and preterite 2sg of each.
-
-**F21.**
-
-<!-- item: NEW-U05-F21 -->
-
-Give the selected indicative forms of hēawan and flōwan: present 2sg and preterite 2sg of each.
-
-**F22.**
-
-<!-- item: NEW-U05-F22 -->
-
-Give the selected indicative forms of lǣtan, hātan and fōn: present 3sg of each; preterite 2sg of fōn.
-
-**F23.**
-
-<!-- item: NEW-U05-F23 -->
-
-Give the selected indicative forms of geswīcan and scīnan: present 3sg and preterite 2sg of each.
-
-**F24.**
-
-<!-- item: NEW-U05-F24 -->
-
-Give the selected indicative forms of flēogan and swimman: present 3sg and preterite 3pl of each.
-
-### Clauses — C1–C8
+Translate or change each sentence as directed. Keep the person, number and time of each action unless asked to change them.
 
 **C1.**
 
 <!-- item: NEW-U05-C01 -->
 
-Translate: You (singular) carry the food, and I take the fish.
+Translate “You carry the fish, and I take the food.” Address one person. There is one fish. Put both clauses in the past.
 
 **C2.**
 
 <!-- item: NEW-U05-C02 -->
 
-Translate using giefan: We (two) gave the men our food (belonging to us two).
+Use giefan. Translate “We two gave the men our food.” The food belongs to the two speakers. Now say “I give the men my food.”
 
 **C3.**
 
 <!-- item: NEW-U05-C03 -->
 
-Translate: The companions sat in the dwelling, and the man stood on the shore.
+Translate “The companions sat in the dwelling, and the man stood on the shore.” Repeat with one companion and several men.
 
 **C4.**
 
 <!-- item: NEW-U05-C04 -->
 
-Translate using etan: I did not eat the food; you (singular) ate it.
+Use etan. Translate “I did not eat the food. You ate it.” Address one person. Put both sentences in the present and negate only the second.
 
 **C5.**
 
@@ -892,23 +898,25 @@ Rewrite with hīe as subject and plural objects: Hē geseah ðone fugol and nōm
 
 <!-- item: NEW-U05-C06 -->
 
-Translate using cweðan to introduce direct speech: The man says, “I see the trees.”
+Use cweðan. Translate “The man said, ‘I see the trees.’” Now let several men speak together. They say “we” in place of “I”. Keep the same tenses.
 
 **C7.**
 
 <!-- item: NEW-U05-C07 -->
 
-Translate using geswīcan: You (plural) cease from your work.
+Use geswīcan. Translate “You cease from your work.” Address several people. Now say “We two ceased from our work.”
 
 **C8.**
 
 <!-- item: NEW-U05-C08 -->
 
-Translate: The tree falls, and the men hold the ship.
+Translate “The trees fall, and the man holds the ship.” Now report this in the past with one tree and several men. Keep one ship.
 
 ## 9. Cook I.5
 
-Translate all sixteen sentences into Old English. These are Cook’s unchanged English prompts from **Exercises in Old English**, Group I, Exercise 5, printed p.3 (one-based PDF p.11). Use the ordinary constructions taught above and the earlier weak-verb and nominal systems. Original item numbers are retained.
+Translate all sixteen sentences into Old English. Cook’s prompts and numbers are unchanged.
+
+In I.5.5 and I.5.12 use the order of Unit 1 §9. Put the genitive before its head. Keep the article of the genitive and omit the article of the head.
 
 **I.5.1.**
 
@@ -1016,7 +1024,7 @@ The men swam.
 
 ## 10. Connected reading: Food for the companions and the birds
 
-This account is new teaching material. The preterites narrate successive actions. Read the pronouns in context: hīe after the giving clause can naturally refer to the companions, but its form alone does not force that antecedent. Ān mann does not say whether the man belongs to the original pair or their companions.
+The following account is new. The preterites relate a series of past events.
 
 <!-- composition: NEW-U05-TEXT-A -->
 
@@ -1034,7 +1042,7 @@ In the new account, what did one man do with his food, and what did its recipien
 
 <!-- item: NEW-U05-T02 -->
 
-In ðǣm gefērum ðone męte, identify the recipient and the thing given, and explain their cases. What subject controls gēafon?
+Who gave the food? In ðǣm gefērum ðone męte identify the recipient and the gift. Explain their cases. Who probably ate? Does hīe settle the question?
 
 **T3.**
 
@@ -1050,7 +1058,7 @@ Translate the complete new account.
 
 ## 11. Source reading: The first day revisited
 
-This is the same complete first-day passage read in Unit 1, now revisited with the strong finite forms learned in this unit. The original text and assignment are unchanged. Use all the local help below for the constructions that remain supplied. Cook prints the passage in **A First Book in Old English**, Reader I, pp.123–124 (one-based PDF pp.139–140).
+Read the first day again. Compare the strong past tenses with the forms in §§3–5. The notes below supply the other constructions.
 
 <!-- source: FB-I-CREATION-FIRST-DAY-01 -->
 
@@ -1058,7 +1066,7 @@ On anginne gescēop God heofonan and eorðan. Sēo eorðe sōðlice wæs īdel a
 
 ### Local help for the first day
 
-Each explanation applies to the actual printed phrase and remains available during R1–R4. Learned indicative morphology does not make these other constructions independent production targets.
+Use these notes for R1–R4.
 
 **On anginne**
 
@@ -1084,7 +1092,7 @@ This is temporal on with a dative. The whole time phrase is supplied; the indepe
 
 heofonan: heaven/the sky, accusative singular of weak feminine heofone.
 
-Heofone is a weak feminine noun, and this exact heofonan is accusative singular. It is distinct from the learned masculine heofon and its plural heofonas. No further forms of this feminine noun are required here.
+Compare masculine heofon, plural heofonas, in I.5.1. The feminine noun is supplied here.
 
 **sōðlice**
 
@@ -1204,7 +1212,7 @@ Gedǣlde is the supplied weak third-singular preterite of gedǣlan, “divide; s
 
 He called the light Day and the darkness Night.
 
-The object and the name given to it are both accusative: lēoht/Dæg and ðīestru/Niht. The continuing subject is God; the second naming clause also leaves the verb understood. The finite hēt is learned, while this two-accusative naming construction remains supplied.
+Both the object and its name are accusative. Compare lēoht and Dæg with ðīestru and Niht. The subject is understood. Supply the verb again in the second naming clause.
 
 **Ðā wæs geworden ǣfen and morgen ān dæg.**
 
@@ -1224,11 +1232,11 @@ Wæs geworden is a supplied resultative/perfect expression. It describes what ha
 
 <!-- item: NEW-U05-R01 -->
 
-In the first-day text, identify the lemma, strong class, tense, person and number of gescēop, cwæð, geseah and hēt. Use the clauses to identify the subject of hēt.
+Use §§3–5 for the headwords of gescēop, cwæð, geseah and hēt. Give the class, tense, person and number of each. Whose action does hēt continue? Trace the subject through hē.
 
 <!-- teaching: NEW-U05-CIT-weorthan -->
 
-**Supplied citation for R2:** weorðan, “become.” The headword is printed for identification; no infinitival construction or unaided citation recall is required.
+**Supplied for R2.** Weorðan, “become”.
 
 **R2.**
 
@@ -1250,7 +1258,7 @@ Translate the complete first-day passage, using the printed local help where nee
 
 ## 12. Source reading: The second day
 
-Continue with the complete second-day paragraph, Cook’s Reader I, p.124, editorial prose lines 4–10 (one-based PDF p.140). The edition prints marginal line anchors at 5 and 10; the intervening line count is editorial. The new finite knowledge helps with the narrative, while the wishes, relative clauses and closing expressions retain local help.
+Continue with the next paragraph of Cook’s account. Compare the wish with the actions that follow it.
 
 <!-- source: FB-I-CREATION-SECOND-DAY-01 -->
 
@@ -1258,7 +1266,7 @@ God cwæð ðā ęft, “Geweorðe nū fæstnes tōmiddes ðǣm wæterum, and t�
 
 ### Local help for the second day
 
-The following six groups of help remain available during R5–R8. They explain the actual forms and their relations without requiring independent production of the supplied constructions.
+Use these notes for R5–R8.
 
 **ðā, ęft, nū, swā**
 
@@ -1296,7 +1304,7 @@ These exact adverbial uses are supplied. Cook glosses ęft with Latin quoque, �
 
 <!-- teaching: NEW-U05-SUPPORT-U05-SRC-D2-WISH -->
 
-Let a firmament come to be in the midst of the waters, and let it separate the waters from the waters.
+Let a firmament now come to be in the midst of the waters, and let it separate the waters from the waters.
 
 Geweorðe and tōtwǣme are coordinated third-singular present optatives; fæstnes is the subject of both. Tōmiddes has dative ðǣm wæterum. Tōtwǣme, “let it separate,” has accusative ðā wæteru and fram + dative. The whole wish and its new preposition remain supplied.
 
@@ -1372,7 +1380,7 @@ In the second-day text, distinguish cwæð and hēt from geworhte and the suppli
 
 <!-- item: NEW-U05-R06 -->
 
-Using the second-day local help, explain which waters are separated from which. What does ðǣm refer to in fram ðǣm ðe wǣron bufan ðǣre fæstnesse?
+Which waters does God separate? What noun is understood after fram ðǣm? Find its form earlier in the wish. What is to separate the waters in the wish? Who separates them in the account?
 
 **R7.**
 
@@ -1388,7 +1396,7 @@ Translate the complete second-day passage, using the printed local help where ne
 
 ## 13. Cumulative review
 
-These three exercises are new teaching material. The printed citations in X2 remain supplied; compare the finite systems without adding nonfinite constructions.
+Compare the strong and weak forms. The citations in X2 are supplied.
 
 **X1.**
 
@@ -1410,17 +1418,17 @@ The printed entries give swęrian, swōr, swōron, sworen and lufian, lufode, (g
 
 <!-- item: NEW-U05-X03 -->
 
-Within the taught indicative systems, compare gē sēoð and hē sīeð. Identify each verb, class, tense, person and number. These are form-identification examples; add no complement.
+Identify the verb, class, person, number and tense in gē sēoð and hē sīeð. Change gē to hē in the first example. How do the two singular verbs differ in spelling and meaning?
 
 ## 14. Sources and original reading notes
 
-The core strong-verb systems follow Cook, **A First Book in Old English**, §§105–110, printed pp.63–67, with the earlier-class additions from §§101–104. Wright’s **Old English Grammar** and the checked dictionary entries corroborate the stated alternatives and lexical uses. Complete finite tables apply the ordinary endings to the checked selected stems; they do not claim a separate surviving quotation for every cell.
+The principal parts follow Cook, **A First Book in Old English**, §§105–110, pp. 63–67, and §§101–104. The finite tables apply the endings to the selected stems. Cook’s ge-sēon is written gesēon here. The g forms of flēogan apply Cook’s pattern for drēogan (§103, p. 61 and dictionary p. 287). Wright §476, p. 248, gives flīehst and flīehþ. We write final ð.
 
 The supplied participle **weaxen** is a rule-derived expansion of Cook’s and Wright’s stated Class VII model. It is not a whole-form attestation in the checked rows. Its status remains citation support only.
 
-The lexical constructions use Cook’s case rules and independently checked dictionary evidence for the ordinary verbs. The eight examples and the connected account are new compositions. Their food, companion, bird and fish references are ordinary applications of the stated uses. Diagnostic form practice supplies no additional complement syntax.
+The examples, practice sets and connected account are new. Cook’s **Exercises in Old English**, I.5, p. 3, supplies all sixteen English prompts in §9. The separate direction for I.5.5 and I.5.12 repeats the pattern of I.3.7 and I.3.12, p. 2.
 
-The source readings preserve Cook’s Old English spelling, quantity and punctuation. Line breaks are joined and note cues are moved to this section. The first-day passage is an explicit revisit of the Unit 1 text; the second-day paragraph is the new continuation. All relevant original notes follow. References such as “53. 3.” point to Cook’s own grammar or dictionary, not to sections of this unit. The local help above supplies what is needed here.
+The first day repeats Reader I, pp. 123–124, from Unit 1. The second follows on p. 124, lines 4–10 counted from the printed marks 5 and 10. Spelling, quantity and punctuation follow Cook. Line breaks are joined. The notes below retain Cook’s references to his grammar and dictionary.
 
 ### Cook’s notes to the first day
 
