@@ -9,7 +9,7 @@ The learner volume has twelve Roman-numbered front-matter pages, 942 Arabic-numb
 
 The index has **450 entries under 112 substantive headings**, 75 see headings and 32 see-also groups. Its **502 printed page references** derive from 369 actual explanation/paradigm targets. Contents links, nested PDF bookmarks and continuous page labels are verified. The learner volume contains no answer keys.
 
-The [manifest](../../book/contents.json) and [current inventory](../../book/proposals/irregular-verbs-components.json) bind 41 components and 123 source identities. The [preservation record](../../book/preservation.json) gives the 13 changes from checkpoint `c2ad677` for Unit 6, its key, registers and glossary data. The earlier [opening integration](../../docs/revisions/opening/book-integration.json) identifies the preceding changes. Each fragment preserves the accepted component body and adds reversible navigation and local setup.
+The [manifest](../../book/contents.json) and [current inventory](../../book/proposals/subjunctive-components.json) bind 41 components and 123 source identities. The [preservation record](../../book/preservation.json) gives the 12 changes from checkpoint `69bcbff` for Unit 7, its key, registers and glossary data. The earlier [opening integration](../../docs/revisions/opening/book-integration.json) identifies the preceding changes. Each fragment preserves the accepted component body and adds reversible navigation and local setup.
 
 ## Reproduction
 
@@ -33,8 +33,8 @@ The checker compares all **1,415 component pages** in complete text, verifies ev
 
 ## Current acceptance
 
-The [Unit 6 export receipt](irregular-verbs-2026-12-export-review.json) identifies both PDFs and records [text parity](text-parity.json), [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [checks](checks.json) and [pixel comparison](raster-comparison.json). All 1,415 component pages match their standalone editions. Of the 1,459 full page images, 1,401 match the [previous edition](strong-verbs-ii-2026-12-export-review.json).
+The [Unit 7 export receipt](subjunctive-2026-12-export-review.json) identifies both PDFs and records [text parity](text-parity.json), [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [checks](checks.json) and [pixel comparison](raster-comparison.json). All 1,415 component pages match their standalone editions. Of the 1,459 full page images, 1,379 match the [previous edition](irregular-verbs-2026-12-export-review.json).
 
-The [page review](../../docs/revisions/irregular-verbs-2026-12/volume-review.md) covers all 53 pages of Unit 6. The [navigation review](../../docs/revisions/irregular-verbs-2026-12/navigation-review.md) covers the contents and all 17 index pages. The j-present singular commands now have distinct references on pp. 147 and 148. The [sheet review](../../docs/revisions/irregular-verbs-2026-12/sheets-review.md) covers all 7 changed contact sheets. All 62 folio sheets match the [previous proofs](strong-verbs-ii-2026-12-proofs.json). The [current manifest](irregular-verbs-2026-12-proofs.json) records the new images and their hashes.
+The [page review](../../docs/revisions/subjunctive-2026-12/volume-review.md) covers all 69 pages of Unit 7. The [navigation review](../../docs/revisions/subjunctive-2026-12/navigation-review.md) covers the contents and all 17 index pages. The [sheet review](../../docs/revisions/subjunctive-2026-12/sheets-review.md) covers the 10 changed contact sheets and 11 changed navigation images. All 62 folio sheets match the [previous proofs](irregular-verbs-2026-12-proofs.json). See the [new proof manifest](subjunctive-2026-12-proofs.json).
 
 After copying accepted PDFs, run `python -B -X utf8 scripts/check_full_book.py --retained` to verify both retained copies.

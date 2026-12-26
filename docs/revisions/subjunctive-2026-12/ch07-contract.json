@@ -1,0 +1,3576 @@
+{
+  "id": "subjunctive-2026-12-ch07",
+  "base": "69bcbff",
+  "issue": "oec-qe75",
+  "chapter": "ch07",
+  "scope": "Recast Unit 7 around a change of subject, mood or voice. Separate the worked examples from Cook and from the tasks. Retain all paradigms, both texts and all original Cook IDs and prompts.",
+  "date": "2026-12-26",
+  "before": {
+    "chapters/ch07/student.md": "ed4887966801964ff9eeab2b90ee7da65ba49edb598a57e125e35089cf4d3046",
+    "chapters/ch07/answer-key.md": "2e70c0efc0dc5eb9c83a8a2a4fa56c4ec1ee7778cf1d5bb65cb9bde82448d0b2",
+    "typesetting/ch07/chapter-07.tex": "deda328e6a45932ffd894cb63cdc381cd74213c5a66f6bd09cfd6cb4b0dc94f4",
+    "typesetting/ch07/answer-key.tex": "761dfbd636dee2f7cfffbba043fc435fc1d4fa2c1cfbe09e72b2b860fdb0785e",
+    "chapters/ch07/coverage.json": "c6179a5bcec03d445a96243e9b3b2c04c1eb5d21c3eb632c5f437ef58fecbeaa",
+    "typesetting/ch07/chapter-07.pdf": "6e9e147e321bca50a250e14076006cabb4a865d78356623a9c6f9e33123a4f1b",
+    "typesetting/ch07/answer-key.pdf": "343e62f4f6fe3cd98475a04f02b983aef08010745966da74669c2c15a8122940",
+    "lexicon/entries.json": "75d19e35e11f1c2f90ae4662d5d00dafafae9cc5b4ae1eb04be4193bbc8dabe4",
+    "curriculum/grammar.json": "b0ea33bc8d9f74a1533a5489c9ddcf38d3f8e5cbe0d1d4370814375f9ae133a5"
+  },
+  "evidence": [
+    {
+      "path": "docs/revisions/subjunctive-2026-12/source-review.md",
+      "sha256": "a4ea46d65554e8ee0332f045cc778926d91854dde214b2b87f1406bf106e8a25"
+    },
+    {
+      "path": "docs/revisions/subjunctive-2026-12/curriculum-review.md",
+      "sha256": "b0f5fc54a509f83f3174b373f970ebb49067fbfc8c821ad60af2def8747fedc2"
+    },
+    {
+      "path": "docs/audits/course-2026-12/lambdin.md",
+      "sha256": "3937d8bd5cd31235d3e0ddfc1429dd3408b048619011be255cf16cb2028a0811"
+    }
+  ],
+  "assignment": {
+    "n": 80,
+    "source_ids": [
+      "EX-I-04-18",
+      "EX-I-06-01",
+      "EX-I-06-02",
+      "EX-I-06-03",
+      "EX-I-06-04",
+      "EX-I-06-05",
+      "EX-I-06-06",
+      "EX-I-06-07",
+      "EX-I-06-08",
+      "EX-I-06-09",
+      "EX-I-06-10",
+      "EX-I-06-11",
+      "EX-I-06-12",
+      "EX-I-06-13",
+      "EX-I-06-14",
+      "EX-I-06-15",
+      "EX-I-06-16",
+      "EX-I-07-01",
+      "EX-I-07-02",
+      "EX-I-07-03",
+      "EX-I-07-04",
+      "EX-I-07-05",
+      "EX-I-07-06",
+      "EX-I-07-07",
+      "EX-I-07-08",
+      "EX-I-07-09",
+      "EX-I-07-10",
+      "EX-I-07-11",
+      "EX-I-07-12",
+      "EX-I-07-13",
+      "EX-I-07-14",
+      "EX-I-07-15",
+      "EX-I-07-16",
+      "EX-I-07-17"
+    ],
+    "readings": 1,
+    "compositions": 1,
+    "paradigms": 82,
+    "examples": 12
+  },
+  "practice": [
+    "Give a single direction for the four forms. Test a verb’s government where the student meets its complement.",
+    "Change number, person and dependent words after a short model. Use the same main clause across M4 and M5. Supply the interpretation in M6.",
+    "Show a visible shift of case in P5 and a change in number in P6. Compare predicate and attributive participles.",
+    "Teach quoted wishes before C4 and Cook. Leave the connected accounts for independent reading with the existing local help.",
+    "Use the same item sequence and short labels in both books. Distinguish acceptable variants from an expressly requested form."
+  ],
+  "changes": {
+    "A01": {
+      "prompt": "hīeran, sęllan.",
+      "required_feature_ids": [
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "tested_sense_ids": [],
+      "tested_feature_ids": [
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "application": "Use the common direction. Grade forms and stems."
+    },
+    "A02": {
+      "prompt": "lufian, libban.",
+      "required_feature_ids": [
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "tested_sense_ids": [],
+      "tested_feature_ids": [
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "application": "Use the common direction. Grade forms and stems."
+    },
+    "A03": {
+      "prompt": "bindan, weaxan.",
+      "required_feature_ids": [
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "tested_sense_ids": [],
+      "tested_feature_ids": [
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "application": "Use the common direction. Grade forms and stems."
+    },
+    "A04": {
+      "prompt": "sēon, biddan.",
+      "tested_sense_ids": [],
+      "application": "Use the common direction. Grade forms and stems."
+    },
+    "A05": {
+      "prompt": "witan, willan.",
+      "required_feature_ids": [
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "tested_sense_ids": [],
+      "tested_feature_ids": [
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "application": "Use the common direction. Grade forms and stems."
+    },
+    "A06": {
+      "prompt": "Give both present subjunctives of wesan/bēon and their common preterite, singular and plural. Can you tell the person from the ending?",
+      "tested_sense_ids": [],
+      "application": "Read person from context."
+    },
+    "A07": {
+      "prompt": "Give the third singular present indicative, third plural preterite indicative and plural present subjunctive of gīeman, rīcsian, gemanigfieldan, tōtwǣman and wyrcean.",
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u07-five-new-indicatives",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "tested_sense_ids": [],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u07-five-new-indicatives",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "application": "Compare the stems across three forms."
+    },
+    "A08": {
+      "prompt": "Parse hīe bundon and hīe bunden, hīe lufodon and hīe lufoden as finite verbs with their subjects. What does the ending tell you?",
+      "required_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "tested_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "application": "Compare endings within each pair."
+    },
+    "M01": {
+      "mode": "transformation",
+      "prompt": "Translate Hē swimð on ðǣm sǣ. Make it a wish about him. Then say “Let us swim in the sea.”",
+      "target_specification": "Third singular statement, third singular wish, first plural exhortation. Keep the dative of place.",
+      "required_form_ids": [
+        "he-m-nom-sg",
+        "swimman-pres-3-sg",
+        "on-invariant",
+        "se-m-dat-sg",
+        "sae-dat-sg",
+        "swimman-present-subj-3-sg",
+        "swimman-present-subj-1-pl",
+        "ic-nom-pl"
+      ],
+      "required_sense_ids": [
+        "he-1",
+        "swimman-1",
+        "on-1",
+        "se-the",
+        "sae-1",
+        "ic-personal"
+      ],
+      "tested_form_ids": [
+        "he-m-nom-sg",
+        "swimman-pres-3-sg",
+        "on-invariant",
+        "se-m-dat-sg",
+        "sae-dat-sg",
+        "swimman-present-subj-3-sg",
+        "swimman-present-subj-1-pl",
+        "ic-nom-pl"
+      ],
+      "tested_sense_ids": [
+        "he-1",
+        "swimman-1",
+        "on-1",
+        "se-the",
+        "sae-1",
+        "ic-personal"
+      ],
+      "application": "Change mood and then person."
+    },
+    "M02": {
+      "mode": "transformation",
+      "prompt": "Cumað. Take this as an order. Translate it. Address one person instead. Then include yourself in the invitation.",
+      "target_specification": "Contrast both imperatives and a first plural exhortation.",
+      "required_form_ids": [
+        "cuman-imp-2-pl",
+        "cuman-imp-2-sg",
+        "cuman-present-subj-1-pl",
+        "ic-nom-pl"
+      ],
+      "required_sense_ids": [
+        "cuman-come",
+        "ic-personal"
+      ],
+      "required_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u06-imperative-use",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-wish-exhortation",
+        "u06-cuman-intransitive"
+      ],
+      "tested_form_ids": [
+        "cuman-imp-2-pl",
+        "cuman-imp-2-sg",
+        "cuman-present-subj-1-pl",
+        "ic-nom-pl"
+      ],
+      "tested_sense_ids": [
+        "cuman-come",
+        "ic-personal"
+      ],
+      "tested_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u06-imperative-use",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-wish-exhortation",
+        "u06-cuman-intransitive"
+      ],
+      "application": "Vary the group addressed."
+    },
+    "M03": {
+      "mode": "transformation",
+      "prompt": "Translate the three sentences. Which expresses ability, which permission and which a wish? Repeat each with “they” for “he.”",
+      "target_specification": "Distinguish the two modals from the subjunctive and change all three subjects to the plural.",
+      "required_form_ids": [
+        "he-m-nom-sg",
+        "magan-pres-3-sg",
+        "swimman-infinitive-citation",
+        "motan-pres-3-sg",
+        "swimman-present-subj-3-sg",
+        "he-nom-pl",
+        "magan-pres-3-pl",
+        "motan-pres-3-pl",
+        "swimman-present-subj-3-pl"
+      ],
+      "required_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u06-modal-magan",
+        "u06-modal-motan",
+        "u06-plain-infinitive-complement",
+        "u05-bridge-intransitive",
+        "u07-modal-mood-distinction",
+        "u07-wish-exhortation"
+      ],
+      "tested_form_ids": [
+        "he-m-nom-sg",
+        "magan-pres-3-sg",
+        "swimman-infinitive-citation",
+        "motan-pres-3-sg",
+        "swimman-present-subj-3-sg",
+        "he-nom-pl",
+        "magan-pres-3-pl",
+        "motan-pres-3-pl",
+        "swimman-present-subj-3-pl"
+      ],
+      "tested_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u06-modal-magan",
+        "u06-modal-motan",
+        "u06-plain-infinitive-complement",
+        "u05-bridge-intransitive",
+        "u07-modal-mood-distinction",
+        "u07-wish-exhortation"
+      ],
+      "application": "Preserve the force as the number changes."
+    },
+    "M04": {
+      "prompt": "Gif hē cymð, wē magon ðone męte beran. Translate and parse both finite verbs. What mood follows gif here?",
+      "target_specification": "Open condition with indicative in both clauses.",
+      "required_form_ids": [
+        "gif-invariant",
+        "he-m-nom-sg",
+        "cuman-pres-3-sg",
+        "ic-nom-pl",
+        "magan-pres-1-pl",
+        "se-m-acc-sg",
+        "mete-acc-sg",
+        "beran-infinitive-citation"
+      ],
+      "required_sense_ids": [
+        "gif-if",
+        "he-1",
+        "cuman-come",
+        "ic-personal",
+        "magan-1",
+        "se-the",
+        "mete-1",
+        "beran-1"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-basic-conditionals",
+        "u06-infinitive-forms",
+        "u06-infinitive-government",
+        "u06-cuman-intransitive",
+        "u05-carry-take-objects",
+        "u06-modal-magan",
+        "u06-plain-infinitive-complement"
+      ],
+      "tested_form_ids": [
+        "gif-invariant",
+        "he-m-nom-sg",
+        "cuman-pres-3-sg",
+        "ic-nom-pl",
+        "magan-pres-1-pl",
+        "se-m-acc-sg",
+        "mete-acc-sg",
+        "beran-infinitive-citation"
+      ],
+      "tested_sense_ids": [
+        "gif-if",
+        "he-1",
+        "cuman-come",
+        "ic-personal",
+        "magan-1",
+        "se-the",
+        "mete-1",
+        "beran-1"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-basic-conditionals",
+        "u06-infinitive-forms",
+        "u06-infinitive-government",
+        "u06-cuman-intransitive",
+        "u05-carry-take-objects",
+        "u06-modal-magan",
+        "u06-plain-infinitive-complement"
+      ],
+      "application": "Recognize an open condition. Compare M5."
+    },
+    "M05": {
+      "mode": "transformation",
+      "prompt": "Make the condition in M4 tentative. Then replace “he” by “they.” Write both sentences in full. Does the claim about our ability change?",
+      "required_form_ids": [
+        "gif-invariant",
+        "he-m-nom-sg",
+        "cuman-pres-3-sg",
+        "ic-nom-pl",
+        "magan-pres-1-pl",
+        "se-m-acc-sg",
+        "mete-acc-sg",
+        "beran-infinitive-citation",
+        "cuman-present-subj-3-sg",
+        "he-nom-pl",
+        "cuman-present-subj-3-pl"
+      ],
+      "required_sense_ids": [
+        "gif-if",
+        "he-1",
+        "cuman-come",
+        "ic-personal",
+        "magan-1",
+        "se-the",
+        "mete-1",
+        "beran-1"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "u06-infinitive-government",
+        "u06-modal-magan",
+        "u06-plain-infinitive-complement",
+        "u07-basic-conditionals",
+        "u06-cuman-intransitive",
+        "u05-carry-take-objects"
+      ],
+      "tested_form_ids": [
+        "gif-invariant",
+        "he-m-nom-sg",
+        "cuman-pres-3-sg",
+        "ic-nom-pl",
+        "magan-pres-1-pl",
+        "se-m-acc-sg",
+        "mete-acc-sg",
+        "beran-infinitive-citation",
+        "cuman-present-subj-3-sg",
+        "he-nom-pl",
+        "cuman-present-subj-3-pl"
+      ],
+      "tested_sense_ids": [
+        "gif-if",
+        "he-1",
+        "cuman-come",
+        "ic-personal",
+        "magan-1",
+        "se-the",
+        "mete-1",
+        "beran-1"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "u06-infinitive-government",
+        "u06-modal-magan",
+        "u06-plain-infinitive-complement",
+        "u07-basic-conditionals",
+        "u06-cuman-intransitive",
+        "u05-carry-take-objects"
+      ],
+      "application": "Compare a stable main clause across three conditions."
+    },
+    "M06": {
+      "prompt": "He is staying away. Gif hē cōme, ic him hulpe means “If he came, I would help him.” Parse cōme and hulpe. What time is meant here?",
+      "application": "Context and meaning supplied. Recognition only."
+    },
+    "M07": {
+      "mode": "transformation",
+      "prompt": "Hīe woldon faran. Translate this statement of past intention. Replace “they” by “he” and parse both finite forms. Which one could also be subjunctive?",
+      "target_specification": "Preserve an assertion of past intention and recognize the ambiguous singular.",
+      "required_form_ids": [
+        "he-nom-pl",
+        "willan-pret-3-pl",
+        "faran-infinitive-citation",
+        "he-m-nom-sg",
+        "willan-pret-3-sg",
+        "willan-preterite-subj-3-sg"
+      ],
+      "required_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u06-volition-willan",
+        "u06-plain-infinitive-complement",
+        "u07-modal-mood-distinction"
+      ],
+      "tested_form_ids": [
+        "he-nom-pl",
+        "willan-pret-3-pl",
+        "faran-infinitive-citation",
+        "he-m-nom-sg",
+        "willan-pret-3-sg",
+        "willan-preterite-subj-3-sg"
+      ],
+      "tested_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u06-volition-willan",
+        "u06-plain-infinitive-complement",
+        "u07-modal-mood-distinction"
+      ],
+      "application": "Start from the distinctive indicative plural."
+    },
+    "M08": {
+      "prompt": "Turn Hē leofað into a wish and Wē helpað ðǣm męnn into an exhortation. Keep both subjects.",
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u04-helpan-dative",
+        "u07-wish-exhortation"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u04-helpan-dative",
+        "u07-wish-exhortation"
+      ],
+      "application": "Vary mood and preserve the complement."
+    },
+    "P01": {
+      "prompt": "Form the present participles of bindan, nęrian, lufian and cweðan. Mark off the stem before -ende.",
+      "required_feature_ids": [
+        "u07-participle-formation"
+      ],
+      "tested_feature_ids": [
+        "u07-participle-formation"
+      ],
+      "application": "Form and segment."
+    },
+    "P02": {
+      "required_feature_ids": [
+        "u07-participle-formation"
+      ],
+      "tested_feature_ids": [
+        "u07-participle-formation"
+      ],
+      "application": "Only participle formation is at issue."
+    },
+    "P03": {
+      "prompt": "Give the form of bindende alone in each phrase. (a) a binding man (nom.), (b) the binding man (nom.), (c) with a binding woman (dat.), (d) of the binding men (gen.).",
+      "required_feature_ids": [
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "u03-determiner-conditions"
+      ],
+      "tested_feature_ids": [
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "u03-determiner-conditions"
+      ],
+      "application": "Select strong or weak from the phrase."
+    },
+    "P04": {
+      "prompt": "Do the same with bunden. (a) a bound animal (acc.), (b) the bound animal (acc.), (c) of bound birds (gen.), (d) to the bound birds (dat.). State whether each form is strong or weak. Give a shorter variant where possible.",
+      "required_feature_ids": [
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "u07-participle-syncope",
+        "u03-determiner-conditions"
+      ],
+      "tested_feature_ids": [
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "u07-participle-syncope",
+        "u03-determiner-conditions"
+      ],
+      "application": "Make syncope an explicit task."
+    },
+    "P05": {
+      "prompt": "Hē bint ðone mann. Put the sentence in the present passive with wesan. Omit the agent. Which word shows the change of case?",
+      "required_form_ids": [
+        "he-m-nom-sg",
+        "bindan-pres-3-sg",
+        "se-m-acc-sg",
+        "mann-acc-sg",
+        "se-m-nom-sg",
+        "mann-nom-sg",
+        "wesan-pres-3-sg",
+        "bindan-participle-citation"
+      ],
+      "required_sense_ids": [
+        "he-1",
+        "bindan-1",
+        "se-the",
+        "mann-1",
+        "wesan-passive"
+      ],
+      "tested_form_ids": [
+        "he-m-nom-sg",
+        "bindan-pres-3-sg",
+        "se-m-acc-sg",
+        "mann-acc-sg",
+        "se-m-nom-sg",
+        "mann-nom-sg",
+        "wesan-pres-3-sg",
+        "bindan-participle-citation"
+      ],
+      "tested_sense_ids": [
+        "he-1",
+        "bindan-1",
+        "se-the",
+        "mann-1",
+        "wesan-passive"
+      ],
+      "application": "Show the change in the article."
+    },
+    "P06": {
+      "prompt": "Hē band ðā dēor. Describe the event in the past passive with weorðan. Omit the agent. What determines the number of the verb?",
+      "target_specification": "A singular agent gives way to a plural subject with a past event passive.",
+      "required_form_ids": [
+        "he-m-nom-sg",
+        "bindan-pret-3-sg",
+        "se-all-acc-pl",
+        "deor-acc-pl",
+        "se-all-nom-pl",
+        "deor-nom-pl",
+        "weorthan-pret-3-pl",
+        "bindan-participle-citation"
+      ],
+      "tested_form_ids": [
+        "he-m-nom-sg",
+        "bindan-pret-3-sg",
+        "se-all-acc-pl",
+        "deor-acc-pl",
+        "se-all-nom-pl",
+        "deor-nom-pl",
+        "weorthan-pret-3-pl",
+        "bindan-participle-citation"
+      ],
+      "application": "Change number as well as voice."
+    },
+    "P07": {
+      "mode": "production",
+      "prompt": "Say “The animals are bound” in two ways with sindon. Then give “bound animals” and “the bound animals” as subjects. Account for the endings.",
+      "target_specification": "Give two verbal passives and both strong and weak attributive phrases.",
+      "required_form_ids": [
+        "se-all-nom-pl",
+        "deor-nom-pl",
+        "wesan-pres-3-pl",
+        "bindan-participle-citation",
+        "bindan-past-participle-predicate-pl",
+        "bindan-past-part-nom-n-pl-strong",
+        "bindan-past-part-nom-n-pl-weak"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "copula-indicative",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "u03-determiner-conditions"
+      ],
+      "tested_form_ids": [
+        "se-all-nom-pl",
+        "deor-nom-pl",
+        "wesan-pres-3-pl",
+        "bindan-participle-citation",
+        "bindan-past-participle-predicate-pl",
+        "bindan-past-part-nom-n-pl-strong",
+        "bindan-past-part-nom-n-pl-weak"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "copula-indicative",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "u03-determiner-conditions"
+      ],
+      "application": "Compare predicate variants with attributive agreement."
+    },
+    "P08": {
+      "mode": "transformation",
+      "prompt": "Translate both utterances and parse the auxiliaries and participles. The first addresses one man. The second expresses a wish. Change the first to “May he be blessed.” How can you tell the two uses of bēo apart?",
+      "target_specification": "Command to one person, plural wish, singular wish. Read the subject in context.",
+      "required_form_ids": [
+        "wesan-beon-imp-2-sg",
+        "gebletsian-participle-citation",
+        "wesan-pres-subj-3-pl-beon",
+        "se-all-nom-pl",
+        "fugol-nom-pl",
+        "gemanigfieldan-past-participle-predicate-pl",
+        "wesan-present-subj-2-sg-beo",
+        "wesan-present-subj-3-sg-beo",
+        "he-m-nom-sg"
+      ],
+      "required_sense_ids": [
+        "wesan-passive",
+        "gebletsian-1",
+        "se-the",
+        "fugol-1",
+        "gemanigfieldan-multiply",
+        "he-1"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u06-imperative-use",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-gemanigfieldan-passive-nominative-subject",
+        "u07-passive-command-wish",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u07-wish-exhortation"
+      ],
+      "tested_form_ids": [
+        "wesan-beon-imp-2-sg",
+        "gebletsian-participle-citation",
+        "wesan-pres-subj-3-pl-beon",
+        "se-all-nom-pl",
+        "fugol-nom-pl",
+        "gemanigfieldan-past-participle-predicate-pl",
+        "wesan-present-subj-2-sg-beo",
+        "wesan-present-subj-3-sg-beo",
+        "he-m-nom-sg"
+      ],
+      "tested_sense_ids": [
+        "wesan-passive",
+        "gebletsian-1",
+        "se-the",
+        "fugol-1",
+        "gemanigfieldan-multiply",
+        "he-1"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u06-imperative-use",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-gemanigfieldan-passive-nominative-subject",
+        "u07-passive-command-wish",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u07-wish-exhortation"
+      ],
+      "application": "Apply the contrast to a change of person."
+    },
+    "C01": {
+      "prompt": "May the birds live.",
+      "required_feature_ids": [
+        "article-agreement",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-wish-exhortation"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-wish-exhortation"
+      ],
+      "application": "Use the common direction."
+    },
+    "C02": {
+      "prompt": "Let us help the companions.",
+      "application": "Use the common direction."
+    },
+    "C03": {
+      "prompt": "If you (sing.) have food, give it to the birds. Make the condition tentative.",
+      "application": "Distinguish the condition from the command."
+    },
+    "C04": {
+      "prompt": "Say “Be blessed” to two companions. Then translate “He said, ‘May they be blessed.’”",
+      "target_specification": "Address two people with a plural imperative. Follow a past speech verb with a direct quotation containing a third plural wish.",
+      "required_form_ids": [
+        "wesan-beon-imp-2-pl",
+        "gebletsian-participle-citation",
+        "he-m-nom-sg",
+        "cwethan-pret-3-sg",
+        "wesan-pres-subj-3-pl-beon",
+        "he-nom-pl"
+      ],
+      "required_sense_ids": [
+        "wesan-passive",
+        "gebletsian-1",
+        "he-1",
+        "cwethan-1"
+      ],
+      "required_feature_ids": [
+        "u06-imperative-use",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u07-passive-command-wish",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u02-direct-quotation",
+        "u07-quotation-wish",
+        "u07-wish-exhortation",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "tested_form_ids": [
+        "wesan-beon-imp-2-pl",
+        "gebletsian-participle-citation",
+        "he-m-nom-sg",
+        "cwethan-pret-3-sg",
+        "wesan-pres-subj-3-pl-beon",
+        "he-nom-pl"
+      ],
+      "tested_sense_ids": [
+        "wesan-passive",
+        "gebletsian-1",
+        "he-1",
+        "cwethan-1"
+      ],
+      "tested_feature_ids": [
+        "u06-imperative-use",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u07-passive-command-wish",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u02-direct-quotation",
+        "u07-quotation-wish",
+        "u07-wish-exhortation",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems"
+      ],
+      "application": "Preserve the speaker’s present wish."
+    },
+    "C05": {
+      "prompt": "Let the work be accomplished. Express a wish.",
+      "application": "Use the common direction."
+    },
+    "C06": {
+      "prompt": "Every bird is above the earth. All trees bear fruit.",
+      "application": "Use the common direction."
+    },
+    "D02": {
+      "tested_form_ids": [
+        "deor-acc-pl",
+        "gif-invariant",
+        "thu-nom-sg",
+        "ic-dat-sg",
+        "helpan-present-subj-2-sg",
+        "ic-nom-pl",
+        "magan-pres-1-pl",
+        "se-all-acc-pl",
+        "bindan-infinitive-citation",
+        "ic-nom-sg",
+        "willan-pres-1-sg",
+        "thu-dat-sg",
+        "helpan-infinitive-citation",
+        "bindan-present-subj-1-pl"
+      ],
+      "tested_sense_ids": [
+        "se-the",
+        "deor-1",
+        "gif-if",
+        "thu-personal",
+        "ic-personal",
+        "helpan-1",
+        "magan-1",
+        "bindan-1",
+        "willan-1"
+      ],
+      "tested_feature_ids": [
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u06-infinitive-forms",
+        "u06-infinitive-government",
+        "u04-helpan-dative",
+        "u04-direct-objects",
+        "u06-modal-magan",
+        "u06-volition-willan",
+        "u06-plain-infinitive-complement",
+        "u07-basic-conditionals",
+        "u07-wish-exhortation",
+        "u07-quotation-wish"
+      ],
+      "application": "Keep access to the full passage. Assess the relations asked for here."
+    },
+    "D03": {
+      "tested_form_ids": [
+        "aeresta-nom-m-sg-weak",
+        "mann-nom-sg",
+        "ic-dat-sg",
+        "helpan-present-subj-2-sg",
+        "other-nom-m-sg-strong",
+        "thu-dat-sg",
+        "helpan-infinitive-citation",
+        "sellan-pret-3-sg",
+        "he-m-gen-sg",
+        "gefera-dat-sg",
+        "mete-acc-sg"
+      ],
+      "tested_sense_ids": [
+        "mann-1",
+        "aeresta-1",
+        "thu-personal",
+        "ic-personal",
+        "helpan-1",
+        "other-1",
+        "sellan-give",
+        "he-possessor",
+        "gefera-1",
+        "mete-1"
+      ],
+      "tested_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "genitive-relationship",
+        "u06-infinitive-government",
+        "u04-helpan-dative",
+        "u02-giving-recipient",
+        "u07-quotation-wish"
+      ],
+      "application": "Keep access to the full passage. Assess the relations asked for here."
+    },
+    "D04": {
+      "tested_form_ids": [
+        "twegen-nom-m-pl",
+        "mann-nom-pl",
+        "wesan-pret-3-pl",
+        "he-nom-pl",
+        "deor-acc-pl",
+        "se-all-acc-pl",
+        "bindan-pret-3-pl",
+        "se-all-nom-pl",
+        "deor-nom-pl",
+        "bindan-participle-citation"
+      ],
+      "tested_sense_ids": [
+        "twegen-1",
+        "mann-1",
+        "wesan-be",
+        "se-the",
+        "he-1",
+        "deor-1",
+        "bindan-1",
+        "wesan-passive"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u04-direct-objects",
+        "u04-past-narration"
+      ],
+      "application": "Keep access to the full passage. Assess the relations asked for here."
+    },
+    "R01": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "genitive-relationship",
+        "u02-clause-coordination",
+        "u03-ordinals",
+        "u03-agreement",
+        "u03-predicate-adjective",
+        "u07-quantifier-agreement",
+        "u07-adverbs-interjection",
+        "u02-active-agreement",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "copula-indicative",
+        "u06-imperative-use",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u05-bridge-intransitive",
+        "u07-gemanigfieldan-passive-nominative-subject",
+        "u07-under-dative",
+        "u07-spatial-ofer",
+        "u03-weak-adjectives",
+        "u05-direct-quotation",
+        "u05-create-object",
+        "u07-wish-exhortation",
+        "u07-passive-command-wish",
+        "u07-source-bring-forth",
+        "u07-source-alive",
+        "u07-source-relative",
+        "u07-source-classification",
+        "u07-source-content",
+        "u07-source-accompanying-participle",
+        "u07-source-subject-ellipsis",
+        "u07-source-resultative"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "genitive-relationship",
+        "u02-clause-coordination",
+        "u03-ordinals",
+        "u03-agreement",
+        "u03-predicate-adjective",
+        "u07-quantifier-agreement",
+        "u07-adverbs-interjection",
+        "u02-active-agreement",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "copula-indicative",
+        "u06-imperative-use",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u05-bridge-intransitive",
+        "u07-gemanigfieldan-passive-nominative-subject",
+        "u07-under-dative",
+        "u07-spatial-ofer",
+        "u03-weak-adjectives",
+        "u05-direct-quotation",
+        "u05-create-object",
+        "u07-wish-exhortation",
+        "u07-passive-command-wish"
+      ],
+      "application": "Keep the supplied reading analyses local. No locative use of libban is under test."
+    },
+    "R03": {
+      "required_feature_ids": [
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "u05-bridge-intransitive",
+        "u07-source-relative"
+      ],
+      "tested_feature_ids": [
+        "u07-participle-formation",
+        "u07-participle-agreement"
+      ],
+      "application": "Keep the supplied reading analyses local. No locative use of libban is under test."
+    },
+    "R06": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "genitive-relationship",
+        "u02-clause-coordination",
+        "u03-ordinals",
+        "u03-agreement",
+        "u03-predicate-adjective",
+        "u07-quantifier-agreement",
+        "u07-adverbs-interjection",
+        "u02-active-agreement",
+        "u07-participle-formation",
+        "u07-participle-agreement",
+        "u06-imperative-use",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "copula-indicative",
+        "u05-bridge-intransitive",
+        "u07-gemanigfieldan-passive-nominative-subject",
+        "u07-spatial-ofer",
+        "u03-weak-adjectives",
+        "u05-direct-quotation",
+        "u05-create-object",
+        "u07-wish-exhortation",
+        "u07-passive-command-wish",
+        "u07-under-dative",
+        "u07-source-bring-forth",
+        "u07-source-alive",
+        "u07-source-relative",
+        "u07-source-classification",
+        "u07-source-content",
+        "u07-source-accompanying-participle",
+        "u07-source-subject-ellipsis",
+        "u07-source-resultative"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "u02-clause-coordination",
+        "u03-ordinals",
+        "u03-agreement",
+        "u07-quantifier-agreement",
+        "u02-active-agreement",
+        "u07-participle-agreement",
+        "u03-weak-adjectives",
+        "u05-create-object"
+      ],
+      "application": "Keep the supplied reading analyses local. No locative use of libban is under test."
+    },
+    "X01": {
+      "prompt": "Translate “The man rules over the birds” with gīeman. Why is an accusative wrong here? Then say “They have dominion” with rīcsian.",
+      "target_specification": "Genitive complement and an intransitive plural.",
+      "required_form_ids": [
+        "se-m-nom-sg",
+        "mann-nom-sg",
+        "gieman-present-3-sg",
+        "se-all-gen-pl",
+        "fugol-gen-pl",
+        "he-nom-pl",
+        "ricsian-present-3-pl"
+      ],
+      "required_sense_ids": [
+        "se-the",
+        "mann-1",
+        "gieman-1",
+        "fugol-1",
+        "he-1",
+        "ricsian-dominion"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u07-five-new-indicatives",
+        "u07-gieman-genitive-complement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u07-ricsian-intransitive"
+      ],
+      "tested_form_ids": [
+        "se-m-nom-sg",
+        "mann-nom-sg",
+        "gieman-present-3-sg",
+        "se-all-gen-pl",
+        "fugol-gen-pl",
+        "he-nom-pl",
+        "ricsian-present-3-pl"
+      ],
+      "tested_sense_ids": [
+        "se-the",
+        "mann-1",
+        "gieman-1",
+        "fugol-1",
+        "he-1",
+        "ricsian-dominion"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u07-five-new-indicatives",
+        "u07-gieman-genitive-complement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u07-ricsian-intransitive"
+      ],
+      "application": "Compare two related verbs."
+    },
+    "X02": {
+      "prompt": "Give “each tree” as subject and “all trees” as object. Then translate “Let all trees yield fruit” with wyrcean. What changes when “all trees” becomes the subject?",
+      "target_specification": "Singular each and plural all. A neuter plural phrase changes case without changing spelling.",
+      "required_form_ids": [
+        "aelc-nom-n-sg-strong",
+        "treo-nom-sg",
+        "eall-acc-n-pl-strong",
+        "treo-acc-pl",
+        "wyrcean-present-subj-3-pl",
+        "eall-nom-n-pl-strong",
+        "treo-nom-pl",
+        "waestm-acc-sg"
+      ],
+      "required_sense_ids": [
+        "aelc-each",
+        "treo-1",
+        "eall-all",
+        "wyrcean-yield",
+        "waestm-1"
+      ],
+      "required_feature_ids": [
+        "u07-quantifier-agreement",
+        "u07-subjunctive-stems",
+        "u07-subjunctive-endings",
+        "u07-wish-exhortation",
+        "u07-wyrcean-accusative-fruit"
+      ],
+      "tested_form_ids": [
+        "aelc-nom-n-sg-strong",
+        "treo-nom-sg",
+        "eall-acc-n-pl-strong",
+        "treo-acc-pl",
+        "wyrcean-present-subj-3-pl",
+        "eall-nom-n-pl-strong",
+        "treo-nom-pl",
+        "waestm-acc-sg"
+      ],
+      "tested_sense_ids": [
+        "aelc-each",
+        "treo-1",
+        "eall-all",
+        "wyrcean-yield",
+        "waestm-1"
+      ],
+      "tested_feature_ids": [
+        "u07-quantifier-agreement",
+        "u07-subjunctive-stems",
+        "u07-subjunctive-endings",
+        "u07-wish-exhortation",
+        "u07-wyrcean-accusative-fruit"
+      ],
+      "application": "Use the same phrase in a wish."
+    },
+    "X03": {
+      "prompt": "Translate “He can help the man, and he wants to give the birds food. The fish serves them as food.” Use giefan and take “fish” as singular. Explain each dative.",
+      "target_specification": "Infinitive government, recipient and gift, beneficiary and function.",
+      "required_form_ids": [
+        "he-m-nom-sg",
+        "magan-pres-3-sg",
+        "helpan-infinitive-citation",
+        "se-m-dat-sg",
+        "mann-dat-sg",
+        "and-invariant",
+        "willan-pres-3-sg",
+        "giefan-infinitive-citation",
+        "se-all-dat-pl",
+        "fugol-dat-pl",
+        "mete-acc-sg",
+        "se-m-nom-sg",
+        "fisc-nom-sg",
+        "wesan-pres-3-sg",
+        "he-dat-pl",
+        "to-preposition-dative-invariant",
+        "mete-dat-sg"
+      ],
+      "required_sense_ids": [
+        "he-1",
+        "magan-1",
+        "helpan-1",
+        "se-the",
+        "mann-1",
+        "and-1",
+        "willan-1",
+        "giefan-1",
+        "fugol-1",
+        "mete-1",
+        "fisc-1",
+        "wesan-be",
+        "to-function-purpose"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-clause-coordination",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "u06-infinitive-government",
+        "u04-helpan-dative",
+        "u05-giving-recipient",
+        "u06-modal-magan",
+        "u06-volition-willan",
+        "u06-plain-infinitive-complement",
+        "u07-to-dative",
+        "u07-dative-function-beneficiary",
+        "copula-indicative"
+      ],
+      "tested_form_ids": [
+        "he-m-nom-sg",
+        "magan-pres-3-sg",
+        "helpan-infinitive-citation",
+        "se-m-dat-sg",
+        "mann-dat-sg",
+        "and-invariant",
+        "willan-pres-3-sg",
+        "giefan-infinitive-citation",
+        "se-all-dat-pl",
+        "fugol-dat-pl",
+        "mete-acc-sg",
+        "se-m-nom-sg",
+        "fisc-nom-sg",
+        "wesan-pres-3-sg",
+        "he-dat-pl",
+        "to-preposition-dative-invariant",
+        "mete-dat-sg"
+      ],
+      "tested_sense_ids": [
+        "he-1",
+        "magan-1",
+        "helpan-1",
+        "se-the",
+        "mann-1",
+        "and-1",
+        "willan-1",
+        "giefan-1",
+        "fugol-1",
+        "mete-1",
+        "fisc-1",
+        "wesan-be",
+        "to-function-purpose"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-clause-coordination",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "u06-infinitive-government",
+        "u04-helpan-dative",
+        "u05-giving-recipient",
+        "u06-modal-magan",
+        "u06-volition-willan",
+        "u06-plain-infinitive-complement",
+        "u07-to-dative",
+        "u07-dative-function-beneficiary",
+        "copula-indicative"
+      ],
+      "application": "Use the same noun first as a gift and then after tō."
+    },
+    "X04": {
+      "prompt": "Translate “I call him my companion. He calls me his companion.” Mark both accusatives in each sentence. Which possessive agrees with its noun?",
+      "target_specification": "Two accusative phrases with active hātan. Change subject, object and possessor together.",
+      "required_form_ids": [
+        "ic-nom-sg",
+        "hatan-pres-1-sg",
+        "he-m-acc-sg",
+        "min-poss-acc-m-sg-strong",
+        "gefera-acc-sg",
+        "he-m-nom-sg",
+        "hatan-pres-3-sg",
+        "ic-acc-sg",
+        "he-m-gen-sg"
+      ],
+      "required_sense_ids": [
+        "ic-personal",
+        "hatan-1",
+        "he-1",
+        "min-poss-1",
+        "gefera-1",
+        "he-possessor"
+      ],
+      "required_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-naming-two-accusatives",
+        "u03-possessor-reference",
+        "u03-possessive-agreement",
+        "u02-third-person-possessors"
+      ],
+      "tested_form_ids": [
+        "ic-nom-sg",
+        "hatan-pres-1-sg",
+        "he-m-acc-sg",
+        "min-poss-acc-m-sg-strong",
+        "gefera-acc-sg",
+        "he-m-nom-sg",
+        "hatan-pres-3-sg",
+        "ic-acc-sg",
+        "he-m-gen-sg"
+      ],
+      "tested_sense_ids": [
+        "ic-personal",
+        "hatan-1",
+        "he-1",
+        "min-poss-1",
+        "gefera-1",
+        "he-possessor"
+      ],
+      "tested_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-naming-two-accusatives",
+        "u03-possessor-reference",
+        "u03-possessive-agreement",
+        "u02-third-person-possessors"
+      ],
+      "application": "Apply naming to persons and distinguish the two possessives."
+    },
+    "X05": {
+      "prompt": "Tell one person to separate the animals from the birds. Then tell several people “Be multiplied” and turn that command into a wish about them. What changes in the passive?",
+      "target_specification": "Singular command with object and fram plus dative, plural passive command and wish.",
+      "required_form_ids": [
+        "wesan-beon-imp-2-pl",
+        "gemanigfieldan-past-participle-predicate-pl",
+        "wesan-pres-subj-3-pl-beon",
+        "he-nom-pl",
+        "totwaeman-imp-2-sg",
+        "se-all-acc-pl",
+        "deor-acc-pl",
+        "fram-invariant",
+        "se-all-dat-pl",
+        "fugol-dat-pl"
+      ],
+      "required_sense_ids": [
+        "wesan-passive",
+        "gemanigfieldan-multiply",
+        "he-1",
+        "totwaeman-separate",
+        "se-the",
+        "deor-1",
+        "fram-1",
+        "fugol-1"
+      ],
+      "required_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u06-imperative-use",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-gemanigfieldan-passive-nominative-subject",
+        "u07-passive-command-wish",
+        "article-agreement",
+        "fram-dative-separation",
+        "u07-totwaeman-imperative",
+        "u07-totwaeman-accusative-object-fram-dative"
+      ],
+      "tested_form_ids": [
+        "wesan-beon-imp-2-pl",
+        "gemanigfieldan-past-participle-predicate-pl",
+        "wesan-pres-subj-3-pl-beon",
+        "he-nom-pl",
+        "totwaeman-imp-2-sg",
+        "se-all-acc-pl",
+        "deor-acc-pl",
+        "fram-invariant",
+        "se-all-dat-pl",
+        "fugol-dat-pl"
+      ],
+      "tested_sense_ids": [
+        "wesan-passive",
+        "gemanigfieldan-multiply",
+        "he-1",
+        "totwaeman-separate",
+        "se-the",
+        "deor-1",
+        "fram-1",
+        "fugol-1"
+      ],
+      "tested_feature_ids": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u06-imperative-use",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u07-subjunctive-endings",
+        "u07-subjunctive-stems",
+        "u07-gemanigfieldan-passive-nominative-subject",
+        "u07-passive-command-wish",
+        "article-agreement",
+        "fram-dative-separation",
+        "u07-totwaeman-imperative",
+        "u07-totwaeman-accusative-object-fram-dative"
+      ],
+      "application": "Select the command appropriate to each addressee."
+    },
+    "X06": {
+      "prompt": "Translate “The companions came to help. The work was accomplished.” Use an inflected infinitive of purpose and a past passive with wesan.",
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "copula-indicative",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u06-purpose-infinitive",
+        "u06-cuman-intransitive"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u06-infinitive-forms",
+        "copula-indicative",
+        "u07-passive",
+        "u07-predicate-participle-variants",
+        "u07-participle-formation",
+        "u06-purpose-infinitive",
+        "u06-cuman-intransitive"
+      ],
+      "application": "No object of helpan has been expressed."
+    }
+  },
+  "application_models_or_parses": {
+    "P05": [
+      [
+        {
+          "form_id": "se-m-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "se",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "m"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "mann-nom-sg",
+          "sense_id": "mann-1",
+          "lemma_id": "mann",
+          "form": "mann",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-3-sg",
+          "sense_id": "wesan-passive",
+          "lemma_id": "wesan",
+          "form": "is",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "bindan-participle-citation",
+          "sense_id": "bindan-1",
+          "lemma_id": "bindan",
+          "form": "bunden",
+          "analysis": {
+            "nonfinite": "past_participle",
+            "use": "selected base form; syntax separately bounded"
+          },
+          "token_index": 4,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "P06": [
+      [
+        {
+          "form_id": "se-all-nom-pl",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðā",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "all"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "deor-nom-pl",
+          "sense_id": "deor-1",
+          "lemma_id": "deor",
+          "form": "dēor",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "neuter"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "weorthan-pret-3-pl",
+          "sense_id": "weorthan-1",
+          "lemma_id": "weorthan",
+          "form": "wurdon",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "pl"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "bindan-participle-citation",
+          "sense_id": "bindan-1",
+          "lemma_id": "bindan",
+          "form": "bunden",
+          "analysis": {
+            "nonfinite": "past_participle",
+            "use": "selected base form; syntax separately bounded"
+          },
+          "token_index": 4,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "P07": [
+      [
+        {
+          "form_id": "se-all-nom-pl",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðā",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "all"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "deor-nom-pl",
+          "sense_id": "deor-1",
+          "lemma_id": "deor",
+          "form": "dēor",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "neuter"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-3-pl",
+          "sense_id": "wesan-passive",
+          "lemma_id": "wesan",
+          "form": "sindon",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "bindan-participle-citation",
+          "sense_id": "bindan-1",
+          "lemma_id": "bindan",
+          "form": "bunden",
+          "analysis": {
+            "nonfinite": "past_participle",
+            "use": "selected base form; syntax separately bounded"
+          },
+          "token_index": 4,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "se-all-nom-pl",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðā",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "all"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "deor-nom-pl",
+          "sense_id": "deor-1",
+          "lemma_id": "deor",
+          "form": "dēor",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "neuter"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-3-pl",
+          "sense_id": "wesan-passive",
+          "lemma_id": "wesan",
+          "form": "sindon",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "bindan-past-participle-predicate-pl",
+          "sense_id": "bindan-1",
+          "lemma_id": "bindan",
+          "form": "bundene",
+          "analysis": {
+            "nonfinite": "past_participle",
+            "number": "plural",
+            "use": "verbal predicate; strong-masculine-like plural ending"
+          },
+          "token_index": 4,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "bindan-past-part-nom-n-pl-strong",
+          "sense_id": "bindan-1",
+          "lemma_id": "bindan",
+          "form": "bundenu",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "neuter",
+            "declension": "strong",
+            "nonfinite": "past_participle",
+            "use": "adjectival agreement"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "deor-nom-pl",
+          "sense_id": "deor-1",
+          "lemma_id": "deor",
+          "form": "dēor",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "neuter"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "se-all-nom-pl",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðā",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "all"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "bindan-past-part-nom-n-pl-weak",
+          "sense_id": "bindan-1",
+          "lemma_id": "bindan",
+          "form": "bundenan",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "neuter",
+            "declension": "weak",
+            "nonfinite": "past_participle",
+            "use": "adjectival agreement"
+          },
+          "token_index": 2,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "deor-nom-pl",
+          "sense_id": "deor-1",
+          "lemma_id": "deor",
+          "form": "dēor",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "neuter"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "P08": [
+      [
+        {
+          "form_id": "wesan-present-subj-3-sg-beo",
+          "sense_id": "wesan-passive",
+          "lemma_id": "wesan",
+          "form": "bēo",
+          "analysis": {
+            "tense": "present",
+            "mood": "subjunctive",
+            "person": 3,
+            "number": "singular"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "he-m-nom-sg",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hē",
+          "analysis": {
+            "person": 3,
+            "number": "singular",
+            "gender": "m",
+            "case": "nominative"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "gebletsian-participle-citation",
+          "sense_id": "gebletsian-1",
+          "lemma_id": "gebletsian",
+          "form": "geblētsod",
+          "analysis": {
+            "nonfinite": "past_participle",
+            "use": "selected base form; syntax separately bounded"
+          },
+          "token_index": 3,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "M01": [
+      [
+        {
+          "form_id": "swimman-present-subj-3-sg",
+          "sense_id": "swimman-1",
+          "lemma_id": "swimman",
+          "form": "swimme",
+          "analysis": {
+            "tense": "present",
+            "mood": "subjunctive",
+            "person": 3,
+            "number": "singular"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "he-m-nom-sg",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hē",
+          "analysis": {
+            "person": 3,
+            "number": "singular",
+            "gender": "m",
+            "case": "nominative"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "on-invariant",
+          "sense_id": "on-1",
+          "lemma_id": "on",
+          "form": "on",
+          "analysis": {
+            "inflection": "invariant"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "se-m-dat-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðǣm",
+          "analysis": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "m"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "sae-dat-sg",
+          "sense_id": "sae-1",
+          "lemma_id": "sae",
+          "form": "sǣ",
+          "analysis": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "token_index": 5,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "swimman-present-subj-1-pl",
+          "sense_id": "swimman-1",
+          "lemma_id": "swimman",
+          "form": "swimmen",
+          "analysis": {
+            "tense": "present",
+            "mood": "subjunctive",
+            "person": 1,
+            "number": "plural"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "ic-nom-pl",
+          "sense_id": "ic-personal",
+          "lemma_id": "ic",
+          "form": "wē",
+          "analysis": {
+            "person": 1,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "on-invariant",
+          "sense_id": "on-1",
+          "lemma_id": "on",
+          "form": "on",
+          "analysis": {
+            "inflection": "invariant"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "se-m-dat-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðǣm",
+          "analysis": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "m"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "sae-dat-sg",
+          "sense_id": "sae-1",
+          "lemma_id": "sae",
+          "form": "sǣ",
+          "analysis": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "token_index": 5,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "M02": [
+      [
+        {
+          "form_id": "cuman-imp-2-sg",
+          "sense_id": "cuman-come",
+          "lemma_id": "cuman",
+          "form": "cum",
+          "analysis": {
+            "mood": "imperative",
+            "person": 2,
+            "number": "sg"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "cuman-present-subj-1-pl",
+          "sense_id": "cuman-come",
+          "lemma_id": "cuman",
+          "form": "cumen",
+          "analysis": {
+            "tense": "present",
+            "mood": "subjunctive",
+            "person": 1,
+            "number": "plural"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "ic-nom-pl",
+          "sense_id": "ic-personal",
+          "lemma_id": "ic",
+          "form": "wē",
+          "analysis": {
+            "person": 1,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "M03": [
+      [
+        {
+          "form_id": "he-nom-pl",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hīe",
+          "analysis": {
+            "person": 3,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "magan-pres-3-pl",
+          "sense_id": "magan-1",
+          "lemma_id": "magan",
+          "form": "magon",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "pl"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "swimman-infinitive-citation",
+          "sense_id": "swimman-1",
+          "lemma_id": "swimman",
+          "form": "swimman",
+          "analysis": {
+            "nonfinite": "infinitive",
+            "infinitive_type": "uninflected",
+            "use": "bounded elementary infinitive syntax only"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "he-nom-pl",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hīe",
+          "analysis": {
+            "person": 3,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "motan-pres-3-pl",
+          "sense_id": "motan-1",
+          "lemma_id": "motan",
+          "form": "mōton",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "pl"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "swimman-infinitive-citation",
+          "sense_id": "swimman-1",
+          "lemma_id": "swimman",
+          "form": "swimman",
+          "analysis": {
+            "nonfinite": "infinitive",
+            "infinitive_type": "uninflected",
+            "use": "bounded elementary infinitive syntax only"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "swimman-present-subj-3-pl",
+          "sense_id": "swimman-1",
+          "lemma_id": "swimman",
+          "form": "swimmen",
+          "analysis": {
+            "tense": "present",
+            "mood": "subjunctive",
+            "person": 3,
+            "number": "plural"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "he-nom-pl",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hīe",
+          "analysis": {
+            "person": 3,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "M04": [],
+    "M05": [
+      [
+        {
+          "form_id": "gif-invariant",
+          "sense_id": "gif-if",
+          "lemma_id": "gif",
+          "form": "gif",
+          "analysis": {
+            "inflection": "invariant"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "he-m-nom-sg",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hē",
+          "analysis": {
+            "person": 3,
+            "number": "singular",
+            "gender": "m",
+            "case": "nominative"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "cuman-present-subj-3-sg",
+          "sense_id": "cuman-come",
+          "lemma_id": "cuman",
+          "form": "cume",
+          "analysis": {
+            "tense": "present",
+            "mood": "subjunctive",
+            "person": 3,
+            "number": "singular"
+          },
+          "token_index": 3,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "ic-nom-pl",
+          "sense_id": "ic-personal",
+          "lemma_id": "ic",
+          "form": "wē",
+          "analysis": {
+            "person": 1,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "magan-pres-1-pl",
+          "sense_id": "magan-1",
+          "lemma_id": "magan",
+          "form": "magon",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 1,
+            "number": "pl"
+          },
+          "token_index": 5,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "se-m-acc-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðone",
+          "analysis": {
+            "case": "accusative",
+            "number": "singular",
+            "gender": "m"
+          },
+          "token_index": 6,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "mete-acc-sg",
+          "sense_id": "mete-1",
+          "lemma_id": "mete",
+          "form": "męte",
+          "analysis": {
+            "case": "accusative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "token_index": 7,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "beran-infinitive-citation",
+          "sense_id": "beran-1",
+          "lemma_id": "beran",
+          "form": "beran",
+          "analysis": {
+            "nonfinite": "infinitive",
+            "infinitive_type": "uninflected",
+            "use": "bounded elementary infinitive syntax only"
+          },
+          "token_index": 8,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "gif-invariant",
+          "sense_id": "gif-if",
+          "lemma_id": "gif",
+          "form": "gif",
+          "analysis": {
+            "inflection": "invariant"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "he-nom-pl",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hīe",
+          "analysis": {
+            "person": 3,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "cuman-present-subj-3-pl",
+          "sense_id": "cuman-come",
+          "lemma_id": "cuman",
+          "form": "cumen",
+          "analysis": {
+            "tense": "present",
+            "mood": "subjunctive",
+            "person": 3,
+            "number": "plural"
+          },
+          "token_index": 3,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "ic-nom-pl",
+          "sense_id": "ic-personal",
+          "lemma_id": "ic",
+          "form": "wē",
+          "analysis": {
+            "person": 1,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "magan-pres-1-pl",
+          "sense_id": "magan-1",
+          "lemma_id": "magan",
+          "form": "magon",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 1,
+            "number": "pl"
+          },
+          "token_index": 5,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "se-m-acc-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðone",
+          "analysis": {
+            "case": "accusative",
+            "number": "singular",
+            "gender": "m"
+          },
+          "token_index": 6,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "mete-acc-sg",
+          "sense_id": "mete-1",
+          "lemma_id": "mete",
+          "form": "męte",
+          "analysis": {
+            "case": "accusative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "token_index": 7,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "beran-infinitive-citation",
+          "sense_id": "beran-1",
+          "lemma_id": "beran",
+          "form": "beran",
+          "analysis": {
+            "nonfinite": "infinitive",
+            "infinitive_type": "uninflected",
+            "use": "bounded elementary infinitive syntax only"
+          },
+          "token_index": 8,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "M07": [
+      [
+        {
+          "form_id": "he-m-nom-sg",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hē",
+          "analysis": {
+            "person": 3,
+            "number": "singular",
+            "gender": "m",
+            "case": "nominative"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "willan-pret-3-sg",
+          "sense_id": "willan-1",
+          "lemma_id": "willan",
+          "form": "wolde",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "sg"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "faran-infinitive-citation",
+          "sense_id": "faran-1",
+          "lemma_id": "faran",
+          "form": "faran",
+          "analysis": {
+            "nonfinite": "infinitive",
+            "infinitive_type": "uninflected",
+            "use": "bounded elementary infinitive syntax only"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "willan-preterite-subj-3-sg",
+          "sense_id": "willan-1",
+          "lemma_id": "willan",
+          "form": "wolde",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "subjunctive",
+            "person": 3,
+            "number": "singular"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "C04": [
+      [
+        {
+          "form_id": "wesan-beon-imp-2-pl",
+          "sense_id": "wesan-passive",
+          "lemma_id": "wesan",
+          "form": "bēoð",
+          "analysis": {
+            "mood": "imperative",
+            "person": 2,
+            "number": "pl"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "gebletsian-participle-citation",
+          "sense_id": "gebletsian-1",
+          "lemma_id": "gebletsian",
+          "form": "geblētsod",
+          "analysis": {
+            "nonfinite": "past_participle",
+            "use": "selected base form; syntax separately bounded"
+          },
+          "token_index": 2,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "he-m-nom-sg",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hē",
+          "analysis": {
+            "person": 3,
+            "number": "singular",
+            "gender": "m",
+            "case": "nominative"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "cwethan-pret-3-sg",
+          "sense_id": "cwethan-1",
+          "lemma_id": "cwethan",
+          "form": "cwæð",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "sg"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-subj-3-pl-beon",
+          "sense_id": "wesan-passive",
+          "lemma_id": "wesan",
+          "form": "bēon",
+          "analysis": {
+            "tense": "present",
+            "mood": "subjunctive",
+            "person": 3,
+            "number": "plural"
+          },
+          "token_index": 3,
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "he-nom-pl",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hīe",
+          "analysis": {
+            "person": 3,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "gebletsian-participle-citation",
+          "sense_id": "gebletsian-1",
+          "lemma_id": "gebletsian",
+          "form": "geblētsod",
+          "analysis": {
+            "nonfinite": "past_participle",
+            "use": "selected base form; syntax separately bounded"
+          },
+          "token_index": 5,
+          "form_status": "new_production",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "X01": [
+      [
+        {
+          "form_id": "he-nom-pl",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hīe",
+          "analysis": {
+            "person": 3,
+            "number": "plural",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "ricsian-present-3-pl",
+          "sense_id": "ricsian-dominion",
+          "lemma_id": "ricsian",
+          "form": "rīcsiað",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "plural"
+          },
+          "token_index": 2,
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        }
+      ]
+    ],
+    "X02": [
+      [
+        {
+          "form_id": "wyrcean-present-subj-3-pl",
+          "sense_id": "wyrcean-yield",
+          "lemma_id": "wyrcean",
+          "form": "wyrcen",
+          "analysis": {
+            "tense": "present",
+            "mood": "subjunctive",
+            "person": 3,
+            "number": "plural"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "eall-nom-n-pl-strong",
+          "sense_id": "eall-all",
+          "lemma_id": "eall",
+          "form": "eall",
+          "analysis": {
+            "case": "nominative",
+            "gender": "neuter",
+            "number": "plural",
+            "declension": "strong"
+          },
+          "token_index": 2,
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "treo-nom-pl",
+          "sense_id": "treo-1",
+          "lemma_id": "treo",
+          "form": "trēowu",
+          "analysis": {
+            "case": "nominative",
+            "number": "plural",
+            "gender": "neuter"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "waestm-acc-sg",
+          "sense_id": "waestm-1",
+          "lemma_id": "waestm",
+          "form": "wæstm",
+          "analysis": {
+            "case": "accusative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "X03": [
+      [
+        {
+          "form_id": "se-m-nom-sg",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "se",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "m"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "fisc-nom-sg",
+          "sense_id": "fisc-1",
+          "lemma_id": "fisc",
+          "form": "fisc",
+          "analysis": {
+            "case": "nominative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "wesan-pres-3-sg",
+          "sense_id": "wesan-be",
+          "lemma_id": "wesan",
+          "form": "is",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "he-dat-pl",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "him",
+          "analysis": {
+            "person": 3,
+            "number": "plural",
+            "gender": null,
+            "case": "dative"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "to-preposition-dative-invariant",
+          "sense_id": "to-function-purpose",
+          "lemma_id": "to",
+          "form": "tō",
+          "analysis": {
+            "inflection": "invariant"
+          },
+          "token_index": 5,
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "mete-dat-sg",
+          "sense_id": "mete-1",
+          "lemma_id": "mete",
+          "form": "męte",
+          "analysis": {
+            "case": "dative",
+            "number": "singular",
+            "gender": "masculine"
+          },
+          "token_index": 6,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "X04": [
+      [
+        {
+          "form_id": "ic-nom-sg",
+          "sense_id": "ic-personal",
+          "lemma_id": "ic",
+          "form": "ic",
+          "analysis": {
+            "person": 1,
+            "number": "singular",
+            "gender": null,
+            "case": "nominative"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "hatan-pres-1-sg",
+          "sense_id": "hatan-1",
+          "lemma_id": "hatan",
+          "form": "hāte",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 1,
+            "number": "sg"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "he-m-acc-sg",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hine",
+          "analysis": {
+            "person": 3,
+            "number": "singular",
+            "gender": "m",
+            "case": "accusative"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "min-poss-acc-m-sg-strong",
+          "sense_id": "min-poss-1",
+          "lemma_id": "min-poss",
+          "form": "mīnne",
+          "analysis": {
+            "case": "acc",
+            "gender": "m",
+            "number": "sg",
+            "declension": "strong",
+            "degree": "positive"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "gefera-acc-sg",
+          "sense_id": "gefera-1",
+          "lemma_id": "gefera",
+          "form": "gefēran",
+          "analysis": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "masculine"
+          },
+          "token_index": 5,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ],
+      [
+        {
+          "form_id": "he-m-nom-sg",
+          "sense_id": "he-1",
+          "lemma_id": "he",
+          "form": "hē",
+          "analysis": {
+            "person": 3,
+            "number": "singular",
+            "gender": "m",
+            "case": "nominative"
+          },
+          "token_index": 1,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "hatan-pres-3-sg",
+          "sense_id": "hatan-1",
+          "lemma_id": "hatan",
+          "form": "hǣtt",
+          "analysis": {
+            "tense": "present",
+            "mood": "indicative",
+            "person": 3,
+            "number": "sg"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "ic-acc-sg",
+          "sense_id": "ic-personal",
+          "lemma_id": "ic",
+          "form": "mē",
+          "analysis": {
+            "person": 1,
+            "number": "singular",
+            "gender": null,
+            "case": "accusative"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "he-m-gen-sg",
+          "sense_id": "he-possessor",
+          "lemma_id": "he",
+          "form": "his",
+          "analysis": {
+            "person": 3,
+            "number": "singular",
+            "gender": "m",
+            "case": "genitive"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "gefera-acc-sg",
+          "sense_id": "gefera-1",
+          "lemma_id": "gefera",
+          "form": "gefēran",
+          "analysis": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "masculine"
+          },
+          "token_index": 5,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ],
+    "X05": [
+      [
+        {
+          "form_id": "totwaeman-imp-2-sg",
+          "sense_id": "totwaeman-separate",
+          "lemma_id": "totwaeman",
+          "form": "tōtwǣm",
+          "analysis": {
+            "mood": "imperative",
+            "person": 2,
+            "number": "sg"
+          },
+          "token_index": 1,
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        },
+        {
+          "form_id": "se-all-acc-pl",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðā",
+          "analysis": {
+            "case": "accusative",
+            "number": "plural",
+            "gender": "all"
+          },
+          "token_index": 2,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "deor-acc-pl",
+          "sense_id": "deor-1",
+          "lemma_id": "deor",
+          "form": "dēor",
+          "analysis": {
+            "case": "accusative",
+            "number": "plural",
+            "gender": "neuter"
+          },
+          "token_index": 3,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "fram-invariant",
+          "sense_id": "fram-1",
+          "lemma_id": "fram",
+          "form": "fram",
+          "analysis": {
+            "inflection": "invariant"
+          },
+          "token_index": 4,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "se-all-dat-pl",
+          "sense_id": "se-the",
+          "lemma_id": "se",
+          "form": "ðǣm",
+          "analysis": {
+            "case": "dative",
+            "number": "plural",
+            "gender": "all"
+          },
+          "token_index": 5,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "form_id": "fugol-dat-pl",
+          "sense_id": "fugol-1",
+          "lemma_id": "fugol",
+          "form": "fuglum",
+          "analysis": {
+            "case": "dative",
+            "number": "plural",
+            "gender": "masculine"
+          },
+          "token_index": 6,
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        }
+      ]
+    ]
+  },
+  "prior_references": {
+    "beran-infinitive-citation": "ch06",
+    "cuman-imp-2-pl": "ch06",
+    "cuman-imp-2-sg": "ch06",
+    "cuman-pres-3-sg": "ch05",
+    "fisc-nom-sg": "ch01",
+    "gan-infinitive": "ch06",
+    "gefera-acc-sg": "ch04",
+    "hatan-pres-1-pl": "ch05",
+    "he-m-nom-sg": "ch01",
+    "he-n-nom-sg": "ch01",
+    "he-nom-pl": "ch01",
+    "ic-acc-sg": "ch02",
+    "ic-dat-pl": "ch02",
+    "ic-nom-pl": "ch01",
+    "ic-nom-sg": "ch01",
+    "magan-pres-1-sg": "ch06",
+    "magan-pres-3-pl": "ch06",
+    "mann-acc-sg": "ch01",
+    "min-poss-acc-m-sg-strong": "ch03",
+    "motan-pres-3-pl": "ch06",
+    "scip-acc-sg": "ch04",
+    "scip-nom-sg": "ch04",
+    "se-m-acc-sg": "ch01",
+    "swimman-pres-3-sg": "ch05",
+    "thu-nom-sg": "ch01",
+    "ure-poss-acc-m-sg-strong": "ch03",
+    "willan-pret-3-pl": "ch06",
+    "fisc-1": "ch01",
+    "min-poss-1": "ch03",
+    "scip-1": "ch04",
+    "ure-poss-1": "ch03",
+    "u03-possessive-agreement": "ch03",
+    "u03-possessor-reference": "ch03",
+    "u05-carry-take-objects": "ch05",
+    "u06-gan-intransitive": "ch06"
+  },
+  "link_changes": {
+    "form_used_in_tasks": {
+      "added": 565,
+      "removed": 7
+    },
+    "form_assessed_in": {
+      "added": 432,
+      "removed": 10
+    },
+    "sense_used_in_tasks": {
+      "added": 494,
+      "removed": 1
+    },
+    "sense_assessed_in": {
+      "added": 378,
+      "removed": 9
+    },
+    "feature_used_in_tasks": {
+      "added": 467,
+      "removed": 9
+    },
+    "feature_assessed_in": {
+      "added": 341,
+      "removed": 31
+    }
+  },
+  "coverage_before_prose_sha256": "7a616eaeeaed8814b7ad47af25b785c4793ee1b7f43b97027d4d8cbb27dcdbca",
+  "accepted_variants": {
+    "M02": {
+      "text": "Cumen wit.",
+      "subject": "ic-nom-dual",
+      "verb": "cuman-present-subj-1-pl",
+      "taught_in": "ch01",
+      "rule": "Dual subjects use plural finite verbs. No separate recall of a dual form is required."
+    }
+  },
+  "amendments": [
+    {
+      "date": "2026-12-26",
+      "before_sha256": "7a616eaeeaed8814b7ad47af25b785c4793ee1b7f43b97027d4d8cbb27dcdbca",
+      "reason": "Independent solve. Attribute cwæð to Unit 5, distinguish lexical government from genitive dependence and location, use only the contextual parses in P8, allow a dual invitation, and keep the supplied blessing available while limiting R6 to the questions asked.",
+      "changes": {
+        "NEW-U07-M02": {
+          "target_specification": "Contrast both imperatives and an inclusive first person exhortation. Accept a dual subject with a plural verb.",
+          "grading_obligations": {
+            "target": "Contrast both imperatives and an inclusive first person exhortation. Accept a dual subject with a plural verb.",
+            "essential_meaning": "Preserve the prompt’s arguments, referents, number, tense, voice and contextual force; do not force a formally syncretic form into a unique analysis without the stated setting.",
+            "alternatives": "Accept defensible lexical choices, attested form variants and word orders while explaining a missed expressly selected target separately.",
+            "diagnoses": "Explain errors in stem, ending, case government, agreement, scope, clause reference or mood from the actual form and task setting."
+          }
+        },
+        "NEW-U07-P08": {
+          "required_form_ids": [
+            "wesan-beon-imp-2-sg",
+            "gebletsian-participle-citation",
+            "wesan-pres-subj-3-pl-beon",
+            "se-all-nom-pl",
+            "fugol-nom-pl",
+            "gemanigfieldan-past-participle-predicate-pl",
+            "wesan-present-subj-3-sg-beo",
+            "he-m-nom-sg"
+          ],
+          "tested_form_ids": [
+            "wesan-beon-imp-2-sg",
+            "gebletsian-participle-citation",
+            "wesan-pres-subj-3-pl-beon",
+            "se-all-nom-pl",
+            "fugol-nom-pl",
+            "gemanigfieldan-past-participle-predicate-pl",
+            "wesan-present-subj-3-sg-beo",
+            "he-m-nom-sg"
+          ]
+        },
+        "NEW-U07-C04": {
+          "required_feature_ids": [
+            "u06-imperative-use",
+            "u07-passive",
+            "u07-predicate-participle-variants",
+            "u07-participle-formation",
+            "u07-passive-command-wish",
+            "u02-personal-pronouns",
+            "u02-pronoun-reference",
+            "u02-active-agreement",
+            "u07-quotation-wish",
+            "u07-wish-exhortation",
+            "u07-subjunctive-endings",
+            "u07-subjunctive-stems",
+            "u05-direct-quotation"
+          ],
+          "tested_feature_ids": [
+            "u06-imperative-use",
+            "u07-passive",
+            "u07-predicate-participle-variants",
+            "u07-participle-formation",
+            "u07-passive-command-wish",
+            "u02-personal-pronouns",
+            "u02-pronoun-reference",
+            "u02-active-agreement",
+            "u07-quotation-wish",
+            "u07-wish-exhortation",
+            "u07-subjunctive-endings",
+            "u07-subjunctive-stems",
+            "u05-direct-quotation"
+          ]
+        },
+        "EX-I-06-01": {
+          "required_feature_ids": [
+            "article-agreement",
+            "u02-active-agreement"
+          ],
+          "tested_feature_ids": [
+            "article-agreement",
+            "u02-active-agreement"
+          ]
+        },
+        "EX-I-07-06": {
+          "required_feature_ids": [
+            "article-agreement",
+            "u07-adverbs-interjection",
+            "u02-active-agreement",
+            "u07-five-new-indicatives",
+            "u07-gieman-genitive-complement"
+          ],
+          "tested_feature_ids": [
+            "article-agreement",
+            "u07-adverbs-interjection",
+            "u02-active-agreement",
+            "u07-five-new-indicatives",
+            "u07-gieman-genitive-complement"
+          ]
+        },
+        "NEW-U07-R02": {
+          "required_form_ids": [
+            "teon-present-subj-3-pl",
+            "se-all-nom-pl",
+            "waeter-nom-pl",
+            "weaxan-imp-2-pl",
+            "wesan-beon-imp-2-pl",
+            "gemanigfieldan-past-part-nom-pl-source",
+            "fugol-nom-pl",
+            "wesan-pres-subj-3-pl-beon",
+            "gemanigfieldan-past-part-nom-m-pl-strong",
+            "bletsian-pret-3-sg-source",
+            "he-acc-pl"
+          ],
+          "required_sense_ids": [
+            "teon-bring-forth-source",
+            "se-the",
+            "waeter-1",
+            "weaxan-1",
+            "wesan-passive",
+            "gemanigfieldan-multiply",
+            "fugol-1",
+            "bletsian-bless-source",
+            "he-1"
+          ],
+          "required_feature_ids": [
+            "article-agreement",
+            "u07-subjunctive-endings",
+            "u07-subjunctive-stems",
+            "u06-imperative-use",
+            "u07-passive",
+            "u07-predicate-participle-variants",
+            "u07-participle-formation",
+            "u05-bridge-intransitive",
+            "u07-gemanigfieldan-passive-nominative-subject",
+            "u07-wish-exhortation",
+            "u07-passive-command-wish",
+            "u07-source-subject-ellipsis",
+            "u02-pronoun-reference",
+            "u02-personal-pronouns"
+          ],
+          "supplied_form_ids": [
+            "bletsian-pret-3-sg-source"
+          ],
+          "supplied_sense_ids": [
+            "teon-bring-forth-source",
+            "bletsian-bless-source"
+          ],
+          "supplied_feature_ids": [
+            "u07-source-subject-ellipsis"
+          ],
+          "evidence_refs": [
+            "U07-C-103",
+            "U07-C-93-95",
+            "U07-F-45-88",
+            "FB84",
+            "LEX-waeter",
+            "FB47",
+            "FB47.1-7",
+            "U06-STRONG-ENDINGS",
+            "U06-WRIGHT-IMP-INF",
+            "U06-ANOM",
+            "U07-SRC-FB-293",
+            "U07-SRC-FB-126",
+            "LEX-fugol",
+            "FB43",
+            "FB43.4",
+            "U07-C-138",
+            "U07-C-READ126",
+            "U05-CORE",
+            "U05-SOUND",
+            "U05-UMLAUT",
+            "U05-VII",
+            "U05-WRIGHT-VII",
+            "U05-SRC-EX-GROW",
+            "U05-WRIGHT-ENDINGS",
+            "U07-C-187-188",
+            "U07-F-48-50",
+            "U07-LEX-gemanigfieldan",
+            "U07-W-477-488",
+            "U07-C-117",
+            "U07-F-123",
+            "U06-COMMAND-SYNTAX",
+            "U02-DUAL",
+            "U02-AGREE",
+            "U07-C-61-62",
+            "U07-C-179",
+            "U07-C-119",
+            "U05-SRC-BT-FLY",
+            "U05-SRC-EX-FLY",
+            "U05-SRC-BT-SHINE",
+            "U05-SRC-EX-SEE-SHINE",
+            "U05-SRC-BT-SWIM",
+            "U05-SRC-EX-SWIM",
+            "U05-SRC-FB-GROW-HATAN",
+            "U05-SRC-EX5",
+            "U07-C-192-198",
+            "U07-SRC-FB-279",
+            "U02-PRON",
+            "U02-POSS",
+            "READING",
+            "U02-OBJECT",
+            "U02-R-SABBATH"
+          ],
+          "application": "Use the supplied introduction to the blessing to establish the addressees."
+        },
+        "NEW-U07-R06": {
+          "tested_form_ids": [
+            "and-invariant",
+            "god-nom-sg",
+            "gescieppan-pret-3-sg",
+            "se-all-acc-pl",
+            "micel-acc-m-pl-weak",
+            "hwael-acc-pl",
+            "eall-acc-n-pl-strong",
+            "libban-pres-part-acc-n-pl-source",
+            "se-all-nom-pl",
+            "waeter-nom-pl",
+            "teon-pret-3-pl",
+            "on-invariant",
+            "he-gen-pl",
+            "fleogan-pres-part-acc-n-pl-source",
+            "cynn-acc-pl",
+            "cynn-dat-sg",
+            "he-acc-pl",
+            "se-m-nom-sg",
+            "fifta-nom-m-sg-weak",
+            "daeg-nom-sg"
+          ],
+          "tested_sense_ids": [
+            "and-1",
+            "god-1",
+            "gescieppan-1",
+            "se-the",
+            "micel-1",
+            "hwael-1",
+            "eall-all",
+            "libban-1",
+            "styriendlic-1",
+            "waeter-1",
+            "he-possessor",
+            "fleogan-1",
+            "cynn-1",
+            "he-1",
+            "fifta-1",
+            "daeg-1"
+          ],
+          "application": "Assess the relative, creatures and closing day within tokens 24–51, 59–61 and 87–89. Keep full local support."
+        }
+      },
+      "example_12": [
+        "u02-personal-pronouns",
+        "u02-pronoun-reference",
+        "u02-active-agreement",
+        "u07-quotation-wish",
+        "u07-wish-exhortation",
+        "u07-subjunctive-stems",
+        "u07-subjunctive-endings",
+        "article-agreement",
+        "u05-bridge-intransitive",
+        "u05-direct-quotation"
+      ],
+      "link_changes": {
+        "form_assessed_in": {
+          "added": 0,
+          "removed": 17
+        },
+        "form_used_in_tasks": {
+          "added": 2,
+          "removed": 1
+        },
+        "sense_assessed_in": {
+          "added": 0,
+          "removed": 12
+        },
+        "sense_used_in_tasks": {
+          "added": 2,
+          "removed": 0
+        },
+        "feature_used_in_tasks": {
+          "added": 5,
+          "removed": 4
+        },
+        "feature_assessed_in": {
+          "added": 1,
+          "removed": 3
+        }
+      },
+      "after_sha256": "e90eccdd9c542f8b6cf4e81a7ce78f2beade9562605e4aaae22282dfdb702b2a"
+    },
+    {
+      "date": "2026-12-26",
+      "before_sha256": "e90eccdd9c542f8b6cf4e81a7ce78f2beade9562605e4aaae22282dfdb702b2a",
+      "reason": "Bind R2 to the supplied blessing context and narrow R6 to just the relevant text and local help.",
+      "changes": {
+        "NEW-U07-R02": {
+          "source_token_indices": [
+            5,
+            7,
+            8,
+            60,
+            61,
+            64,
+            66,
+            67,
+            74,
+            75,
+            76,
+            77
+          ]
+        },
+        "NEW-U07-R06": {
+          "source_token_indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            59,
+            60,
+            61,
+            87,
+            88,
+            89
+          ],
+          "required_form_ids": [
+            "and-invariant",
+            "god-nom-sg",
+            "gescieppan-pret-3-sg",
+            "tha-adverb-invariant",
+            "se-all-acc-pl",
+            "micel-acc-m-pl-weak",
+            "hwael-acc-pl",
+            "eall-acc-n-pl-strong",
+            "libban-pres-part-acc-n-pl-source",
+            "fisccynn-acc-pl-source",
+            "styriendlic-acc-n-pl-source-u",
+            "the-relative-invariant",
+            "se-all-nom-pl",
+            "waeter-nom-pl",
+            "teon-pret-3-pl",
+            "forth-invariant-source",
+            "on-invariant",
+            "he-gen-pl",
+            "hiw-dat-pl-source",
+            "fleogan-pres-part-acc-n-pl-source",
+            "cynn-acc-pl",
+            "aefter-invariant-source",
+            "cynn-dat-sg",
+            "bletsian-pret-3-sg-source",
+            "he-acc-pl",
+            "se-m-nom-sg",
+            "fifta-nom-m-sg-weak",
+            "daeg-nom-sg"
+          ],
+          "required_sense_ids": [
+            "and-1",
+            "god-1",
+            "gescieppan-1",
+            "tha-adverb-1",
+            "se-the",
+            "micel-1",
+            "hwael-1",
+            "eall-all",
+            "libban-1",
+            "fisccynn-fish-kinds-source",
+            "styriendlic-1",
+            "the-relative-which",
+            "waeter-1",
+            "teon-bring-forth-source",
+            "forth-forth-source",
+            "on-according-form-source",
+            "he-possessor",
+            "hiw-kind-source",
+            "fleogan-1",
+            "cynn-1",
+            "aefter-according-to-source",
+            "bletsian-bless-source",
+            "he-1",
+            "fifta-1",
+            "daeg-1"
+          ],
+          "required_feature_ids": [
+            "article-agreement",
+            "u02-personal-pronouns",
+            "u02-pronoun-reference",
+            "u02-third-person-possessors",
+            "u02-clause-coordination",
+            "u03-ordinals",
+            "u03-agreement",
+            "u07-quantifier-agreement",
+            "u02-active-agreement",
+            "u07-participle-agreement",
+            "u03-weak-adjectives",
+            "u05-create-object",
+            "u07-source-bring-forth",
+            "u07-source-relative",
+            "u07-source-classification",
+            "u07-source-subject-ellipsis",
+            "u07-adverbs-interjection",
+            "u07-participle-formation"
+          ],
+          "supplied_form_ids": [
+            "tha-adverb-invariant",
+            "fisccynn-acc-pl-source",
+            "styriendlic-acc-n-pl-source-u",
+            "the-relative-invariant",
+            "forth-invariant-source",
+            "hiw-dat-pl-source",
+            "aefter-invariant-source",
+            "bletsian-pret-3-sg-source"
+          ],
+          "supplied_sense_ids": [
+            "tha-adverb-1",
+            "fisccynn-fish-kinds-source",
+            "the-relative-which",
+            "teon-bring-forth-source",
+            "forth-forth-source",
+            "on-according-form-source",
+            "hiw-kind-source",
+            "aefter-according-to-source",
+            "bletsian-bless-source"
+          ],
+          "supplied_feature_ids": [
+            "u07-source-bring-forth",
+            "u07-source-relative",
+            "u07-source-classification",
+            "u07-source-subject-ellipsis"
+          ]
+        }
+      },
+      "link_changes": {
+        "form_used_in_tasks": {
+          "added": 0,
+          "removed": 19
+        },
+        "sense_used_in_tasks": {
+          "added": 0,
+          "removed": 14
+        },
+        "feature_used_in_tasks": {
+          "added": 0,
+          "removed": 19
+        }
+      },
+      "after_sha256": "4c761ab851507a54391e8a8be88cbd1e7caa1e813aeec007ee168022065fe7cc"
+    }
+  ]
+}

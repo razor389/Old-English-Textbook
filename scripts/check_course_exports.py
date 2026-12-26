@@ -164,6 +164,27 @@ def check_table_cells(doc,groups,error):
 
 def practice_tables(doc):
     """Apply declared editorial changes after checking the original table map."""
+    if doc['path'] == 'chapters/ch07/answer-key.md':
+        # The key follows the lesson. M3 now precedes P1 through P8.
+        if (doc['tables'][13]['output_blocks'][0]['headers'] !=
+                ['Old English', 'Translation and force']):
+            raise ValueError('Unexpected original Unit 7 mood table')
+        # P3 asks for the participle alone in all four answers.
+        table = doc['tables'][10]
+        block, = table['output_blocks']
+        for row, phrase, form in zip(block['rows'][:2],
+                                     ('bindende mann', 'se bindenda mann'),
+                                     ('bindende', 'bindenda')):
+            if row[1] != phrase:
+                raise ValueError('Unexpected original Unit 7 participle')
+            row[1] = form
+            block['raw'] = table['revised'] = block['raw'].replace(
+                f'| {phrase} |', f'| {form} |')
+        for sequence in (doc['tables'], doc['rendering']['tables']):
+            sequence.insert(8, sequence.pop(13))
+        for number, table in enumerate(doc['tables']):
+            table['original_index_zero_based'] = number
+        return
     if doc['path'] == 'chapters/ch04/student.md':
         table = doc['tables'][9]
         block, = table['output_blocks']
@@ -208,7 +229,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4, 5, 6, 7) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

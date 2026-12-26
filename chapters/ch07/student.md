@@ -1,14 +1,14 @@
 # Unit 7. Subjunctive, participles, and passive
 
-This unit adds wishes and exhortations, basic conditional clauses, participles, and passive constructions. It gives complete present and preterite subjunctives for the verbs named below, together with the new vocabulary needed for Cook I.6–7.
+How does “They swim” differ from “Let them swim”? In Old English a change of ending may suffice. In a passive it is the auxiliary that carries the change of mood.
 
-In verbal tables, **1**, **2**, and **3** mean first, second, and third person; **sg.** and **pl.** mean singular and plural. A row headed **1–3 sg.** or **1–3 pl.** includes all three persons. Dual subjects take plural finite forms. Noun and adjective tables use nominative, genitive, dative, and accusative; the shorter labels are **nom**, **gen**, **dat**, and **acc**. Preserve vowel length and the distinction between e and ę. Examples and the account “Binding the animals” are new teaching material; the final Creation paragraph is an original source excerpt.
+In the tables **1–3 sg.** and **1–3 pl.** include all three persons. Dual subjects take plural verbs. The cases are nominative, genitive, dative and accusative. Observe vowel length and distinguish e from ę.
 
 ## 1. Assertions, wishes, and commands
 
 <!-- teaching: NEW-U07-GRAM-U07-WISH-EXHORTATION -->
 
-The **indicative** presents an assertion. The **subjunctive**, called the **optative** by Cook, can express a wish or an exhortation. In an independent clause its present tense can mean “may …” or “let …”. This English “let” translates the force of the inflected verb; no separate Old English verb meaning “let” is needed.
+An **indicative** can make a statement. A **subjunctive** (Cook’s **optative**) can express a wish or an exhortation. Compare the two plurals.
 
 <!-- example: NEW-U07-EXAMPLE-01 -->
 
@@ -16,7 +16,7 @@ Hīe swimmað on ðǣm sǣ. Swimmen hīe on ðǣm sǣ.
 
 They swim in the sea. Let them swim in the sea.
 
-The first clause asserts an activity; the second calls for it. Swimmað is indicative; swimmen is subjunctive. Both have the plural subject hīe. The sea phrase uses the masculine sǣ paradigm learned earlier.
+Both verbs have the subject hīe. The indicative swimmað states what they do. The subjunctive swimmen expresses what the speaker wishes them to do. English adds “let”. Old English changes the ending.
 
 <!-- example: NEW-U07-EXAMPLE-02 -->
 
@@ -24,21 +24,21 @@ Gāð. Gān wē.
 
 Go. Let us go.
 
-Gāð is an imperative addressed to several people. Gān with wē is a first-person plural subjunctive exhortation: it includes the speaker. The selected subjunctive plural retains -n before its following pronoun.
+Gāð is an order to several people. Gān wē includes the speaker. Here gān is a first person plural subjunctive. Keep the -n before wē.
 
-The familiar imperative gives a direct second-person command. The subjunctive permits first- and third-person wishes as well. The person belongs to the subject and context: its ending distinguishes number, but not first, second, and third person within that number.
+Use the imperative for a direct command. The subjunctive allows a wish or an exhortation in the first or third person as well. Its ending distinguishes singular and plural. Look to the subject for the person.
 
 <!-- teaching: NEW-U07-GRAM-U07-MODAL-MOOD-DISTINCTION -->
 
 <!-- example: NEW-U07-EXAMPLE-03 -->
 
-Hē mæg swimman. Hē mōt swimman. Swimme hē.
+Hē mæg gān. Hē mōt gān. Gā hē.
 
-He can swim. He may swim. Let him swim.
+He can go. He is allowed to go. Let him go.
 
-Mæg asserts capability; mōt asserts permission. Each governs the plain infinitive swimman. Swimme expresses a wish about his swimming without asserting either capability or permission.
+Mæg expresses ability and mōt permission. Each takes the infinitive gān. In the last sentence gā itself expresses the wish. The subject hē makes it third person.
 
-Keep the earlier meanings of cunnan “know how”, ðurfan “need”, durran “dare”, sculan “be obliged”, and willan “wish, want” distinct from inflectional mood. A statement that someone wants something can itself be indicative. Willan is not automatically an English future auxiliary, and wolde is not automatically “would”. Where indicative and subjunctive spellings coincide, the clause setting must decide the intended use.
+The same distinction holds for cunnan “know how”, ðurfan “need”, durran “dare”, sculan “be obliged” and willan “wish, want”. A statement of someone’s wishes can itself be indicative. Where both moods have the same form, read the whole clause.
 
 ## 2. The complete subjunctive systems
 
@@ -522,55 +522,55 @@ Use the singular to address one person and the plural to address several, includ
 
 ### Practice A. Forms in use
 
-Use the selected systems. The four entries in A1–A5 must each be labelled by tense and number; the singular or plural represents all three persons.
+In A1–A5 give the subjunctive of each verb. Write four forms in this order and label them. Begin with the present singular and plural, then give the preterite singular and plural. Each form serves for all three persons.
 
 **A1.**
 
 <!-- item: NEW-U07-A01 -->
 
-Give the present singular, present plural, preterite singular, and preterite plural subjunctive. Each singular/plural entry represents all three persons; label every entry. Verbs: hīeran, sęllan.
+hīeran, sęllan.
 
 **A2.**
 
 <!-- item: NEW-U07-A02 -->
 
-Give the present singular, present plural, preterite singular, and preterite plural subjunctive. Each singular/plural entry represents all three persons; label every entry. Verbs: lufian, libban.
+lufian, libban.
 
 **A3.**
 
 <!-- item: NEW-U07-A03 -->
 
-Give the present singular, present plural, preterite singular, and preterite plural subjunctive. Each singular/plural entry represents all three persons; label every entry. Verbs: bindan, weaxan.
+bindan, weaxan.
 
 **A4.**
 
 <!-- item: NEW-U07-A04 -->
 
-Give the present singular, present plural, preterite singular, and preterite plural subjunctive. Each singular/plural entry represents all three persons; label every entry. Verbs: sēon, biddan.
+sēon, biddan.
 
 **A5.**
 
 <!-- item: NEW-U07-A05 -->
 
-Give the present singular, present plural, preterite singular, and preterite plural subjunctive. Each singular/plural entry represents all three persons; label every entry. Verbs: witan, willan.
+witan, willan.
 
 **A6.**
 
 <!-- item: NEW-U07-A06 -->
 
-Give both selected present subjunctive series of wesan/bēon and the shared preterite subjunctive, singular and plural. State which person distinctions the forms express.
+Give both present subjunctives of wesan/bēon and their common preterite, singular and plural. Can you tell the person from the ending?
 
 **A7.**
 
 <!-- item: NEW-U07-A07 -->
 
-For gīeman, rīcsian, gemanigfieldan, tōtwǣman, and wyrcean, give the present indicative third singular and preterite indicative third plural. Then give the present subjunctive plural of each.
+Give the third singular present indicative, third plural preterite indicative and plural present subjunctive of gīeman, rīcsian, gemanigfieldan, tōtwǣman and wyrcean.
 
 **A8.**
 
 <!-- item: NEW-U07-A08 -->
 
-Contrast hīe bundon with hīe bunden, and hīe lufodon with hīe lufoden. Parse each finite form and explain what the ending contributes. Do not invent a full English sentence from an isolated mood form.
+Parse hīe bundon and hīe bunden, hīe lufodon and hīe lufoden as finite verbs with their subjects. What does the ending tell you?
 
 ## 4. Basic conditions with gif
 
@@ -580,7 +580,7 @@ Contrast hīe bundon with hīe bunden, and hīe lufodon with hīe lufoden. Parse
 
 <!-- teaching: NEW-U07-GRAM-U07-BASIC-CONDITIONALS -->
 
-**Gif** means “if”. It introduces a condition; it does not automatically require the subjunctive. An open condition can be stated in the indicative.
+**Gif** “if” introduces a condition. An open condition may take the indicative.
 
 <!-- example: NEW-U07-EXAMPLE-04 -->
 
@@ -588,21 +588,21 @@ Gif hē hæfð męte, hē sęlð ðǣm fuglum męte.
 
 If he has food, he gives the birds food.
 
-This is an open condition: having food is presented as a real possibility, without a specially hypothetical setting. Hæfð and sęlð are indicative. The birds are the dative recipients.
+Hæfð and sęlð are indicative. The speaker leaves open whether he has food. Ðǣm fuglum names the recipients.
 
-A speaker can instead use a present subjunctive in a contingent or tentative condition. The following clause retains the form appropriate to its own meaning.
+For a tentative condition the speaker may use the present subjunctive.
 
 <!-- example: NEW-U07-EXAMPLE-05 -->
 
-Gif ðū mē helpe, wē magon ðā dēor bindan.
+Gif ðū mē helpe, ic mæg ðæt scip beran.
 
-If you help me, we can bind the animals.
+If you should help me, I can carry the ship.
 
-Here the speaker tentatively seeks help. Helpe is second-singular present subjunctive; magon is first-plural present indicative, asserting capability on that condition. Mē remains dative after helpan. The main clause need not become subjunctive simply because the condition is subjunctive.
+Helpe is second singular present subjunctive. The person helped, mē, is dative. Mæg is first singular present indicative. The speaker makes a definite claim about what he can do if he has help. Choose the mood of each clause separately.
 
 <!-- teaching: NEW-U07-GRAM-U07-NONPAST-PRETERITE-SUBJUNCTIVE -->
 
-**Recognition: a preterite form with nonpast reference.** The following setting and interpretation are supplied: he is not coming, and the situation is explicitly unreal and nonpast.
+**For reading.** Suppose he is staying away. The speaker imagines his coming now.
 
 <!-- example: NEW-U07-EXAMPLE-06 -->
 
@@ -610,59 +610,61 @@ Gif hē cōme, ic him hulpe.
 
 If he came, I would help him.
 
-Cōme and hulpe are preterite subjunctives, but this context gives them nonpast reference. The morphological label “preterite” does not itself force past time. Recognize this use in the supplied example; a general system of unreal conditions is not required for independent composition here.
+Cōme and hulpe are preterite subjunctives. Here both refer to an unreal situation in the present. Use the translation above in M6.
 
 ### Practice M. Mood and meaning
 
-Distinguish what the form establishes from what the stated context establishes. Where two moods share a spelling, identify the intended reading without declaring the spelling unique.
+Translate first. In changing a sentence keep whatever the direction leaves unchanged.
 
 **M1.**
 
 <!-- item: NEW-U07-M01 -->
 
-Translate and contrast Hīe swimmað on ðǣm sǣ and Swimmen hīe on ðǣm sǣ. State what is asserted or requested.
+Translate Hē swimð on ðǣm sǣ. Make it a wish about him. Then say “Let us swim in the sea.”
 
 **M2.**
 
 <!-- item: NEW-U07-M02 -->
 
-Translate Gāð and Gān wē. Identify the persons addressed or included, and explain why they are not the same command form.
+Cumað. Take this as an order. Translate it. Address one person instead. Then include yourself in the invitation.
 
 **M3.**
 
 <!-- item: NEW-U07-M03 -->
 
-Translate Hē mæg swimman, Hē mōt swimman, and Swimme hē. Distinguish capability, permission, and the speaker’s wish.
+Translate the three sentences. Which expresses ability, which permission and which a wish? Repeat each with “they” for “he.”
+
+Hē mæg swimman. Hē mōt swimman. Swimme hē.
 
 **M4.**
 
 <!-- item: NEW-U07-M04 -->
 
-An open condition describes a real possibility without presenting it as specially hypothetical: Gif hē hæfð męte, hē sęlð ðǣm fuglum męte. Parse and translate the clause pair. Does gif itself require subjunctive morphology?
+Gif hē cymð, wē magon ðone męte beran. Translate and parse both finite verbs. What mood follows gif here?
 
 **M5.**
 
 <!-- item: NEW-U07-M05 -->
 
-A speaker tentatively seeks help: Gif ðū mē helpe, wē magon ðā dēor bindan. Parse helpe and magon, translate the sentence, and explain the difference between their roles.
+Make the condition in M4 tentative. Then replace “he” by “they.” Write both sentences in full. Does the claim about our ability change?
 
 **M6.**
 
 <!-- item: NEW-U07-M06 -->
 
-The setting is explicitly unreal and nonpast: he is not coming. The supplied interpretation of Gif hē cōme, ic him hulpe is “If he came, I would help him.” Identify the tense and mood of cōme and hulpe. Explain why their morphological label alone does not force past time.
+He is staying away. Gif hē cōme, ic him hulpe means “If he came, I would help him.” Parse cōme and hulpe. What time is meant here?
 
 **M7.**
 
 <!-- item: NEW-U07-M07 -->
 
-The narrator asserts a past wish in Hē wolde faran. Parse wolde according to that intended assertion and translate it. State the other mood whose form has the same spelling, and explain why the spelling alone does not require the English word “would.”
+Hīe woldon faran. Translate this statement of past intention. Replace “they” by “he” and parse both finite forms. Which one could also be subjunctive?
 
 **M8.**
 
 <!-- item: NEW-U07-M08 -->
 
-Give a third-person singular wish corresponding to Hē leofað, and a first-person plural exhortation corresponding to Wē helpað ðǣm męnn. Preserve the lexical meaning and government.
+Turn Hē leofað into a wish and Wē helpað ðǣm męnn into an exhortation. Keep both subjects.
 
 ## 5. Participles
 
@@ -1046,27 +1048,27 @@ Present participles also have uninflected predicate uses in the sources. The ind
 
 ### Passive commands and wishes
 
-Use the imperative of the auxiliary for a direct command, and its present subjunctive for a wish. The participle remains nonfinite. In the first utterance below the speaker explicitly commands one male addressee; the second is a wish about the birds.
+For a passive command put the auxiliary in the imperative. For a wish use the present subjunctive. Compare an order to one person with a wish about a day.
 
 <!-- example: NEW-U07-EXAMPLE-10 -->
 
-Bēo geblētsod. Bēon ðā fuglas gemanigfielde.
+Bēo geblētsod. Bēo se dæg gehālgod.
 
-Be blessed. Let the birds be multiplied.
+Be blessed. May the day be hallowed.
 
-Bēo is second-singular imperative in the stated command setting; bēon is third-plural subjunctive with ðā fuglas. Bēo alone could also be a subjunctive spelling, so the command analysis depends on the setting. The source-style plural gemanigfielde is a past participle, not a finite verb.
+In the command bēo addresses the hearer. In the wish bēo has the subject se dæg. The two forms coincide. Geblētsod and gehālgod are past participles.
 
-This unit uses ordinary passives of the selected transitive verbs. It does not add agent phrases, a general perfect system, or a general progressive system. A participle of an intransitive verb may have a different function; the Creation closing formula is supplied locally in §10.
+In the closing formula of the Creation reading, geworden is the participle of an intransitive verb. See §10, local help 10.
 
 ### Practice P. Participles and voice
 
-Use the full adjective models where agreement is requested. For a verbal passive, distinguish required subject–auxiliary agreement from the permitted forms of its predicate participle.
+In P1–P4 attend to the stem and the adjective endings. In P5–P8 find the subject of each finite verb.
 
 **P1.**
 
 <!-- item: NEW-U07-P01 -->
 
-Form the present participle of bindan, nęrian, lufian, and cweðan. Give the uninflected dictionary form and identify the stem retained before -ende.
+Form the present participles of bindan, nęrian, lufian and cweðan. Mark off the stem before -ende.
 
 **P2.**
 
@@ -1078,37 +1080,39 @@ Give the selected past participle of bindan, beran, hīeran, and gehālgian. Exp
 
 <!-- item: NEW-U07-P03 -->
 
-Supply the agreeing form of bindende: (a) a binding man, nominative; (b) the binding man, nominative; (c) with a binding woman, dative feminine singular only; (d) of the binding men, genitive plural only. For (c) and (d), give the participial form only; no new noun or preposition is required.
+Give the form of bindende alone in each phrase. (a) a binding man (nom.), (b) the binding man (nom.), (c) with a binding woman (dat.), (d) of the binding men (gen.).
 
 **P4.**
 
 <!-- item: NEW-U07-P04 -->
 
-Supply the agreeing form of bunden: (a) a bound animal, accusative neuter singular; (b) the bound animal, accusative neuter singular; (c) of bound birds, genitive plural; (d) to the bound birds, dative plural. Identify strong or weak inflection in each.
+Do the same with bunden. (a) a bound animal (acc.), (b) the bound animal (acc.), (c) of bound birds (gen.), (d) to the bound birds (dat.). State whether each form is strong or weak. Give a shorter variant where possible.
 
 **P5.**
 
 <!-- item: NEW-U07-P05 -->
 
-Change Hē bint ðæt dēor into a present passive with wesan. Omit the agent. Identify the subject and the case of dēor before and after the change.
+Hē bint ðone mann. Put the sentence in the present passive with wesan. Omit the agent. Which word shows the change of case?
 
 **P6.**
 
 <!-- item: NEW-U07-P06 -->
 
-Change Hīe bundon ðā dēor into a past passive with weorðan, describing the binding event. Omit the agent.
+Hē band ðā dēor. Describe the event in the past passive with weorðan. Omit the agent. What determines the number of the verb?
 
 **P7.**
 
 <!-- item: NEW-U07-P07 -->
 
-Explain why both Ðā dēor sindon bunden and Ðā dēor sindon bundene can serve as verbal passives. Contrast these with an attributive participle directly modifying a neuter plural noun.
+Say “The animals are bound” in two ways with sindon. Then give “bound animals” and “the bound animals” as subjects. Account for the endings.
 
 **P8.**
 
 <!-- item: NEW-U07-P08 -->
 
-The first utterance is explicitly a command to one male addressee: Bēo geblētsod. The second is a wish about the birds: Bēon ðā fuglas gemanigfielde. Parse each auxiliary and participle, explain the addressee/subject difference, and translate both. Note any formal ambiguity that the stated context resolves.
+Translate both utterances and parse the auxiliaries and participles. The first addresses one man. The second expresses a wish. Change the first to “May he be blessed.” How can you tell the two uses of bēo apart?
+
+Bēo geblētsod. Bēon ðā fuglas gemanigfielde.
 
 ## 7. Quantifiers, places, and functions
 
@@ -1252,21 +1256,21 @@ The following prepositions have the stated meanings and cases here. A familiar s
 
 With spatial ofer, the accusative commonly marks direction over or across a landmark, while the dative commonly marks location. This is a tendency, not an exceptionless rule for every use. The source’s ofer eorðan cannot by its spelling alone identify accusative rather than dative: eorðan serves both cases. The authority use is separately taught with the accusative.
 
-Tō with a dative noun can state what something is **for** or **serves as**. A separate dative can name the beneficiary: in ēow tō męte, “to you for food”, ēow is the beneficiary and męte is the assigned function. Neither is a possessive adjective. This tō is different from the earlier tō with an inflected purpose infinitive.
+**Tō** with a dative noun may tell what something serves as. A separate dative may tell for whom it serves that purpose. Compare tō with the inflected infinitive, which expresses the purpose of an action.
 
 ### Naming
 
 <!-- teaching: NEW-U07-GRAM-U07-NAMING-TWO-ACCUSATIVES -->
 
-Hātan “call, name” can take **two accusatives**: the thing named and the name given to it. In the first sentence below the firmament is the thing named and Heaven the assigned name. The second sentence shows tō with a dative function in a wish.
+**Hātan** “call, name” can take **two accusatives**. One names the person or thing spoken of. The other gives the name or description applied to it. Compare this construction with tō and the dative.
 
 <!-- example: NEW-U07-EXAMPLE-11 -->
 
-Ic hāte ðā fæstnesse Heofon. Bēo ðæt lēoht tō tācne.
+Wē hātað ðone mann ūrne gefēran. Ðæt scip is ūs tō tācne.
 
-I call the firmament Heaven. Let the light be for a sign.
+We call the man our companion. The ship serves us as a sign.
 
-Ðā fæstnesse and Heofon are both accusative. In the wish, ðæt lēoht is nominative subject and tācne is dative after tō. The “be called” passive uses the learned auxiliary with hāten; a separate hātte system is not needed for this unit.
+Ðone mann and ūrne gefēran are both accusative. The endings of ðone and ūrne show the case. For “be called” use the passive with hāten. In the second sentence ūs names the beneficiary and tō tācne gives the function.
 
 ### Adverbs and a presentational word
 
@@ -1308,55 +1312,67 @@ I call the firmament Heaven. Let the light be for a sign.
 
 All these forms are invariant. The source also uses ēac swilce, “also”. The already learned swīðe means “very” before an adjective. Keep the adjective’s own agreement: the intensifier does not alter it.
 
-**Predicate nouns.** The finite verb agrees with its subject. A predicate noun may have its own number: in “Birds are the food of the animal”, the birds are plural but “food” is singular męte. The rule requiring an adjective to agree in number does not turn a singular predicate noun into a plural.
+**Predicate nouns.** The finite verb agrees with its subject. A predicate noun can be singular even when the subject is plural.
+
+<!-- teaching: NEW-U07-GRAM-U07-QUOTATION-WISH -->
+
+**Direct quotation.** Cweðan and sęcgan can introduce the speaker’s own words. Read a wish, command or condition inside the quotation as the speaker would have used it.
+
+<!-- example: NEW-U07-EXAMPLE-12 -->
+
+Hē cwæð, “Swimme se fugol.”
+
+He said, “Let the bird swim.”
+
+Cwæð tells when he spoke. Swimme expresses his wish at the time of speaking. The preterite cwæð leaves the present subjunctive inside the quotation unchanged.
 
 ## 8. Translation practice
 
 ### Practice C. Controlled composition
 
-Use the stated command, wish, or conditional target. Retain the case required by the verb or preposition. The last item contrasts singular “every” with plural “all”.
+Translate into Old English. Pay particular attention to the person addressed and the subject of each wish.
 
 **C1.**
 
 <!-- item: NEW-U07-C01 -->
 
-Translate: May the birds live.
+May the birds live.
 
 **C2.**
 
 <!-- item: NEW-U07-C02 -->
 
-Translate: Let us help the companions.
+Let us help the companions.
 
 **C3.**
 
 <!-- item: NEW-U07-C03 -->
 
-Translate, presenting the condition as tentative: If you (sing.) have food, give it to the birds.
+If you (sing.) have food, give it to the birds. Make the condition tentative.
 
 **C4.**
 
 <!-- item: NEW-U07-C04 -->
 
-Translate as a command to one male addressee: Be blessed.
+Say “Be blessed” to two companions. Then translate “He said, ‘May they be blessed.’”
 
 **C5.**
 
 <!-- item: NEW-U07-C05 -->
 
-Translate as a wish: Let the work be accomplished.
+Let the work be accomplished. Express a wish.
 
 **C6.**
 
 <!-- item: NEW-U07-C06 -->
 
-Translate: Every bird is above the earth; all trees bear fruit.
+Every bird is above the earth. All trees bear fruit.
 
 ### Cook’s exercises
 
 Translate into Old English. The original wording and numbering are retained. For English “let” or “may” expressing a wish, use the subjunctive; direct commands use the imperative. Use the taught auxiliary–participle construction for passives and the naming construction for “call”. Keep direct speech as direct speech in I.7.17.
 
-Where English “you” has no number specified, either singular or plural is possible; make the pronouns and related forms consistent. The parenthetical number directions in the original prompts do specify a target. An otherwise valid translation can differ from a model’s chosen wording or number.
+Where Cook leaves the number of “you” open, choose one addressee, two or several. Use the corresponding pronouns throughout. Thus the dative may be ðē, inc or ēow. A dual subject takes a plural verb. Follow any number specified in the prompt.
 
 ### Cook I.4: the remaining item
 
@@ -1570,9 +1586,7 @@ He says likewise, Let the light be for a sign.
 
 ## 9. Binding the animals
 
-<!-- teaching: NEW-U07-GRAM-U07-QUOTATION-WISH -->
-
-**New composition.** The two speeches distinguish a tentative condition, an assertion of ability, willingness to help, and a joint exhortation. Pronouns inside each quotation belong to that speaker’s setting.
+**New composition.** Read the two speeches in turn. For each, establish who is speaking and whom he addresses.
 
 <!-- composition: NEW-U07-TEXT-A -->
 
@@ -1608,7 +1622,7 @@ Identify the final passive. What earlier event establishes its result, and which
 
 ## 10. The fifth day of Creation
 
-This complete paragraph is from Cook’s *First Book*, Reader I, printed p.126 / one-based PDF p.142, editorial prose lines 5–14. The printed page has marginal line anchors; the consecutive prose-line count is editorial. The paragraph begins with God’s direction to the waters, describes the creatures and blessing, and closes the fifth day.
+This complete paragraph is from Cook’s *First Book*, Reader I, printed p. 126 / one-based PDF p. 142, editorial prose lines 5–14. The printed page has marginal line anchors; the consecutive prose-line count is editorial. The paragraph begins with God’s direction to the waters, describes the creatures and blessing, and closes the fifth day.
 
 <!-- source: FB-I-CREATION-FIFTH-DAY-01 -->
 
@@ -1711,7 +1725,7 @@ Eorðan after spatial ofer likewise has the same spelling in accusative and dati
 
 <!-- teaching: NEW-U07-GRAM-U07-SOURCE-CLASSIFICATION -->
 
-**Which the waters brought forth according to their forms/kinds.** Supply the whole relative clause. The relative ðe is its object; ðā wæteru is its subject. Hīwum is dative plural of neuter hīw, “form; kind”. The phrase on hiera hīwum describes the classification of the creatures brought forth. Its local meaning is supplied rather than derived from the ordinary location sense of on.
+**Which the waters brought forth according to their forms.** Read the whole group together. Ðā wæteru is the subject of tugon. The invariable relative ðe stands for the object. Cook’s “Acc.” in note 12 describes its function. Hīwum is dative plural of neuter hīw “form, kind”. On hiera hīwum groups the creatures by kind.
 
 **6. æfter hiera cynne.**
 
@@ -1773,79 +1787,79 @@ The note numbers and section references below belong to Cook’s edition. The lo
 
 <!-- source-note: FB126-n4 -->
 
-**P.126, note 4 (ēac swilce).** Ēac swilce = etiam.
+**P. 126, note 4 (ēac swilce).** Ēac swilce = etiam.
 
 <!-- source-note: FB126-n5 -->
 
-**P.126, note 5 (forð).** Producant = tēon . . . forð.
+**P. 126, note 5 (forð).** Producant = tēon . . . forð.
 
 <!-- source-note: FB126-n6 -->
 
-**P.126, note 6 (cucu).** See cucu.
+**P. 126, note 6 (cucu).** See cucu.
 
 <!-- source-note: FB126-n7 -->
 
-**P.126, note 7 (līfe).** See līf.
+**P. 126, note 7 (līfe).** See līf.
 
 <!-- source-note: FB126-n8 -->
 
-**P.126, note 8 (flēogendu).** See flēogan, and 61.
+**P. 126, note 8 (flēogendu).** See flēogan, and 61.
 
 <!-- source-note: FB126-n9 -->
 
-**P.126, note 9 (ðā (temporal, after gescēop)).** Adverb; see 84. 1.
+**P. 126, note 9 (ðā (temporal, after gescēop)).** Adverb; see 84. 1.
 
 <!-- source-note: FB126-n10 -->
 
-**P.126, note 10 (hwalas).** See hwæl.
+**P. 126, note 10 (hwalas).** See hwæl.
 
 <!-- source-note: FB126-n11 -->
 
-**P.126, note 11 (styriendlicu).** Lat. motabilem.
+**P. 126, note 11 (styriendlicu).** Lat. motabilem.
 
 <!-- source-note: FB126-n12 -->
 
-**P.126, note 12 (ðe).** Acc.
+**P. 126, note 12 (ðe).** Acc.
 
 <!-- source-note: FB126-n13 -->
 
-**P.126, note 13 (ðā (subject of tugon)).** Nom. plur.
+**P. 126, note 13 (ðā (subject of tugon)).** Nom. plur.
 
 <!-- source-note: FB126-n14 -->
 
-**P.126, note 14 (tugon).** See tēon.
+**P. 126, note 14 (tugon).** See tēon.
 
 <!-- source-note: FB126-n15 -->
 
-**P.126, note 15 (forð (after tugon)).** Tugon forð = producerunt.
+**P. 126, note 15 (forð (after tugon)).** Tugon forð = producerunt.
 
 <!-- source-note: FB126-n16 -->
 
-**P.126, note 16 (blētsode).** See blētsian, and 33.
+**P. 126, note 16 (blētsode).** See blētsian, and 33.
 
 <!-- source-note: FB126-n17 -->
 
-**P.126, note 17 (cweðende).** See cweðan.
+**P. 126, note 17 (cweðende).** See cweðan.
 
 <!-- source-note: FB126-n18 -->
 
-**P.126, note 18 (Weaxað).** See weaxan, and 24.
+**P. 126, note 18 (Weaxað).** See weaxan, and 24.
 
 <!-- source-note: FB126-n19 -->
 
-**P.126, note 19 (gemanigfielde (first occurrence)).** Past part. in nom. plur.
+**P. 126, note 19 (gemanigfielde (first occurrence)).** Past part. in nom. plur.
 
 <!-- source-note: FB126-n20 -->
 
-**P.126, note 20 (gefyllað).** See gefyllan.
+**P. 126, note 20 (gefyllað).** See gefyllan.
 
 <!-- source-note: FB126-n21 -->
 
-**P.126, note 21 (bēon).** See 193. a.
+**P. 126, note 21 (bēon).** See 193. a.
 
 ### Practice R. The original paragraph
 
-Keep the printed local help available. Recognize the exact three participles and analyse taught forms within their supported clauses. Do not turn a case-syncretic spelling into a unique diagnosis.
+Use the printed help throughout. Find the three participles and analyze the familiar forms in their clauses. Where two cases have the same spelling, use the sense of the phrase to guide you.
 
 **R1.**
 
@@ -1887,43 +1901,43 @@ Identify the limits of the relative clause with ðe using the supplied support. 
 
 ### Practice X. Combining the constructions
 
-Preserve the earlier dative government, recipient constructions, purpose infinitive, and pronoun reference while using this unit’s mood, passive, and naming patterns.
+Translate into Old English. Give the reasons for your choice of case or mood where asked.
 
 **X1.**
 
 <!-- item: NEW-U07-X01 -->
 
-A learner uses an accusative object after gīeman “rule over.” Explain the case required by this unit’s frame, then translate “The man rules over the birds.”
+Translate “The man rules over the birds” with gīeman. Why is an accusative wrong here? Then say “They have dominion” with rīcsian.
 
 **X2.**
 
 <!-- item: NEW-U07-X02 -->
 
-Translate “each tree” as a nominative subject and “all trees” as an accusative object. Explain the different number and agreement choices. Do not invent a plural meaning of ǣlc.
+Give “each tree” as subject and “all trees” as object. Then translate “Let all trees yield fruit” with wyrcean. What changes when “all trees” becomes the subject?
 
 **X3.**
 
 <!-- item: NEW-U07-X03 -->
 
-Translate “He can help the man, and he wants to give the birds food.” Identify the case governed by helpan and the two arguments of giefan.
+Translate “He can help the man, and he wants to give the birds food. The fish serves them as food.” Use giefan and take “fish” as singular. Explain each dative.
 
 **X4.**
 
 <!-- item: NEW-U07-X04 -->
 
-Translate “I call the firmament Heaven,” then change only “I” to “he” and keep the naming relation. Identify both accusatives.
+Translate “I call him my companion. He calls me his companion.” Mark both accusatives in each sentence. Which possessive agrees with its noun?
 
 **X5.**
 
 <!-- item: NEW-U07-X05 -->
 
-Give a second-plural command and a third-plural wish for “be multiplied.” Explain which word changes and what it tells the reader.
+Tell one person to separate the animals from the birds. Then tell several people “Be multiplied” and turn that command into a wish about them. What changes in the passive?
 
 **X6.**
 
 <!-- item: NEW-U07-X06 -->
 
-Translate: The companions came to help. The work was accomplished. Use the selected inflected purpose infinitive in the first sentence and a past passive with wesan in the second.
+Translate “The companions came to help. The work was accomplished.” Use an inflected infinitive of purpose and a past passive with wesan.
 
 ## 12. Sources and selected forms
 
@@ -1931,18 +1945,18 @@ The principal source is Albert S. Cook, **A First Book in Old English: Grammar, 
 
 The full tables are edited teaching paradigms derived from the checked systems and selected stems. A completed cell is not a claim that the entire table occurs as a quotation in running prose. Joseph Wright and Elizabeth Mary Wright, **Old English Grammar**, second edition (Oxford, 1914), and R. D. Fulk, **An Introductory Grammar of Old English with an Anthology of Readings**, author-corrected open-access reprint (2020), corroborate the stated forms, variants, and bounded uses.
 
-All PDF pages are one-based. The selected Cook *First Book* scan is printed page +16; Wright is +20; Fulk is +12. The *Exercises* scan is printed page +8. The original Creation excerpt is Cook Reader I, p.126 / PDF p.142, editorial prose lines 5–14, with original notes 4–21. It is not an adaptation of the new account.
+All PDF pages are one-based. The selected Cook *First Book* scan is printed page +16; Wright is +20; Fulk is +12. The *Exercises* scan is printed page +8. The original Creation excerpt is Cook Reader I, p. 126 / PDF p. 142, editorial prose lines 5–14, with original notes 4–21. It is not an adaptation of the new account.
 
-**Subjunctive formation.** Cook §§93–95, pp.54–55 / PDF pp.70–71, supplies the basic stem and ending relations. The selected strong systems are in §§102–110, pp.59–67 / PDF pp.75–83; weak systems in §§113–124, pp.68–76 / PDF pp.84–92; preterite-presents and anomalous systems in §§126–141, pp.76–80 / PDF pp.92–96. Fulk §§45 and 88, pp.29 and 59 / PDF pp.41 and 71, corroborates the ending system; §123, pp.89–90 / PDF pp.101–102, distinguishes defective citation labels.
+**Subjunctive formation.** Cook §§93–95, pp. 54–55 / PDF pp. 70–71, supplies the basic stem and ending relations. The selected strong systems are in §§102–110, pp. 59–67 / PDF pp. 75–83; weak systems in §§113–124, pp. 68–76 / PDF pp. 84–92; preterite-presents and anomalous systems in §§126–141, pp. 76–80 / PDF pp. 92–96. Fulk §§45 and 88, pp. 29 and 59 / PDF pp. 41 and 71, corroborates the ending system; §123, pp. 89–90 / PDF pp. 101–102, distinguishes defective citation labels.
 
-**Mood and clauses.** Cook §§192–198, pp.103–105 / PDF pp.119–121, and Fulk §§44–45, pp.28–29 / PDF pp.40–41, support the elementary uses and the warning that gif does not automatically select subjunctive mood. The nonpast preterite example is a new composition with its unreal setting supplied; wider conditional syntax is deferred.
+**Mood and clauses.** Cook §§192–198, pp. 103–105 / PDF pp. 119–121, and Fulk §§44–45, pp. 28–29 / PDF pp. 40–41, support the elementary uses and the warning that gif does not automatically select subjunctive mood. The nonpast preterite example is a new composition with its unreal setting supplied; wider conditional syntax is deferred.
 
-**Participles and passive.** Cook §§55–62, pp.38–41 / PDF pp.54–57, gives the adjective and participial patterns; §179, pp.99–100 / PDF pp.115–116, and §§187–188, pp.101–102 / PDF pp.117–118, support the predicate and passive distinctions. Wright §§429–442, pp.211–218 / PDF pp.231–238, and Fulk §§54–56, pp.36–37 / PDF pp.48–49, corroborate agreement and syncope. The fuller stem spellings in the tables make the endings recoverable; the listed syncopated and plural variants remain valid.
+**Participles and passive.** Cook §§55–62, pp. 38–41 / PDF pp. 54–57, gives the adjective and participial patterns; §179, pp. 99–100 / PDF pp. 115–116, and §§187–188, pp. 101–102 / PDF pp. 117–118, support the predicate and passive distinctions. Wright §§429–442, pp. 211–218 / PDF pp. 231–238, and Fulk §§54–56, pp. 36–37 / PDF pp. 48–49, corroborate agreement and syncope. The fuller stem spellings in the tables make the endings recoverable; the listed syncopated and plural variants remain valid.
 
-**Lexical frames.** Cook §156f, p.91 / PDF p.107, gives the genitive frame of gīeman; §173, p.97 / PDF p.113, gives the two-accusative naming relation. The new noun follows §47, p.32 / PDF p.48; ǣlc is identified in §89a, p.52 / PDF p.68, with its vocabulary entry on p.274 / PDF p.290. Spatial ofer with accusative and dative is explicit in Fulk §36, p.23 / PDF p.35; the glossary’s case mark is explained on p.251 / PDF p.263 and applied to ofer on p.297 / PDF p.309.
+**Lexical frames.** Cook §156f, p. 91 / PDF p. 107, gives the genitive frame of gīeman; §173, p. 97 / PDF p. 113, gives the two-accusative naming relation. The new noun follows §47, p. 32 / PDF p. 48; ǣlc is identified in §89a, p. 52 / PDF p. 68, with its vocabulary entry on p. 274 / PDF p. 290. Spatial ofer with accusative and dative is explicit in Fulk §36, p. 23 / PDF p. 35; the glossary’s case mark is explained on p. 251 / PDF p. 263 and applied to ofer on p. 297 / PDF p. 309.
 
-The checked Cook vocabulary entries include gīeman (p.296 / PDF p.312), rīcsian (p.309 / PDF p.325), ge-manig-fieldan (p.293 / PDF p.309), tō-twǣman (p.316 / PDF p.332), wyrcean (p.324 / PDF p.340), and ge-weald (p.295 / PDF p.311). Dictionary compound hyphens are omitted in the learner headwords gemanigfieldan, tōtwǣman, and geweald; the source’s running spelling fisccynn is retained. No vowel length is added to gemanigfieldan.
+The checked Cook vocabulary entries include gīeman (p. 296 / PDF p. 312), rīcsian (p. 309 / PDF p. 325), ge-manig-fieldan (p. 293 / PDF p. 309), tō-twǣman (p. 316 / PDF p. 332), wyrcean (p. 324 / PDF p. 340), and ge-weald (p. 295 / PDF p. 311). Dictionary compound hyphens are omitted in the learner headwords gemanigfieldan, tōtwǣman, and geweald; the source’s running spelling fisccynn is retained. No vowel length is added to gemanigfieldan.
 
-The additional lexical help follows Cook’s entries æfter (p.274 / PDF p.290), blētsian (p.279 / PDF p.295), cucu and cynn (pp.281–282 / PDF pp.297–298), ēac (p.283 / PDF p.299), fisc-cynn (p.287 / PDF p.303), forð (p.288 / PDF p.304), hīw (p.299 / PDF p.315), nū and ofer (p.307 / PDF p.323), swā (p.314 / PDF p.330), swilce and tēon (p.315 / PDF p.331), and ðus (p.319 / PDF p.335). These references support the particular meanings taught or supplied here, not every dictionary sense.
+The additional lexical help follows Cook’s entries æfter (p. 274 / PDF p. 290), blētsian (p. 279 / PDF p. 295), cucu and cynn (pp. 281–282 / PDF pp. 297–298), ēac (p. 283 / PDF p. 299), fisc-cynn (p. 287 / PDF p. 303), forð (p. 288 / PDF p. 304), hīw (p. 299 / PDF p. 315), nū and ofer (p. 307 / PDF p. 323), swā (p. 314 / PDF p. 330), swilce and tēon (p. 315 / PDF p. 331), and ðus (p. 319 / PDF p. 335). These references support the particular meanings taught or supplied here, not every dictionary sense.
 
-The chapter’s eleven examples and “Binding the animals” are new compositions. The source’s relative and content clauses, accompanying participle, classification expressions, plain blētsode, and closing formula remain local help. Earlier instrumental and reference-only boundaries remain in force; complete morphology does not by itself teach every construction in which a form can occur.
+The twelve examples and “Binding the animals” are new compositions. Use the local help for the relative and content clauses, accompanying participle, classification expressions, plain blētsode and closing formula in the reading. For invariable ðe compare Cook §87c–d, pp. 51–52 / PDF pp. 67–68 and Fulk §35, p. 22 / PDF p. 34.

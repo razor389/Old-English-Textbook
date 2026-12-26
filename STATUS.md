@@ -1,6 +1,12 @@
 # Status
 
-## Unit 6 · 26 December 2026
+## Unit 7 · 26 December 2026
+
+The [revised Unit 7](docs/revisions/subjunctive-2026-12/README.md) occupies printed pp. 163–201 of the [Learner’s Book](typesetting/full-book/book.pdf#page=175) and pp. 123–152 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=127). The learner and key follow the same sequence, with matching labels on all 46 original exercises. Students change the subject and verb together, compare open and tentative conditions, and turn a command into a quoted wish. All 34 Cook prompts, both readings and the 82 paradigms are intact.
+
+The [source review](docs/revisions/subjunctive-2026-12/source-review.md) and [curriculum review](docs/revisions/subjunctive-2026-12/curriculum-review.md) document the comparison with Cook, Fulk and Lambdin. The [independent review](docs/revisions/subjunctive-2026-12/ch07-review.md) covers 80 answers and all 69 standalone pages. The course check now has no exercise-order flags. The [glossary check](docs/revisions/subjunctive-2026-12/glossary-check.json) covers 5,591 spellings and 1,417 tasks. The [preservation record](book/preservation.json) gives the 12 changes since `69bcbff`. The [export review](typesetting/full-book/subjunctive-2026-12-export-review.json) covers both volumes and their 502 numerical index links.
+
+## Unit 6 at 69bcbff · 26 December 2026
 
 The [revised Unit 6](docs/revisions/irregular-verbs-2026-12/README.md) occupies printed pp. 137–162 of the [Learner’s Book](typesetting/full-book/book.pdf#page=149) and pp. 95–121 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=99). The 55 differing exercise labels now agree. Practice moves from choosing the verb by meaning to changing the tense, number, speaker or audience. Both readings and all 101 paradigms remain.
 
