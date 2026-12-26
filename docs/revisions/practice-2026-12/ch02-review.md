@@ -147,3 +147,9 @@ The reviewed Markdown files have the following SHA-256 digests after normalizing
 | `chapters/ch02/answer-key.md` | `2b6aaf33535687e0cded47a0b7622a53b45d7ff9144686f3599c14615e8d23bc` |
 
 **Review outcome** — Accepted for integration. I found no remaining material discrepancy in the revised learner tasks, corresponding answers or reviewed page images.
+
+## Integration check, 26 December 2026
+
+Accepted. Section 1 correctly selects invariant his, hiere and hiera by possessor and limits the article convention to these phrases. Section 2 pairs hē hīerð “he hears” and hē hīerde “he heard” with the appropriate tenses in the following table. I inspected the changed 150 dpi learner proofs on pp. 2–3. Both passages and the marked vowels are legible. The other 18 learner pages and all 14 key pages match the SHA-256 values recorded for `ef7103b` in `u2prior.json`.
+
+The updated `chapters/ch02/student.md` SHA-256 with LF line endings is `b692934117cfae29452649a930d421d7d2ac69d7bfed471f5de46579e50736ca`. The answer key digest is unchanged.

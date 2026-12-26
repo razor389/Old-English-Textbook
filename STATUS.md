@@ -2,19 +2,21 @@
 
 ## Practice revision · 26 December 2026
 
-[Unit 2](typesetting/ch02/README.md) is complete in standalone form. [Independent review](docs/revisions/practice-2026-12/ch02-review.md) covers 61 tasks and 34 pages. [Unit 3](typesetting/ch03/README.md) is complete in standalone form. Its [independent review](docs/revisions/practice-2026-12/ch03-review.md) covers 70 tasks and 52 pages. The next checkpoint will integrate both units in the volumes and glossary inventories.
+The [Learner’s Book](typesetting/full-book/book.pdf) and [Answer Key](typesetting/full-book/answer-key.pdf) now include the [revised Units 2 and 3](docs/revisions/practice-2026-12/README.md). They keep the previous 971 and 488 pages. The [Unit 2](docs/revisions/practice-2026-12/ch02-review.md) and [Unit 3](docs/revisions/practice-2026-12/ch03-review.md) reviews cover all 131 tasks and 86 standalone pages. All 644 Cook prompts, reading texts and teaching milestones remain unchanged.
+
+The [export review](typesetting/full-book/practice-2026-12-export-review.json) covers 1,413 matching body pages, 501 printed index links to 368 targets, and an independent inspection of the changed pages. The [glossary check](docs/revisions/practice-2026-12/glossary-check.json) covers 1,417 tasks. The 19 current changes to the [book boundary](book/preservation.json) are measured from `28f840f`. The earlier acceptance records below apply to their own checkpoints.
 
 ## Editorial audit · 26 December 2026
 
 The [course audit](docs/audits/course-2026-12/README.md) is complete. Its [findings](docs/audits/course-2026-12/findings.md) and [Gothic comparison](docs/audits/course-2026-12/lambdin.md) inform the next requested revisions. All 644 Cook prompts agree with the archived transcriptions. The review identified corrections to teaching, grading and assessment records. The 19 follow-ups in Beads cover individual units and glossary lookup. No lesson, contract, register or accepted PDF was changed by this audit.
 
-## Accepted opening revision
+## Opening revision at ede0e41
 
-The opening revision is complete. The [Learner’s Book](typesetting/full-book/book.pdf) has **971 pages** and the [Answer Key](typesetting/full-book/answer-key.pdf) **488**. Both have linked contents, continuous pagination and bookmarks; the learner book has a seventeen-page grammatical index. The [current export receipt](typesetting/full-book/opening-2026-11-02-export-review.json) and [completion record](docs/revisions/opening/completion.json) bind the accepted artifacts.
+The opening revision is complete. The [Learner’s Book](typesetting/full-book/book.pdf) has **971 pages** and the [Answer Key](typesetting/full-book/answer-key.pdf) **488**. Both have linked contents, continuous pagination and bookmarks; the learner book has a seventeen-page grammatical index. The [opening export receipt](typesetting/full-book/opening-2026-11-02-export-review.json) and [completion record](docs/revisions/opening/completion.json) bind the accepted artifacts.
 
 Pronunciation now gives ordered c/g guidance, exceptions and practical articulation cues in **12 learner / 4 key pages**. Unit 1 teaches all ten nominative subjects with the copula, identifies each of 44 noun patterns by section and model, and uses contextual practice and new miniature readings. Its **23 learner / 14 key pages** are independently accepted. All 92 tasks were independently solved; all 46 Cook prompts and their complete key section remain unchanged. Unit 2’s **20-page learner export** changes only three orientation paragraphs and prerequisite provenance; its key, tasks, full forty-cell tables and readings remain intact.
 
-The revised glossaries retain their **58 / 100 pages**, with 1,305 OE heads, 2,054 English headings, all 5,587 actual surface types and all 1,417 tasks covered. Infinitives, principal parts and the 300 selected cross-references remain the dictionary model. Current coverage uses the [explicit revision bridge](docs/revisions/opening/glossary-supplement.json); original audits and lookup snapshots remain historical.
+The revised glossaries retain their **58 / 100 pages**, with 1,305 OE heads, 2,054 English headings, all 5,587 actual surface types and all 1,417 tasks covered. Infinitives, principal parts and the 300 selected cross-references remain the dictionary model. The opening coverage used the [explicit revision bridge](docs/revisions/opening/glossary-supplement.json); original audits and lookup snapshots remain historical.
 
 All **1,413 source content pages** match the full volumes in complete text and decoded body/header pixels. All **1,459 final pages** have visual page/folio review. The index has 450 entries, 364 targets and 500 verified printed page links. The 221-file book boundary records 33 exact authorized changes. The separate opening check passes 542 controls. Of the protected files, 3,942 remain unchanged, with one exact independently reviewed amendment to the shared typesetting README.
 

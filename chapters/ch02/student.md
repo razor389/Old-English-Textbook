@@ -47,7 +47,7 @@ The table selects one spelling for each cell. Cook also has **mec, ðec, ūsic, 
 
 <!-- teaching: NEW-U02-GRAM-third-person-possessors -->
 
-The third-person genitives **his** “his, its”, **hiere** “her” and **hiera** “their” stand before the noun without an article. Choose the form by the possessor. It remains unchanged whatever the case or number of the thing possessed. [2]
+In these phrases the third-person genitives **his** “his, its”, **hiere** “her” and **hiera** “their” precede the noun without an article. Choose the form by the possessor. It remains unchanged whatever the case or number of the thing possessed. [2]
 
 ### Pronoun practice
 
@@ -83,7 +83,7 @@ Give the forms in the order requested. Name both cases where two forms coincide.
 
 Weak verbs form the preterite (past tense) with **d** or **t**, sometimes with a change of stem. Learn the class with each verb. The infinitive ending alone will not identify it.
 
-The tables give the present and preterite indicative. In each tense **1–3 pl.** serves all three plural persons and both dual persons. In the principal parts **1/3 sg.** means first and third singular.
+Use the indicative in ordinary statements. Compare the present **hē hīerð** “he hears” with the preterite **hē hīerde** “he heard”. In each tense **1–3 pl.** includes both dual persons. In the principal parts **1/3 sg.** means first and third singular.
 
 The present singular usually has three distinct forms. In the preterite the first and third singular coincide. Add **-st** to this form for the second singular. Replace the final **-e** with **-on** for the plural. [3]
 

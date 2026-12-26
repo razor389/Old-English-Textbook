@@ -304,6 +304,16 @@ DRAWING_HELPER = r'''
 param([Parameter(Mandatory=$true)][string]$PlanPath)
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
+$drawingReferences = @([System.Drawing.Bitmap].Assembly.Location,
+                       [System.Drawing.Rectangle].Assembly.Location,
+                       [System.Security.Cryptography.SHA256].Assembly.Location)
+# Recent Windows runtimes put Bitmap's interfaces in separate assemblies.
+foreach ($assembly in 'System.Private.Windows.Core.dll', 'System.Private.Windows.GdiPlus.dll') {
+    $dependency = Join-Path $PSHOME $assembly
+    if (Test-Path -LiteralPath $dependency -PathType Leaf) {
+        $drawingReferences += $dependency
+    }
+}
 Add-Type -TypeDefinition @'
 using System;
 using System.Drawing;
@@ -406,9 +416,7 @@ public static class RasterPixels {
         }
     }
 }
-'@ -ReferencedAssemblies @([System.Drawing.Bitmap].Assembly.Location,
-                           [System.Drawing.Rectangle].Assembly.Location,
-                           [System.Security.Cryptography.SHA256].Assembly.Location)
+'@ -ReferencedAssemblies $drawingReferences
 $plan = Get-Content -Raw -LiteralPath $PlanPath | ConvertFrom-Json
 $writer = [System.IO.StreamWriter]::new($plan.result_path, $false, [System.Text.UTF8Encoding]::new($false))
 try {

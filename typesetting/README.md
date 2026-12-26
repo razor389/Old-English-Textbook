@@ -6,7 +6,7 @@ The complete [Learner’s Book](full-book/book.pdf), **971 pages**, and [Answer 
 
 Separate references are the [12-page pronunciation guide](pronunciation/pronunciation.pdf), [4-page practice key](pronunciation/answer-key.pdf), [12-page sound-history appendix](sound-history/sound-history.pdf), and [Old English–English](glossaries/old-english.pdf) / [English–Old English](glossaries/english.pdf) glossaries of **58 / 100 pages**. Their directory READMEs give complete reproduction and acceptance instructions.
 
-The eighteen units contain **1,227 pages** across 36 learner/key documents. The opening revision changes Unit 1 and three Unit 2 orientation paragraphs; the other unit sources and PDFs retain their accepted identities. Historical table-layout receipts describe their original checkpoint.
+The eighteen units contain **1,227 pages** across 36 learner and key PDFs. The [December practice revision](../docs/revisions/practice-2026-12/README.md) updates Units 2 and 3 after the opening revision. All other unit PDFs keep their earlier identities.
 
 | Unit | Learner pages | Key pages | Export notes |
 | --- | ---: | ---: | --- |
@@ -31,7 +31,7 @@ The eighteen units contain **1,227 pages** across 36 learner/key documents. The 
 
 ## Current reproduction
 
-For the pronunciation guide and Unit 1, use [the current opening builder/checker](../scripts/build_opening_exports.py), as documented in their [guide](pronunciation/README.md) and [Unit 1](ch01/README.md) notes. Unit 2 retains its complete existing TeX with three paragraph changes; [its notes](ch02/README.md) give compile/check commands. The [glossary checker](glossaries/README.md) requires the explicit current revision bridge.
+For the pronunciation guide and Unit 1, use [the current opening builder/checker](../scripts/build_opening_exports.py), as documented in their [guide](pronunciation/README.md) and [Unit 1](ch01/README.md) notes. Use the edition-specific checks for [Unit 2](ch02/README.md) and [Unit 3](ch03/README.md). The [glossary checker](glossaries/README.md) requires the explicit current revision bridge.
 
 Rebuild the complete volumes from the exact accepted component manifest:
 
@@ -42,4 +42,4 @@ python -B -X utf8 scripts/check_full_book.py
 
 Full content/navigation checks and fresh raster/page review are required before promotion. Build outputs remain in ignored directories. The source manifest and exact preservation overlay distinguish the current revision from its original accepted components.
 
-The older `check_course_layout.py` and table-layout baseline certify the historical presentation-only revision; they are not a current teaching-scope baseline after the opening revision. Do not recapture that baseline or replay historical assemblers/register mergers. Use current contracts, exact revised source identities and the versioned opening checks. Unchanged chapter TeX remains available for direct LuaLaTeX compilation and chapter-specific content verification.
+The older `check_course_layout.py` and table-layout baseline certify the historical presentation-only revision; they are not a current teaching-scope baseline after the opening revision. Do not recapture that baseline or replay historical assemblers/register mergers. Use current contracts, exact revised source identities and the checks for the relevant edition. Unchanged chapter TeX remains available for direct LuaLaTeX compilation and chapter-specific content verification.
