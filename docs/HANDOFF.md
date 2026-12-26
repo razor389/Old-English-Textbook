@@ -1,5 +1,7 @@
 # Handoff
 
+For the next requested unit, start with its [December audit findings](audits/course-2026-12/findings.md) and [Beads ID](audits/course-2026-12/README.md#unit-by-unit). The [Gothic comparison](audits/course-2026-12/lambdin.md) supplements the original planning evidence. The audit leaves the accepted teaching materials in place. The proposed exercises are unassigned.
+
 The requested pronunciation/Unit 1 revision and complete-volume rebuild are finished. Start from [STATUS.md](../STATUS.md), the current [completion record](revisions/opening/completion.json), and [full-volume export receipt](../typesetting/full-book/opening-2026-11-02-export-review.json). Retained full PDFs are **971 learner / 488 key pages**. Standalone opening exports are **12/4 pronunciation, 23/14 Unit 1, and 20/14 Unit 2**; the Unit 2 key is unchanged. Glossaries remain **58/100 pages**.
 
 The user is reviewing chapters individually. Do not advance to another chapter without the next request. Preserve all Cook prompts and item IDs. Apply the current transfer criterion by changing exposition, examples or original practice so exercises require a learned rule in a fresh context. Full paradigms and genuinely supplied help remain necessary; copied/reference responses do not certify independent mastery.
@@ -10,7 +12,7 @@ The [current glossary bridge](revisions/opening/glossary-supplement.json) and cu
 
 For reproduction, use the current per-directory READMEs and [typesetting guide](../typesetting/README.md). The full-book manifest binds accepted components; its preservation overlay documents 33 exact changes. New builds need complete-content, navigation, pixel and actual page/folio review before promotion. Do not rerun ignored one-use integration scripts, old prose assemblers, register mergers or baseline captures.
 
-The contract preceded prose at **2540765**; the guide was accepted at **f19ae62** and Unit 1 at **b3c1223**. All ten opening issues are closed; Beads has **223 closed issues and no ready work**. The accepted integration and full-volume checkpoint is **ede0e41**. Run `bd prime` and `bd ready` sequentially, read explicit issue IDs, keep one coordinator writer, export before local Git checkpoints, and leave pushes user-controlled.
+The contract preceded prose at **2540765**. The guide was accepted at **f19ae62** and Unit 1 at **b3c1223**. All ten opening issues are closed. The accepted integration and full-volume checkpoint is **ede0e41**. Run `bd prime` and `bd ready` sequentially, read explicit issue IDs, keep one coordinator writer, export before local Git checkpoints, and leave pushes user-controlled.
 
 The [storage/recovery instructions](WORKFLOW.md#generated-audit-snapshots) still apply to the ignored large Unit 18 baseline. Original acceptance and review records remain historical evidence for their named artifacts; current acceptance is in the opening revision receipt.
 

@@ -2,6 +2,8 @@
 
 A grammar-led Old English course using Cook's exercises and vocabulary, with complete paradigms and connected graded readings. The practical organization of Lambdin's Gothic course is the structural model. Historical grammar is supplementary. **All 18 planned units are complete** with separate learner and answer-key PDFs.
 
+The [December 2026 editorial audit](docs/audits/course-2026-12/README.md) covers the complete course, with [corrections proposed by unit](docs/audits/course-2026-12/findings.md) and [a comparison of all 23 lessons in Lambdin’s Gothic course](docs/audits/course-2026-12/lambdin.md). The PDFs below still represent the accepted opening revision.
+
 **Complete volumes:** [Learner’s Book](typesetting/full-book/book.pdf), **971 pages**, and [Answer Key](typesetting/full-book/answer-key.pdf), **488 pages**. The learner book brings together pronunciation, all eighteen units, the sound-history appendix and both glossaries, with a linked table of contents and a 17-page grammatical index. The key contains pronunciation answers and all eighteen unit keys, with its own contents. Both have continuous page numbers and PDF bookmarks. [Full-volume build and review notes](typesetting/full-book/README.md) document the assembly.
 
 Begin with the [12-page pronunciation guide](typesetting/pronunciation/pronunciation.pdf): American English sound cues, mouth-position instructions for unfamiliar sounds, and brief supported practice. It assumes no Old English. The [4-page separate practice key](typesetting/pronunciation/answer-key.pdf), [editable guide](guides/pronunciation/student.md), and [source and export notes](typesetting/pronunciation/README.md) accompany it.

@@ -1,18 +1,24 @@
 # Status
 
+## Editorial audit · 26 December 2026
+
+The [course audit](docs/audits/course-2026-12/README.md) is complete. Its [findings](docs/audits/course-2026-12/findings.md) and [Gothic comparison](docs/audits/course-2026-12/lambdin.md) inform the next requested revisions. All 644 Cook prompts agree with the archived transcriptions. The review identified corrections to teaching, grading and assessment records. The 19 follow-ups in Beads cover individual units and glossary lookup. No lesson, contract, register or accepted PDF was changed by this audit.
+
+## Accepted opening revision
+
 The opening revision is complete. The [Learner’s Book](typesetting/full-book/book.pdf) has **971 pages** and the [Answer Key](typesetting/full-book/answer-key.pdf) **488**. Both have linked contents, continuous pagination and bookmarks; the learner book has a seventeen-page grammatical index. The [current export receipt](typesetting/full-book/opening-2026-11-02-export-review.json) and [completion record](docs/revisions/opening/completion.json) bind the accepted artifacts.
 
 Pronunciation now gives ordered c/g guidance, exceptions and practical articulation cues in **12 learner / 4 key pages**. Unit 1 teaches all ten nominative subjects with the copula, identifies each of 44 noun patterns by section and model, and uses contextual practice and new miniature readings. Its **23 learner / 14 key pages** are independently accepted. All 92 tasks were independently solved; all 46 Cook prompts and their complete key section remain unchanged. Unit 2’s **20-page learner export** changes only three orientation paragraphs and prerequisite provenance; its key, tasks, full forty-cell tables and readings remain intact.
 
 The revised glossaries retain their **58 / 100 pages**, with 1,305 OE heads, 2,054 English headings, all 5,587 actual surface types and all 1,417 tasks covered. Infinitives, principal parts and the 300 selected cross-references remain the dictionary model. Current coverage uses the [explicit revision bridge](docs/revisions/opening/glossary-supplement.json); original audits and lookup snapshots remain historical.
 
-All **1,413 source content pages** match the full volumes in complete text and decoded body/header pixels. All **1,459 final pages** have visual page/folio review. The index has 450 entries, 364 targets and 500 verified printed page links. The 221-file book boundary records 33 exact authorized changes. The separate opening check passes 542 controls: 3,942 protected files remain unchanged, with one exact independently reviewed amendment to the shared typesetting README. No material findings remain.
+All **1,413 source content pages** match the full volumes in complete text and decoded body/header pixels. All **1,459 final pages** have visual page/folio review. The index has 450 entries, 364 targets and 500 verified printed page links. The 221-file book boundary records 33 exact authorized changes. The separate opening check passes 542 controls. Of the protected files, 3,942 remain unchanged, with one exact independently reviewed amendment to the shared typesetting README.
 
 All eighteen units remain complete, with **644 Cook items assigned, none deferred or excluded**. The current registers contain **1,265 lemmas, 13,295 forms, 1,690 senses and 1,217 features**. Only ten nominative milestones moved to Unit 1; three bounded subject senses/features were added. Later oblique milestones, other chapter assessments and historical supplied exposure are preserved. The [Unit 1 review](docs/revisions/opening/reviews/unit1-register-acceptance.json) and [Unit 2 bridge review](docs/revisions/opening/reviews/unit2-bridge-acceptance.json) establish that boundary.
 
 The new exercise-transfer criterion is in [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md). It governs subsequent requested chapter reviews; this revision does not claim a new transfer audit of Units 2–18. Continue one requested chapter at a time, keep Cook prompts unchanged, and revise exposition or original practice to create fresh applications.
 
-All ten opening issues are closed; Beads has **223 closed issues and no ready work**. The accepted integration and full-volume checkpoint is **ede0e41**. Contract checkpoint: **2540765**; accepted guide: **f19ae62**; accepted Unit 1: **b3c1223**. Remote pushes remain user-controlled.
+All ten opening issues are closed. The accepted integration and full-volume checkpoint is **ede0e41**. The contract checkpoint is **2540765**, the accepted guide **f19ae62** and accepted Unit 1 **b3c1223**. Remote pushes remain user-controlled.
 
 ## Current unit exports
 

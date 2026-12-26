@@ -34,7 +34,7 @@ Preserve faithful source transcriptions. Check letters, macrons, references, and
 
 Evidence-backed corrections are authorized. Preserve the original, state the replacement or corrected analysis, give the evidence and exact affected items, and distinguish an error from a valid variant. Carry forward correction C01, **wǣstm → wæstm**, where relevant; its checked evidence is indexed in `sources/CORRECTIONS.md`.
 
-Lambdin supplies a structural model, not Old English linguistic authority. The checked contents and publisher description are linked in `docs/DECISIONS.md`; the full book has not been supplied or audited here. Write original exposition.
+Use Lambdin for course organization and exercise design. Use the selected Old English sources for linguistic claims. The original planning evidence is in [DECISIONS.md](docs/DECISIONS.md). The [December 2026 comparison](docs/audits/course-2026-12/lambdin.md) adds direct inspection of the supplied 2006 Gothic edition, including the exercises in all 23 lessons. Write original exposition.
 
 ## Vocabulary and cumulative knowledge
 
