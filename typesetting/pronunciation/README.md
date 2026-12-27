@@ -14,7 +14,7 @@ The shared Cambria layout uses 11-point body text and 10.5-point tables. Heading
 python -B -X utf8 scripts/build_opening_exports.py --stage assemble --select pronunciation/learner,pronunciation/key --output-root typesetting --report build/opening/pronunciation-assemble.json
 python -B -X utf8 scripts/build_opening_exports.py --stage compile --select pronunciation/learner,pronunciation/key --output-root typesetting --report build/opening/pronunciation-compile.json
 python -B -X utf8 scripts/check_opening_exports.py --select pronunciation/learner,pronunciation/key --output-root typesetting --report build/opening/pronunciation-check.json
-python -B -X utf8 scripts/check_opening_revision.py --scope pronunciation --report build/opening/pronunciation-domain-check.json
+python -B -X utf8 scripts/check_opening_revision.py --scope pronunciation --revision docs/revisions/darkness-2026-12/opening-controls.json --report build/opening/pronunciation-domain-check.json
 ```
 
 The export check compares all Markdown prose, table cells, ordered task IDs, and complete PDF text, and checks compiler diagnostics and special characters. Add `--pdf-location retained` to check the retained PDFs. The domain check protects the source controls and files outside the authorized revision. Neither check replaces independent linguistic review or inspection of every changed page. Only accepted build PDFs replace the retained files; logs and page images remain ignored under `build/`.

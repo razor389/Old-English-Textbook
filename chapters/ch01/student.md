@@ -192,7 +192,7 @@ The plural of **eorðe** is displayed for recognizing its pattern; the exercises
 
 <!-- teaching: CH01-PAR-EXCEPTION-THIESTRU -->
 
-**Ðīestru**, “darkness,” is plural in Old English. Its complete assigned paradigm is plural only.
+Use **ðīestru**, “darkness,” in the plural throughout this course. As subject it takes a plural verb.[8]
 
 **ðīestru**
 
@@ -324,7 +324,7 @@ The thing separated, **ðæt sǣd**, is accusative; **ðǣm gærse** is dative a
 
 Each pattern reference gives a section and its model noun: **§4: hof**, for example, means the **hof** pattern in §4. References to **sǣd**, **trēo**, **tācen**, or another named neuter select that particular pattern. They are not interchangeable.
 
-Learn each noun with its gender and diagnostic forms. **G sg** identifies the singular stem; **N pl** identifies the plural pattern. The full tables and rules above supply the other cases. **S** marks a noun used only in the singular in composition here: its plural morphology is for recognition, with no additional plural sense assigned. **P** marks plural-only **ðīestru**. The singular divine name **God** has no plural assigned. Abbreviations: **m.**, masculine; **f.**, feminine; **n.**, neuter.[13]
+Learn each noun with its gender and diagnostic forms. **G sg** identifies the singular stem; **N pl** identifies the plural pattern. The full tables and rules above supply the other cases. **S** marks a noun used only in the singular in composition here: its plural morphology is for recognition, with no additional plural sense assigned. In the gender column **P** marks a restriction of number. Use only the plural of **ðīestru** here. The singular divine name **God** has no plural assigned. Abbreviations: **m.**, masculine; **f.**, feminine; **n.**, neuter.[13]
 
 | Noun | Gender | Meaning | G sg | N pl | Pattern; limit |
 |---|---|---|---|---|---|
@@ -527,7 +527,7 @@ Complete each frame with the noun and article phrases needed for the English sen
 
 ## 13. Cook's noun-phrase exercises
 
-Translate the following original prompts using the vocabulary of this unit. In Exercises 1–2, make the isolated phrases nominative and preserve the requested number. In Exercise 3, keep the head nominative; place its genitive dependent first, omitting the head's own article as explained in §9. The dependent retains its appropriate article. Use **dēor** for “animal/beast” and **nīeten** for plural “cattle”; **brādnes** means the surface in “face of the deep.”[14]
+Translate the following original prompts using the vocabulary of this unit. In Exercises 1–2, make the isolated phrases nominative and preserve the requested number. In 1.4 and 3.5 take “fish” as singular. In Exercise 3, keep the head nominative; place its genitive dependent first, omitting the head's own article as explained in §9. The dependent retains its appropriate article. Use **dēor** for “animal/beast” and **nīeten** for plural “cattle”; **brādnes** means the surface in “face of the deep.”[14]
 
 ### Group I, Exercise 1
 
@@ -864,7 +864,7 @@ The unfamiliar verb constructions remain supplied. Questions 4 and 7 check that 
 5. Cook, §47, pp.32–33 / PDF48–49. The tables retain the selected **trēowu, tācnu, wæteru, nīetenu, ǣfenu** patterns. The neuter **ǣfen** plural is derived from its checked pattern, not quoted from a newly located passage.
 6. Cook, §51, pp.34–36 / PDF50–52; §51.1 and the vocabulary's **wyrt** reference, p.324 / PDF340, support the endingless accusatives. The alternative N/A plural **-e** and singular **-a** of the **-ung** group are source variants.
 7. Cook, §53, p.37 / PDF53.
-8. Cook, §§46,52, pp.31–32,36 / PDF47–48,52; **mann/męnn**, §17, p.13 / PDF29; **niht**, Reader p.125 with note 28 / PDF141; **sǣ**, vocabulary p.324 / PDF340. Wright and Wright, *Old English Grammar*, second edition (1914), §388, p.187 / PDF207, explicitly marks genitive plural **\*sǣwa** as reconstructed. It is not tested here.
+8. Cook, §§46,52, pp.31–32,36 / PDF47–48,52; **mann/męnn**, §17, p.13 / PDF29; **niht**, Reader p.125 with note 28 / PDF141; **sǣ**, vocabulary p.324 / PDF340. Wright and Wright, *Old English Grammar*, second edition (1914), §388, p.187 / PDF207, explicitly marks genitive plural **\*sǣwa** as reconstructed. It is not tested here. Cook lists **ðīestru** as plural (p.318a / PDF334). Fulk also records a singular variant, **þȳstro** (pp.213, 313a / PDF225, 325).
 9. Cook, §138, pp.78–79 / PDF94–95. The bounded indicative series is not the complete **wesan/bēon** system.
 10. Cook, §§149–150, p.88 / PDF104; §189, p.102 / PDF118.
 11. Cook, *Exercises in Old English* (1895), Exercise 3 introductory note, p.2 / PDF10; *First Book*, §153, pp.89–90 / PDF105–106, especially §153.i.

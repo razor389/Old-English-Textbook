@@ -225,6 +225,10 @@ def assemble(raw, document_id, destination):
         r"\begin{document}", r"\addfontfeatures{Ligatures=TeXOff}", r"\raggedright",
         r"\booktitle{"+prefix+"}{"+inline_tex(subtitle)+"}", "",
     ]
+    if document_id == "ch01/learner":
+        # Keep number labels and short subpart markers with their text.
+        out = [re.sub(r"(?<!\w)([NG] (?=sg\b|pl\b)|\([a-h]\) )",
+                      lambda m: m.group(0)[:-1] + "\u00a0", line) for line in out]
     return "\n".join(preamble+out+[r"\end{document}", ""]), {
         "title":title, "paragraphs":paragraph_number, "tables":len(tables),
         "comments":comments(raw), "table_rendering":table_audit}

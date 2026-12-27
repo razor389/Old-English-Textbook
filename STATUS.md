@@ -1,10 +1,16 @@
 # Status
 
+## Unit 1 and larger pages · 27 December 2026
+
+The [Unit 1 revision](docs/revisions/darkness-2026-12/README.md) qualifies *ðīestru*, clarifies “fish” and corrects the explanation of *mann* in 1.14. The [direct index link](typesetting/full-book/book.pdf#page=959) goes to the rule on printed p. 18. The [glossaries](glossaries/README.md) cover 5,591 spellings and all 1,417 tasks. The [rebuilt volumes](typesetting/full-book/darkness-2026-12-export-review.json) use black throughout.
+
+[Compare the formats](typesetting/large-page/comparison.pdf). The same lesson and key take 37 pages at the current trim, 24 on Letter and 23 on A4. A4 keeps the reading and help opposite the questions. The [print trials](typesetting/large-page/README.md) include the complete lesson and key at both sizes, plus the Þ / Ð dictionary section. The larger trim is under consideration. See the [handoff](docs/HANDOFF.md) for the two outstanding copyedits.
+
 ## Alfred’s prayer in Unit 15 · 27 December 2026
 
 The [prayer revision](docs/revisions/prayer-2026-12/README.md) restores *hiera* at [Cook XI 163.5](typesetting/full-book/book.pdf#page=561). [R02](typesetting/full-book/book.pdf#page=562) now asks whose merits Alfred invokes. The [key](typesetting/full-book/answer-key.pdf#page=376) identifies the two possessors in *ealra ðīnra hālgena lufan and hiera earnungum*. Unit 2 already teaches the form. The prayer still supplies its gloss.
 
-The [lookup check](docs/revisions/prayer-2026-12/glossary-check.json) covers 5,590 spellings and 1,417 tasks. The [export review](typesetting/full-book/prayer-2026-12-export-review.json) records seven changed pages across the 967-page learner volume and 488-page key. The [handoff](docs/HANDOFF.md) lists three remaining follow-ups.
+The [lookup check](docs/revisions/prayer-2026-12/glossary-check.json) covers 5,590 spellings and 1,417 tasks. The [export review](typesetting/full-book/prayer-2026-12-export-review.json) records seven changed pages across the 967-page learner volume and 488-page key.
 
 ## Dictionaries and Unit 13 · 27 December 2026
 

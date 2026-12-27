@@ -2,7 +2,7 @@
 
 ## Reading the models
 
-The models use the forms selected in the lesson. A different grammatical answer may still convey the required meaning. Distinguish a mistake in Old English from failure to practise an explicitly requested form or word. In the supplied frames, the verb is given: assessment concerns the noun phrases and their cases, not recall of a verb paradigm.
+The models use the forms selected in the lesson. A different grammatical answer may still convey the required meaning. Distinguish a mistake in Old English from failure to practice an explicitly requested form or word. In the supplied frames, the verb is given: assessment concerns the noun phrases and their cases, not recall of a verb paradigm.
 
 For isolated Cook phrases, the head is nominative. Preserve singular and plural even where English treats the referent differently. Each article agrees with its own noun. A nominative/accusative form that happens to be identical is not evidence that the two syntactic roles are interchangeable.
 
@@ -119,7 +119,7 @@ Locative **on** requires D in (a) and (d); the images are a G dependent in (b), 
 <!-- item: CH01-COP04 -->
 <!-- key: KEY-CH01-COP04 -->
 
-4. Present, two: **Wit sindon on ðǣm sǣ.** Past, two: **Wit wǣron on ðǣm sǣ.** Past, three: **Wē wǣron on ðǣm sǣ.** **Wit** identifies the speaker and one companion; **wē** includes the speaker in the larger group. The dual uses the ordinary plural verb, so the last change affects the pronoun without changing **wǣron**. Ordinary **wē** can also refer to two, but it does not meet the explicit direction to practise the dual.
+4. Present, two: **Wit sindon on ðǣm sǣ.** Past, two: **Wit wǣron on ðǣm sǣ.** Past, three: **Wē wǣron on ðǣm sǣ.** **Wit** identifies the speaker and one companion; **wē** includes the speaker in the larger group. The dual uses the ordinary plural verb, so the last change affects the pronoun without changing **wǣron**. Ordinary **wē** can also refer to two, but it does not meet the explicit direction to practice the dual.
 
 <!-- item: CH01-COP05 -->
 <!-- key: KEY-CH01-COP05 -->
@@ -259,7 +259,7 @@ All heads are nominative. The English gloss states the essential meaning; the ac
 <!-- item: EX-I-01-14 -->
 <!-- key: KEY-EX-I-01-14 -->
 
-14. **Se mann and ðæt dēor.** — The man and the animal. The selected animal is neuter dēor; singular mann has no vowel change.
+14. **Se mann and ðæt dēor.** — The man and the animal. **Dēor** is neuter. The nominative singular **mann** keeps **a**. Compare dative singular **męnn**.
 
 <!-- item: EX-I-01-15 -->
 <!-- key: KEY-EX-I-01-15 -->
@@ -362,7 +362,7 @@ The selected target is **genitive dependent + nominative head**, with no separat
 <!-- item: EX-I-03-05 -->
 <!-- key: KEY-EX-I-03-05 -->
 
-5. **Ðæs fisces męte.** — The food of the fish. Fish is genitive singular; food is nominative męte, not a second genitive.
+5. **Ðæs fisces męte.** — The food of the fish. For one fish use **ðæs fisces**. For several the phrase would be **ðāra fisca męte**. The article and the genitive ending change together. **Męte** remains nominative singular.
 
 <!-- item: EX-I-03-06 -->
 <!-- key: KEY-EX-I-03-06 -->
@@ -503,7 +503,7 @@ The unfamiliar verbs and constructions remain supplied. Questions 4 and 7 check 
 <!-- item: CH01-READ02 -->
 <!-- key: KEY-CH01-READ02 -->
 
-2. **The earth was empty and void; darkness was over the surface of the deep.** **Ðīestru** is plural and therefore has plural **wǣron**, although ordinary English uses singular “darkness was.” After **ofer**, the head is **brādnesse**, dative singular. Its dependent **ðǣre nēowolnesse** is genitive singular. The article belongs to the dependent. Treating every word after **ofer** as dative misses the internal structure of the phrase. “Abyss” for “deep” and “face” for “surface” are defensible.
+2. **The earth was empty and void; darkness was over the surface of the deep.** The plural subject **ðīestru** takes **wǣron** here. Translate “darkness was.” After **ofer**, the head is **brādnesse**, dative singular. Its dependent **ðǣre nēowolnesse** is genitive singular. The article belongs to the dependent. Treating every word after **ofer** as dative misses the internal structure of the phrase. “Abyss” for “deep” and “face” for “surface” are defensible.
 
 <!-- item: CH01-READ03 -->
 <!-- key: KEY-CH01-READ03 -->
@@ -557,10 +557,10 @@ The unfamiliar verbs and constructions remain supplied. Questions 4 and 7 check 
 <!-- item: CH01-REVIEW04 -->
 <!-- key: KEY-CH01-REVIEW04 -->
 
-4. **Ðā ðīestru sindon on ðǣm heofone. Ðæt lēoht wæs on ðǣm hofe.** — The darkness is in the sky. The light was in the dwelling. Old English **ðīestru** is plural, so the present copula is **sindon**, even though English “darkness” is singular. **Lēoht** is singular, so the past copula is **wæs**. Changing the first to a past tense or the second to a present tense would fail the direction to preserve time.
+4. **Ðā ðīestru sindon on ðǣm heofone. Ðæt lēoht wæs on ðǣm hofe.** — The darkness is in the sky. The light was in the dwelling. In the subject **ðā ðīestru**, the article **ðā** shows that the noun is plural. Use present **sindon** (also **sind**, **sint**). In **ðæt lēoht**, **ðæt** is singular. Keep the past tense and use **wæs**.
 
 **Se mann gedǣlde ðā fuglas fram ðǣm dēore.** — The man separated the birds from the animal. **Ðā fuglas** is A plural, the direct object; **ðǣm dēore** is D neuter singular after **fram**. Keep the supplied **gedǣlde**. The plural birds and singular animal retain their separate numbers.
 
 ## Source notes
 
-These are new models, not a key supplied by Cook. Source prompts are Cook, *Exercises in Old English* (1895), Group I, Exercises 1–3, pp.1–2 / PDF9–10. The complete reading is *A First Book in Old English*, second edition (1895), Reader I, pp.123–124 / PDF139–140. The learner's source notes give the checked grammatical and lexical locators for the models and their alternatives. PDF references are one-based. The reading translation was prepared from the printed Old English.
+These are new models, not a key supplied by Cook. Source prompts are Cook, *Exercises in Old English* (1895), Group I, Exercises 1–3, pp. 1–2 / PDF 9–10. The complete reading is *A First Book in Old English*, second edition (1895), Reader I, pp. 123–124 / PDF 139–140. The learner's source notes give the checked grammatical and lexical locators for the models and their alternatives. PDF references are one-based. The reading translation was prepared from the printed Old English.

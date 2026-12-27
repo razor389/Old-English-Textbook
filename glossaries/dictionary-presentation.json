@@ -34227,7 +34227,7 @@
     {
       "entry_id": "OE-thiestru",
       "dictionary_notes": [
-        "Plural only."
+        "Use the plural in this course."
       ],
       "gender": "n"
     },
@@ -35351,7 +35351,7 @@
         "entry_id": "OE-thiestru",
         "headword": "ðīestru",
         "gender_display": "n.",
-        "number_restriction": "plural only",
+        "number_restriction": "plural in this course",
         "retain_diagnostics": [
           {
             "label": "nom. pl.",
@@ -35363,12 +35363,13 @@
             ]
           }
         ],
-        "suggested_display": "ðīestru (n., plural only). darkness.",
+        "suggested_display": "ðīestru (n. n.). darkness. Use the plural in this course.",
         "evidence_refs": [
           "LEX-thiestru",
-          "FB47"
+          "FB47",
+          "U01-THIESTRU-SCOPE"
         ],
-        "instruction": "Move prose out of the gender code. Do not infer a singular or interpret the noun abbreviation as new morphology."
+        "instruction": "The neuter grouping is Cook’s, §47 and p. 318a. Preserve the assigned plural. Fulk records a singular variant."
       }
     ],
     "adjective_diagnostic_additions": [
@@ -36915,5 +36916,18 @@
     "current_pointer": "XREF-a3e94eb22b36",
     "retired_pointer": "XREF-9ca87e15f316",
     "scope": "Join the two references under the single attested genitive hiera. Keep the lesson and reading status of each form ID."
+  },
+  "darkness_revision": {
+    "revision": "darkness-2026-12",
+    "prior": {
+      "path": "glossaries/dictionary-presentation.json",
+      "sha256": "f103c11b404768ac0a36dc339e38e0b7605b88f7be648e3ee8897ba9a79b302a",
+      "checkpoint": "1f67c17"
+    },
+    "evidence": {
+      "path": "docs/revisions/darkness-2026-12/source-amendments.json",
+      "sha256": "a722586d2c597a64f45bbb4ac0a08c8d5fd851406134806278b63785a735bfa9"
+    },
+    "scope": "Restrict both number notes to the course. All prior lookup links stand."
   }
 }

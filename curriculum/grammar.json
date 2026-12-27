@@ -38395,6 +38395,40 @@
       "image_path": "sources/audits/unit07-source/cook_ex_1895-p46.png",
       "image_sha256": "b28c43233f3cdabde1d437e31db5c0723422c0da0d0aec4356d8583d849a60d1",
       "review": "docs/revisions/dictionaries-2026-12/source-review.md"
+    },
+    "U01-THIESTRU-SCOPE": {
+      "origin_category": "editorial qualification",
+      "references": [
+        {
+          "source_id": "cook_fb_1895_2",
+          "printed_pages": [
+            123,
+            124,
+            318
+          ],
+          "pdf_pages_1_based": [
+            139,
+            140,
+            334
+          ],
+          "original_identifier": "Reader I 123.2 n. 7 and 124.1–2 n. 4, Vocabulary s.v. ðīestru, col. a",
+          "scan_checked": true
+        },
+        {
+          "source_id": "fulk_2020",
+          "printed_pages": [
+            213,
+            313
+          ],
+          "pdf_pages_1_based": [
+            225,
+            325
+          ],
+          "original_identifier": "14.47.4 and Glossary s.v. þīestru, þȳstro, col. a",
+          "scan_checked": true
+        }
+      ],
+      "notes": "Cook’s teaching number applies to the assigned reading. Fulk records feminine singular usage with the variant þȳstro. No singular is assigned."
     }
   },
   "features": [
@@ -41285,14 +41319,15 @@
     },
     {
       "feature_id": "paradigm-exception-thiestru",
-      "description": "Complete selected plural-only darkness paradigm; no singular invented.",
+      "description": "Decline ðīestru in the plural in this course. Use plural agreement when it is the subject.",
       "knowledge_status": "new_production",
       "teaching_ids": [
         "CH01-PAR-EXCEPTION-THIESTRU"
       ],
       "evidence_refs": [
         "FB47",
-        "READING"
+        "READING",
+        "U01-THIESTRU-SCOPE"
       ],
       "prerequisite_feature_ids": [
         "noun-gender"
@@ -41316,7 +41351,7 @@
       "records_by_chapter": {
         "ch01": {
           "feature_id": "paradigm-exception-thiestru",
-          "description": "Complete selected plural-only darkness paradigm; no singular invented.",
+          "description": "Decline ðīestru in the plural in this course. Use plural agreement when it is the subject.",
           "knowledge_status": "new_production",
           "prior_knowledge": "untaught",
           "teaching_ids": [
@@ -41324,7 +41359,8 @@
           ],
           "evidence_refs": [
             "FB47",
-            "READING"
+            "READING",
+            "U01-THIESTRU-SCOPE"
           ],
           "prerequisite_feature_ids": [
             "noun-gender"

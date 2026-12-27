@@ -1760,7 +1760,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-14272bd361c9 -->
 
-**darkness** — **ðīestru** (n.). Grammatically plural ðīestru; no singular is assigned.
+**darkness** — **ðīestru** (n.). Use the plural in this course.
 
 <!-- entry: EN-4ed28f82ca96 -->
 

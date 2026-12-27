@@ -5608,7 +5608,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-thiestru -->
 
-**ðīestru** (n. n.); nom. pl. ðīestru. darkness. Plural only.
+**ðīestru** (n. n.); nom. pl. ðīestru. darkness. Use the plural in this course.
 
 <!-- entry: OE-thin-poss -->
 

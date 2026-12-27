@@ -1,10 +1,10 @@
 # Unit 1 exports
 
-The current [learner PDF](chapter-01.pdf) has **23 pages**; its separate [answer key](answer-key.pdf) has **14 pages**. The opening revision teaches all ten nominative subject forms beside the copula, labels all 44 noun entries with a section and model noun, and uses new contexts for original practice. All 46 Cook prompts and their complete key section remain unchanged.
+The current [learner PDF](chapter-01.pdf) has **23 pages**; its separate [answer key](answer-key.pdf) has **14 pages**. The opening revision teaches all ten nominative subject forms beside the copula, labels all 44 noun entries with a section and model noun, and uses new contexts for original practice. All 46 Cook prompts retain their exact wording. See the [number and agreement revision](../../docs/revisions/darkness-2026-12/README.md) and [larger-page trials](../large-page/README.md).
 
-The [independent linguistic review](../../docs/revisions/opening/reviews/unit1-review.md), [assessment/register acceptance](../../docs/revisions/opening/reviews/unit1-register-acceptance.json), [complete content check](../../docs/revisions/opening/exports/unit1-check.json), and [all-page visual review](../../docs/revisions/opening/reviews/unit1-pages-final.json) cover the current edition. All 92 tasks have corresponding reviewed answers; the exact Creation passage and complete logical paradigms are retained. Supplied help and reference checks do not count as independent mastery.
+The [independent review](../../docs/revisions/darkness-2026-12/ch01-review.md), [audit](../../docs/revisions/darkness-2026-12/ch01-audit.json) and [complete content check](../../docs/revisions/darkness-2026-12/ch01-check.json) cover the 92 tasks, reading, key and tables. The [opening review](../../docs/revisions/opening/reviews/unit1-review.md) records the prior edition.
 
-Editable masters are [student.md](../../chapters/ch01/student.md) and [answer-key.md](../../chapters/ch01/answer-key.md). Complete TeX sources are [chapter-01.tex](chapter-01.tex) and [answer-key.tex](answer-key.tex), using the shared Cambria layout. The [revision reconciliation](../../docs/revisions/opening/unit1-reconciliation.json) records current PDF identities and the administrative completion bridge.
+Editable masters are [student.md](../../chapters/ch01/student.md) and [answer-key.md](../../chapters/ch01/answer-key.md). Complete TeX sources are [chapter-01.tex](chapter-01.tex) and [answer-key.tex](answer-key.tex), using the shared Cambria layout. The [current edition](../../docs/revisions/darkness-2026-12/ch01-edition.json) records the reviewed inputs and exports.
 
 ## Reproduction
 
@@ -14,7 +14,7 @@ Run from the repository root:
 python -B -X utf8 scripts/build_opening_exports.py --stage assemble --select ch01/learner,ch01/key --output-root typesetting --report build/opening/unit1-assemble.json
 python -B -X utf8 scripts/build_opening_exports.py --stage compile --select ch01/learner,ch01/key --output-root typesetting --report build/opening/unit1-compile.json
 python -B -X utf8 scripts/check_opening_exports.py --select ch01/learner,ch01/key --output-root typesetting --report build/opening/unit1-check.json
-python -B -X utf8 scripts/check_opening_revision.py --scope all --report build/opening/domain-check.json
+python -B -X utf8 scripts/check_opening_revision.py --scope all --revision docs/revisions/darkness-2026-12/opening-controls.json --report build/opening/domain-check.json
 ```
 
 These commands produce build copies and reports; they do not promote PDFs automatically. A changed export needs fresh complete-content and all-page visual acceptance. Historical unit/table-layout receipts remain evidence for their own checkpoints; do not rerun old assemblers, baseline captures or register mergers against the revised course.

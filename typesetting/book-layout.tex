@@ -15,8 +15,6 @@
 \usepackage{xcolor,array,booktabs,longtable,tabularx}
 \usepackage{enumitem,fancyhdr}
 \usepackage[unicode,hidelinks]{hyperref}
-\definecolor{ink}{HTML}{000000}
-\definecolor{muted}{HTML}{4C5558}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{3.5pt}
 \AtBeginDocument{\fontsize{11}{14.3}\selectfont}
@@ -36,12 +34,12 @@
 \fancyfoot[LE,RO]{\small\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
 \newcommand{\booktitle}[2]{
-  {\fontsize{9}{11}\selectfont\color{muted}#1\par}
+  {\fontsize{9}{11}\selectfont#1\par}
   \vspace{3pt}
-  {\fontsize{20}{24}\selectfont\color{ink}#2\par}
+  {\fontsize{20}{24}\selectfont#2\par}
   \vspace{6pt}
 }
-\newcommand{\source}[1]{\par{\footnotesize\color{muted}#1\par}}
+\newcommand{\source}[1]{\par{\footnotesize#1\par}}
 \newcommand{\readingtext}[1]{
   \par\addvspace{5pt}
   \begingroup\leftskip=1.5em
@@ -51,8 +49,8 @@
 \makeatletter
 \renewcommand{\section}{\@startsection{section}{1}{\z@}
   {-2.4ex \@plus -0.6ex \@minus -0.2ex}{0.8ex \@plus 0.2ex}
-  {\normalfont\fontsize{12}{15}\selectfont\bfseries\color{ink}}}
+  {\normalfont\fontsize{12}{15}\selectfont\bfseries}}
 \renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}
   {-1.8ex \@plus -0.5ex \@minus -0.2ex}{0.5ex \@plus 0.2ex}
-  {\normalfont\fontsize{11}{14}\selectfont\bfseries\color{ink}}}
+  {\normalfont\fontsize{11}{14}\selectfont\bfseries}}
 \makeatother

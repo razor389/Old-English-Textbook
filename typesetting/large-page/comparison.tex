@@ -1,0 +1,59 @@
+% Side-by-side print study, A3 landscape. Preserve the proportions of the originals.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=420mm,paperheight=297mm,left=19mm,right=19mm,top=14mm,bottom=13mm]{geometry}
+\usepackage{fontspec,graphicx}
+\setmainfont{Cambria}[Renderer=HarfBuzz,BoldFont=cambriab.ttf,ItalicFont=cambriai.ttf]
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{0pt}
+\setlength{\fboxrule}{.35pt}
+\newcommand{\mast}[2]{%
+  \noindent{\fontsize{11}{13}\selectfont\bfseries OLD ENGLISH\hspace{4mm}\rule[1mm]{10mm}{1.3pt}\hspace{4mm}UNIT 1\hfill PAGE FORMATS\quad #1 / 3\par}
+  \vspace{3mm}\hrule height .5pt\vspace{4mm}
+  {\fontsize{29}{32}\selectfont #2\par}\vspace{4mm}}
+\newcommand{\sheet}[3]{\fbox{\includegraphics[scale=#1,page=#2]{#3}}}
+\newcommand{\compare}[5]{%
+  \begin{minipage}[b]{#1}\centering
+  \sheet{.605}{1}{#2}\par\vspace{4mm}
+  {\fontsize{17}{20}\selectfont\bfseries #3\par}
+  \vspace{1mm}{\fontsize{12}{15}\selectfont #4\par}
+  \vspace{2mm}{\fontsize{14}{17}\selectfont #5\par}
+  \end{minipage}}
+\newcommand{\captionhead}[1]{\par\vspace{6mm}{\fontsize{18}{20}\selectfont\bfseries #1\par}\vspace{2mm}}
+\newcommand{\notes}[1]{\begin{minipage}[c]{74mm}\raggedright\fontsize{14}{18}\selectfont #1\end{minipage}}
+\begin{document}
+\mast{1}{One lesson, three page sizes}
+{\fontsize{14}{17}\selectfont Each opening page appears at the same scale. The figures count the complete lesson and its separate key. Body type stays at 11 points and tables at 10½ points.\par}
+\vspace{7mm}
+\noindent\compare{101mm}{../ch01/chapter-01.pdf}{Current trim}{165 × 241 mm}{23 lesson pages \enspace·\enspace 14 key pages}\hfill
+\compare{132mm}{lesson-letter.pdf}{US Letter}{8½ × 11 in \enspace·\enspace 215.9 × 279.4 mm}{15 lesson pages \enspace·\enspace 9 key pages}\hfill
+\compare{129mm}{lesson-a4.pdf}{A4}{210 × 297 mm}{14 lesson pages \enspace·\enspace 9 key pages}\par
+
+\newpage
+\mast{2}{A4 keeps the reading and its questions in view}
+\vspace{3mm}
+\noindent\begin{minipage}[c]{296mm}
+\sheet{.70}{12}{lesson-a4.pdf}\hfill\sheet{.70}{13}{lesson-a4.pdf}
+\end{minipage}\hfill
+\notes{\textit{A4 \quad·\quad Lesson, pp. 12–13}
+\captionhead{The left page}
+Cook’s account of the first day of Creation appears above all thirteen rows of help. The reader can go back and forth between an unfamiliar form and its explanation.
+\captionhead{The right page}
+The eight questions and the review share the facing page. The complete translation stays in the key.
+\captionhead{Why choose A4}
+This is the stronger spread for connected reading. On Letter the last three rows of help continue above the questions.}\par
+
+\newpage
+\mast{3}{Letter gives the vocabulary more room across the page}
+\vspace{5mm}
+\noindent\begin{minipage}[c]{296mm}
+\sheet{.675}{7}{lesson-letter.pdf}\hfill\sheet{.675}{8}{lesson-letter.pdf}
+\end{minipage}\hfill
+\notes{\textit{US Letter \quad·\quad Lesson, pp. 7–8}
+\captionhead{Forty-four nouns}
+The noun list fits on two consecutive pages. Each row gives the meaning, diagnostic forms and a model to follow. On A4 the list runs across three pages.
+\captionhead{Short exercises}
+From page 9, pairs of narrow columns keep each sentence near its frame and supplied verb. Read down the left column first.
+\captionhead{Print at actual size}
+Use the individual lesson, key and dictionary PDFs to check the type on paper. This comparison shows reduced pages.}\par
+\end{document}

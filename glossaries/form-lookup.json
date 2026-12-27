@@ -56159,6 +56159,18 @@
       "route": "register_or_explicit_resolution"
     },
     {
+      "surface": "þȳstro",
+      "entry_ids": [
+        "OE-thiestru"
+      ],
+      "first_location": {
+        "path": "chapters/ch01/student.md",
+        "line": 867
+      },
+      "route": "register_or_explicit_resolution",
+      "note": "Source note 8 only. Fulk 14.47.4 has a dative singular. This course uses the plural of ðīestru."
+    },
+    {
       "surface": "ā",
       "entry_ids": [
         "OE-a-ever"
@@ -62440,7 +62452,7 @@
       }
     }
   },
-  "source_inventory": "docs/revisions/opening/prayer-2026-12/glossary-current-inventory.json",
+  "source_inventory": "docs/revisions/opening/darkness-2026-12/glossary-current-inventory.json",
   "practice_revision": {
     "prior": {
       "path": "glossaries/form-lookup.json",
@@ -63641,5 +63653,22 @@
       "sha256": "888ba72e600f384c3965064040029674e7d42da05b8d2380f6874ba9a5e350ee"
     },
     "scope": "Remove the unverified spelling at XI 163.5. Use hiera from Unit 2 and refresh 0 other locations."
+  },
+  "darkness_revision": {
+    "prior": {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "ca58a7d0de0b40d5f818d42e5467408cb157321445b20e526e09479572a9b028",
+      "checkpoint": "1f67c17"
+    },
+    "revision_id": "darkness-2026-12",
+    "current": {
+      "path": "docs/revisions/opening/darkness-2026-12/glossary-current-inventory.json",
+      "projection_sha256": "e6ed2b4de60221933ba250f1663f9a5a7ccaee3ed0438cde7851f6c7bdfd0f21"
+    },
+    "bridge": {
+      "path": "docs/revisions/darkness-2026-12/glossary-supplement.json",
+      "sha256": "a6ac3052d4fcafbd4be19da42bea05bd1f9bfe3d75901a2985670f3fda8a34b0"
+    },
+    "scope": "Route the cited singular variant þȳstro to ðīestru. Refresh 0 first occurrences."
   }
 }

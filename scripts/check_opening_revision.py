@@ -28,7 +28,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--scope", choices=["pronunciation", "unit1", "all"], default="all")
     ap.add_argument("--report", default="build/opening/domain-check.json")
+    ap.add_argument("--revision", help="Reviewed Unit 1 controls for a subsequent course revision")
     args = ap.parse_args()
+    revision = read(args.revision) if args.revision else None
     errors = []
     checks = []
 
@@ -41,8 +43,24 @@ def main():
     u1 = read("chapters/ch01/coverage.json")
     learner = (ROOT / "chapters/ch01/student.md").read_text(encoding="utf-8")
     key = (ROOT / "chapters/ch01/answer-key.md").read_text(encoding="utf-8")
-    source_items = [x for x in u1["assigned_items"] if x["task_id"].startswith("EX-")]
-    check(canonical(source_items) == controls["cook_items_canonical_sha256"], "All 46 complete Cook assignment records unchanged")
+    source_items = [x.copy() for x in u1["assigned_items"] if x["task_id"].startswith("EX-")]
+    if revision is not None:
+        # Undo only the approved editorial additions before the original
+        # comparison. No differences to data, prompts or IDs are allowed.
+        check(sha("docs/revisions/opening/controls.json") == revision["controls_sha256"],
+              "Original opening controls verified")
+        check(sha("book/preservation.json") == revision["preservation_sha256"],
+              "Reviewed course preservation record verified")
+        for name in ("review", "contract"):
+            record = revision[name]
+            check(sha(record["path"]) == record["sha256"], "Unit 1 " + name)
+        for row in source_items:
+            addition = revision["direction_suffixes"].get(row["task_id"])
+            if addition:
+                check(row["editorial_directions"].endswith(addition),
+                      "Current editorial direction " + row["task_id"])
+                row["editorial_directions"] = row["editorial_directions"].removesuffix(addition)
+    check(canonical(source_items) == controls["cook_items_canonical_sha256"], "All 46 Cook assignment records agree after documented directions")
     for row in controls["cook_items"]:
         match = re.search(r"<!-- item: " + re.escape(row["task_id"]) + r" -->\s*\n\s*([^\n]+)", learner)
         prompt = re.sub(r"^\d+\.\s*", "", match[1]).replace("**", "") if match else None
@@ -54,13 +72,21 @@ def main():
     check(actual_tables == controls["noun_article_table_blocks"], "All existing noun/article table cells unchanged")
     if "cook_key_section" in controls:
         actual = key.split("## 13.", 1)[1].split("## 14.", 1)[0]
-        check(actual == controls["cook_key_section"], "All 46 Cook key models unchanged")
-    boundary = read("docs/revisions/opening/preservation.json")
+        expected = controls["cook_key_section"]
+        if revision is not None:
+            for edit in revision["key_explanations"]:
+                check(expected.count(edit["before"]) == 1, "Original explanation " + edit["task_id"])
+                expected = expected.replace(edit["before"], edit["after"])
+        check(actual == expected, "All 46 Cook key models and reviewed explanations")
+    # The original snapshot includes scratch output from the opening project.
+    # Subsequent editions bind the complete course inputs in the book manifest.
+    boundary = read("book/preservation.json" if revision is not None
+                    else "docs/revisions/opening/preservation.json")
     # The original boundary stays frozen. A separately reviewed, exact
     # documentation amendment may update the shared reproduction page only.
     amended = {}
     amendment_path = ROOT / "docs/revisions/opening/administrative-amendments.json"
-    if amendment_path.exists():
+    if revision is None and amendment_path.exists():
         amendment = read("docs/revisions/opening/administrative-amendments.json")
         review = read("docs/revisions/opening/reviews/admin-docs.json")
         originals = {r["path"]: r for r in boundary["files"]}
@@ -135,7 +161,7 @@ def main():
             check(any(fid in t.get("tested_form_ids", []) for t in tasks), "Contextual productive subject task " + fid)
 
     report = {"status": "fail" if errors else "pass", "scope": args.scope, "checks": len(checks),
-              "protected_files": len(boundary["files"]),
+              "revision": args.revision, "protected_files": len(boundary["files"]),
               "unchanged_protected_files": len(boundary["files"]) - len(amended),
               "administrative_document_amendments": len(amended), "errors": errors,
               "limitations": "Exact controls, inventories and dependency statuses only. Independent source/linguistic/novelty review and full PDF text plus actual page inspection are separate requirements."}
