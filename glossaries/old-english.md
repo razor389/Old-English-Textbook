@@ -4548,11 +4548,11 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-romane -->
 
-**Rōmane** (ethnonym). Romans.
+**Romane** (ethnonym). Romans.
 
 <!-- entry: OE-romanisc -->
 
-**Rōmanisc** (adj.). Roman.
+**Romanisc** (adj.). Roman.
 
 <!-- entry: OE-rom -->
 

@@ -69,6 +69,16 @@ def cook_sources():
             or correction["exact_prompt"] != original.replace("(ācenned)", "(ācęnned)")):
         raise ValueError(f"{tid}: check the original transcript and scan correction")
     sources[tid] = [correction["exact_prompt"]]
+    # VI.21.8 crosses the page. Cook, Exercises p. 11 (PDF 19)
+    # continues the sentence with a comma after "people".
+    tid = "EX-VI-21-08"
+    original, = sources[tid]
+    changes = data("docs/revisions/reports-2026-12/source-amendments.json")["changes"]
+    correction, = (row for row in changes if row["id"] == tid)
+    if (original != correction["before"] or original.count("people whose") != 1
+            or correction["after"] != original.replace("people whose", "people, whose")):
+        raise ValueError(f"{tid}: check the transcript against both printed pages")
+    sources[tid] = [correction["after"]]
     return sources
 
 

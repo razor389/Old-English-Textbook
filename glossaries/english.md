@@ -6028,11 +6028,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-d52a38e07759 -->
 
-**Roman** — **Rōmanisc** (adj.).
+**Roman** — **Romanisc** (adj.).
 
 <!-- entry: EN-807f892f7a20 -->
 
-**Romans** — **Rōmane** (ethnonym).
+**Romans** — **Romane** (ethnonym).
 
 <!-- entry: EN-d0d220191865 -->
 

@@ -1,10 +1,10 @@
 # Unit 12. Tense, sequence, and voice
 
-Old English has two inflectional tenses, present and preterite. Their interpretation depends on the situation. A present may refer to a future event; a preterite may narrate an event, describe a past state, or refer to something already completed at a past viewpoint. English may consequently need a simple, perfect, pluperfect or future expression where Old English has one finite word.
+Old English has two inflected tenses, present and preterite. Compare the times expressed by the three distinct preterite forms in the first two examples.
 
-The twelve translated examples, exercises F, A, C, R and S, and “A house and a return” are new teaching material. Cook VI.19–21 retain all their original English prompts. The final historical reading is an exact connected extract, with separate English context, learner help and Cook’s original notes.
+The twelve examples, exercises A, F, C, R and S and the first reading are new. The English in VI.19–21 and the Old English of the second reading are Cook’s.
 
-In tables, 1, 2 and 3 denote person. Nominative, genitive, dative and accusative are written out. Repeated spellings occupy distinct grammatical positions. **Reference** means recognize the stated form or construction; it is not required in independent composition. **Supplied help** remains available while answering the associated task. Preserve written vowel lengths and the distinction between e and ę.
+**Reference** forms are for recognition. Use **supplied help** where it is given. Observe vowel length and distinguish e from ę.
 
 ## 1. Time in a narrative
 
@@ -12,7 +12,7 @@ In tables, 1, 2 and 3 denote person. Nominative, genitive, dative and accusative
 
 <!-- teaching: NEW-U12-GRAM-u12-preterite-anterior -->
 
-A succession of preterites commonly advances the narrative. Temporal clauses, the meanings of the verbs and the surrounding account establish which event is earlier. A clause does not acquire a different inflection simply because English translates it with “had”.
+Successive preterites commonly advance the story.
 
 <!-- example: NEW-U12-EXAMPLE01 -->
 
@@ -20,9 +20,9 @@ Se mann cōm, and hē geseah ðæt hūs.
 
 The man came, and he saw the house.
 
-Cōm and geseah are third singular preterite indicatives. In this account the arrival precedes the seeing.
+Cōm and geseah are third singular preterite indicatives. The man arrives first.
 
-Context: The house was finished before the man’s visit.
+Now suppose that the building was finished before the visit.
 
 <!-- example: NEW-U12-EXAMPLE02 -->
 
@@ -30,9 +30,9 @@ Se mann geseah ðæt hūs ðe his sunu geworhte.
 
 The man saw the house which his son had built.
 
-Geworhte is also a simple preterite indicative. Here the stated context places the son’s building before the man’s seeing. English “had built” makes that relation clear without changing the Old English form.
+Geworhte is also a preterite. The building comes first, though it is mentioned last. English “had built” makes the order clear.
 
-Context: The visit is still expected.
+The visit is still expected.
 
 <!-- example: NEW-U12-EXAMPLE12 -->
 
@@ -40,7 +40,23 @@ Hē cymð.
 
 He will come.
 
-Cymð is present indicative. The context makes the coming future. Do not add willan merely because the English translation contains “will”; willan can retain its meaning “wish; intend”.
+Cymð is present indicative. A present can refer to the future. Willan with an infinitive can express a wish or intention.
+
+### A1
+
+<!-- item: NEW-U12-A01 -->
+
+Translate. Which event comes first? Give the sentence again with one monk.
+
+Ðā munucas cōmon, and hīe gesāwon ðone weall.
+
+### A2
+
+<!-- item: NEW-U12-A02 -->
+
+Translate. Which event comes first here? What tense is geworhton? Tell the same story in two clauses joined by and, in order of occurrence.
+
+Se cyning geseah ðone weall ðe ðā munucas geworhton.
 
 ## 2. Habban with a past participle
 
@@ -48,7 +64,7 @@ Cymð is present indicative. The context makes the coming future. Do not add wil
 
 <!-- teaching: NEW-U12-VOC-HABBAN -->
 
-With a transitive past participle and an accusative object, finite **habban** can present completed action and its result. The auxiliary agrees with the subject. The object is the person or thing affected by the participle. In the following construction the speaker has performed the building, and the completed house is the result.
+With **habban** and the past participle of a transitive verb one can express a completed action. The auxiliary agrees with the subject. The object remains accusative. The past participle of gewyrcean is **geworht**.
 
 <!-- example: NEW-U12-EXAMPLE03 -->
 
@@ -56,7 +72,7 @@ Nū hæbbe ic ðæt hūs geworht.
 
 Now I have built the house.
 
-Context: The building was already complete when the son arrived.
+The son arrived after the work was finished.
 
 <!-- example: NEW-U12-EXAMPLE04 -->
 
@@ -64,11 +80,11 @@ Context: The building was already complete when the son arrived.
 
 When the son came, the man had built the house.
 
-Present hæbbe presents the completed work from the present viewpoint. Past hæfde places the completed work before the stated past arrival. The difference is in the finite auxiliary; geworht remains the selected participle base.
+With hæbbe the work is complete now. With hæfde it was complete at the time of the arrival. In both sentences the subject of habban did the work.
 
 <!-- teaching: NEW-U12-HABBAN-PERFECT-IND -->
 
-**Habban with an object and past participle: complete present and preterite indicative construction**
+**Habban with an object and a past participle. Indicative**
 
 <!-- construction: NEW-U12-HABBAN-PERFECT-IND -->
 
@@ -92,15 +108,35 @@ Present hæbbe presents the completed work from the present viewpoint. Past hæf
 | 2 pl. | You have built the house. | You had built the house. |
 | 3 pl. | They have built the house. | They had built the house. |
 
-This is a table of a construction in the indicative, not a new tense ending. The object ðæt hūs stays accusative even when the subject changes. The six auxiliary forms in each tense were learned earlier.
+Only the auxiliary changes. In all twelve positions ðæt hūs is the accusative object.
 
-Use the bare participle bases **geworht, gierwed, sętt** in the assigned compositions. Old English also has participles agreeing with the object in this construction. A properly evidenced agreeing form is a valid alternative; the bare forms here do not teach a complete participial adjective declension. Nor does this pattern establish every causative use of habban, or its use with every intransitive verb.
+Use the uninflected participles **geworht, gierwed, sętt** in these exercises (§5). A participle may also agree with the object. This pattern gives no general rule for intransitive verbs.
+
+### A3
+
+<!-- item: NEW-U12-A03 -->
+
+Translate. Who did the work? Which sentence answers a question about the present state of the work? Which describes the situation when the king arrived?
+
+Se sunu hæfð ðæt hūs geworht.
+
+Se sunu hæfde ðæt hūs geworht.
+
+### A4
+
+<!-- item: NEW-U12-A04 -->
+
+Translate. Which statement claims that the speakers built the wall? Give that statement with ic. What changes?
+
+Wē habbað ðone weall.
+
+Wē habbað ðone weall geworht.
 
 ## 3. Active clauses, passives, and other uses of be
 
 <!-- teaching: NEW-U12-GRAM-u12-active-passive -->
 
-An active transitive clause names an agent as subject and the affected entity as object. In an agentless passive the affected entity becomes nominative subject, and the active agent is no longer named. Use the already learned passive auxiliary with the selected past participle. Do not add a new expression for a passive agent.
+In an agentless passive the object of the active clause becomes the nominative subject. The agent goes unmentioned.
 
 <!-- example: NEW-U12-EXAMPLE05 -->
 
@@ -108,9 +144,9 @@ Se mann band ðæt hors. Ðæt hors wearð bunden.
 
 The man bound the horse. The horse was bound.
 
-The man is the active subject, and the horse is the active object. In the second clause the horse is the subject. Wearð often presents the event or entrance into a condition; the passive itself does not tell who performed the binding.
+In the first clause the man acts on the horse. In the second the horse is the subject. Wearð commonly presents the action or the change of state.
 
-Context: The context presents the horse in its resulting bound state; wesan does not invariably exclude an event reading.
+Consider the condition of the horse after the binding.
 
 <!-- example: NEW-U12-EXAMPLE06 -->
 
@@ -118,15 +154,15 @@ Context: The context presents the horse in its resulting bound state; wesan does
 
 The horse was bound.
 
-Here wæs presents the resulting condition. This is a contextual contrast: wesan can also occur in accounts of events, and weorðan need not always be translated literally “became”.
+Here wæs describes the result. Wesan can also refer to an event. The distinction depends in part on the context.
 
 <!-- teaching: NEW-U12-GRAM-u12-wesan-intransitive-perfect -->
 
 <!-- teaching: NEW-U12-VOC-WESAN -->
 
-For recognition, **wesan + gewiten**, the past participle of gewītan, can express a completed departure. The subject is the person who departs, not a patient acted on by an unnamed agent.
+**For recognition.** With gewiten, the past participle of intransitive gewītan, wesan can express a completed departure.
 
-Context: In a past account, the man’s departure precedes the next event.
+The next event took place in the man’s absence.
 
 <!-- example: NEW-U12-EXAMPLE07 -->
 
@@ -136,9 +172,9 @@ The man had departed.
 
 <!-- teaching: NEW-U12-GRAM-u12-wesan-present-participle -->
 
-Also recognize **wesan + sittende**, the present participle of sittan. The context can support a continuing activity or state. English may use a simple past or a progressive; the Old English form does not impose a modern English progressive category.
+With sittende, the present participle of sittan, wesan can describe a continuing activity.
 
-Context: The account describes a period during which the man was seated.
+The account describes the man at rest.
 
 <!-- example: NEW-U12-EXAMPLE08 -->
 
@@ -146,15 +182,43 @@ Se mann wæs sittende.
 
 The man sat / was sitting.
 
-These two uses are for recognition in the assigned examples and reading. Do not construct an unrestricted intransitive perfect or progressive system from them.
+The man himself departs or sits. Neither construction is passive. Recognize both in reading.
+
+### A5
+
+<!-- item: NEW-U12-A05 -->
+
+Translate. Give the case of mann each time. Which sentence names the binder? Which passive would you choose to describe the scene an hour later? Why?
+
+Se cyning band ðone mann.
+
+Se mann wearð bunden.
+
+Se mann wæs bunden.
+
+### A6
+
+<!-- item: NEW-U12-A06 -->
+
+Translate. Can this account for the son’s absence? Compare bunden in A5. Who performs each action?
+
+Se sunu wæs gewiten.
+
+### A7
+
+<!-- item: NEW-U12-A07 -->
+
+Translate in two ways. Does the sentence describe the father’s taking a seat? Compare the two participles in A6 and A7.
+
+Se fæder wæs sittende.
 
 ## 4. Time in reported speech
 
 <!-- teaching: NEW-U12-GRAM-u12-reported-sequence -->
 
-A reported statement has its own temporal viewpoint. Ask whether the reported event is simultaneous with the saying, already completed before it, or intended afterward. The earlier reporting subjunctive remains available. A subjunctive does not mean that the report is false, and a past reporting verb does not require mechanical replacement of every dependent tense.
+Compare the time of the reported action with the time of speaking. In these examples the speaker’s words are reported in the subjunctive (Unit 9). The indicative also occurs, particularly when the narrator states a fact.
 
-Context: In each report, the presence is simultaneous with the saying.
+**At the time of speaking.**
 
 <!-- example: NEW-U12-EXAMPLE09 -->
 
@@ -162,9 +226,9 @@ Hē sægð ðæt hē sīe hēr. Hē sægde ðæt hē wǣre hēr.
 
 He says that he is here. He said that he was here.
 
-Sīe is present subjunctive and wǣre preterite subjunctive. Each places the reported presence at the time of its own saying. The past report does not by itself say that the person is absent now.
+Present sīe and preterite wǣre each refer to the time of the corresponding main verb. The second sentence tells us nothing about his whereabouts now.
 
-Context: The building precedes the past saying.
+**Before the time of speaking.**
 
 <!-- example: NEW-U12-EXAMPLE10 -->
 
@@ -172,9 +236,9 @@ Hē sægde ðæt hē ðæt hūs geworht hæfde.
 
 He said that he had built the house.
 
-In this assigned report, hæfde is preterite subjunctive singular. It has the same spelling as first and third singular indicative hæfde. The reported-statement construction determines the mood; the spelling alone does not. Geworht with hæfde places the building before the past saying. The complete table in §2 remains labelled indicative.
+Read hæfde here as third singular preterite subjunctive. The indicative in §2 has the same spelling in the first and third singular. Neither the spelling nor the mere fact of a report settles the mood. Geworht hæfde places the building before the saying.
 
-Context: The speaker reports an intention; the sentence does not establish whether the arrival occurred.
+**After the time of speaking.**
 
 <!-- example: NEW-U12-EXAMPLE11 -->
 
@@ -182,7 +246,43 @@ Hē sægde ðæt hē wolde cuman.
 
 He said that he intended to come.
 
-Wolde with a plain infinitive reports a wish or intention viewed from the past. The intended coming is later than that intention. The sentence does not assert that the coming took place. This is the use of willan required here, not a general future auxiliary.
+Wolde with the infinitive gives the intention. The coming was still in prospect. Whether he came we do not know. Here too we read a subjunctive whose singular form coincides with the indicative.
+
+### A8
+
+<!-- item: NEW-U12-A08 -->
+
+Translate. Name the tense and mood of each verb. The first report is made now, the second was made yesterday. To what time does each refer?
+
+Hēo sægð ðæt hēo sīe hēr.
+
+Hēo sægde ðæt hēo wǣre hēr.
+
+### A9
+
+<!-- item: NEW-U12-A09 -->
+
+Translate and put the events in order. Make one man report his own work, keeping the reporting subjunctive. What evidence for the mood is lost?
+
+Ðā męnn sægdon ðæt hīe ðone weall geworht hæfden.
+
+### A10
+
+<!-- item: NEW-U12-A10 -->
+
+Translate. Could the speaker have remained at home? Which words would justify your answer?
+
+Hēo sægde ðæt hēo wolde faran.
+
+### A11
+
+<!-- item: NEW-U12-A11 -->
+
+The visitors are expected tomorrow. Translate the first sentence in that setting and the second as an expression of desire. Which verb accounts for each English rendering?
+
+Hīe cumað.
+
+Hīe willað cuman.
 
 ## 5. Verb systems and their uses
 
@@ -213,7 +313,7 @@ In the ordinary strong pattern, present singular endings are -e, -st, -ð and th
 
 <!-- teaching: NEW-U12-VOC-GEHATAN -->
 
-**gehātan: promise.** Gehātan takes the accusative thing promised and, when stated, a dative recipient. Learn hā- in the present beside hǣt- in second/third singular and hēt- in the preterite. The prefix ge- remains. No additional calling or commanding sense is assigned.
+**gehātan: promise.** Gehātan takes the accusative thing promised and, when stated, a dative recipient. Learn hāt- in the present first singular and plural, hǣt- in the second and third singular, and hēt- in the preterite. The prefix ge- remains. No additional calling or commanding sense is assigned.
 
 <!-- teaching: NEW-U12-PAR-gehatan-IND -->
 
@@ -618,11 +718,11 @@ Use the plain infinitive after the assigned modal: ādrīfan after ability expre
 
 <!-- teaching: NEW-U12-WEAK-NOMINALS -->
 
-The complete patterns below give nominative, genitive, dative and accusative in both numbers. Where another noun uses the same pattern, its diagnostic row gives the headword, stem and distinguishing forms. The substitution instruction applies to **every corresponding case and number**, not merely to the examples in that row. Use the separate headword where expressly stated. Nouns keep their lexical gender.
+Each noun has a stem and three diagnostic forms. To decline a noun like another, substitute its stem in every case of both numbers. Keep the ending of the model, including the absence of an ending.
 
-**Vowel change and syncope.** Fōt uses fēt in its selected dative singular and nominative/accusative plural. Fēond selects fēonde in the dative singular and fīend in the nominative/accusative plural; its genitive plural is fēonda. In ēðel, sāwol and wǣpen the medial vowel is absent from the ending-bearing stem: ēðl-, sāwl-, wǣpn-. Hærfest and pęning retain their medial vowel; the ordinary syncope rule requires a short second syllable.
+**Vowel change and syncope.** Compare fōt with fēt and fēond with fīend. Notice the different datives singular and the genitives plural. Before endings, ēðel, sāwol and wǣpen lose the medial vowel (ēðl-, sāwl-, wǣpn-). Hærfest and pęning retain it.
 
-**Weak nouns.** Andwlita and sǣdtīma use the weak masculine pattern. Fǣmne and heorte use the weak feminine pattern, with fǣmn- and heort- before endings. The abstract suffix in gehīersumnes has -ness- before an ending. Gehīersumnes and ręst are productive in their assigned singular abstract meanings; their plural forms are **reference only**, without a new count-plural sense.
+**Weak nouns.** Andwlita and sǣdtīma are weak masculines, fǣmne and heorte weak feminines. In gehīersumnes the suffix becomes -ness- before an ending. The plurals of gehīersumnes and ręst are for reference only.
 
 <!-- teaching: NEW-U12-VOC-BRYCG -->
 
@@ -757,7 +857,7 @@ The selected ordinary stem is hęr-. Cook also allows **hęrg-** or **hęrig-** 
 | --- | --- | --- |
 | sciphęres | sciphęre | sciphęras |
 
-Use the complete **hęre; masculine noun** table. In every corresponding cell replace initial **hęr-** with **sciphęr-**, retaining the whole printed ending and the same case and number. An empty ending remains empty.
+Decline like **hęre**, substituting **sciphęr-** for **hęr-** throughout.
 
 The same alternatives occur in the compound: sciphęrg-/sciphęrig- before singular endings and sciphęrg-/sciphęrig-/sciphęrige- before plural endings. The selected complete model remains sciphęr- + the hęre endings.
 
@@ -821,7 +921,7 @@ Accepted alternatives are **fīend** in the dative singular and **fēond** or **
 | --- | --- | --- |
 | sǣdtīman | sǣdtīman | sǣdtīman |
 
-Use the complete **andwlita; masculine noun** table. In every corresponding cell replace initial **andwlit-** with **sǣdtīm-**, retaining the whole printed ending and the same case and number. An empty ending remains empty.
+Decline like **andwlita**, substituting **sǣdtīm-** for **andwlit-** throughout.
 
 <!-- teaching: NEW-U12-VOC-WAEPEN -->
 
@@ -860,7 +960,7 @@ The selected nominative/accusative plural is **wǣpnu**. Cook also records **wǣ
 | --- | --- | --- |
 | wulfes | wulfe | wulfas |
 
-Use the complete **hærfest; masculine noun** table. In every corresponding cell replace initial **hærfest-** with **wulf-**, retaining the whole printed ending and the same case and number. An empty ending remains empty.
+Decline like **hærfest**, substituting **wulf-** for **hærfest-** throughout.
 
 <!-- teaching: NEW-U12-VOC-GEMAERE -->
 
@@ -897,7 +997,7 @@ Use the complete **hærfest; masculine noun** table. In every corresponding cell
 | --- | --- | --- |
 | pęninges | pęninge | pęningas |
 
-Use the complete **hærfest; masculine noun** table. In every corresponding cell replace initial **hærfest-** with **pęning-**, retaining the whole printed ending and the same case and number. An empty ending remains empty.
+Decline like **hærfest**, substituting **pęning-** for **hærfest-** throughout.
 
 <!-- teaching: NEW-U12-VOC-MUTH -->
 
@@ -911,7 +1011,7 @@ Use the complete **hærfest; masculine noun** table. In every corresponding cell
 | --- | --- | --- |
 | mūðes | mūðe | mūðas |
 
-Use the complete **hærfest; masculine noun** table. In every corresponding cell replace initial **hærfest-** with **mūð-**, retaining the whole printed ending and the same case and number. An empty ending remains empty.
+Decline like **hærfest**, substituting **mūð-** for **hærfest-** throughout.
 
 <!-- teaching: NEW-U12-VOC-FAEMNE -->
 
@@ -948,7 +1048,7 @@ Use the complete **hærfest; masculine noun** table. In every corresponding cell
 | --- | --- | --- |
 | stānwealles | stānwealle | stānweallas |
 
-Use the complete **hærfest; masculine noun** table. In every corresponding cell replace initial **hærfest-** with **stānweall-**, retaining the whole printed ending and the same case and number. An empty ending remains empty.
+Decline like **hærfest**, substituting **stānweall-** for **hærfest-** throughout.
 
 <!-- teaching: NEW-U12-VOC-LAND -->
 
@@ -1033,7 +1133,7 @@ Accepted dative singular **fōte** and occasional nominative/accusative plural *
 | --- | --- | --- |
 | heortan | heortan | heortan |
 
-Use the complete **fǣmne; feminine noun** table. In every corresponding cell replace initial **fǣmn-** with **heort-**, retaining the whole printed ending and the same case and number. An empty ending remains empty.
+Decline like **fǣmne**, substituting **heort-** for **fǣmn-** throughout.
 
 <!-- teaching: NEW-U12-VOC-REST -->
 
@@ -1047,7 +1147,7 @@ Use the complete **fǣmne; feminine noun** table. In every corresponding cell re
 | --- | --- | --- |
 | ręste | ręste | ręsta |
 
-Use the complete **brycg; feminine noun** table. In every corresponding cell replace initial **brycg-** with **ręst-**, retaining the whole printed ending and the same case and number. An empty ending remains empty.
+Decline like **brycg**, substituting **ręst-** for **brycg-** throughout.
 
 All derived plural forms of ręst are **reference only**. The assigned productive sense is singular “rest; repose”, supported by Cook VI.21.9. It is not restricted to the vocabulary’s separate “couch; bed” gloss.
 
@@ -1082,7 +1182,7 @@ Cook also gives the citation form **sāwl**. The selected headword is sāwol; en
 
 An ordinary positive predicate adjective is strong and nominative, agreeing with its subject. An attributive adjective is weak after the article or demonstrative, strong in the ordinary bare phrase. Agree with the noun, not with the possessor. In direct address the noun has its nominative shape and an accompanying adjective is weak.
 
-Brād, beald, earg, ēaðmōd and mildheort use the complete long strong model and the weak model. Ēadig and the adjective īsern use the selected disyllabic short-model endings. Each model below contains all three genders in both numbers. Distinct instrumental singular cells are **reference only**.
+In each declension substitute the indicated stem in all three genders and both numbers. Keep every ending of the model. A form without an ending remains without one. The distinct instrumental singular forms are for reference.
 
 <!-- teaching: NEW-U12-VOC-BRAD -->
 
@@ -1144,9 +1244,7 @@ Brād, beald, earg, ēaðmōd and mildheort use the complete long strong model a
 
 **beald** (adjective): bold; brave. Diagnostic stem: **beald**.
 
-Use the complete **brād; strong adjective** table. In every corresponding cell replace initial **brād-** with **beald-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
-
-Use the complete **brād; weak adjective** table. In every corresponding cell replace initial **brād-** with **beald-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
+Both strong and weak like **brād**. Substitute **beald-** for **brād-** throughout.
 
 <!-- teaching: NEW-U12-VOC-EARG -->
 
@@ -1158,9 +1256,7 @@ Use the complete **brād; weak adjective** table. In every corresponding cell re
 
 **earg** (adjective): cowardly. Diagnostic stem: **earg**.
 
-Use the complete **brād; strong adjective** table. In every corresponding cell replace initial **brād-** with **earg-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
-
-Use the complete **brād; weak adjective** table. In every corresponding cell replace initial **brād-** with **earg-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
+Both strong and weak like **brād**. Substitute **earg-** for **brād-** throughout.
 
 <!-- teaching: NEW-U12-VOC-EADMOD -->
 
@@ -1172,9 +1268,7 @@ Use the complete **brād; weak adjective** table. In every corresponding cell re
 
 **ēaðmōd** (adjective): lowly; humble. Diagnostic stem: **ēaðmōd**.
 
-Use the complete **brād; strong adjective** table. In every corresponding cell replace initial **brād-** with **ēaðmōd-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
-
-Use the complete **brād; weak adjective** table. In every corresponding cell replace initial **brād-** with **ēaðmōd-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
+Both strong and weak like **brād**. Substitute **ēaðmōd-** for **brād-** throughout.
 
 <!-- teaching: NEW-U12-VOC-EADIG -->
 
@@ -1238,9 +1332,7 @@ The selected table retains i throughout. Cook also permits syncope before vowel 
 
 **mildheort** (adjective): merciful; compassionate. Diagnostic stem: **mildheort**.
 
-Use the complete **brād; strong adjective** table. In every corresponding cell replace initial **brād-** with **mildheort-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
-
-Use the complete **brād; weak adjective** table. In every corresponding cell replace initial **brād-** with **mildheort-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
+Both strong and weak like **brād**. Substitute **mildheort-** for **brād-** throughout.
 
 <!-- teaching: NEW-U12-VOC-ISERN-ADJECTIVE -->
 
@@ -1252,9 +1344,7 @@ Use the complete **brād; weak adjective** table. In every corresponding cell re
 
 **īsern** (adjective): made of iron. Diagnostic stem: **īsern**.
 
-Use the complete **ēadig; strong adjective** table. In every corresponding cell replace initial **ēadig-** with **īsern-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
-
-Use the complete **ēadig; weak adjective** table. In every corresponding cell replace initial **ēadig-** with **īsern-**, retaining the whole printed ending and the same case, number, gender and declension. An empty ending remains empty.
+Both strong and weak like **ēadig**. Substitute **īsern-** for **ēadig-** throughout.
 
 This **īsern** means “made of iron” and agrees as an adjective. It is distinct from the already learned noun meaning iron. Retain its medial e in the selected forms.
 
@@ -1308,7 +1398,7 @@ With **gemētan**, the thing found is accusative. In the assigned expression abo
 
 <!-- teaching: NEW-U12-VOC-GESEON -->
 
-The earlier **geswīcan + genitive** expresses ceasing from an activity or rule. Also use geswīcan **without an expressed object** when seedtime and harvest cease or fail. **Slēan** can mean kill or slay, with an accusative person; this adds a lethal sense to strike/smite. **Gesēon** can stand without an expressed object in the assigned personification of the sea. Keep the earlier selected masculine gender of **sǣ** when choosing its pronoun.
+Use **geswīcan** with the genitive for ceasing from an activity. Used alone it can mean “fail.” **Slēan** with an accusative person can mean “kill, slay.” In VI.20.2 **gesēon** has no object. The personified **sǣ**, “sea,” is masculine.
 
 ### Prepositions and the meanings of their phrases
 
@@ -1390,199 +1480,99 @@ A single **swā + noun phrase** can instead compare the persons sent with sheep:
 
 In the assigned **nǣfre … ne** construction, nǣfre and the negative finite clause reinforce one negative meaning. Place ne before the finite verb. **Nǣfre mā** means “never more; never again”. Do not cancel the two negatives as though they made an affirmative. Some verbs have contracted negative forms; nis, nāh and the required nolde remain visibly supplied below. This introduces the stated expressions only, not an entire family of negative pronouns or negative paradigms.
 
-## 9. Practice
+## 9. Forms and composition
 
-Work through the form exercises before the analyses and compositions. Use the complete printed systems, preserving quantity and stem changes. In analysis, state both the form and its function: a shared spelling alone may not decide mood, case or person. Reference constructions may be analyzed with their explanation in view.
+In F give both numbers and all persons or cases requested. Translate the English sentences in C into Old English.
 
-### F01
+### F1
 
 <!-- item: NEW-U12-F01 -->
 
-Give the complete nominative, genitive, dative and accusative singular and plural of fōt. Explain the vowel alternation.
+Decline fōt and explain the vowel change. Translate “on the foot” and “on the feet” of a mark already there.
 
-### F02
+### F2
 
 <!-- item: NEW-U12-F02 -->
 
-Give the complete nominative, genitive, dative and accusative singular and plural of brycg and hęre, using the selected tables. Explain the differing stems before endings.
+Decline brycg and hęre. Explain the stems. Translate “The army saw the bridge.” Then make both nouns plural.
 
-### F03
+### F3
 
 <!-- item: NEW-U12-F03 -->
 
-Give the complete present and preterite indicative of flēon and grētan: all three persons in both numbers for each tense.
+Give the complete present and preterite indicative of flēon and grētan. Translate “The king fled” and “The kings fled.”
 
-### F04
+### F4
 
 <!-- item: NEW-U12-F04 -->
 
-For gemētan, ādrīfan, geopenian and cȳðan, give the present indicative second and third singular, the preterite second singular and the preterite third plural. Explain the stem and ending choices.
+For gemētan, ādrīfan, geopenian and cȳðan give the second and third singular present, second singular past and third plural past indicative. Explain the stems and endings. Translate “They expelled him.”
 
-### F05
+### F5
 
 <!-- item: NEW-U12-F05 -->
 
-Give the singular and plural commands of flēon, ādrīfan, gemētan and geopenian.
+Give both commands of flēon, ādrīfan, gemētan and geopenian. Order one man to expel them, then several men to expel him.
 
-### F06
+### F6
 
 <!-- item: NEW-U12-F06 -->
 
 Give all six person-and-number forms of the present indicative of habban with ðæt hūs geworht, then all six preterite indicative forms with the same words. Label the finite auxiliary and the unchanged past participle.
 
-### F07
+### F7
 
 <!-- item: NEW-U12-F07 -->
 
 Give the base present and past participles of gierwan, sęttan and gewyrcean. Explain which base is used in the habban construction.
 
-### A01
-
-<!-- item: NEW-U12-A01 -->
-
-Translate and put the two narrated events in order. Identify the finite verb in each clause.
-
-Se mann cōm, and hē geseah ðæt hūs.
-
-### A02
-
-<!-- item: NEW-U12-A02 -->
-
-The house was finished before the visit. Translate, preserving that order of events. Identify the morphological tense of geworhte and explain why English may use had built.
-
-Se mann geseah ðæt hūs ðe his sunu geworhte.
-
-### A03
-
-<!-- item: NEW-U12-A03 -->
-
-The speaker is describing completed building work that they performed. Translate both sentences. Identify the builder, the object, the finite auxiliary and the past participle. Explain the difference between the two temporal viewpoints.
-
-Ic hæbbe ðæt hūs geworht.
-
-Ic hæfde ðæt hūs geworht.
-
-### A04
-
-<!-- item: NEW-U12-A04 -->
-
-In the second sentence, the speaker has just finished building the house. Translate both sentences. What work does habban do in each, and what additional information is introduced by geworht?
-
-Ic hæbbe ðæt hūs.
-
-Ic hæbbe ðæt hūs geworht.
-
-### A05
-
-<!-- item: NEW-U12-A05 -->
-
-Translate all three sentences. Identify their subjects and the horse’s role. Which sentence names the binder? Explain the usual event/state distinction without treating it as an absolute rule.
-
-Se mann band ðæt hors.
-
-Ðæt hors wearð bunden.
-
-Ðæt hors wæs bunden.
-
-### A06
-
-<!-- item: NEW-U12-A06 -->
-
-Translate. Identify the finite verb and the intransitive past participle. Explain why the man is not the object of an unnamed person’s action.
-
-Se mann wæs gewiten.
-
-### A07
-
-<!-- item: NEW-U12-A07 -->
-
-Translate, giving a simple-past rendering and a contextually possible English progressive. Identify the two verb forms and explain why the English construction is not imposed by form alone.
-
-Se mann wæs sittende.
-
-### A08
-
-<!-- item: NEW-U12-A08 -->
-
-Translate both reports. In each, the reported presence is simultaneous with the saying. Identify the main-clause tense and dependent mood; explain which moment the reported presence is related to.
-
-Hē sægð ðæt hē sīe hēr.
-
-Hē sægde ðæt hē wǣre hēr.
-
-### A09
-
-<!-- item: NEW-U12-A09 -->
-
-Translate. In this report the building precedes the saying. Identify the finite verbs, the participle and the object, and explain how the temporal relation is expressed.
-
-Hē sægde ðæt hē ðæt hūs geworht hæfde.
-
-### A10
-
-<!-- item: NEW-U12-A10 -->
-
-Translate as a report of intention. Which action is intended, and does the sentence assert that the intended action took place?
-
-Hē sægde ðæt hē wolde cuman.
-
-### A11
-
-<!-- item: NEW-U12-A11 -->
-
-The visit is still expected. Translate the first sentence in that setting. Translate the second as a statement of desire, and explain why English will does not always call for willan.
-
-Hē cymð.
-
-Hē wille cuman.
-
-### C01
+### C1
 
 <!-- item: NEW-U12-C01 -->
 
-Translate: We have built the house. Use present habban with the selected past participle.
+We have built the bridge. Use habban with a participle.
 
-### C02
+### C2
 
 <!-- item: NEW-U12-C02 -->
 
-Translate: They had built the house. The building is earlier than another past event; use preterite habban with the selected past participle.
+They had built the houses. The work was finished before we arrived. Translate the first sentence using habban and a participle.
 
-### C03
+### C3
 
 <!-- item: NEW-U12-C03 -->
 
-Translate: The men bound the horse. Then express the horse’s binding as an agentless passive, using preterite weorðan.
+The man bound the horses. Give the active clause, then report the event without naming the man. Use weorðan.
 
-### C04
+### C4
 
 <!-- item: NEW-U12-C04 -->
 
-Translate: The monk says that he is here. Use the subjunctive to present his report. Then put the saying in the past, keeping his presence simultaneous with that past saying.
+The monks say that they are here. Use the reporting subjunctive. Put the saying in the past, keeping the presence simultaneous.
 
-### C05
+### C5
 
 <!-- item: NEW-U12-C05 -->
 
-Translate: He said that he had built the house. Use the reporting subjunctive and preterite habban with the selected past participle.
+The monks said that they had prepared the food. Use habban and the reporting subjunctive.
 
-### C06
+### C6
 
 <!-- item: NEW-U12-C06 -->
 
-Translate: He said that he intended to come. Use willan with the infinitive; do not assert that he actually came.
+The monks said that they intended to come. Use the reporting subjunctive of willan. What do we know of their arrival?
 
-### C07
+### C7
 
 <!-- item: NEW-U12-C07 -->
 
-Address one person: Prepare the food. Then translate the reply: I have prepared the food. Use gierwan in both.
+Tell one person to prepare the food. Give the reply “I have prepared the food.” Use gierwan in both sentences.
 
-### C08
+### C8
 
 <!-- item: NEW-U12-C08 -->
 
-Translate: The bridge was built. Then a man came. Use an agentless passive with wesan for the completed bridge, followed by a simple preterite for the arrival.
+The bridge was built. It was four feet wide. Then a man came and sat on the bridge for two days. Describe the finished bridge with wesan. Explain the cases of “feet” and “days.”
 
 ## 10. Cook, Group VI: Exercises 19–21
 
@@ -1600,7 +1590,7 @@ Use the taught vocabulary and the stated constructions. A valid alternative may 
 
 At length the king ceased to bear rule.
 
-Direction: Use geswīcan with a genitive for ceasing from rule.
+**Direction.** Use geswīcan with a genitive for ceasing from rule.
 
 <!-- teaching: NEW-U12-REUSED-U12-COOK-HELP-19-01 -->
 
@@ -1614,7 +1604,7 @@ Direction: Use geswīcan with a genitive for ceasing from rule.
 
 He had the kingdom forty years.
 
-Direction: Distinguish possessing the kingdom from the new perfect construction.
+**Direction.** Distinguish possessing the kingdom from the new perfect construction.
 
 <!-- teaching: NEW-U12-GRAM-U12-COOK-CONSTRUCTION-19-02 -->
 
@@ -1626,7 +1616,7 @@ Direction: Distinguish possessing the kingdom from the new perfect construction.
 
 When were the bridges built?
 
-Direction: Use a past agentless passive, with the bridges as subject.
+**Direction.** Use a past agentless passive, with the bridges as subject.
 
 ### 19.4
 
@@ -1634,7 +1624,7 @@ Direction: Use a past agentless passive, with the bridges as subject.
 
 To-day thou shalt be with me.
 
-Direction: Use a taught form of be in its future context.
+**Direction.** Use a taught form of be in its future context.
 
 ### 19.5
 
@@ -1642,11 +1632,11 @@ Direction: Use a taught form of be in its future context.
 
 What (om. did) the Romans build (pret.) in Britain?
 
-Direction: Keep the explicit preterite requirement.
+**Direction.** Keep the explicit preterite requirement.
 
 <!-- teaching: NEW-U12-GRAM-U12-COOK-CONSTRUCTION-19-05 -->
 
-**Supplied help.** Rōmane, Romans, is the supplied nominative plural; on Breotone, in Britain, supplies the place-name dative. Retain the preterite target.
+**Supplied help.** Romane, Romans, is the supplied nominative plural; on Breotone, in Britain, supplies the place-name dative. Retain the preterite target.
 
 ### 19.6
 
@@ -1654,7 +1644,7 @@ Direction: Keep the explicit preterite requirement.
 
 I send my angel before (beforan, 166) thy face.
 
-Direction: Preserve the original face wording and the specified beforan phrase.
+**Direction.** Preserve the original face wording and the specified beforan phrase.
 
 ### 19.7
 
@@ -1662,7 +1652,7 @@ Direction: Preserve the original face wording and the specified beforan phrase.
 
 Come (sing.), and bring those letters that you wrote.
 
-Direction: Treat you in the relative clause as the single person addressed by the commands.
+**Direction.** Treat you in the relative clause as the single person addressed by the commands.
 
 ### 19.8
 
@@ -1670,7 +1660,7 @@ Direction: Treat you in the relative clause as the single person addressed by th
 
 I promise you obedience, if you help (196. d) me.
 
-Direction: Cook §196.d calls for the selected subjunctive in the if-clause. Keep singular or plural you consistent.
+**Direction.** Use the subjunctive in the condition. Keep the number of “you” throughout.
 
 ### 19.9
 
@@ -1678,7 +1668,7 @@ Direction: Cook §196.d calls for the selected subjunctive in the if-clause. Kee
 
 Send me (om. a) large army.
 
-Direction: Address one person; distinguish the thing sent from its recipient.
+**Direction.** Address one person; distinguish the thing sent from its recipient.
 
 ### 19.10
 
@@ -1686,7 +1676,7 @@ Direction: Address one person; distinguish the thing sent from its recipient.
 
 I fight with my enemies.
 
-Direction: Retain the earlier selected feohtan wið + accusative opponent construction.
+**Direction.** Retain the earlier selected feohtan wið + accusative opponent construction.
 
 ### 19.11
 
@@ -1694,7 +1684,7 @@ Direction: Retain the earlier selected feohtan wið + accusative opponent constr
 
 Expel your foes.
 
-Direction: Address more than one person and make the possessive agree with the foes.
+**Direction.** Address more than one person and make the possessive agree with the foes.
 
 ### 19.12
 
@@ -1702,7 +1692,7 @@ Direction: Address more than one person and make the possessive agree with the f
 
 The soldiers went home.
 
-Direction: Use the directional adverb home without adding a preposition.
+**Direction.** Use the directional adverb home without adding a preposition.
 
 ### 19.13
 
@@ -1710,7 +1700,7 @@ Direction: Use the directional adverb home without adding a preposition.
 
 He will come with (om. a) fleet.
 
-Direction: Express future reference without treating willan as compulsory.
+**Direction.** Express future reference without treating willan as compulsory.
 
 ### 19.14
 
@@ -1718,7 +1708,7 @@ Direction: Express future reference without treating willan as compulsory.
 
 Slay (sing.) all that you find (gemētan).
 
-Direction: Address one person. For this target use all those who with a relative clause.
+**Direction.** Address one person. For this target use all those who with a relative clause.
 
 ### 19.15
 
@@ -1726,7 +1716,7 @@ Direction: Address one person. For this target use all those who with a relative
 
 The harvest is rich in fruits.
 
-Direction: Use the rich-in construction taught in §8.
+**Direction.** Use the rich-in construction taught in §8.
 
 ### 19.16
 
@@ -1734,7 +1724,7 @@ Direction: Use the rich-in construction taught in §8.
 
 Seedtime and harvest never shall fail (geswīcan).
 
-Direction: Use objectless geswīcan, the plural subject, and the taught never construction.
+**Direction.** Use objectless geswīcan, the plural subject, and the taught never construction.
 
 ### 19.17
 
@@ -1742,7 +1732,7 @@ Direction: Use objectless geswīcan, the plural subject, and the taught never co
 
 The year has four seasons.
 
-Direction: Use ordinary possession, not an auxiliary perfect.
+**Direction.** Use ordinary possession, not an auxiliary perfect.
 
 ### Exercise 20 — printed p. 10 / PDF p. 18
 
@@ -1752,7 +1742,7 @@ Direction: Use ordinary possession, not an auxiliary perfect.
 
 The earth is (om. the) Lord’s.
 
-Direction: Use a genitive possessor after be.
+**Direction.** Use a genitive possessor after be.
 
 ### 20.2
 
@@ -1760,7 +1750,7 @@ Direction: Use a genitive possessor after be.
 
 The sea saw, and it fled.
 
-Direction: Retain the selected masculine gender of sǣ and the objectless seeing sense.
+**Direction.** Retain the selected masculine gender of sǣ and the objectless seeing sense.
 
 ### 20.3
 
@@ -1768,7 +1758,7 @@ Direction: Retain the selected masculine gender of sǣ and the objectless seeing
 
 He shall flee the iron weapon.
 
-Direction: The thing avoided is accusative; distinguish the adjective iron from the noun.
+**Direction.** The thing avoided is accusative; distinguish the adjective iron from the noun.
 
 ### 20.4
 
@@ -1776,7 +1766,7 @@ Direction: The thing avoided is accusative; distinguish the adjective iron from 
 
 He that (sē ðe) is not (om. the) shepherd, and owns not (127) the sheep, when he sees the wolf, then flees he, and abandons the sheep, and the wolf seizes the sheep.
 
-Direction: Translate the whole relative–temporal–main-clause sequence and preserve its changing subjects.
+**Direction.** Translate the whole relative–temporal–main-clause sequence and preserve its changing subjects.
 
 <!-- teaching: NEW-U12-GRAM-U12-COOK-CONSTRUCTION-20-04 -->
 
@@ -1796,7 +1786,7 @@ Direction: Translate the whole relative–temporal–main-clause sequence and pr
 
 The day is thine, the night also is thine; thou hast prepared the sun and the moon; thou hast set the borders of the earth; thou hast made summer and winter.
 
-Direction: Use agreeing possessive predicates, then habban with the selected past participle for each completed action.
+**Direction.** Use agreeing possessive predicates, then habban with the selected past participle for each completed action.
 
 ### 20.6
 
@@ -1804,7 +1794,7 @@ Direction: Use agreeing possessive predicates, then habban with the selected pas
 
 Let us build these cities, and make about (ābūtan, 172) them walls, and towers, and gates, while the land is yet (gīet) before us.
 
-Direction: Use first-plural subjunctive exhortations with gewyrcean for both building clauses, the specified ābūtan phrase, and the factual while-clause.
+**Direction.** Use first-plural subjunctive exhortations with gewyrcean for both building clauses, the specified ābūtan phrase, and the factual while-clause.
 
 ### 20.7
 
@@ -1812,7 +1802,7 @@ Direction: Use first-plural subjunctive exhortations with gewyrcean for both bui
 
 These nations are more than I; how can I expel them?
 
-Direction: Use indeclinable quantitative mā and magan with the plain infinitive of expel.
+**Direction.** Use indeclinable quantitative mā and magan with the plain infinitive of expel.
 
 ### 20.8
 
@@ -1820,11 +1810,11 @@ Direction: Use indeclinable quantitative mā and magan with the plain infinitive
 
 Go to the sea, and cast a fishhook, and take the first (ǣrest) fish, and open (geopenian) his mouth (mūð, 43).
 
-Direction: Keep all the commands singular and preserve the fish’s masculine reference.
+**Direction.** Keep all the commands singular and preserve the fish’s masculine reference.
 
 <!-- teaching: NEW-U12-GRAM-U12-COOK-CONSTRUCTION-20-08 -->
 
-**Supplied help.** Cook prints first (ǣrest). Treat this as a lexical hint: use the previously taught ordinal ǣresta and the needed agreeing form ǣrestan in ðone ǣrestan fisc. The uninflected printed hint is preserved in the prompt.
+**Supplied help.** Cook’s ǣrest gives the sense “first.” Use the ordinal ǣresta and decide its ending from the article and the noun.
 
 ### 20.9
 
@@ -1832,7 +1822,7 @@ Direction: Keep all the commands singular and preserve the fish’s masculine re
 
 Thou wilt find a penny; take that, and give (sęllan) for me and for thee.
 
-Direction: Keep the penny masculine; use for + dative in both beneficiary phrases.
+**Direction.** Keep the penny masculine; use for + dative in both beneficiary phrases.
 
 ### Exercise 21 — printed pp. 10–11 / PDF pp. 18–19
 
@@ -1842,7 +1832,7 @@ Direction: Keep the penny masculine; use for + dative in both beneficiary phrase
 
 Then said he, She is not dead.
 
-Direction: Retain the past report and the present state in direct speech.
+**Direction.** Retain the past report and the present state in direct speech.
 
 **Supplied help.** Reuse the supplied contraction nis, is not, for the negative be-clause. This local form does not teach the full negative verb system.
 
@@ -1852,7 +1842,7 @@ Direction: Retain the past report and the present state in direct speech.
 
 Then took he her hand, and said, Maiden, arise.
 
-Direction: Preserve the feminine possessor and address the maiden with the singular command of rīsan.
+**Direction.** Preserve the feminine possessor and address the maiden with the singular command of rīsan.
 
 ### 21.3
 
@@ -1860,11 +1850,11 @@ Direction: Preserve the feminine possessor and address the maiden with the singu
 
 The stone wall is seven feet broad, and twenty feet high.
 
-Direction: Use both genitive measure phrases and adjectives agreeing with the wall.
+**Direction.** Use both genitive measure phrases and adjectives agreeing with the wall.
 
 <!-- teaching: NEW-U12-GRAM-U12-COOK-CONSTRUCTION-21-03 -->
 
-**Supplied help.** Twēntig means twenty. Use the supplied measure phrase twēntig fōta; the newly taught genitive of extent also governs seofon fōta.
+**Supplied help.** Twēntig means “twenty.” Use twēntig fōta for “twenty feet.” Compare the other measure in this sentence.
 
 ### 21.4
 
@@ -1872,7 +1862,7 @@ Direction: Use both genitive measure phrases and adjectives agreeing with the wa
 
 I took leave of her (acc.), and announced (om. to) her that I never more would visit her.
 
-Direction: Use grētan, cȳðan and an intended later genēosian with willan. Use the reporting subjunctive; do not assert that a visit occurred.
+**Direction.** Use grētan, cȳðan and an intended later genēosian with willan. Use the reporting subjunctive; do not assert that a visit occurred.
 
 <!-- teaching: NEW-U12-GRAM-U12-COOK-CONSTRUCTION-21-04 -->
 
@@ -1884,7 +1874,7 @@ Direction: Use grētan, cȳðan and an intended later genēosian with willan. Us
 
 The righteous (om. ones) are as bold as (om. a) lion.
 
-Direction: Use the weak adjective with an article for the righteous people, and separated swā … adjective … swā.
+**Direction.** Use the weak adjective with an article for the righteous people, and separated swā … adjective … swā.
 
 <!-- teaching: NEW-U12-GRAM-U12-COOK-CONSTRUCTION-21-05 -->
 
@@ -1896,7 +1886,7 @@ Direction: Use the weak adjective with an article for the righteous people, and 
 
 The Britons were cowardly.
 
-Direction: Make the predicate adjective plural.
+**Direction.** Make the predicate adjective plural.
 
 <!-- teaching: NEW-U12-GRAM-U12-COOK-CONSTRUCTION-21-06 -->
 
@@ -1908,15 +1898,15 @@ Direction: Make the predicate adjective plural.
 
 Come hither, fair maiden.
 
-Direction: Use the weak adjective in singular direct address.
+**Direction.** Use the weak adjective in singular direct address.
 
 ### 21.8
 
 <!-- item: EX-VI-21-08 -->
 
-Happy is that people whose God is the Lord.
+Happy is that people, whose God is the Lord.
 
-Direction: Distinguish the case of the antecedent people from the genitive function of whose.
+**Direction.** Distinguish the case of the antecedent people from the genitive function of whose.
 
 ### 21.9
 
@@ -1924,7 +1914,7 @@ Direction: Distinguish the case of the antecedent people from the genitive funct
 
 Learn of (æt) me, for I am merciful and lowly (ēaðmōd) in heart, and ye shall find (gemētan) rest (ręst, 51. b) (om. unto) your souls.
 
-Direction: Address more than one person. Use the supplied original æt hint, on + dative for respect, and dative beneficiaries after finding rest.
+**Direction.** Address more than one person. Use the supplied original æt hint, on + dative for respect, and dative beneficiaries after finding rest.
 
 ### 21.10
 
@@ -1932,7 +1922,7 @@ Direction: Address more than one person. Use the supplied original æt hint, on 
 
 Now I send you as sheep among (gemang, 172) wolves.
 
-Direction: Use the single-swā nominal comparison and the selected gemang + accusative phrase.
+**Direction.** Use the single-swā nominal comparison and the selected gemang + accusative phrase.
 
 ### 21.11
 
@@ -1940,7 +1930,7 @@ Direction: Use the single-swā nominal comparison and the selected gemang + accu
 
 When they pursue (ēhtan) you in this city, flee into (on) (om. an)other.
 
-Direction: Use the selected accusative person pursued, dative location, and plural flight command.
+**Direction.** Use the selected accusative person pursued, dative location, and plural flight command.
 
 <!-- teaching: NEW-U12-GRAM-U12-COOK-CONSTRUCTION-21-11 -->
 
@@ -1954,45 +1944,45 @@ Direction: Use the selected accusative person pursued, dative location, and plur
 
 I take leave of my native land.
 
-Direction: Use present grētan with the accusative native land.
+**Direction.** Use present grētan with the accusative native land.
 
 ## 11. A house and a return
 
-This connected account is new teaching material. Its narrative and direct speech use different viewpoints; the report of an intention does not by itself assert that the intended action happened.
+This account is new. Distinguish the words spoken by the father from the narrator’s account of the same work.
 
 <!-- composition: NEW-U12-TEXT-A -->
 
 Se mann hæfde ān hūs geworht. Ðā cōm his sunu, and se sunu geseah ðæt hūs. Se fæder cwæð: “Nū hæbbe ic ðæt hūs geworht.” Se sunu sægde ðæt hē wolde faran. Ðā se sunu gewāt, ðā sæt se fæder on ðǣm hūse. Ðā cōm se sunu, and hē sealde his fæder męte.
 
-### R01
+### R1
 
 <!-- item: NEW-U12-R01 -->
 
 Translate the whole new account, A house and a return. Preserve its changes between narrative, direct speech and reported intention.
 
-### R02
+### R2
 
 <!-- item: NEW-U12-R02 -->
 
-Put these events in order: the son’s first arrival; building the house; the son’s departure; the father’s announcement; the son’s return with food. Which verb phrase places one event before the story’s first arrival?
+Put the building, the father’s speech and the son’s two arrivals and departure in order. Why does the same work appear with hæfde and with hæbbe?
 
-### R03
+### R3
 
 <!-- item: NEW-U12-R03 -->
 
-Identify the referents of ic in the father’s speech, hē in the reported intention, and hē in the last sentence. Is the journey an intention only, or does the following narrative show a departure? Cite the relevant words.
+Identify ic in the speech and hē in each of the last two places where it occurs. At what word does the reader first know that the son did leave?
 
-### R04
+### R4
 
 <!-- item: NEW-U12-R04 -->
 
-In Nū hæbbe ic ðæt hūs geworht, identify the subject and object. Express the house’s completed state in an agentless sentence with present wesan and the same participle.
+Give the subject and object of Nū hæbbe ic ðæt hūs geworht. Describe the present state of the house without naming the builder. Use wesan. Which words change case?
 
 ## 12. First Roman relief and the renewed invasion
 
-This exact 155-word extract comes from Cook’s *First Book*, Reader VI, **The Invasion of Britain by the Picts and Scots**, printed pp. 145–146 / PDF pp. 161–162. It begins at editorial prose line 1 of p. 145, includes all seven prose lines there, and continues through foriermdon at the end of the first sentence on editorial prose line 11 of p. 146. These editorial counts differ from Cook’s printed marginal line numbers. The following English context is separate from the Old English.
+Cook, *First Book*, Reader VI, **The Invasion of Britain by the Picts and Scots**, pp. 145–146 (PDF pp. 161–162). The 155 words run from the first line of p. 145 to foriermdon in line 11 of p. 146, counting prose lines from the top of each page.
 
-The preceding passage says that Roman rule in Britain had ended and describes the Britons within the old wall. In this extract the Britons seek military help from Rome after raids by the Picts and Scots. This context is an editorial English summary, not translated words added to the Old English excerpt.
+**Context.** Roman rule in Britain has ended. The preceding passage describes the Britons within the old wall.
 
 <!-- teaching: NEW-U12-SOURCE-HELPS -->
 
@@ -2000,11 +1990,11 @@ The preceding passage says that Roman rule in Britain had ended and describes th
 
 Ðā ongunnon twā ðēoda, Pihtas norðan, and Scottas westan, hīe onwinnan, and hiera ǣhta niman and hęrgian; and hīe fela gēara iermdon and hīendon. Ðā, on ðǣre unstilnesse, onsęndon hīe ǣrendwrecan tō Rome mid gewritum and wēpendre bēne; him fultumes bǣdon, and him gehēton ēaðmōde hīernesse and singāle underðēodnesse, gif hīe him gefultumoden ðæt hīe meahten hiera fīend oferwinnan. Ðā onsęndon hīe him micelne hęre tō fultume, and, sōna ðæs-ðe hīe on ðis īgland cōmon, ðā campedon hīe wið hiera fēondum, and him micel wæl ongeslōgon, and of hiera gemǣrum ādrifon and āflīemdon; and lǣrdon ðæt hīe fæsten worhten him tō gebeorge wið hiera fēondum; and swā, mid micle sige, hām fōron.
 
-Ðā ðæt ðā ongēaton ðā ǣrran gewinnan, ðæt se Rōmanisca hęre wæs onweg gewiten, ðā cōmon hīe sōna mid sciphęre on hiera landgemǣru, and slōgon ealle and cwealdon ðæt hīe gemētton, and swā-swā rīpe ierðe fortrǣdon and fornōmon, and hīe mid ealle foriermdon.
+Ðā ðæt ðā ongēaton ðā ǣrran gewinnan, ðæt se Romanisca hęre wæs onweg gewiten, ðā cōmon hīe sōna mid sciphęre on hiera landgemǣru, and slōgon ealle and cwealdon ðæt hīe gemētton, and swā-swā rīpe ierðe fortrǣdon and fornōmon, and hīe mid ealle foriermdon.
 
 ### Reading help
 
-Use all the following help while translating and analyzing the passage. Extra historical vocabulary and the expressly supplied constructions are not independent-recall material. Earlier forms retain their ordinary uses; new senses are identified where needed. The note numbers cited below refer to Cook’s original apparatus in §13.
+Use these notes with the text. Numbers referring to Cook’s own notes are explained in §13.
 
 <!-- teaching: NEW-U12-GRAM-NEW-U12-SRC-01 -->
 
@@ -2028,7 +2018,7 @@ Use all the following help while translating and analyzing the passage. Extra hi
 
 <!-- support: U12-SRC-HELP-04 -->
 
-**4. him fultumes bǣdon ... underðēodnesse.** In him fultumes bǣdon, him names the Romans asked and fultumes is the genitive thing requested: help. Hīernes is obedience; singāl is continual; underðēodnes is subjection. Ēaðmōde and singāle are accusative feminine singular. The promise is made by the Britons to the Romans.
+**4. him fultumes bǣdon ... underðēodnesse.** Biddan takes the person asked in the accusative and the thing requested in the genitive (fultumes, “help”). A dative may name the person for whose benefit the request is made. Compare the dative with gehātan in §5. Hīernes means “obedience,” singāl “constant,” underðēodnes “subjection.” Ēaðmōde and singāle are accusative feminine singular.
 
 <!-- teaching: NEW-U12-GRAM-NEW-U12-SRC-05 -->
 
@@ -2084,7 +2074,7 @@ Use all the following help while translating and analyzing the passage. Extra hi
 
 <!-- support: U12-SRC-HELP-12 -->
 
-**12. se Rōmanisca hęre wæs onweg gewiten.** Rōmanisca is the weak masculine adjective Roman. Wæs onweg gewiten means had gone away: gewiten is the past participle of intransitive gewītan. This is an intransitive completed-state/perfect expression, not a passive. The source has plain-e onweg; retain it beside the earlier selected onwęg.
+**12. se Romanisca hęre wæs onweg gewiten.** Romanisca is the weak masculine nominative singular of Romanisc, “Roman.” Onweg means “away.” For gewiten see §3. Compare the withdrawal with hām fōron above.
 
 <!-- teaching: NEW-U12-GRAM-NEW-U12-SRC-13 -->
 
@@ -2114,49 +2104,49 @@ Use all the following help while translating and analyzing the passage. Extra hi
 
 **16. and hīe mid ealle foriermdon.** Foriermdon means ruined/reduced to misery. Hīe is the Britons as object. Mid ealle is the fixed phrase completely/utterly; ealle is instrumental here. The complete phrase is supplied.
 
-### S01
+### S1
 
 <!-- item: NEW-U12-S01 -->
 
 Translate the complete Picts and Scots extract, using the printed local helps and original notes. Preserve the renewed attack after the Roman withdrawal.
 
-### S02
+### S2
 
 <!-- item: NEW-U12-S02 -->
 
 Put the narrated stages in order: renewed attack; appeal to Rome; first raids; Roman withdrawal; Roman relief. Explain the cause of the renewed attack as the narrator presents it.
 
-### S03
+### S3
 
 <!-- item: NEW-U12-S03 -->
 
-In Ðā ðæt ðā ongēaton ðā ǣrran gewinnan, identify the three occurrences of ðā and the role of the first ðæt. Use the printed source help; distinguish grammatical form from clause function.
+Translate from Ðā ðæt ðā ongēaton through ðā cōmon hīe. Use note 11. Which ðæt can disappear in English? What does it anticipate?
 
-### S04
+### S4
 
 <!-- item: NEW-U12-S04 -->
 
-Who sends messengers to Rome, who sends the army, and who fights the enemies? Explain how the changing subjects are recovered from context, using the original notes where indicated.
+Who sends the messengers? Who sends the army and fights the enemy? In him fultumes bǣdon and him gehēton, give the case of each him. Whom does each most likely denote? Use both verbs and the reply from Rome.
 
-### S05
+### S5
 
 <!-- item: NEW-U12-S05 -->
 
-Parse wæs onweg gewiten. State which event precedes which other event, and explain why this is not an agentless passive.
+Parse wæs onweg gewiten. Did the army go before or after the discovery? Compare wearð bunden in A5. What part does each subject play?
 
-### S06
+### S6
 
 <!-- item: NEW-U12-S06 -->
 
 Cook’s note on Ðā onsęndon hīe him micelne hęre points out an active/passive difference from the Latin source. Identify the Old English subject, recipient and object. Give an English passive rendering that preserves their roles; no Latin or new Old English composition is required.
 
-### S07
+### S7
 
 <!-- item: NEW-U12-S07 -->
 
-In lǣrdon ðæt hīe fæsten worhten him tō gebeorge, what action is recommended? Is that action earlier than, simultaneous with, or prospective from the instruction? Does this clause alone state that the work was completed?
+In lǣrdon ðæt hīe fæsten worhten him tō gebeorge, who is to do what, and for whose benefit? Which comes first, the advice or the proposed work? Does the text report that the work was done?
 
-### S08
+### S8
 
 <!-- item: NEW-U12-S08 -->
 
@@ -2319,7 +2309,7 @@ Lat. segetem.
 
 Mid ealle = completely. See 175.
 
-The transcription preserves Cook’s letters, written lengths and lexical spellings. Line wrapping and line-end division have been joined; original note cues are represented by the separate anchor list. **Rome**, **onweg**, **hęre**, **ādrifon** and **Rōmanisca** retain their source spellings. Page 146 note 13 reads **Lat. cædunt**. The supplied modern explanations in §12 are separate from the original notes.
+The transcription preserves Cook’s letters, written lengths and lexical spellings. Line wrapping and line-end division have been joined; original note cues are represented by the separate anchor list. **Rome**, **onweg**, **hęre**, **ādrifon** and **Romanisca** retain their source spellings. Page 146 note 13 reads **Lat. cædunt**. The supplied modern explanations in §12 are separate from the original notes.
 
 ## 14. Sources for the lesson
 
@@ -2329,6 +2319,8 @@ For noun and adjective morphology, compare Cook §§43–60, printed pp. 28–41
 
 For the defined verb systems, commands and nonfinite bases, compare Cook §§93–95 and the individual strong and weak classes; §127 for āgan and §139 for willan and its negative forms. The selected dental combinations follow Cook §§33–35 and Wright §476, printed p. 248. Cȳst/cȳð and the attested cȳdde alternative are checked with Bosworth–Toller, s.v. cȳðan.
 
-The treatment of time and reported viewpoint uses Cook §§186–188 and §§192–196, with Fulk (2020), §§45–46 and §§48–52. Bosworth–Toller, *An Anglo-Saxon Dictionary*, main entry habban IV–V, printed p. 497a, and the Supplement, habban B, printed p. 493a, provide evidence for both uninflected and object-agreeing participles. The chapter teaches only the selected constructions described above.
+For narrative time and reports see Cook §§186–188, 192–196, especially §194b and its note, and Fulk (2020) §§45–46, 48–52. Cook §196d (p. 105) also gives an indicative in a condition. For participles with habban see Bosworth–Toller, habban IV–V, p. 497a, and Supplement B, p. 493a.
 
-Prepositional and case uses draw on Cook §172 and §§160–161, 164, with the individual lexical evidence. Bosworth–Toller’s ēhtan entry includes the same pursuing-in-this-city expression; its gemang entry supports the assigned sheep-and-wolves comparison and accusative motion phrase. Its entries mā and swā support the quantitative and comparative distinctions. The dictionary’s mild-heort entry, printed p. 687b, supports merciful in the learning saying; stán-weall, printed p. 912a, supports stone wall. In teaching lemmas, dictionary division hyphens are joined and the evidenced acute quantity of stán-weall is written with the course’s macron, stānweall. No unmarked vowel length is supplied by guesswork.
+For the two datives in §12 compare Cook §§159b, 161.1, 164d, Fulk §43 and Bosworth–Toller, Supplement, biddan II, IV, with the Bede parallel under tō I.5h. Romane and Romanisc follow Cook’s vocabulary, p. 310. Compare pp. 144 and 146.
+
+For the other case uses see Cook §§154c, 160–161, 164, 170, 172. Bosworth–Toller’s ēhtan entry includes the same pursuing-in-this-city expression; its gemang entry supports the assigned sheep-and-wolves comparison and accusative motion phrase. Its entries mā and swā support the quantitative and comparative distinctions. The dictionary’s mild-heort entry, printed p. 687b, supports merciful in the learning saying; stán-weall, printed p. 912a, supports stone wall. In teaching lemmas, dictionary division hyphens are joined and the evidenced acute quantity of stán-weall is written with the course’s macron, stānweall. No unmarked vowel length is supplied by guesswork.

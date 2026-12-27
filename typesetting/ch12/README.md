@@ -1,5 +1,17 @@
 # Unit 12 exports
 
+The [lesson](chapter-12.pdf) has 46 pages and the [answer key](answer-key.pdf) has 30. All 76 items follow the same order in both books. See the [revision notes](../../docs/revisions/reports-2026-12/README.md), [source corrections](../../docs/revisions/reports-2026-12/source-amendments.json) and [independent review](../../docs/revisions/reports-2026-12/ch12-review.md).
+
+Edit the [lesson](../../chapters/ch12/student.md) and [key](../../chapters/ch12/answer-key.md) with the corresponding [lesson TeX](chapter-12.tex) and [key TeX](answer-key.tex). Run LuaLaTeX twice per file in this directory using `-output-directory=build`. Verify and inspect every page before replacing retained exports. From the repository root, verify the accepted edition with the following command.
+
+```powershell
+python -B -X utf8 scripts/check_course_exports.py --chapter 12 --revision docs/revisions/reports-2026-12/ch12-edition.json --retained --report build/ch12-retained-check.json
+```
+
+## Earlier editions
+
+The following instructions and receipts apply to their original checkpoints.
+
 The accepted table-layout revision has a complete [learner PDF](chapter-12.pdf) of **46 pages** and a separate [answer-key PDF](answer-key.pdf) of **30 pages**. The changed pages and heading repairs passed independent visual review.
 
 Current [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.

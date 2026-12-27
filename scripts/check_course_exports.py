@@ -164,6 +164,30 @@ def check_table_cells(doc,groups,error):
 
 def practice_tables(doc):
     """Apply declared editorial changes after checking the original table map."""
+    if doc['path'] == 'chapters/ch12/answer-key.md':
+        # A5 precedes the form tables. Its three sentences now show
+        # masculine case overtly on the article with mann.
+        table = doc['tables'][9]
+        block, = table['output_blocks']
+        if block['rows'] != [
+                ['Se mann band ðæt hors.', 'The man bound the horse.'],
+                ['Ðæt hors wearð bunden.', 'The horse was bound.'],
+                ['Ðæt hors wæs bunden.', 'The horse was bound.']]:
+            raise ValueError('Unexpected original Unit 12 A5 table')
+        rows = [
+            ['Se cyning band ðone mann.', 'The king bound the man.'],
+            ['Se mann wearð bunden.', 'The man was bound.'],
+            ['Se mann wæs bunden.', 'The man was bound.'],
+        ]
+        for old, new in zip(block['rows'], rows):
+            block['raw'] = block['raw'].replace(' | '.join(old), ' | '.join(new))
+        table['revised'] = block['raw']
+        block['rows'] = rows
+        for sequence in (doc['tables'], doc['rendering']['tables']):
+            sequence.insert(0, sequence.pop(9))
+        for number, table in enumerate(doc['tables']):
+            table['original_index_zero_based'] = number
+        return
     if doc['path'] == 'chapters/ch11/answer-key.md':
         # A6, A9 and R2 now precede F1–8. Keep the F4 cell origins
         # paired with their rows in masculine, neuter, feminine order.
@@ -258,7 +282,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

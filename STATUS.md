@@ -1,6 +1,12 @@
 # Status
 
-## Unit 11 · 26 December 2026
+## Unit 12 · 26 December 2026
+
+The [revised Unit 12](docs/revisions/reports-2026-12/README.md) occupies printed pp. 357–402 of the [Learner’s Book](typesetting/full-book/book.pdf#page=369) and pp. 263–292 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=267). In A9 the men become one man. Students explain what the change from **hæfden** to **hæfde** conceals. S4 asks who benefits from the request for help and who receives the promise. See [Fulk’s parallel and the source evidence](docs/revisions/reports-2026-12/source-review.md).
+
+The [curriculum review](docs/revisions/reports-2026-12/curriculum-review.md) and [independent solutions](docs/revisions/reports-2026-12/ch12-review.md) cover the revised practice. All 76 tasks and 62 paradigms remain. The [source record](docs/revisions/reports-2026-12/source-amendments.json) restores the comma in VI.21.8, the plain **o** in **Romanisca** and the hooked vowel in the excluded opening **ęft**. The [dictionaries](docs/revisions/reports-2026-12/glossary-review.md) use **Romanisc** and **Romane**. The [lookup check](docs/revisions/reports-2026-12/glossary-check.json) covers 5,590 spellings and 1,417 tasks. The [preservation record](book/preservation.json) lists 19 changes since **5015acc**. Both volumes and 501 printed index references passed the [export review](typesetting/full-book/reports-2026-12-export-review.json).
+
+## Unit 11 at 5015acc · 26 December 2026
 
 The [revised Unit 11](docs/revisions/clauses-2026-12/README.md) occupies printed pp. 315–356 of the [Learner’s Book](typesetting/full-book/book.pdf#page=327) and pp. 233–262 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=237). Students change the speaker, audience or time in short sentences before tackling the fisherman story. The key now explains the parallel nominatives after **ðonne**, allows feminine **blace** alongside **blaca**, and gives the reason for the plural verb in V.18.4.
 
