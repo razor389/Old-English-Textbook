@@ -164,6 +164,16 @@ def check_table_cells(doc,groups,error):
 
 def practice_tables(doc):
     """Apply declared editorial changes after checking the original table map."""
+    if doc['path'] == 'chapters/ch18/student.md':
+        # Cite hāl as in Cook 297b. The earlier Hāl begins a salutation.
+        table = doc['tables'][25]
+        block = table['output_blocks'][0]
+        if (table['marker'] != 'NEW-U18-ADJ-HAL-STRONG-DISPLAY'
+                or block['rows'][0] != ['Nominative', 'Hāl', 'hāl', 'hāl']):
+            raise ValueError('Unexpected Unit 18 strong adjective row')
+        block['rows'][0][1] = 'hāl'
+        block['raw'] = block['raw'].replace('Hāl', 'hāl')
+        table['revised'] = table['revised'].replace('Hāl', 'hāl')
     if doc['path'] == 'chapters/ch17/student.md':
         # §47.1 (p. 33) retains the medial e in both plural cells.
         table = doc['tables'][20]
@@ -413,7 +423,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in range(2, 19) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

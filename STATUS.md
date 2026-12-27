@@ -1,6 +1,14 @@
 # Status
 
-## Unit 17 · 27 December 2026
+## Unit 18 · 27 December 2026
+
+The chapter-by-chapter audit has reached the end of the book. [Unit 18](docs/revisions/farewell-2026-12/README.md) occupies printed pp. 709–772 of the [Learner’s Book](typesetting/full-book/book.pdf#page=721) and pp. 453–484 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=457). Read the two clauses beginning with *ðe* at 176.13 and 176.19. The men first see the gifts. In the second clause the maiden has given men to Apollonius. The relative particle has the same form in both clauses.
+
+The [audit](docs/revisions/farewell-2026-12/ch18-audit.json) covers 60 tasks, 95 responses, 55 paradigms, 47 Cook items and the closing 226 words of the assigned reading. The [source review](docs/revisions/farewell-2026-12/source-review.md) and [amendment](docs/revisions/farewell-2026-12/ch18-amendment.json) record the correction in note 14, *ne* and *nē*, the form *hrædlice* and the distinction between the greeting *Hāl* and the table form *hāl*. The [independent review](docs/revisions/farewell-2026-12/ch18-review.md) covers all 96 standalone pages. The [lookup check](docs/revisions/farewell-2026-12/glossary-check.json) covers 5,591 spellings and 1,417 tasks. The [preservation record](book/preservation.json) accounts for 20 changes since **a13cbcd**. Both volumes and 501 index references passed the [export review](typesetting/full-book/farewell-2026-12-export-review.json).
+
+The [handoff](docs/HANDOFF.md) lists the five remaining follow-ups in Units 1, 15 and 17 and the glossaries.
+
+## Unit 17 at a13cbcd · 27 December 2026
 
 [Unit 17](docs/revisions/feast-2026-12/README.md) occupies printed pp. 617–708 of the [Learner’s Book](typesetting/full-book/book.pdf#page=629) and pp. 407–451 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=411). Four supplied Cook sentences now lead to a change in speaker, case or number. In the final reading students cite both the novelty of the performance and the audience’s response.
 

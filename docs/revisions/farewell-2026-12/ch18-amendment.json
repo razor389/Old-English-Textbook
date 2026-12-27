@@ -1,0 +1,983 @@
+{
+  "chapter_id": "ch18",
+  "base_contract": {
+    "path": "docs/revisions/farewell-2026-12/ch18-contract.json",
+    "sha256": "3b4398c2a472b6028c59260c1156713b896473b968189bf5e4c253d651c31d58"
+  },
+  "before_sha256": "c6dbef1dae47ee43d741fd9248c4631a511212e3b34b6163aebfc9f93dc8f59e",
+  "amended_sha256": "7afd12c9d2e5c472261117b7b12829ae64a2224d9cfc1b3584816b9f88f9dd0c",
+  "evidence": [
+    {
+      "path": "docs/revisions/farewell-2026-12/curriculum-review.md",
+      "sha256": "c38179cc6aea74184ee93201f9be50eb839a3dcc8889ca339e0ad5bd37913b52"
+    },
+    {
+      "path": "docs/revisions/farewell-2026-12/source-review.md",
+      "sha256": "841348c02a5ad24af097b8f3c2cebb9c63e973fd4412ceb386cf761bd1e4433e"
+    },
+    {
+      "path": "sources/audits/unit17-source/fb-p297.png",
+      "sha256": "40a5baa56149a8c83d3e115e9317f4eab79f4bde40259953d045f87bb2ecff34"
+    }
+  ],
+  "blind_solution_sha256": "3d7b12a5a9c7ffef2314de4f03380fb63024ad1a731ccdacab91072ec167fd69",
+  "changes": [
+    "Use the taught irregular indicative of dōn for dydon in 45.5.",
+    "Extend the Unit 16 and 17 supplied conjunction nē to the two visible positions of 48.7. Neither is a production milestone.",
+    "In the teaching table cite hāl (Cook FB 297b, PDF 313, §58). Preserve Hāl as supplied at the start of the greeting in Unit 17. Keep the form ID, analytical data and teaching milestone.",
+    "Use the stem hungr- before -es and -e. Include męnn in the comparison, distinguish both datives in R02.3, restore the addressee in R04.2 and attach the source note to the introduction of the key. Use Analyze and favorably in the modern directions and help."
+  ],
+  "supersedes": "The active amended coverage and 45.5 application override the earlier feature assignments. The other models remain unchanged.",
+  "application_models_or_parses": {
+    "F03": [
+      {
+        "output_position_id": "NEW-U18-F03-O006",
+        "number": 6,
+        "direction": "Change only the subject of 1 to “we”. Keep the present.",
+        "model": "Wē oncnāwað ðone cyning.",
+        "tokens": [
+          {
+            "literal": "Wē",
+            "surface": "Wē",
+            "token_index": 1,
+            "form_id": "ic-nom-pl",
+            "sense_id": "ic-personal",
+            "lemma_id": "ic",
+            "analysis": {
+              "person": 1,
+              "number": "plural",
+              "gender": null,
+              "case": "nominative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "oncnāwað",
+            "surface": "oncnāwað",
+            "token_index": 2,
+            "form_id": "oncnawan-u18-present-indicative-1-pl",
+            "sense_id": "oncnawan-u18-selected",
+            "lemma_id": "oncnawan",
+            "analysis": {
+              "tense": "present",
+              "mood": "indicative",
+              "person": 1,
+              "number": "pl"
+            },
+            "form_status": "new_production",
+            "sense_status": "new_production",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "ðone",
+            "surface": "ðone",
+            "token_index": 3,
+            "form_id": "se-m-acc-sg",
+            "sense_id": "se-the",
+            "lemma_id": "se",
+            "analysis": {
+              "case": "accusative",
+              "number": "singular",
+              "gender": "m"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "cyning.",
+            "surface": "cyning",
+            "token_index": 4,
+            "form_id": "cyning-acc-sg",
+            "sense_id": "cyning-source",
+            "lemma_id": "cyning",
+            "analysis": {
+              "case": "acc",
+              "number": "sg",
+              "gender": "m"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          }
+        ],
+        "feature_ids": [
+          "u02-active-agreement",
+          "u18-oncnawan-object"
+        ],
+        "origin": "new_teaching_material",
+        "decision": "Wē takes the present plural oncnāwað. Oncnēowon would put the recognition in the past. The king remains the object."
+      },
+      {
+        "output_position_id": "NEW-U18-F03-O007",
+        "number": 7,
+        "direction": "In 3 let several men open the same sack. Keep the present.",
+        "model": "Ðā męnn undōð ðone sacc.",
+        "tokens": [
+          {
+            "literal": "Ðā",
+            "surface": "Ðā",
+            "token_index": 1,
+            "form_id": "se-all-nom-pl",
+            "sense_id": "se-the",
+            "lemma_id": "se",
+            "analysis": {
+              "case": "nominative",
+              "number": "plural",
+              "gender": "all"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "męnn",
+            "surface": "męnn",
+            "token_index": 2,
+            "form_id": "mann-nom-pl",
+            "sense_id": "mann-1",
+            "lemma_id": "mann",
+            "analysis": {
+              "case": "nominative",
+              "number": "plural",
+              "gender": "masculine"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "undōð",
+            "surface": "undōð",
+            "token_index": 3,
+            "form_id": "undon-u18-present-indicative-3-pl",
+            "sense_id": "undon-u18-selected",
+            "lemma_id": "undon",
+            "analysis": {
+              "tense": "present",
+              "mood": "indicative",
+              "person": 3,
+              "number": "pl"
+            },
+            "form_status": "new_production",
+            "sense_status": "new_production",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "ðone",
+            "surface": "ðone",
+            "token_index": 4,
+            "form_id": "se-m-acc-sg",
+            "sense_id": "se-the",
+            "lemma_id": "se",
+            "analysis": {
+              "case": "accusative",
+              "number": "singular",
+              "gender": "m"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "sacc.",
+            "surface": "sacc",
+            "token_index": 5,
+            "form_id": "sacc-acc-sg",
+            "sense_id": "sacc-u18-sense",
+            "lemma_id": "sacc",
+            "analysis": {
+              "case": "acc",
+              "number": "sg",
+              "gender": "m"
+            },
+            "form_status": "new_production",
+            "sense_status": "new_production",
+            "assessment_role": "independent_production"
+          }
+        ],
+        "feature_ids": [
+          "u02-active-agreement",
+          "u18-undon-object"
+        ],
+        "origin": "new_teaching_material",
+        "decision": "The men determine the plural undōð. Only one sack is opened. Ðā saccas would change the object as well."
+      }
+    ],
+    "EX-XII-XIII-44-07": [
+      {
+        "output_position_id": "EX-XII-XIII-44-07-O002",
+        "number": 2,
+        "direction": "Now state as fact “We came a second time.” Keep ōðre sīðe.",
+        "model": "Wē cōmon ōðre sīðe.",
+        "tokens": [
+          {
+            "literal": "Wē",
+            "surface": "Wē",
+            "token_index": 1,
+            "form_id": "ic-nom-pl",
+            "sense_id": "ic-personal",
+            "lemma_id": "ic",
+            "analysis": {
+              "person": 1,
+              "number": "plural",
+              "gender": null,
+              "case": "nominative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "cōmon",
+            "surface": "cōmon",
+            "token_index": 2,
+            "form_id": "cuman-pret-1-pl",
+            "sense_id": "cuman-come",
+            "lemma_id": "cuman",
+            "analysis": {
+              "tense": "preterite",
+              "mood": "indicative",
+              "person": 1,
+              "number": "pl"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "ōðre",
+            "surface": "ōðre",
+            "token_index": 3,
+            "form_id": "other-ins-m-sg-strong",
+            "sense_id": "other-1",
+            "lemma_id": "other",
+            "analysis": {
+              "case": "ins",
+              "gender": "m",
+              "number": "sg",
+              "declension": "strong",
+              "degree": "ordinal"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "sīðe.",
+            "surface": "sīðe",
+            "token_index": 4,
+            "form_id": "sith-u18-ins-sg",
+            "sense_id": "sith-u18-sense",
+            "lemma_id": "sith",
+            "analysis": {
+              "case": "ins",
+              "number": "sg",
+              "gender": "m"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          }
+        ],
+        "feature_ids": [
+          "u02-active-agreement",
+          "u04-preterite-endings"
+        ],
+        "origin": "new_teaching_material",
+        "decision": "Cōmon states the event. Wǣren … cumen would retain the unreal result. The instrumental still tells on which occasion."
+      }
+    ],
+    "EX-XII-XIII-48-03": [
+      {
+        "output_position_id": "EX-XII-XIII-48-03-O002",
+        "number": 2,
+        "direction": "Let several brothers speak together of their own fear and their common father. Begin “We dare not …” and change both clauses.",
+        "model": "Wē ne durron hām gān būtan ðǣm cnapan, ðȳ-lǣs-ðe wē ūres fæder sārnesse gesēon.",
+        "tokens": [
+          {
+            "literal": "Wē",
+            "surface": "Wē",
+            "token_index": 1,
+            "form_id": "ic-nom-pl",
+            "sense_id": "ic-personal",
+            "lemma_id": "ic",
+            "analysis": {
+              "person": 1,
+              "number": "plural",
+              "gender": null,
+              "case": "nominative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "ne",
+            "surface": "ne",
+            "token_index": 2,
+            "form_id": "ne-invariant",
+            "sense_id": "ne-1",
+            "lemma_id": "ne",
+            "analysis": {
+              "inflection": "invariant"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "durron",
+            "surface": "durron",
+            "token_index": 3,
+            "form_id": "durran-pres-1-pl",
+            "sense_id": "durran-1",
+            "lemma_id": "durran",
+            "analysis": {
+              "tense": "present",
+              "mood": "indicative",
+              "person": 1,
+              "number": "pl"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "hām",
+            "surface": "hām",
+            "token_index": 4,
+            "form_id": "ham-invariant",
+            "sense_id": "ham-1",
+            "lemma_id": "ham",
+            "analysis": {
+              "invariant": true,
+              "part_of_speech": "adverb"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "gān",
+            "surface": "gān",
+            "token_index": 5,
+            "form_id": "gan-infinitive",
+            "sense_id": "gan-1",
+            "lemma_id": "gan",
+            "analysis": {
+              "nonfinite": "infinitive",
+              "infinitive_type": "uninflected"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "būtan",
+            "surface": "būtan",
+            "token_index": 6,
+            "form_id": "butan-invariant",
+            "sense_id": "butan-u13-without",
+            "lemma_id": "butan",
+            "analysis": {
+              "invariant": true,
+              "function": "preposition"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "ðǣm",
+            "surface": "ðǣm",
+            "token_index": 7,
+            "form_id": "se-m-dat-sg",
+            "sense_id": "se-the",
+            "lemma_id": "se",
+            "analysis": {
+              "case": "dative",
+              "number": "singular",
+              "gender": "m"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "cnapan,",
+            "surface": "cnapan",
+            "token_index": 8,
+            "form_id": "cnapa-dat-sg",
+            "sense_id": "cnapa-u16-sense",
+            "lemma_id": "cnapa",
+            "analysis": {
+              "case": "dat",
+              "number": "sg",
+              "gender": "m"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "ðȳ-lǣs-ðe",
+            "surface": "ðȳ-lǣs-ðe",
+            "token_index": 9,
+            "form_id": "thy-laes-the-invariant",
+            "sense_id": "thy-laes-the-lest",
+            "lemma_id": "thy-laes-the",
+            "analysis": {
+              "invariant": true,
+              "function": "conjunction"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "wē",
+            "surface": "wē",
+            "token_index": 10,
+            "form_id": "ic-nom-pl",
+            "sense_id": "ic-personal",
+            "lemma_id": "ic",
+            "analysis": {
+              "person": 1,
+              "number": "plural",
+              "gender": null,
+              "case": "nominative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "ūres",
+            "surface": "ūres",
+            "token_index": 11,
+            "form_id": "ure-poss-gen-m-sg-strong",
+            "sense_id": "ure-poss-1",
+            "lemma_id": "ure-poss",
+            "analysis": {
+              "case": "gen",
+              "gender": "m",
+              "number": "sg",
+              "declension": "strong",
+              "degree": "positive"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "fæder",
+            "surface": "fæder",
+            "token_index": 12,
+            "form_id": "faeder-gen-sg",
+            "sense_id": "faeder-1",
+            "lemma_id": "faeder",
+            "analysis": {
+              "case": "gen",
+              "number": "sg",
+              "gender": "m"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "sārnesse",
+            "surface": "sārnesse",
+            "token_index": 13,
+            "form_id": "sarnes-acc-sg",
+            "sense_id": "sarnes-u18-sense",
+            "lemma_id": "sarnes",
+            "analysis": {
+              "case": "acc",
+              "number": "sg",
+              "gender": "f"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "gesēon.",
+            "surface": "gesēon",
+            "token_index": 14,
+            "form_id": "geseon-u18-present-subjunctive-1-pl",
+            "sense_id": "geseon-1",
+            "lemma_id": "geseon",
+            "analysis": {
+              "tense": "present",
+              "mood": "subjunctive",
+              "person": 1,
+              "number": "pl"
+            },
+            "form_status": "new_production",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          }
+        ],
+        "feature_ids": [
+          "u02-active-agreement",
+          "u06-modal-durran",
+          "u03-possessive-agreement",
+          "u03-possessor-reference",
+          "u11-negative-purpose"
+        ],
+        "origin": "new_teaching_material",
+        "decision": "Durron is indicative, gesēon subjunctive after ðȳ-lǣs-ðe. Both have wē as subject. The brothers say “our”, but fæder is still singular, hence ūres."
+      }
+    ],
+    "EX-XII-XIII-48-07": [
+      {
+        "output_position_id": "EX-XII-XIII-48-07-O002",
+        "number": 2,
+        "direction": "Suppose the famine is over. Say “Now we can plow and reap.” Begin with nū.",
+        "model": "Nū magon wē ęrian and rīpan.",
+        "tokens": [
+          {
+            "literal": "Nū",
+            "surface": "Nū",
+            "token_index": 1,
+            "form_id": "nu-invariant",
+            "sense_id": "nu-1",
+            "lemma_id": "nu",
+            "analysis": {
+              "inflection": "invariant"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "magon",
+            "surface": "magon",
+            "token_index": 2,
+            "form_id": "magan-pres-1-pl",
+            "sense_id": "magan-1",
+            "lemma_id": "magan",
+            "analysis": {
+              "tense": "present",
+              "mood": "indicative",
+              "person": 1,
+              "number": "pl"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "wē",
+            "surface": "wē",
+            "token_index": 3,
+            "form_id": "ic-nom-pl",
+            "sense_id": "ic-personal",
+            "lemma_id": "ic",
+            "analysis": {
+              "person": 1,
+              "number": "plural",
+              "gender": null,
+              "case": "nominative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "ęrian",
+            "surface": "ęrian",
+            "token_index": 4,
+            "form_id": "erian-u18-plain-infinitive",
+            "sense_id": "erian-u18-selected",
+            "lemma_id": "erian",
+            "analysis": {
+              "verb_form": "plain_infinitive"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "and",
+            "surface": "and",
+            "token_index": 5,
+            "form_id": "and-invariant",
+            "sense_id": "and-1",
+            "lemma_id": "and",
+            "analysis": {
+              "inflection": "invariant"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "rīpan.",
+            "surface": "rīpan",
+            "token_index": 6,
+            "form_id": "ripan-u18-plain-infinitive",
+            "sense_id": "ripan-u18-selected",
+            "lemma_id": "ripan",
+            "analysis": {
+              "verb_form": "plain_infinitive"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          }
+        ],
+        "feature_ids": [
+          "u02-active-agreement",
+          "u06-modal-magan",
+          "u06-plain-infinitive-complement"
+        ],
+        "origin": "new_teaching_material",
+        "decision": "Magon agrees with wē and governs both infinitives. Join the two possible actions with and. Retaining nāhwæðer would reverse the sense."
+      }
+    ],
+    "EX-XII-XIII-48-10": [
+      {
+        "output_position_id": "EX-XII-XIII-48-10-O002",
+        "number": 2,
+        "direction": "Address one brother. Rewrite the words from the second gē to the end.",
+        "model": "Ðū hīerst hwæt ic tō ðē sprece.",
+        "tokens": [
+          {
+            "literal": "Ðū",
+            "surface": "Ðū",
+            "token_index": 1,
+            "form_id": "thu-nom-sg",
+            "sense_id": "thu-personal",
+            "lemma_id": "thu",
+            "analysis": {
+              "person": 2,
+              "number": "singular",
+              "gender": null,
+              "case": "nominative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "hīerst",
+            "surface": "hīerst",
+            "token_index": 2,
+            "form_id": "hieran-pres-2-sg",
+            "sense_id": "hieran-1",
+            "lemma_id": "hieran",
+            "analysis": {
+              "tense": "present",
+              "mood": "indicative",
+              "person": 2,
+              "number": "singular"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "hwæt",
+            "surface": "hwæt",
+            "token_index": 3,
+            "form_id": "hwa-acc-n-sg",
+            "sense_id": "hwa-interrogative",
+            "lemma_id": "hwa",
+            "analysis": {
+              "case": "accusative",
+              "gender": "neuter",
+              "number": "singular"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "ic",
+            "surface": "ic",
+            "token_index": 4,
+            "form_id": "ic-nom-sg",
+            "sense_id": "ic-personal",
+            "lemma_id": "ic",
+            "analysis": {
+              "person": 1,
+              "number": "singular",
+              "gender": null,
+              "case": "nominative"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "tō",
+            "surface": "tō",
+            "token_index": 5,
+            "form_id": "to-preposition-dative-invariant",
+            "sense_id": "to-u14-speech-addressee-source",
+            "lemma_id": "to",
+            "analysis": {
+              "inflection": "invariant"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "ðē",
+            "surface": "ðē",
+            "token_index": 6,
+            "form_id": "thu-dat-sg",
+            "sense_id": "thu-personal",
+            "lemma_id": "thu",
+            "analysis": {
+              "person": 2,
+              "number": "singular",
+              "gender": null,
+              "case": "dative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "sprece.",
+            "surface": "sprece",
+            "token_index": 7,
+            "form_id": "sprecan-pres-1-sg",
+            "sense_id": "sprecan-1",
+            "lemma_id": "sprecan",
+            "analysis": {
+              "tense": "present",
+              "mood": "indicative",
+              "person": 1,
+              "number": "sg"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          }
+        ],
+        "feature_ids": [
+          "u02-active-agreement",
+          "u02-pronoun-reference",
+          "u02-personal-pronouns"
+        ],
+        "origin": "new_teaching_material",
+        "decision": "The hearer is subject of hīerst and the dative after tō. Ic and sprece still refer to Joseph. Keeping ēow would leave him speaking to several people."
+      }
+    ],
+    "EX-XII-XIII-45-05": [
+      {
+        "output_position_id": "EX-XII-XIII-45-05-O002",
+        "number": 2,
+        "direction": "Let several men receive and carry out the order. Use “they” and keep the passive.",
+        "model": "And hīe dydon swā him boden wæs.",
+        "tokens": [
+          {
+            "literal": "And",
+            "surface": "And",
+            "token_index": 1,
+            "form_id": "and-invariant",
+            "sense_id": "and-1",
+            "lemma_id": "and",
+            "analysis": {
+              "inflection": "invariant"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "hīe",
+            "surface": "hīe",
+            "token_index": 2,
+            "form_id": "he-nom-pl",
+            "sense_id": "he-1",
+            "lemma_id": "he",
+            "analysis": {
+              "person": 3,
+              "number": "plural",
+              "gender": null,
+              "case": "nominative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "dydon",
+            "surface": "dydon",
+            "token_index": 3,
+            "form_id": "don-pret-3-pl",
+            "sense_id": "don-u17-fulfil",
+            "lemma_id": "don",
+            "analysis": {
+              "tense": "preterite",
+              "mood": "indicative",
+              "person": 3,
+              "number": "pl"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "swā",
+            "surface": "swā",
+            "token_index": 4,
+            "form_id": "swa-invariant",
+            "sense_id": "swa-comparative-as",
+            "lemma_id": "swa",
+            "analysis": {
+              "inflection": "invariant"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "him",
+            "surface": "him",
+            "token_index": 5,
+            "form_id": "he-dat-pl",
+            "sense_id": "he-1",
+            "lemma_id": "he",
+            "analysis": {
+              "person": 3,
+              "number": "plural",
+              "gender": null,
+              "case": "dative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "boden",
+            "surface": "boden",
+            "token_index": 6,
+            "form_id": "beodan-u18-past-participle",
+            "sense_id": "beodan-u18-command",
+            "lemma_id": "beodan",
+            "analysis": {
+              "verb_form": "participle",
+              "tense": "past",
+              "agreement": "base"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          },
+          {
+            "literal": "wæs.",
+            "surface": "wæs",
+            "token_index": 7,
+            "form_id": "wesan-pret-3-sg",
+            "sense_id": "wesan-passive",
+            "lemma_id": "wesan",
+            "analysis": {
+              "tense": "preterite",
+              "mood": "indicative",
+              "person": 3,
+              "number": "singular"
+            },
+            "form_status": "supplied",
+            "sense_status": "supplied",
+            "assessment_role": "supplied_position_not_unaided_recall"
+          }
+        ],
+        "feature_ids": [
+          "u02-active-agreement",
+          "u02-pronoun-reference",
+          "u06-don-indicative"
+        ],
+        "origin": "new_teaching_material",
+        "decision": "Hīe requires dydon. Him now means “to them”. It is still dative, so the impersonal passive remains singular."
+      }
+    ],
+    "EX-XII-XIII-47-11": [
+      {
+        "output_position_id": "EX-XII-XIII-47-11-O002",
+        "number": 2,
+        "direction": "Give Joseph’s order to the brothers in three words, “Bring him to me.” Use a dative without tō.",
+        "model": "Bringað hine mē.",
+        "tokens": [
+          {
+            "literal": "Bringað",
+            "surface": "Bringað",
+            "token_index": 1,
+            "form_id": "bringan-imp-2-pl",
+            "sense_id": "bringan-1",
+            "lemma_id": "bringan",
+            "analysis": {
+              "mood": "imperative",
+              "person": 2,
+              "number": "pl"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "hine",
+            "surface": "hine",
+            "token_index": 2,
+            "form_id": "he-m-acc-sg",
+            "sense_id": "he-1",
+            "lemma_id": "he",
+            "analysis": {
+              "person": 3,
+              "number": "singular",
+              "gender": "m",
+              "case": "accusative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          },
+          {
+            "literal": "mē.",
+            "surface": "mē",
+            "token_index": 3,
+            "form_id": "ic-dat-sg",
+            "sense_id": "ic-personal",
+            "lemma_id": "ic",
+            "analysis": {
+              "person": 1,
+              "number": "singular",
+              "gender": null,
+              "case": "dative"
+            },
+            "form_status": "previously_taught",
+            "sense_status": "previously_taught",
+            "assessment_role": "independent_production"
+          }
+        ],
+        "feature_ids": [
+          "u12-bringan-imperative",
+          "u02-pronoun-reference",
+          "u06-imperative-use"
+        ],
+        "origin": "new_teaching_material",
+        "decision": "Joseph addresses several men, hence bringað. From his lips “to thee” becomes mē. Hine still denotes the boy. Bringað mē hine has the same sense."
+      }
+    ]
+  },
+  "reviewed_teaching_forms": [
+    {
+      "printed_page": 297,
+      "pdf_page_one_based": 313,
+      "source": "cook_fb_1895_2",
+      "original_identifier": "hāl, column b",
+      "original": "Hāl",
+      "selected": "hāl",
+      "origin": "declared change from supplied salutation to table form"
+    }
+  ]
+}

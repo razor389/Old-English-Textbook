@@ -1,48 +1,48 @@
 # Unit 18. Independent prose consolidation
 
-A connected narrative changes speakers, refers back across clauses, and presents some actions as wishes, instructions or reports. Identify each clause’s participants and time relation before joining it to the whole.
+Find the subject of each verb. At each change of speaker ask who speaks and to whom.
 
-The final numbered Cook exercises form a sustained Joseph composition sequence. The original Old English reading continues the banquet scene with the princess’s gifts and the farewells. These are separate texts. The two translated examples and lettered tasks are new teaching material.
+Cook’s exercises end with Joseph and his brothers. The reading returns to Apollonius. The examples, lettered exercises and changes are new.
 
 <!-- teaching: NEW-U18-DICTIONARY-REFERENCES -->
 
 <!-- teaching: NEW-U18-VERBAL-CONTEXT-HELP -->
 
-**Forms and help.** A dictionary form identifies a word; it may still need inflection. The complete tables teach their named systems and stated meanings. Diagnostic stems are references to those systems, not assignments of unlisted moods. An expression labelled **Supplied** remains visible during the task: use its unfamiliar forms with the explanation given. Its independent recall is not required. In verb tables, 1, 2 and 3 denote person.
+**Forms and help.** Inflect dictionary forms as required. Use the expressions marked **Supplied** freely. In the verb tables 1, 2 and 3 denote person.
 
 ## 1. Clauses, reference and reporting
 
-A noun phrase takes its case from its own clause. A relative expression can have a different role from its antecedent. The particle ðe has no visible case ending; identify its verb and complements to establish its role.
+A noun has the case required by its own clause. A relative clause may give the same person quite another part to play. The particle ðe never varies for case, number or gender.
 
 <!-- teaching: NEW-U18-EXAMPLE-01-TEACHING -->
 
-**Se mann ðe se cyning geseah, sang.**
+**Se cyning ðe se mann geseah, sang.**
 
-The man whom the king saw sang.
+The king whom the man saw sang.
 
-The man is subject of sang, while the relative represents the object of geseah; the king is the relative clause subject.
+Who sang? Se cyning. Who saw him? Se mann. The king is the subject of sang and the object of geseah. Ðe has the same form in either use.
 
 <!-- teaching: NEW-U18-EXAMPLE-02-TEACHING -->
 
-**Se cyning hēt ðone mann ðǣm cnihte ðā bōc sęllan.**
+**Se cyning hēt ðone cniht ðǣm męnn ðā bōc sęllan.**
 
-The king ordered the man to give the servant the book.
+The king ordered the servant to give the man the book.
 
-The accusative man performs the infinitive; the servant is its dative recipient and the book its accusative object.
+The king gives the order. The servant (accusative) gives the book. The man (dative) receives it.
 
-A third-person pronoun follows its referent’s grammatical gender, including that of an inanimate noun. Agreement can exclude a referent without selecting a unique person. There is no general nearest-noun rule.
+A pronoun usually follows the grammatical gender of its antecedent. With persons it may follow sex. In the reading, dohtor (feminine) and mǣden (neuter) denote the same girl. Even where gender and number agree, more than one antecedent may be possible.
 
-In direct speech, ic identifies the current speaker. A report revises that reference to fit its reporting clause. A preterite subjunctive under a past report does not itself prove the report false. Establish earlier, simultaneous or prospective time from the whole statement.
+In a quotation ic is the speaker. On turning the quotation into a report, alter the pronouns as the sense requires. A past subjunctive after a past verb of saying leaves the truth of the statement open. The context tells us whether the action preceded, accompanied or followed the saying.
 
-With hātan and an infinitive, the accusative actor is the person ordered to act. A dative recipient of that action is a separate complement.
+With hātan and a plain infinitive put the person ordered in the accusative. The infinitive retains its usual construction.
 
 ## 2. Nouns and adjectives
 
-Choose case from the phrase’s function: nominative subject, accusative direct object, genitive possessor or licensed complement, dative recipient or licensed complement. A preposition or particular verb can determine the case.
+The subject stands in the nominative, the direct object ordinarily in the accusative, a possessor in the genitive and a recipient in the dative. Observe the case required by each verb and preposition.
 
 Strong masculine nouns normally have genitive singular -es, dative -e, nominative/accusative plural -as, genitive plural -a and dative plural -um. Strong neuters share -es, -e, -a and -um; nominative and accusative agree, with plural -u or no ending according to the stem. The selected feminine oblique singular ends in -e. Stem changes and weak assa are given individually.
 
-A singular-only table gives all four cases of the stated mass or abstract meaning, using a familiar class. It does not claim that no plural is possible in other senses.
+For nouns used here only as names of substances or abstractions the four singular cases will suffice.
 
 ### sacc
 
@@ -299,7 +299,7 @@ Masculine; strong stem ðēow-. Distinguish this noun from the earlier weak ðē
 
 <!-- teaching: NEW-U18-NOM-HUNGER -->
 
-Masculine; hunger has the oblique stem hungr-. Retain hunger without an ending; use hungres and hungre before endings. This table gives the mass singular famine or hunger.
+Masculine. Use hunger in the nominative and accusative, hungr- before -es and -e. Here “hunger, famine” is singular.
 
 <!-- table: NEW-U18-NOM-HUNGER-DISPLAY -->
 
@@ -569,7 +569,7 @@ The heavy stem hāl- takes no -u in strong feminine nominative singular or neute
 
 | Case | Masculine singular | Neuter singular | Feminine singular |
 | --- | --- | --- | --- |
-| Nominative | Hāl | hāl | hāl |
+| Nominative | hāl | hāl | hāl |
 | Genitive | hāles | hāles | hālre |
 | Dative | hālum | hālum | hālre |
 | Accusative | hālne | hāl | hāle |
@@ -747,9 +747,9 @@ Use the uncontracted stem ęlðēodig-. Strong feminine nominative singular and 
 
 ## 3. Verbal systems
 
-Each heading states the complete system added or reviewed. Indicative tables distinguish present and preterite. Subjunctive tables give all persons of the named tense; identical forms do not remove person distinctions. Commands distinguish singular and plural addressees. Infinitive and participle pairs add no unlisted finite forms.
+The headings indicate which parts of each verb are to be learned. A single entry for the plural includes all three persons unless the form is a command.
 
-A modal takes a plain infinitive. The inflected infinitive requires its stated construction, commonly with tō. A base past participle may occur in the specified passive or result predicate without a new adjective declension. Meaning and complementation remain separate from the form.
+After a modal use the plain infinitive. With tō use the inflected infinitive. A past participle used as a predicate may stand uninflected.
 
 ### beðurfan: present and preterite indicative
 
@@ -759,9 +759,7 @@ A modal takes a plain infinitive. The inflected infinitive requires its stated c
 
 <!-- teaching: u18-bethurfan-indicative12 -->
 
-This preterite-present has present singular beðearf, beðearft, beðearf and plural beðurfon. The dental preterite uses beðorfte- in the singular and beðorft- in the plural. The complete indicative is assigned; the headword alone does not introduce an infinitive construction or subjunctive.
-
-**Diagnostic forms:** beðearf (present indicative first singular); beðurfon (present indicative plural); beðorfte (preterite indicative first singular); beðorfton (preterite indicative plural).
+Beðurfan is a preterite-present. Distinguish present singular beðearf, beðearft from plural beðurfon. The dental preterite has o in the root throughout.
 
 <!-- table: u18-bethurfan-indicative12-INDICATIVE-DISPLAY -->
 
@@ -782,8 +780,6 @@ This preterite-present has present singular beðearf, beðearft, beðearf and pl
 
 The present stem oncnāw- changes ā to ǣ in the second and third singular. Preterite oncnēow- adds -e in the second singular; first and third singular have no ending. The recognized person is accusative.
 
-**Diagnostic forms:** oncnāwe (present indicative first singular); oncnāwað (present indicative plural); oncnēow (preterite indicative first singular); oncnēowon (preterite indicative plural).
-
 <!-- table: u18-oncnawan-indicative12-INDICATIVE-DISPLAY -->
 
 | Person and number | Present | Preterite |
@@ -801,9 +797,7 @@ The present stem oncnāw- changes ā to ǣ in the second and third singular. Pre
 
 <!-- teaching: u18-undon-indicative12 -->
 
-Retain un- with the irregular dōn stems: undō, undēst, undēð, undōð; preterite undyde, undydest, undydon. The accusative object is the tied container opened.
-
-**Diagnostic forms:** undō (present indicative first singular); undōð (present indicative plural); undyde (preterite indicative first singular); undydon (preterite indicative plural).
+Retain un- with the irregular forms of dōn, undō, undēst, undēð, undōð; preterite undyde, undydest, undydon. The accusative object is the tied container opened.
 
 <!-- table: u18-undon-indicative12-INDICATIVE-DISPLAY -->
 
@@ -824,8 +818,6 @@ Retain un- with the irregular dōn stems: undō, undēst, undēð, undōð; pret
 
 The short weak verb has lęcge, lęgest, lęgeð and plural lęcgeað. The doubled consonant is absent in the second and third singular. Present cg alternates with preterite g: lęgde, lęgdest, lęgdon. These tables select the uncontracted past; lēde/lēdon are documented variants. The reading’s imperative lęcgeað is separately supplied.
 
-**Diagnostic forms:** lęcge (present indicative first singular); lęcgeað (present indicative plural); lęgde (preterite indicative first singular); lęgdon (preterite indicative plural).
-
 <!-- table: u18-lecgean-indicative12-INDICATIVE-DISPLAY -->
 
 | Person and number | Present | Preterite |
@@ -844,8 +836,6 @@ The short weak verb has lęcge, lęgest, lęgeð and plural lęcgeað. The doubl
 <!-- teaching: u18-foresecgean-indicative12 -->
 
 Add fore- to the irregular sęcgan pattern. Select plural foresęcgeað, second/third singular foresægst and foresægð, and preterite foresægde, foresægdest, foresægdon. Retain unmarked æ before gd; contracted sāde is a separate alternative. Here the verb means mention earlier, not predict the future.
-
-**Diagnostic forms:** foresęcge (present indicative first singular); foresęcgeað (present indicative plural); foresægde (preterite indicative first singular); foresægdon (preterite indicative plural).
 
 <!-- table: u18-foresecgean-indicative12-INDICATIVE-DISPLAY -->
 
@@ -866,8 +856,6 @@ Add fore- to the irregular sęcgan pattern. Select plural foresęcgeað, second/
 
 Strong class IV alternates e, æ, ǣ, o. Present second and third singular have i: forstilst, forstilð. Preterite first/third singular is forstæl, second singular forstǣle, and plural forstǣlon. Keep lexical for-; unprefixed stelan is listed separately.
 
-**Diagnostic forms:** forstele (present indicative first singular); forstelað (present indicative plural); forstæl (preterite indicative first singular); forstǣlon (preterite indicative plural).
-
 <!-- table: u18-forstelan-indicative12-INDICATIVE-DISPLAY -->
 
 | Person and number | Present | Preterite |
@@ -886,8 +874,6 @@ Strong class IV alternates e, æ, ǣ, o. Present second and third singular have 
 <!-- teaching: u18-ceapian-indicative12-infinitive2 -->
 
 Weak class II has present -ie, -ast, -að, -iað and preterite -ode, -odest, -odon. Retain ēa. The complete infinitive pair is cēapian/cēapianne; the special buying-purpose construction remains supplied.
-
-**Diagnostic forms:** cēapie (present indicative first singular); cēapiað (present indicative plural); cēapode (preterite indicative first singular); cēapodon (preterite indicative plural); cēapian (plain_infinitive); cēapianne (inflected_infinitive).
 
 **cēapian — indicative**
 
@@ -919,8 +905,6 @@ Weak class II has present -ie, -ast, -að, -iað and preterite -ode, -odest, -od
 
 Present subjunctive is gedō in all singular persons and gedōn in all plural persons. The causative construction takes an accusative person and an agreeing adjective.
 
-**Diagnostic forms:** gedō (present subjunctive sg); gedōn (present subjunctive pl).
-
 <!-- table: u18-gedon-present-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
 | Person and number | Present |
@@ -939,8 +923,6 @@ Present subjunctive is gedō in all singular persons and gedōn in all plural pe
 <!-- teaching: u18-agiefan-present-subjunctive6 -->
 
 Retain ā- with unchanged gief-. Present subjunctive singular ends in -e and plural in -en. The returned person is accusative and the recipient dative.
-
-**Diagnostic forms:** āgiefe (present subjunctive sg); āgiefen (present subjunctive pl).
 
 <!-- table: u18-agiefan-present-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
@@ -961,8 +943,6 @@ Retain ā- with unchanged gief-. Present subjunctive singular ends in -e and plu
 
 Long weak hlyst- takes present subjunctive -e/-en. Speech or content heeded is genitive.
 
-**Diagnostic forms:** hlyste (present subjunctive sg); hlysten (present subjunctive pl).
-
 <!-- table: u18-hlystan-present-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
 | Person and number | Present |
@@ -981,8 +961,6 @@ Long weak hlyst- takes present subjunctive -e/-en. Speech or content heeded is g
 <!-- teaching: u18-theowian-present-subjunctive6 -->
 
 Weak class II present subjunctive has -ie in the singular and -ien in the plural. The selected sense is enslave, with an accusative person. The source’s -ige variant is the same ending.
-
-**Diagnostic forms:** ðēowie (present subjunctive sg); ðēowien (present subjunctive pl).
 
 <!-- table: u18-theowian-present-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
@@ -1003,8 +981,6 @@ Weak class II present subjunctive has -ie in the singular and -ien in the plural
 
 Weak class II gives present subjunctive -ie/-ien. The deprivation complement is explained below.
 
-**Diagnostic forms:** berēafie (present subjunctive sg); berēafien (present subjunctive pl).
-
 <!-- table: u18-bereafian-present-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
 | Person and number | Present |
@@ -1020,8 +996,6 @@ Weak class II gives present subjunctive -ie/-ien. The deprivation complement is 
 
 This extends the familiar weak class II verb to present subjunctive -ie/-ien. The person receiving mercy remains dative.
 
-**Diagnostic forms:** gemiltsie (present subjunctive sg); gemiltsien (present subjunctive pl).
-
 <!-- table: u18-gemiltsian-present-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
 | Person and number | Present |
@@ -1035,9 +1009,7 @@ This extends the familiar weak class II verb to present subjunctive -ie/-ien. Th
 
 <!-- teaching: u18-geseon-present-subjunctive6 -->
 
-The contracted present subjunctive is gesēo in the singular and gesēon in the plural. Only this mood and tense are added here.
-
-**Diagnostic forms:** gesēo (present subjunctive sg); gesēon (present subjunctive pl).
+Contracted verb. Use the same form for all persons of each number.
 
 <!-- table: u18-geseon-present-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
@@ -1052,9 +1024,7 @@ The contracted present subjunctive is gesēo in the singular and gesēon in the 
 
 <!-- teaching: u18-wunian-present-subjunctive6 -->
 
-The familiar weak class II verb adds present subjunctive -ie/-ien. Dwelling in a place uses on with dative.
-
-**Diagnostic forms:** wunie (present subjunctive sg); wunien (present subjunctive pl).
+Weak class II. For the place of residence use on and the dative.
 
 <!-- table: u18-wunian-present-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
@@ -1069,9 +1039,7 @@ The familiar weak class II verb adds present subjunctive -ie/-ien. Dwelling in a
 
 <!-- teaching: u18-bringan-subjunctive12 -->
 
-Present subjunctive is bringe/bringen; preterite subjunctive brōhte/brōhten. The irregular dental past changes g to h before the dental group. Each tense has one form for all three persons within a number.
-
-**Diagnostic forms:** bringe (present subjunctive sg); bringen (present subjunctive pl); brōhte (preterite subjunctive sg); brōhten (preterite subjunctive pl).
+Note the change of stem before the dental suffix, bring- to brōh-.
 
 <!-- table: u18-bringan-subjunctive12-SUBJUNCTIVE-DISPLAY -->
 
@@ -1087,8 +1055,6 @@ Present subjunctive is bringe/bringen; preterite subjunctive brōhte/brōhten. T
 <!-- teaching: u18-laedan-preterite-subjunctive6 -->
 
 The weak dental past has dd: lǣdde/lǣdden. These are the preterite subjunctive singular and plural in all persons, used under a past report of desire.
-
-**Diagnostic forms:** lǣdde (preterite subjunctive sg); lǣdden (preterite subjunctive pl).
 
 <!-- table: u18-laedan-preterite-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
@@ -1109,8 +1075,6 @@ The weak dental past has dd: lǣdde/lǣdden. These are the preterite subjunctive
 
 The preterite subjunctive uses the long-vowel plural stem stǣl- in both numbers: stǣle/stǣlen. Its use in the accusation concerns earlier theft.
 
-**Diagnostic forms:** stǣle (preterite subjunctive sg); stǣlen (preterite subjunctive pl).
-
 <!-- table: u18-stelan-preterite-subjunctive6-SUBJUNCTIVE-DISPLAY -->
 
 | Person and number | Preterite |
@@ -1126,8 +1090,6 @@ The preterite subjunctive uses the long-vowel plural stem stǣl- in both numbers
 
 Weak class II commands have singular -a and plural -iað; these extend the earlier indicative system.
 
-**Diagnostic forms:** gearca (imperative sg); gearciað (imperative pl).
-
 <!-- table: u18-gearcian-imperative2-IMPERATIVE-DISPLAY -->
 
 | Person and number | Command |
@@ -1140,8 +1102,6 @@ Weak class II commands have singular -a and plural -iað; these extend the earli
 <!-- teaching: u18-ascian-imperative2 -->
 
 Weak class II commands have singular -a and plural -iað. Retain initial ā.
-
-**Diagnostic forms:** āsca (imperative sg); āsciað (imperative pl).
 
 <!-- table: u18-ascian-imperative2-IMPERATIVE-DISPLAY -->
 
@@ -1160,8 +1120,6 @@ Weak class II commands have singular -a and plural -iað. Retain initial ā.
 
 The pair gives plain and inflected infinitives. Select -anne here; -enne is a documented alternative. A modal takes the plain form; the inflected form still requires a licensed construction.
 
-**Diagnostic forms:** diernan (plain_infinitive); diernanne (inflected_infinitive).
-
 <!-- table: u18-diernan-infinitive2-BOUNDED-NONFINITE-DISPLAY -->
 
 | Type | Form |
@@ -1178,8 +1136,6 @@ The pair gives plain and inflected infinitives. Select -anne here; -enne is a do
 <!-- teaching: u18-erian-infinitive2 -->
 
 The pair gives plain and inflected infinitives, with selected -ianne. The modal construction takes the plain form. Retain printed ę.
-
-**Diagnostic forms:** ęrian (plain_infinitive); ęrianne (inflected_infinitive).
 
 <!-- table: u18-erian-infinitive2-BOUNDED-NONFINITE-DISPLAY -->
 
@@ -1198,8 +1154,6 @@ The pair gives plain and inflected infinitives, with selected -ianne. The modal 
 
 The pair gives plain and inflected infinitives, with selected -anne. The modal construction takes the plain form. Retain ī.
 
-**Diagnostic forms:** rīpan (plain_infinitive); rīpanne (inflected_infinitive).
-
 <!-- table: u18-ripan-infinitive2-BOUNDED-NONFINITE-DISPLAY -->
 
 | Type | Form |
@@ -1212,8 +1166,6 @@ The pair gives plain and inflected infinitives, with selected -anne. The modal c
 <!-- teaching: u18-giernan-infinitive2 -->
 
 The pair extends the earlier finite system to plain and inflected infinitives, with selected -anne. The genitive and desired-content complements are explained separately.
-
-**Diagnostic forms:** giernan (plain_infinitive); giernanne (inflected_infinitive).
 
 <!-- table: u18-giernan-infinitive2-BOUNDED-NONFINITE-DISPLAY -->
 
@@ -1232,8 +1184,6 @@ The pair extends the earlier finite system to plain and inflected infinitives, w
 
 The long weak stem gives present āfǣrende and uncontracted past āfǣred. The base past participle can remain uninflected in the supplied predicate with plural subject.
 
-**Diagnostic forms:** āfǣrende (present participle); āfǣred (past participle).
-
 <!-- table: u18-afaeran-participle2-PARTICIPLES-DISPLAY -->
 
 | Type | Form |
@@ -1251,8 +1201,6 @@ The long weak stem gives present āfǣrende and uncontracted past āfǣred. The 
 
 Strong class II gives present bēodende and past boden. The selected new sense is command, distinct from offering. The impersonal command passive remains supplied as a whole.
 
-**Diagnostic forms:** bēodende (present participle); boden (past participle).
-
 <!-- table: u18-beodan-participle2-PARTICIPLES-DISPLAY -->
 
 | Type | Form |
@@ -1265,8 +1213,6 @@ Strong class II gives present bēodende and past boden. The selected new sense i
 <!-- teaching: u18-bereafian-participle2 -->
 
 Weak class II gives present -iende and past -od. Retain ēa. These are base participles; the deprivation complement is taught separately.
-
-**Diagnostic forms:** berēafiende (present participle); berēafod (past participle).
 
 <!-- table: u18-bereafian-participle2-PARTICIPLES-DISPLAY -->
 
@@ -1285,8 +1231,6 @@ Weak class II gives present -iende and past -od. Retain ēa. These are base part
 
 The contracted verb gives present ofslēande and past ofslægen; ofslagen is a documented alternative. Retain of-. These participles do not introduce a finite system.
 
-**Diagnostic forms:** ofslēande (present participle); ofslægen (past participle).
-
 <!-- table: u18-ofslean-participle2-PARTICIPLES-DISPLAY -->
 
 | Type | Form |
@@ -1302,9 +1246,7 @@ The contracted verb gives present ofslēande and past ofslægen; ofslagen is a d
 
 <!-- teaching: u18-ofthyncean-impersonal4 -->
 
-This complete impersonal system is limited to third singular: present indicative ofðyncð, present subjunctive ofðynce, and past ofðūhte in both moods. The experiencer is dative and does not trigger personal or plural agreement. A cause/content clause gives what grieves that person.
-
-**Diagnostic forms:** ofðyncð (present indicative impersonal third singular); ofðynce (present subjunctive sg); ofðūhte (preterite indicative impersonal third singular); ofðūhte (preterite subjunctive sg).
+Ofðyncean is impersonal. The verb is third singular even when several persons are grieved. Note the single preterite form for both moods.
 
 **ofðyncean — indicative**
 
@@ -1326,139 +1268,139 @@ This complete impersonal system is limited to third singular: present indicative
 
 <!-- teaching: NEW-U18-VOC-GLAED-U18-GRACIOUS -->
 
-**glæd** — gracious; favourably disposed toward someone with wið.
+**glæd** — gracious; favorably disposed toward someone with wið.
 
-### Need a thing; relative complement
+### Need of a thing
 
 <!-- teaching: NEW-U18-GRAM-U18-BETHURFAN-GENITIVE-RELATIVE -->
 
-Beðurfan takes a genitive of the thing needed in the selected construction: hwǣtes, of wheat. In ðā ðing ðe wē beðurfon, the things are accusative outside the relative because they are bought. Inside it, invariant ðe represents the genitive complement required by beðurfan. Its unchanged spelling does not transfer the outer accusative into the relative. Other government is attested; the genitive is the target here.
+Beðurfan takes the genitive of the thing needed. The same construction may occur in a relative clause. In “buy the things we need”, what case does “the things” have with “buy”? What case would the noun have if repeated with beðurfan? Ðe shows neither ending.
 
-### Recognize an accusative person
+### Recognize a person
 
 <!-- teaching: NEW-U18-GRAM-U18-ONCNAWAN-OBJECT -->
 
-Oncnāwan in the selected recognition sense takes an accusative recognized person. The nominative recognizer controls the verb; a change of recognizer from ic to wē changes person/number independently of the object. Present cnāw-/cnǣw- and past cnēow- stay distinct.
+Put the person recognized in the accusative. The form of oncnāwan depends on the person who recognizes. Distinguish present cnāw-, cnǣw- from preterite cnēow-.
 
-### Open an accusative container
+### Open a container
 
 <!-- teaching: NEW-U18-GRAM-U18-UNDON-OBJECT -->
 
-Undōn means undo/open the tied sacks in 45.8 and takes the accusative container. Present dēð and preterite dyde are different stems; plural preterite undydon follows the plural opener, not the number of sacks.
+Undōn means here to undo or open a tied sack. The container is accusative. A single person may open several sacks.
 
-### Swear oaths and report their content
+### Swear an oath
 
 <!-- teaching: NEW-U18-GRAM-U18-OATH-RECIPIENT-CONTENT -->
 
-Swęrian/swerian takes accusative āðas as the sworn utterance. A dative recipient mīnum fæder 48.1 needs no separate tō; ætforan ūs 44.2 names the people in whose presence it was sworn. The reported content is a ðæt clause: mōsten gives past reported permission, brōhte a promised bringing viewed prospectively from the former oath. Keep the recipient distinct from those present at the oath.
+With swęrian (also swerian) put the oath in the accusative and the person to whom one swears in the dative. Ætforan with the dative tells in whose presence the oath is taken. Introduce what was sworn by ðæt. An undertaking may concern an act still future at the time of the oath.
 
-### Desire that a state of affairs occur
+### Desire
 
 <!-- teaching: NEW-U18-GRAM-U18-GIERNAN-PROPOSITIONAL-DESIRE -->
 
-After giernan, genitive ðæs points forward to a ðæt clause explaining the desired action. The demonstrative is inflected; the following ðæt is a conjunction. In the past report, lǣdden is first-plural preterite subjunctive, describing the action then desired.
+Giernan may take a genitive pointing forward to a clause. In ðæs ðæt the first word is a demonstrative governed by giernan. The second introduces what is desired. Use the subjunctive in reporting the proposed action.
 
-### Make a person be gracious
+### Make someone gracious
 
 <!-- teaching: NEW-U18-GRAM-U18-GEDON-OBJECT-PREDICATE -->
 
-Gedōn has accusative person hine plus agreeing accusative masculine singular glædne. In 45.2 gedō is third-singular present subjunctive expressing the wish; it is not an imperative addressed to the named Lord. Wið ēow supplies the graciousness target, as the original hint expressly requires.
+After gedōn put the person affected and the adjective describing the result in the accusative. The adjective agrees with the person. Use wið for the person toward whom he is to be gracious. Distinguish a wish in the third person from a command in the second.
 
-### Give back a person
+### Give back
 
 <!-- teaching: NEW-U18-GRAM-U18-AGIEFAN-RESTORATION -->
 
-Āgiefan selects the returned person as accusative and the recipient as dative. Ēow and ēowerne brōðor have different roles. Present subjunctive āgiefe is in the final purpose clause, not merely an unexplained alternative ending.
+With āgiefan the person restored is accusative and the recipient dative. In a clause of purpose after a present wish use the present subjunctive.
 
-### Despoil someone of possessions
+### Deprive
 
 <!-- teaching: NEW-U18-GRAM-U18-BEREAFIAN-DEPRIVATION -->
 
-Berēafian takes an accusative person and genitive possessions in the selected active construction. In the passive, the deprived person becomes nominative while the possessions remain genitive. In 45.6, assena and ðinga are genitive plurals; selfe agrees with accusative ūs in the following clause. Dative and instrumental alternatives are attested elsewhere, but the local target is genitive.
+Berēafian takes the accusative of the person and here the genitive of the possessions. In the passive the person becomes subject. The genitive remains. Compare “he deprives me of my children” with “I am deprived of my children.”
 
-### Listen to speech
+### Listen
 
 <!-- teaching: NEW-U18-GRAM-U18-HLYSTAN-GENITIVE -->
 
-Hlystan governs genitive speech/content in 45.7, as the explicit 156 hint directs. Thus ūrre sprǣce is genitive feminine singular, distinct from accusative ūre sprǣce. The people beseech the steward (ðē accusative); ðū is the subject of subordinate hlyste.
+With hlystan put what is listened to in the genitive. With biddan put the person entreated in the accusative. That same person may be the subject of a following clause.
 
-### Enslave an accusative person
+### Enslave
 
 <!-- teaching: NEW-U18-GRAM-U18-THEOWIAN-ENSLAVE -->
 
-The selected ðēowian sense is enslave, with an accusative person. The more common serve sense with different government remains separate. The selected ðēowie normalizes the documented -ige/-ie variation under Cook 119 and does not change tense or mood.
+Ðēowian here means “enslave” and takes an accusative. Distinguish the sense “serve”. For the spelling -ie beside -ige see Cook §119.
 
-### Command a dative person
+### Command
 
 <!-- teaching: NEW-U18-GRAM-U18-BEODAN-COMMAND -->
 
-Bēodan takes a dative addressee in 46.7 and 48.8, as 164 expressly directs. It can accompany a direct command or introduce ðæt plus subjunctive commanded action. 47.11 intentionally retains present bīetst (commandest); the lookalike bīetst of bēatan is a different verb here.
+Bēodan takes the dative of the person commanded. The command may follow in direct speech or be given by ðæt with the subjunctive. In 47.11 “commandest” is present. Distinguish bēodan from bēatan, which also has the form bīetst.
 
-### Lay out things
+### Lay out
 
 <!-- teaching: NEW-U18-GRAM-U18-LECGEAN-PLACEMENT -->
 
-Lęcgean takes accusative things laid, with forð marking their presentation in 46.3. Its source reading imperative lęcgeað is separately supplied; learning indicative plural lęcgeað does not by itself assign the command use.
+Use lęcgean with the accusative of the things laid out and forð to indicate their presentation. In the reading the imperative lęcgeað has the same form as the present indicative plural.
 
-### Mention a person earlier to someone
+### Mention
 
 <!-- teaching: NEW-U18-GRAM-U18-FORESECGEAN-PAST-MENTION -->
 
-Foresęcgean here means mention previously, not foretell the future. The invariant ðe is the mentioned person (accusative function), and mē the dative hearer. The English of is explicitly omitted.
+Foresęcgean here means “mention previously”. Put the person mentioned in the accusative and the hearer in the dative. English “mention” and “tell of” may thus represent the same verb.
 
-### Be grieved by a stated circumstance
+### Be grieved
 
 <!-- teaching: NEW-U18-GRAM-U18-OFTHYNCEAN-IMPERSONAL -->
 
-Ofðyncean remains third singular with a dative experiencer and a cause/content ðæt clause. Present subjunctive ofðynce means let it not grieve in the negative wish. English it needs no separate Old English pronoun here. A plural experiencer does not make the verb plural.
+Ofðyncean is impersonal. Put the person grieved in the dative and introduce the cause by ðæt. Even with several persons the verb is third singular. English “it” need have no equivalent.
 
-### Fear with genitive object and reflexive dative
+### Fear
 
 <!-- teaching: NEW-U18-GRAM-U18-ONDRAEDAN-GENITIVE -->
 
-Ondrǣdan can take a reflexive dative and a genitive feared thing. In 48.6, ēow names the people themselves and nānes ðinges the feared entity. In 46.1 the reflexive dative occurs without an expressed feared thing. The unchanged spelling of ēow does not make it accusative. This construction supplements the earlier accusative frame.
+Ondrǣdan may take a reflexive dative. The thing feared, if expressed, may stand in the genitive. Compare 46.1 with 48.6. Only the latter names an object of fear. The accusative construction learned earlier also occurs.
 
 ### Requite good with evil
 
 <!-- teaching: NEW-U18-GRAM-U18-FORGIELDAN-GOOD-EVIL -->
 
-In 46.9 accusative neuter gōd is the good being repaid; mid yfele is the evil given in return. The recipient frame previously used for paying is not by itself this good-for-evil substitution frame. Wolden is third-plural past subjunctive inside the reported why-question; forgieldan is its plain infinitive.
+With forgieldan put the thing repaid in the accusative. Mid with the dative tells what is given in return. English reverses the order in “requite good with evil” and “return evil for good”.
 
-### Prospective when with subjunctive
+### When referring to the future
 
 <!-- teaching: NEW-U18-GRAM-U18-PROSPECTIVE-WHEN -->
 
-46.9 when you have caught them concerns a future condition for the command to ask. The selected ðonne ðū hīe fō uses second-singular present subjunctive, following 196 b. There is no required present-perfect auxiliary. Original English says you, and the singular steward continues as addressee of Ārīs, gā and āsca.
+In “when you have caught them, ask …” the capture still lies ahead. Use ðonne with the present subjunctive. English “have” here requires no auxiliary in Old English. The steward alone is addressed.
 
-### Subjunctive within an optative relative
+### A relative clause within a wish
 
 <!-- teaching: NEW-U18-GRAM-U18-RELATIVE-SUBJUNCTIVE-ATTRACTION -->
 
-47.3 retains 195: in sīe hē ofslægen mid ðǣm ðe ðū hit finde, finde is second-singular present subjunctive within the relative governed by the hypothetical/optative context. Mid takes a dative associate; ðe is invariant. This is not a rule that every relative clause uses subjunctive.
+In 47.3 the wish concerns whoever may be found in possession of the missing property. The uncertainty extends to the relative clause. Use the subjunctive there also. Mid governs the dative. Ðe is invariable.
 
-### Narrative preterite with anterior meaning
+### The preterite in narrative
 
 <!-- teaching: NEW-U18-GRAM-U18-PRETERITE-ANTERIOR-REVIEW -->
 
-Cook 188 permits the simple preterite for English simple, perfect and pluperfect past. In 45.8 cēapodon and ǣr sealdon give the anterior actions; 46.9 fōron ... sumne dǣl ðæs weges conveys had gone without adding a habban perfect. Each clause remains present in the translation.
+A simple preterite may answer to an English past, perfect or pluperfect (Cook §188). In 45.8 the purchase precedes the opening of the sacks. In 46.9 the departure precedes the order. Preserve the sequence of events.
 
 ### Conceal oneself
 
 <!-- teaching: NEW-U18-GRAM-U18-DIERNAN-REFLEXIVE -->
 
-Diernan takes the concealed person as accusative; hine in 48.4 refers back to nominative Iosep. Meahte is past ability and governs the plain infinitive. Longer is an adverb modifying concealment, not an adjective agreeing with Joseph.
+Diernan takes the accusative of the person concealed. To express “conceal himself” let the object refer to the subject. After a verb of ability use the plain infinitive.
 
-The earlier preterite singular funde of findan remains valid; the alternative fand does not invalidate it. Retain the selected spelling unless using an independently justified alternative.
+The third singular preterite of findan may be funde or fand. We use funde.
 
-## 5. Cumulative analysis and controlled composition
+## 5. Exercises
 
-Use the stated earlier or newly taught forms. Keep any explicitly supplied reference visible. Explain roles from the actual sentence; do not supply an unstated referent or event.
+Give the reasons for your choice of forms where asked. Keep the references at hand.
 
 ### A01
 
 <!-- item: NEW-U18-A01 -->
 
-Analyse the two sentences. No further context identifies the reader.
+Analyze the two sentences. No further context identifies the reader.
 
 Se cyning sealde ðǣm męnn ðā bōc. Hē hīe rǣdde.
 
@@ -1506,7 +1448,7 @@ Se cyning cwæð: “Ic geseah ðone mann.”
 
 <!-- item: NEW-U18-A03 -->
 
-Analyse the sentence, then replace the men by the man and keep the king singular.
+Analyze the sentence, then replace the men by the man and keep the king singular.
 
 Ðā męnn ðe ðone cyning gesāwon, sungon.
 
@@ -1620,11 +1562,19 @@ Translate the four sentences using the newly taught verbs meaning recognize and 
 
 5. Identify the direct objects and explain which words change when the subject, object or tense changes.
 
+<!-- output: NEW-U18-F03-O006 -->
+
+6. Change only the subject of 1 to “we”. Keep the present.
+
+<!-- output: NEW-U18-F03-O007 -->
+
+7. In 3 let several men open the same sack. Keep the present.
+
 ## 6. Cook: the Joseph sequence
 
 <!-- teaching: NEW-U18-SOURCE-HINTS -->
 
-Translate every numbered prompt into Old English. Parentheses and brackets are Cook’s original controls: a lexical hint selects a word, om. requests omission of a separate word, and an order or number instruction applies where marked. The numbered grammar references are explained beside their prompts. English wording is retained exactly, including commandest in 47.11. Modern hints and supplied expressions remain available during composition. Preserve every participant, clause and time relation.
+Translate the numbered sentences into Old English. Keep Cook’s order or number where specified. Use the words in parentheses as hints and the wording in brackets as a guide to the construction. After om. use no separate word for the expression marked. Where a whole clause is supplied, fit it into the sentence. Do each **Change** separately, retaining what can stand.
 
 ## Cook 44. The return is proposed
 
@@ -1634,9 +1584,7 @@ Translate every numbered prompt into Old English. Parentheses and brackets are C
 
 Jacob (Iacob) said to his sons, Go and buy us a certain amount of food (męte).
 
-**Hint:** Iacob.
-
-**Hint:** męte.
+**Supplied:** tō with the dative of the person addressed. Use it also in the following speeches where Cook gives tō with a verb of saying.
 
 <!-- teaching: U18-SUP-IACOB-NOM -->
 
@@ -1650,17 +1598,11 @@ Jacob (Iacob) said to his sons, Go and buy us a certain amount of food (męte).
 
 Then said Judah (Iudas), The chief of the land swore oaths before us that we should not (mōtan) come before him, except we bring our youngest brother with us.
 
-**Hint:** Iudas.
-
-**Hint:** mōtan.
-
 <!-- teaching: U18-SUP-IUDAS-NOM -->
 
 **Supplied:** Iudas — Judah; nominative, masculine, singular.
 
-**Supplied:** ætforan — before; in front of.
-
-**Supplied:** ætforan — before; in front of.
+**Supplied:** ætforan — before, in the presence of. Use the dative in both places.
 
 <!-- teaching: U18-SUP-CONDITIONAL -->
 
@@ -1684,17 +1626,13 @@ Then said Judah (Iudas), The chief of the land swore oaths before us that we sho
 
 If thou wilt send him with us (verb last), we (om. will) go together and buy the things that (87. d) we need (beðurfan, 131).
 
-**Hint:** beðurfan.
-
 **Supplied:** ætgædere — together; at once.
 
-**(verb last)** Put the finite verb last in this specified clause. This local composition target is not a universal Old English order rule.
+**(verb last)** Put the finite verb last in the condition.
 
-**(om. will)** Omit a separate Old English word for the marked English expression will. Preserve its grammatical relation through the surrounding selected construction.
+**(87. d)** Compare the construction of “things” after “buy” and after “need” (§4).
 
-**(87. d)** Invariant relative ðe does not display case endings. The head ðā ðing is object of buy, while within the relative ðe supplies the complement required by beðurfan; its spelling does not transfer the head’s accusative to that internal role.
-
-**(beðurfan, 131)** Beðurfan is a preterite-present: its present singular uses beðearf, plural beðurfon; weak dental past uses beðorfte/beðorfton. The complete twelve-cell indicative system is displayed, with the selected genitive frame separately taught.
+**(beðurfan, 131)** Beðurfan is a preterite-present. See the indicative in §3.
 
 <!-- output: EX-XII-XIII-44-03-O001 -->
 
@@ -1704,10 +1642,6 @@ If thou wilt send him with us (verb last), we (om. will) go together and buy the
 
 Ye dealt ill (earmlice) with (wið) me, when ye said to him that ye had more (77) brethren (154).
 
-**Hint:** earmlice.
-
-**Hint:** wið.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-44-04 -->
 
 <!-- teaching: NEW-U18-VOC-DON-U18-DEAL-WITH -->
@@ -1716,7 +1650,7 @@ Ye dealt ill (earmlice) with (wið) me, when ye said to him that ye had more (77
 
 <!-- teaching: U18-SUP-TOWARD -->
 
-**Supplied:** Gē earmlice wið mē dydon, — Complete interpersonal clause: you behaved/dealt badly toward me. Wið names the affected counterpart; it is not a physical battle assertion. Dydon agrees with plural gē.
+**Supplied:** Gē earmlice wið mē dydon, — You treated me badly. Wið introduces the person affected. Dydon agrees with gē.
 
 **Supplied:** earmlice — cruelly; miserably.
 
@@ -1724,9 +1658,9 @@ Ye dealt ill (earmlice) with (wið) me, when ye said to him that ye had more (77
 
 **Supplied:** dydon — deal; behave toward someone; indicative, preterite, second person, plural.
 
-**(77)** Mā expresses greater quantity, more; it does not agree as a comparative adjective with brothers. Its complement is the genitive plural brōðra.
+**(77)** Mā expresses a greater quantity and is invariable.
 
-**(154)** Partitive genitive after a quantity: mā brōðra means more brothers. The brothers are the set whose quantity is compared.
+**(154)** Use a partitive genitive after mā.
 
 <!-- output: EX-XII-XIII-44-04-O001 -->
 
@@ -1736,19 +1670,9 @@ Ye dealt ill (earmlice) with (wið) me, when ye said to him that ye had more (77
 
 The man asked (āscian) us all whether our father was living [lived] and whether we had brethren, and we answered him; we knew not that he would (willan) desire (giernan) that (156. a), that we should bring (lǣdan, 194. b) our brother thither.
 
-**Hint:** āscian.
+**(156. a)** Use a genitive demonstrative with giernan and let a clause explain it.
 
-**Hint:** willan.
-
-**Hint:** giernan.
-
-**Hint:** lǣdan.
-
-**[lived]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: lived.
-
-**(156. a)** Giernan takes genitive ðæs here; the following ðæt clause explains the thing desired. Retain both words: ðæs is the genitive demonstrative, ðæt the content conjunction.
-
-**(lǣdan, 194. b)** The desired bringing is expressed by past subjunctive lǣdden under the former desire. The brothers are plural subject; the youngest brother is accusative object.
+**(lǣdan, 194. b)** In the past report use the preterite subjunctive of lǣdan. Who is to bring the brother?
 
 <!-- output: EX-XII-XIII-44-05-O001 -->
 
@@ -1758,17 +1682,11 @@ The man asked (āscian) us all whether our father was living [lived] and whether
 
 Judah said, Send the boy with me, that we may (mugan) buy the things that we need, that we perish (forweorðan) not; except I bring him back home, may I be (193. a) guilty (scyldig).
 
-**Hint:** mugan.
-
-**Hint:** forweorðan.
-
-**Hint:** scyldig.
-
 **Supplied:** Iudas — Judah; nominative, masculine, singular.
 
 **Supplied:** būtan — unless; except if.
 
-**(193. a)** Sīe ic scyldig is an independent present-subjunctive wish or self-imprecation: let me be guilty. It is not a present indicative statement of guilt.
+**(193. a)** Use an independent wish in the present subjunctive.
 
 <!-- output: EX-XII-XIII-44-06-O001 -->
 
@@ -1778,23 +1696,21 @@ Judah said, Send the boy with me, that we may (mugan) buy the things that we nee
 
 Were it not for this delay [if this delay were not], we had [were, 188] come (om. a) second time (sīð, 176).
 
-**Hint:** sīð.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-44-07 -->
 
 <!-- teaching: NEW-U18-VOC-WESAN-U18-ANTERIOR-COUNTERFACTUAL -->
 
 <!-- teaching: U18-SUP-INS-SG -->
 
-**Supplied:** Gif ðēos ęlcung nǣre, wē wǣren ōðre sīðe cumen. — Complete contrary condition and anterior result: if this delay were not, we would already have come a second time. Nǣre is ne+wǣre, third-singular past subjunctive; wǣren is first-plural past subjunctive. Cumen is a past participle with intransitive wesan, not the identically spelled present-subjunctive plural. Ōðre sīðe is adverbial instrumental singular, expressly 176; the sīð hint names the lemma and does not suppress its ending. The entire combined construction and contracted form are supplied; no general counterfactual-perfect mastery is inferred.
+**Supplied:** Gif ðēos ęlcung nǣre, wē wǣren ōðre sīðe cumen. — “If it were not for this delay, we should have come a second time.” Nǣre is the negative past subjunctive of wesan. The plural wǣren with the participle cumen gives an unreal result in the past.
 
 <!-- teaching: NEW-U18-GRAM-U18-HELP-SECOND-TIME -->
 
-**Supplied:** ōðre sīðe — A second time: both visible instrumental singular forms in the complete hypothetical clause of 44.7. The source headword sīð is not an instruction to leave the noun uninflected.
+**Supplied:** ōðre sīðe — a second time. Both words are instrumental singular.
 
 **Supplied:** nǣre — be: present and past states/identification; subjunctive, preterite, third person, singular.
 
-**Supplied:** wǣren — be as auxiliary of counterfactual anterior coming; subjunctive, preterite, first person, plural.
+**Supplied:** wǣren — first plural preterite subjunctive of wesan. With cumen, “we should have come”.
 
 **Supplied:** ōðre — second; instrumental, masculine, singular, strong.
 
@@ -1802,15 +1718,13 @@ Were it not for this delay [if this delay were not], we had [were, 188] come (om
 
 **Supplied:** cumen — come; past, participle.
 
-**[if this delay were not]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: if this delay were not.
-
-**[were, 188]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: were, 188. The source deliberately says were, pointing to intransitive wesan plus past participle cumen. In the complete supplied contrary condition, past subjunctive wǣren makes the coming anterior to the imagined result; do not replace it with unassigned habban plus an intransitive participle.
-
-**(om. a)** Omit a separate Old English word for the marked English expression a. Preserve its grammatical relation through the surrounding selected construction.
-
-**(sīð, 176)** Section 176 is adverbial instrumental. A second time is ōðre sīðe: ōðre instrumental singular, sīðe the noun’s dative/instrumental singular. The sīð hint is a lemma, not a command to suppress the noun ending.
+**(sīð, 176)** Use the adverbial instrumental of both words.
 
 <!-- output: EX-XII-XIII-44-07-O001 -->
+
+<!-- output: EX-XII-XIII-44-07-O002 -->
+
+**Change.** Now state as fact “We came a second time.” Keep ōðre sīðe.
 
 ### Cook 44.8
 
@@ -1818,29 +1732,17 @@ Were it not for this delay [if this delay were not], we had [were, 188] come (om
 
 Then said Jacob, If ye needs (nīede, 176) must do so, do as ye will; take of (of) your best fruits in vessels, and carry (bringan) presents (om. to) the man, honey (hunig, 47) and acorns (æcern, 47).
 
-**Hint:** nīede.
-
-**Hint:** of.
-
-**Hint:** bringan.
-
-**Hint:** hunig.
-
-**Hint:** æcern.
-
 **Supplied:** Iacob — Jacob; nominative, masculine, singular.
 
 <!-- teaching: U18-SUP-NIEDE-INVARIANT -->
 
 **Supplied:** nīede — necessarily; of necessity.
 
-**(nīede, 176)** Nīede is the supplied adverbial instrumental expressing necessity, necessarily/by necessity. With sculon it conveys must needs; do not treat it as a finite form of need.
+**(nīede, 176)** Adverbial instrumental expressing necessity.
 
-**(om. to)** Omit a separate Old English word for the marked English expression to. Preserve its grammatical relation through the surrounding selected construction.
+**(hunig, 47)** See the declension in §2.
 
-**(hunig, 47)** The number refers to the noun’s declension. Use the complete hunig table in section 2 and its stated stem rule.
-
-**(æcern, 47)** The number refers to the noun’s declension. Use the complete æcern table in section 2 and its stated stem rule.
+**(æcern, 47)** See the declension in §2.
 
 <!-- output: EX-XII-XIII-44-08-O001 -->
 
@@ -1862,21 +1764,11 @@ Take your (plur.) brother and go to the man.
 
 And my Lord make (gedōn) him gracious (glæd) toward (wið) you, that he may give (āgiefan, 196. f) you your brother, whom he hath with him; I am now bereft [despoiled] of my children (156).
 
-**Hint:** gedōn.
-
-**Hint:** glæd.
-
-**Hint:** wið.
-
-**Hint:** āgiefan.
-
 **Supplied:** wið — toward; in relation to a person.
 
-**(āgiefan, 196. f)** Āgiefe is third-singular present subjunctive in the purpose clause, so that he may restore the brother to you. Ēow is dative recipient and ēowerne brōðor accusative returned person.
+**(āgiefan, 196. f)** Use the present subjunctive of āgiefan in the purpose clause.
 
-**[despoiled]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: despoiled.
-
-**(156)** The genitive denotes what someone has been deprived of: mīnra bearna remains genitive after passive eom berēafod. In the active frame the deprived person is accusative; the genitive possessions do not become the passive subject.
+**(156)** With the passive retain the genitive of the things or persons lost.
 
 <!-- output: EX-XII-XIII-45-02-O001 -->
 
@@ -1886,12 +1778,6 @@ And my Lord make (gedōn) him gracious (glæd) toward (wið) you, that he may gi
 
 Then they took the presents and double (twīfeald) money (feoh, 47), and went to the land of the Egyptians to Joseph (Iosep).
 
-**Hint:** twīfeald.
-
-**Hint:** feoh.
-
-**Hint:** Iosep.
-
 <!-- teaching: U18-SUP-EGYPTA-GEN-PL -->
 
 **Supplied:** Egypta — Egyptians; genitive, masculine, plural.
@@ -1900,7 +1786,7 @@ Then they took the presents and double (twīfeald) money (feoh, 47), and went to
 
 **Supplied:** Iosepe — Joseph; dative, masculine, singular.
 
-**(feoh, 47)** The number refers to the noun’s declension. Use the complete feoh table in section 2 and its stated stem rule.
+**(feoh, 47)** See the declension in §2.
 
 <!-- output: EX-XII-XIII-45-03-O001 -->
 
@@ -1910,23 +1796,17 @@ Then they took the presents and double (twīfeald) money (feoh, 47), and went to
 
 When he saw them, then said he to (tō) his steward (gerēfa, 53), Lead in these men, and prepare our feast, that they may (mugan) eat with me at noon (tō middes dæges, 158; 166. 1).
 
-**Hint:** tō.
-
-**Hint:** gerēfa.
-
-**Hint:** mugan.
-
-**Hint:** tō middes dæges.
-
 **Supplied:** in — in; inward.
 
 <!-- teaching: U18-SUP-MIDDES-INVARIANT -->
 
+<!-- teaching: U18-SUP-TO-U18-MIDDAY -->
+
 **Supplied:** middes — midday, in tō middes dæges.
 
-**(gerēfa, 53)** Gerēfa follows the earlier weak masculine pattern: nominative singular -a; other singular cases and nominative/accusative plural -an; genitive plural -ena; dative plural -um.
+**(gerēfa, 53)** Weak masculine. The singular has nominative -a and oblique -an.
 
-**(tō middes dæges, 158; 166. 1)** Tō middes dæges is the source-supplied time phrase at midday. Here tō governs a genitive; middes agrees with genitive dæges. Section 166.1 supplies the parallel principle of adjective agreement within the prepositional phrase, not a direction to change this printed genitive to dative.
+**(tō middes dæges, 158; 166. 1)** Take the whole phrase as “at midday”. In this time expression tō is followed by a genitive. Middes agrees with dæges.
 
 <!-- output: EX-XII-XIII-45-04-O001 -->
 
@@ -1938,11 +1818,13 @@ And he did as he was commanded [was commanded him; cf. p. 177, l. 10].
 
 <!-- teaching: NEW-U18-GRAM-U18-H-45-05 -->
 
-**Supplied:** hē dyde swā him boden wæs. — Impersonal command passive: he did as was commanded him. Him is dative addressee; boden wæs is singular without promoting him to nominative. Cook 177.10 swā hiere beboden wæs is the explicitly cited parallel; replacing be-bēodan with independently attested command bēodan is a declared lexical adaptation.
-
-**[was commanded him; cf. p. 177, l. 10]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: was commanded him; cf. p. 177, l. 10. Cook 177.10 has swā hiere beboden wæs. The supplied expression uses bēodan: swā him boden wæs, as was commanded him. Him is a dative addressee in an impersonal passive, not a nominative subject.
+**Supplied:** hē dyde swā him boden wæs. — He did as he was commanded. The impersonal passive has the dative of the person addressed. Compare hiere beboden wæs in Cook, p. 177, line 10.
 
 <!-- output: EX-XII-XIII-45-05-O001 -->
+
+<!-- output: EX-XII-XIII-45-05-O002 -->
+
+**Change.** Let several men receive and carry out the order. Use “they” and keep the passive.
 
 ### Cook 45.6
 
@@ -1950,17 +1832,9 @@ And he did as he was commanded [was commanded him; cf. p. 177, l. 10].
 
 When they were there (ðǣr), then they became greatly frightened, and said to one another (betwēonan him), Because of (for) the money that we found in our sacks (sacc, 43), we (om. have) been led (62) in hither, that he may despoil us of our asses, and of our things, and enslave us (our)selves.
 
-**Hint:** ðǣr.
-
-**Hint:** betwēonan him.
-
-**Hint:** for.
-
-**Hint:** sacc.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-45-06-PASSIVE -->
 
-**Supplied:** wē sindon hider in lǣded, — We have been led in hither. Present wesan plus the past participle is the selected passive/result expression; uninflected lǣded with plural wē is expressly allowed by 62. Inflected plural lǣdde is not needed to satisfy the prompt and is not silently treated as taught.
+**Supplied:** wē sindon hider in lǣded, — We have been led in hither. With plural wē, either lǣded or the inflected plural lǣdde is possible.
 
 <!-- teaching: NEW-U18-GRAM-U18-HELP-FOR-CAUSE -->
 
@@ -1976,13 +1850,11 @@ When they were there (ðǣr), then they became greatly frightened, and said to o
 
 **Supplied:** in — in; inward.
 
-**(sacc, 43)** The number refers to the noun’s declension. Use the complete sacc table in section 2 and its stated stem rule.
+**(sacc, 43)** See the declension in §2.
 
-**(om. have)** Omit a separate Old English word for the marked English expression have. Preserve its grammatical relation through the surrounding selected construction.
+**(62)** A past participle used as a predicate may stand uninflected with a plural subject.
 
-**(62)** A past participle used predicatively may be uninflected. Thus plural wē can have base lǣded in wē sindon hider in lǣded. No new plural participial ending is required by the prompt.
-
-**(our)** The parenthesis (our) belongs to the English expression (our)selves, reinforcing the preceding us. In the supplied clause, ūs selfe means ourselves: selfe agrees with accusative plural ūs. This parenthesis does not introduce a possessive modifying the things.
+**(our)** In “(our)selves” make self agree with the preceding “us” in case and number.
 
 <!-- output: EX-XII-XIII-45-06-O001 -->
 
@@ -1992,19 +1864,11 @@ When they were there (ðǣr), then they became greatly frightened, and said to o
 
 Then said they to (tō) the steward, O sir, we pray (biddan) thee that thou hear (hlystan, 156) our speech; we were here a while ago and bought wheat (hwǣte, 44) for ourselves (161; 184. a).
 
-**Hint:** tō.
+**(hlystan, 156)** Put the speech in the genitive. Remember to inflect the possessive.
 
-**Hint:** biddan.
+**(hwǣte, 44)** See the declension in §2.
 
-**Hint:** hlystan.
-
-**Hint:** hwǣte.
-
-**(hlystan, 156)** Hlystan governs genitive speech/content, so ūrre sprǣce is genitive feminine singular. Hlyste is second-singular present subjunctive after the plea.
-
-**(hwǣte, 44)** The number refers to the noun’s declension. Use the complete hwǣte table in section 2 and its stated stem rule.
-
-**(161; 184. a)** Ūs is the benefactive/reflexive dative: we bought wheat for ourselves. It refers to the buying subject, while wheat is the accusative thing purchased. Retain the phrase; the prompt gives no omission instruction.
+**(161; 184. a)** Use the dative to show for whom the wheat was bought.
 
 <!-- teaching: NEW-U18-SUP-LEOF-ADDRESS -->
 
@@ -2022,14 +1886,6 @@ Then said they to (tō) the steward, O sir, we pray (biddan) thee that thou hear
 
 When we had trafficked (cēapian) and were on the way home (hāmweard wǣron), then we undid (undōn) our sacks; then we found the money therein which we had given (see ǣr, adv.).
 
-**Hint:** cēapian.
-
-**Hint:** hāmweard wǣron.
-
-**Hint:** undōn.
-
-**Hint:** ǣr.
-
 <!-- teaching: U18-SUP-HAMWEARD-INVARIANT -->
 
 **Supplied:** hāmweard — homeward.
@@ -2046,21 +1902,15 @@ When we had trafficked (cēapian) and were on the way home (hāmweard wǣron), t
 
 Now we have brought it back, and also other silver to traffic with [with to traffic]; and we know not who put (dōn) it into (on, 172) our sacks.
 
-**Hint:** dōn.
-
-**Hint:** on.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-45-09 -->
 
 <!-- teaching: U18-SUP-INSTRUMENT-STRANDED -->
 
-**Supplied:** and ēac ōðer seolfor mid tō cēapianne; — The earlier we brought governs the coordinated silver-object; mid marks silver as the instrument of trading and is stranded before the purposive inflected infinitive. This does not require a new finite verb or make the silver a human trading partner. Supply the whole compressed phrase.
+**Supplied:** and ēac ōðer seolfor mid tō cēapianne; — The verb “brought” serves also for the silver. Mid belongs with the silver, the means of trading. Tō with the inflected infinitive expresses purpose.
 
 **Supplied:** mid — with; by means of.
 
-**[with to traffic]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: with to traffic.
-
-**(on, 172)** On plus accusative marks putting something into a container. Ūre saccas is accusative plural after on in the clause about who put the money there; static location would instead take a dative.
+**(on, 172)** On takes the accusative of the place into which anything is put.
 
 <!-- output: EX-XII-XIII-45-09-O001 -->
 
@@ -2072,15 +1922,11 @@ Now we have brought it back, and also other silver to traffic with [with to traf
 
 Then said the steward, Peace be with you, fear (ondrǣdan, 184) ye not; your God and your father’s God (om. hath) given you treasure in your sacks.
 
-**Hint:** ondrǣdan.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-46-01 -->
 
-**Supplied:** ēower God and ēowres fæder God sealde ēow goldhord — The one deity is described as your God and your father’s God, explaining singular sealde. Ēowres agrees with the genitive father; second ēow is dative recipient. The expression does not assert two gods.
+**Supplied:** ēower God and ēowres fæder God sealde ēow goldhord — The two phrases name one God, hence singular sealde. Ēowres agrees with genitive fæder. The last ēow names the recipients.
 
-**(ondrǣdan, 184)** Ondrǣdað ēow uses a reflexive dative: do not fear. The plural addressees are subject, and ēow refers back to them. It is not the object feared; no feared object is expressed in this item.
-
-**(om. hath)** Omit a separate Old English word for the marked English expression hath. Preserve its grammatical relation through the surrounding selected construction.
+**(ondrǣdan, 184)** Address several men. Add a reflexive dative to the prohibition. Is any object of fear named?
 
 <!-- output: EX-XII-XIII-46-01-O001 -->
 
@@ -2090,9 +1936,7 @@ Then said the steward, Peace be with you, fear (ondrǣdan, 184) ye not; your God
 
 And they washed (101) their feet, and he gave their asses provender [fodder].
 
-**(101)** Ðwēan is a contracted strong verb. Select the earlier past plural ðwōgon for they washed; the headword’s contracted vowel does not supply the past stem by itself.
-
-**[fodder]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: fodder.
+**(101)** Use the preterite plural of the contracted verb ðwēan.
 
 <!-- output: EX-XII-XIII-46-02-O001 -->
 
@@ -2102,25 +1946,19 @@ And they washed (101) their feet, and he gave their asses provender [fodder].
 
 They set (lęcgean) forth their presents, against that (ongēan ðætte) Joseph (om. should) enter.
 
-**Hint:** lęcgean.
-
-**Hint:** ongēan ðætte.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-46-03 -->
 
 <!-- teaching: U18-SUP-IOSEP-NOM -->
 
 <!-- teaching: U18-SUP-TEMPORAL-CONJUNCTION-COMPONENT -->
 
-**Supplied:** ongēan ðætte Iosep inēode. — Against/in readiness for Joseph’s entering. The gifts are laid out in preparation for this prospective arrival; inēode is third-singular past subjunctive, an already productive ingān cell. The whole source conjunction is supplied, not equated with spatial against.
+<!-- teaching: U18-SUP-THAET-U18-ANTICIPATED-TIME -->
 
-**Supplied:** ongēan — by the time that.
+**Supplied:** ongēan ðætte Iosep inēode. — In readiness for Joseph’s coming in. The entry is still expected. Inēode is third singular preterite subjunctive.
 
-**Supplied:** ðætte — that (content conjunction).
+**Supplied:** ongēan ðætte — by the time that. Take the two words together.
 
 **Supplied:** Iosep — Joseph; nominative, masculine, singular.
-
-**(om. should)** Omit a separate Old English word for the marked English expression should. Preserve its grammatical relation through the surrounding selected construction.
 
 <!-- output: EX-XII-XIII-46-03-O001 -->
 
@@ -2132,8 +1970,6 @@ Then Joseph recognized them, and asked them whether their father was hale, or wh
 
 **Supplied:** Iosep — Joseph; nominative, masculine, singular.
 
-**[lived]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: lived.
-
 <!-- output: EX-XII-XIII-46-04-O001 -->
 
 ### Cook 46.5
@@ -2141,12 +1977,6 @@ Then Joseph recognized them, and asked them whether their father was hale, or wh
 <!-- item: EX-XII-XIII-46-05 -->
 
 Then said they, Thy servant (ðēow) our father is well (gesund); he is yet alive [liveth yet].
-
-**Hint:** ðēow.
-
-**Hint:** gesund.
-
-**[liveth yet]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: liveth yet.
 
 <!-- output: EX-XII-XIII-46-05-O001 -->
 
@@ -2156,19 +1986,15 @@ Then said they, Thy servant (ðēow) our father is well (gesund); he is yet aliv
 
 When Joseph saw his brother Benjamin, then said he, Is this (neut.) the lad, (om. of) whom (87. d) ye told me before (foresęcgean)? And he said, God have compassion on thee, my son.
 
-**Hint:** foresęcgean.
-
 **Supplied:** Iosep — Joseph; nominative, masculine, singular.
 
 <!-- teaching: U18-SUP-BENIAMIN-ACC -->
 
 **Supplied:** Beniamin — Benjamin; accusative, masculine, singular.
 
-**(neut.)** Use a neuter demonstrative for identifying this, even though the identified boy is a person; the complete identifying clause remains visible in its support.
+**(neut.)** Use a neuter demonstrative for “this” in the question identifying the boy.
 
-**(om. of)** Omit a separate Old English word for the marked English expression of. Preserve its grammatical relation through the surrounding selected construction.
-
-**(87. d)** The relative pronoun ðe is invariant. It represents the boy as the person previously mentioned; mē is the dative person told. Omit English of as explicitly instructed instead of adding an unsupported preposition.
+**(87. d)** Use invariable ðe. Who was mentioned? Who was told?
 
 <!-- output: EX-XII-XIII-46-06-O001 -->
 
@@ -2178,19 +2004,15 @@ When Joseph saw his brother Benjamin, then said he, Is this (neut.) the lad, (om
 
 Then Joseph commanded (bēodan, 164) his steward, and said, Fill their sacks with wheat, and put the money of each of them into (on, 172) his own sack.
 
-**Hint:** bēodan.
-
-**Hint:** on.
-
 **Supplied:** Iosep — Joseph; nominative, masculine, singular.
 
-**(bēodan, 164)** The person commanded by bēodan is dative: his gerēfan. The direct imperative that follows gives the commanded act. This is the newly assigned command sense, distinct from the earlier offer sense.
+**(bēodan, 164)** Put the person commanded in the dative.
 
-**(on, 172)** On plus accusative gives the destination into his own sack: on his āgenne sacc. The adjective and noun agree as accusative masculine singular.
+**(on, 172)** Distinguish putting money into a sack from finding it there.
 
 <!-- teaching: NEW-U18-SUP-GEFYLLAN-MATERIAL -->
 
-**Supplied construction:** **Gefyl hiera saccas mid hwǣte** — Fill their sacks with wheat. Gefyl is a singular command; hiera saccas is the accusative plural container, and mid hwǣte names the material with dative singular hwǣte. This full material-complement frame is supplied here.
+**Supplied construction:** **Gefyl hiera saccas mid hwǣte** — Fill their sacks with wheat. Gefyl addresses one man. Hiera saccas is accusative plural. Mid takes the dative of the material.
 
 <!-- output: EX-XII-XIII-46-07-O001 -->
 
@@ -2200,33 +2022,29 @@ Then Joseph commanded (bēodan, 164) his steward, and said, Fill their sacks wit
 
 And take my silver cup (læfel, 43), and the price (weorð, 47) of the wheat, which he gave thee, and put into the sack of the youngest; and he did so.
 
-**Hint:** læfel.
-
-**Hint:** weorð.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-46-08 -->
 
 <!-- teaching: U18-SUP-GINGSTAN-GEN-M-SG -->
 
 <!-- teaching: U18-SUP-SEOLFRENNE-ACC-M-SG -->
 
-**Supplied:** nim mīnne seolfrenne læfel, and ðæs hwǣtes weorð ðe hē ðē sealde, and dō on ðæs gingstan sacc; — Supplied seolfrenne is the strong accusative masculine singular adjective agreeing with the cup; ðæs hwǣtes specifies the wheat price, and the price is what he gave thee. The coordinated put shares the cup-and-price objects; no unprinted singular it is required. The youngest is the substantival weak adjective identifying the sack’s possessor. The exact silver adjective is supplied; its remaining forms are not assigned here.
+**Supplied:** nim mīnne seolfrenne læfel, and ðæs hwǣtes weorð ðe hē ðē sealde, and dō on ðæs gingstan sacc; — Seolfrenne agrees with læfel. Ðæs hwǣtes tells what the price was for. The cup and the price are objects of both commands. The youngest brother owns the sack.
 
 <!-- teaching: NEW-U18-GRAM-U18-HELP-YOUNGEST -->
 
-**Supplied:** ðæs gingstan — The youngest and eldest refer to individual brothers. Supply the masculine singular human referents and each case, rather than inferring substantive person uses from familiar adjective headwords.
+**Supplied:** ðæs gingstan — Of the youngest brother. Both forms are genitive singular.
 
 <!-- teaching: NEW-U18-GRAM-U18-HELP-SILVER-CUP -->
 
-**Supplied:** mīnne seolfrenne læfel, — My silver cup; the entire strong accusative adjective is supplied. Earlier proposed læfel seolfres is withdrawn because a direct material-genitive frame was not established by the checked evidence.
+**Supplied:** mīnne seolfrenne læfel, — My silver cup. The adjective is strong accusative masculine singular.
 
 **Supplied:** seolfrenne — silver; made of silver; accusative, masculine, singular.
 
 **Supplied:** gingstan — youngest; genitive, masculine, singular.
 
-**(læfel, 43)** The number refers to the noun’s declension. Use the complete læfel table in section 2 and its stated stem rule.
+**(læfel, 43)** See the declension in §2.
 
-**(weorð, 47)** The number refers to the noun’s declension. Use the complete weorð table in section 2 and its stated stem rule.
+**(weorð, 47)** See the declension in §2.
 
 <!-- output: EX-XII-XIII-46-08-O001 -->
 
@@ -2235,16 +2053,6 @@ And take my silver cup (læfel, 43), and the price (weorð, 47) of the wheat, wh
 <!-- item: EX-XII-XIII-46-09 -->
 
 In (om. the) morning, as (ðā) they journeyed, and they were without (om. the) city, and had gone (faran) some part of the way, then said Joseph to (tō) his steward, Arise and go after these men, and when you have (196. b) overtaken [caught] them, then ask them why they would (willan) requite good with (mid) evil.
-
-**Hint:** ðā.
-
-**Hint:** faran.
-
-**Hint:** tō.
-
-**Hint:** willan.
-
-**Hint:** mid.
 
 <!-- teaching: NEW-U18-GRAM-U18-HELP-OUTSIDE-CITY -->
 
@@ -2266,13 +2074,7 @@ In (om. the) morning, as (ðā) they journeyed, and they were without (om. the) 
 
 **Supplied:** yfele — evil; dative, neuter, singular.
 
-**(om. the)** Omit a separate Old English word for the marked English expression the. Preserve its grammatical relation through the surrounding selected construction.
-
-**(om. the)** Omit a separate Old English word for the marked English expression the. Preserve its grammatical relation through the surrounding selected construction.
-
-**(196. b)** The catching is prospective from the command: when you have caught them, then ask. Cook 196 b permits present subjunctive fō in that future temporal condition; the source’s you is singular here because Joseph addresses one steward. An English perfect does not force an OE perfect auxiliary.
-
-**[caught]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: caught.
+**(196. b)** Use the present subjunctive for the future event on which the command depends.
 
 <!-- teaching: NEW-U18-SUP-ON-MORGEN -->
 
@@ -2288,11 +2090,7 @@ In (om. the) morning, as (ðā) they journeyed, and they were without (om. the) 
 
 The cup, which ye stole (forstelan, 105), was very precious to my lord (hlāford).
 
-**Hint:** forstelan.
-
-**Hint:** hlāford.
-
-**(forstelan, 105)** Forstelan belongs to strongIV: present e/i, past singular æ, past plural ǣ. Second-plural forstǣlon therefore differs from third-singular forstæl in 47.8. The complete twelve-cell indicative system is displayed.
+**(forstelan, 105)** Forstelan belongs to strong class IV. Distinguish the singular and plural stems of the preterite. Compare 47.8.
 
 <!-- output: EX-XII-XIII-47-01-O001 -->
 
@@ -2302,15 +2100,7 @@ The cup, which ye stole (forstelan, 105), was very precious to my lord (hlāford
 
 He did as was commanded him, and when they were overtaken [caught], they said, The money that we found in our sacks we brought to thee from our country; thinkest (wēnan) thou that we (om. have) stolen (stelan) thy lord’s gold or his silver?
 
-**Hint:** wēnan.
-
-**Hint:** stelan.
-
-**Supplied:** Hē dyde swā him boden wæs, — Impersonal command passive: he did as was commanded him. Him is dative addressee; boden wæs is singular without promoting him to nominative. Cook 177.10 swā hiere beboden wæs is the explicitly cited parallel; replacing be-bēodan with independently attested command bēodan is a declared lexical adaptation.
-
-**[caught]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: caught.
-
-**(om. have)** Omit a separate Old English word for the marked English expression have. Preserve its grammatical relation through the surrounding selected construction.
+**Supplied:** Hē dyde swā him boden wæs, — He did as he was commanded. Compare 45.5.
 
 <!-- output: EX-XII-XIII-47-02-O001 -->
 
@@ -2320,11 +2110,7 @@ He did as was commanded him, and when they were overtaken [caught], they said, T
 
 Look for [seek out] it; and let him be slain (ofslēan) with whom thou findest (195) it.
 
-**Hint:** ofslēan.
-
-**[seek out]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: seek out.
-
-**(195)** Finde is second-singular present subjunctive in the relative under the optative/hypothetical sīe hē ofslægen. Section 195 describes this subjunctive attraction; it does not require subjunctive in every relative clause.
+**(195)** The subjunctive of the wish extends to this relative clause. Use the present.
 
 <!-- output: EX-XII-XIII-47-03-O001 -->
 
@@ -2333,8 +2119,6 @@ Look for [seek out] it; and let him be slain (ofslēan) with whom thou findest (
 <!-- item: EX-XII-XIII-47-04 -->
 
 Then said he, With whomsoever I find it, let him be my servant, and let the others be blameless (clǣne).
-
-**Hint:** clǣne.
 
 <!-- teaching: NEW-U18-GRAM-U18-H-47-04 -->
 
@@ -2348,13 +2132,11 @@ Then said he, With whomsoever I find it, let him be my servant, and let the othe
 
 And he sought from (fram) the eldest unto [until] the youngest; and he found the cup in Benjamin’s sack; and they turned back to the city.
 
-**Hint:** fram.
-
 <!-- teaching: U18-SUP-OLDEST-DAT-M-SG-SUBSTANTIVE -->
 
-**Supplied:** ðǣm ieldestan — The youngest and eldest refer to individual brothers. Supply the masculine singular human referents and each case, rather than inferring substantive person uses from familiar adjective headwords.
+**Supplied:** ðǣm ieldestan — The eldest brother, dative after fram.
 
-**Supplied:** ðone gingstan; — The youngest and eldest refer to individual brothers. Supply the masculine singular human referents and each case, rather than inferring substantive person uses from familiar adjective headwords.
+**Supplied:** ðone gingstan; — The youngest brother, accusative after ōð.
 
 **Supplied:** ieldestan — oldest person; eldest brother; dative, masculine, singular.
 
@@ -2364,8 +2146,6 @@ And he sought from (fram) the eldest unto [until] the youngest; and he found the
 
 **Supplied:** Beniamines — Benjamin; genitive, masculine, singular.
 
-**[until]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: until.
-
 <!-- output: EX-XII-XIII-47-05-O001 -->
 
 ### Cook 47.6
@@ -2374,19 +2154,15 @@ And he sought from (fram) the eldest unto [until] the youngest; and he found the
 
 And Judah went in first (fyrmest) with his brethren to Joseph, and they fell all together before Joseph.
 
-**Hint:** fyrmest.
-
 **Supplied:** Iudas — Judah; nominative, masculine, singular.
 
 <!-- teaching: U18-SUP-FYRMEST-INVARIANT -->
 
 **Supplied:** fyrmest — first of all; at the outset.
 
-**Supplied:** Iosepe — Joseph; dative, masculine, singular.
+**Supplied:** Iosepe — Joseph; dative, masculine, singular (twice).
 
 **Supplied:** ætgædere — together; at once.
-
-**Supplied:** Iosepe — Joseph; dative, masculine, singular.
 
 <!-- output: EX-XII-XIII-47-06-O001 -->
 
@@ -2396,9 +2172,7 @@ And Judah went in first (fyrmest) with his brethren to Joseph, and they fell all
 
 And he said to (tō) them, Why would ye do so (verb last)?
 
-**Hint:** tō.
-
-**(verb last)** Put the finite verb last in this specified clause. This local composition target is not a universal Old English order rule.
+**(verb last)** Put the finite verb last in the question.
 
 <!-- output: EX-XII-XIII-47-07-O001 -->
 
@@ -2430,10 +2204,6 @@ Then said Judah, Thou askedst us before whether we had father or brother.
 
 And we said, We have (om. an) old father, and he hath with him our youngest brother, and he loveth him alone (ænne) above (ofer) us all.
 
-**Hint:** ænne.
-
-**Hint:** ofer.
-
 <!-- teaching: NEW-U18-GRAM-U18-HELP-OFER-PREFERENCE -->
 
 <!-- teaching: U18-SUP-PREFERENCE -->
@@ -2448,8 +2218,6 @@ And we said, We have (om. an) old father, and he hath with him our youngest brot
 
 **Supplied:** ofer — above; more than, in preference; governs accusative.
 
-**(om. an)** Omit a separate Old English word for the marked English expression an. Preserve its grammatical relation through the surrounding selected construction.
-
 <!-- output: EX-XII-XIII-47-10-O001 -->
 
 ### Cook 47.11
@@ -2458,25 +2226,21 @@ And we said, We have (om. an) old father, and he hath with him our youngest brot
 
 And thou commandest us that we (om. should) bring him to thee, that thou (om. mightest) see him, and know by (be) that that we were not spies (scēawere, 44).
 
-**Hint:** be.
-
-**Hint:** scēawere.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-47-11 -->
 
 <!-- teaching: U18-SUP-INFERENCE -->
 
-**Supplied:** ðū bīetst ūs ðæt wē hine ðē bringen, ðæt ðū hine gesēo, and wite be ðǣm ðæt wē ne wǣren scēaweras. — Retain actual present commandest: bīetst is present second singular, not an editorial backshift. The commanded bringing has first-plural present subjunctive; seeing and knowing are coordinated second-singular present subjunctives under purpose. The final reported status preserves original were as first-plural past subjunctive. Be ðǣm means by that evidence, and its following ðæt introduces the content known. The complete tense and proof chain is supplied.
+**Supplied:** ðū bīetst ūs ðæt wē hine ðē bringen, ðæt ðū hine gesēo, and wite be ðǣm ðæt wē ne wǣren scēaweras. — Bīetst is present. The first ðæt introduces the order, the second its purpose. Both gesēo and wite depend on the second. The last ðæt introduces what Joseph is to learn. Be ðǣm means “by that evidence”.
 
 **Supplied:** be — by/from that; on that evidence.
 
-**(om. should)** Omit a separate Old English word for the marked English expression should. Preserve its grammatical relation through the surrounding selected construction.
-
-**(om. mightest)** Omit a separate Old English word for the marked English expression mightest. Preserve its grammatical relation through the surrounding selected construction.
-
-**(scēawere, 44)** The number refers to the noun’s declension. Use the complete scēawere table in section 2 and its stated stem rule.
+**(scēawere, 44)** See the declension in §2.
 
 <!-- output: EX-XII-XIII-47-11-O001 -->
+
+<!-- output: EX-XII-XIII-47-11-O002 -->
+
+**Change.** Give Joseph’s order to the brothers in three words, “Bring him to me.” Use a dative without tō.
 
 ## Cook 48. Recognition and invitation
 
@@ -2486,21 +2250,11 @@ And thou commandest us that we (om. should) bring him to thee, that thou (om. mi
 
 And I swore oaths (om. to) my father that I (om. would) bring him home again to (tō) him, and said, Except I bring him again back to thee, let me be ever guilty (scyldig) toward (wið) thee.
 
-**Hint:** tō.
-
-**Hint:** scyldig.
-
-**Hint:** wið.
-
 **Supplied:** Būtan — unless; except if.
 
 **Supplied:** ā — ever; always.
 
 **Supplied:** wið — toward; in relation to a person.
-
-**(om. to)** Omit a separate Old English word for the marked English expression to. Preserve its grammatical relation through the surrounding selected construction.
-
-**(om. would)** Omit a separate Old English word for the marked English expression would. Preserve its grammatical relation through the surrounding selected construction.
 
 <!-- output: EX-XII-XIII-48-01-O001 -->
 
@@ -2510,21 +2264,15 @@ And I swore oaths (om. to) my father that I (om. would) bring him home again to 
 
 My lord, let (lǣtan) the lad go home with his brethren, and (om. let) me be thy servant instead of (for, 172) him.
 
-**Hint:** lǣtan.
-
-**Hint:** for.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-48-02 -->
 
-**Supplied:** lǣt ðone cnapan mid his brōðrum hām gān, — Complete permission frame: singular lǣt addresses Joseph; accusative ðone cnapan is the actor of plain infinitive gān. The boy goes home with his brothers. The accusative actor is not the recipient of a finite command and gān has no person ending. This local frame does not infer unrestricted causative/permissive infinitives from the familiar verb alone.
+**Supplied:** lǣt ðone cnapan mid his brōðrum hām gān, — Let the boy go home with his brothers. Lǣt addresses Joseph. The boy, accusative, is the subject of gān.
 
 <!-- teaching: U18-SUP-SUBSTITUTION -->
 
 **Supplied:** for — instead of; in place of.
 
-**(om. let)** Omit a separate Old English word for the marked English expression let. Preserve its grammatical relation through the surrounding selected construction.
-
-**(for, 172)** For plus accusative marks substitution: for hine means instead of him/in his place. It is distinct from the causal for + dative used of the money in 45.6.
+**(for, 172)** Here for takes the accusative of the person in whose place another is offered. Compare the dative in 45.6.
 
 <!-- output: EX-XII-XIII-48-02-O001 -->
 
@@ -2536,19 +2284,19 @@ I dare not go home without the lad, lest I see my father’s grief.
 
 <!-- teaching: NEW-U18-GRAM-U18-H-48-03 -->
 
-**Supplied:** Ic ne dearr hām gān būtan ðǣm cnapan, ðȳ-lǣs-ðe ic mīnes fæder sārnesse gesēo. — Negative present dare plus plain go has the same speaker subject. Būtan with dative denotes absence of the boy, not the unless conjunction used elsewhere. The following negative-purpose clause lest I see uses first-singular present subjunctive gesēo; it does not assert that the grief was seen. Father is genitive possessor within accusative grief.
+**Supplied:** Ic ne dearr hām gān būtan ðǣm cnapan, ðȳ-lǣs-ðe ic mīnes fæder sārnesse gesēo. — The subject of dearr is also the subject of gān. Būtan with the dative means “without”. The fear is expressed by ðȳ-lǣs-ðe with the present subjunctive. Fæder is the genitive possessor of sārnesse.
 
 <!-- output: EX-XII-XIII-48-03-O001 -->
+
+<!-- output: EX-XII-XIII-48-03-O002 -->
+
+**Change.** Let several brothers speak together of their own fear and their common father. Begin “We dare not …” and change both clauses.
 
 ### Cook 48.4
 
 <!-- item: EX-XII-XIII-48-04 -->
 
 Then could (mugan) not Joseph conceal (diernan, 113) himself longer, but he drove all the others out, that no foreign man (om. should) be among them.
-
-**Hint:** mugan.
-
-**Hint:** diernan.
 
 **Supplied:** Iosep — Joseph; nominative, masculine, singular.
 
@@ -2558,9 +2306,7 @@ Then could (mugan) not Joseph conceal (diernan, 113) himself longer, but he drov
 
 **Supplied:** betweox — among; between.
 
-**(diernan, 113)** Diernan is a long weak class I verb; the assigned system here is the complete plain/inflected infinitive pair diernan/diernanne, not a silently expanded finite paradigm. The plain infinitive follows past ability meahte, and accusative hine is reflexive.
-
-**(om. should)** Omit a separate Old English word for the marked English expression should. Preserve its grammatical relation through the surrounding selected construction.
+**(diernan, 113)** Diernan is a long-stemmed weak verb of class I. Which infinitive follows a modal?
 
 <!-- output: EX-XII-XIII-48-04-O001 -->
 
@@ -2570,25 +2316,15 @@ Then could (mugan) not Joseph conceal (diernan, 113) himself longer, but he drov
 
 And he wept and cried (clēopian) with a loud (hlūd) voice (160. 1); and he said to (tō) his brethren, I am Joseph; (om. doth) our father live yet (nū gīet)?
 
-**Hint:** clēopian.
-
-**Hint:** hlūd.
-
-**Hint:** tō.
-
-**Hint:** nū gīet.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-48-05 -->
 
-**Supplied:** clēopode hlūdre stefne; — Exact 48.5 hint has marked clēopian. Supply the derived weak class II past third singular clēopode and the dative/instrumental voice phrase meaning cried with a loud voice. This marked source variant is supplied locally; retain the earlier spelling in its own paradigm.
+**Supplied:** clēopode hlūdre stefne; — Cried with a loud voice. Clēopode is the third singular preterite of clēopian.
 
 **Supplied:** clēopode — cry aloud; indicative, preterite, third person, singular.
 
 **Supplied:** Iosep — Joseph; nominative, masculine, singular.
 
-**(160. 1)** Hlūdre stefne is a dative/instrumental manner phrase, with a loud voice; no extra mid is required. The feminine adjective agrees with singular stefne.
-
-**(om. doth)** Omit a separate Old English word for the marked English expression doth. Preserve its grammatical relation through the surrounding selected construction.
+**(160. 1)** The phrase of manner needs no mid. The adjective agrees with the feminine noun.
 
 <!-- output: EX-XII-XIII-48-05-O001 -->
 
@@ -2598,13 +2334,11 @@ And he wept and cried (clēopian) with a loud (hlūd) voice (160. 1); and he sai
 
 Fear ye (184) nothing, nor (om. let) it grieve (190) you that ye sold (sęllan) me into this kingdom; indeed (om. it was) for your benefit God sent me into the land of the Egyptians.
 
-**Hint:** sęllan.
-
 <!-- teaching: NEW-U18-GRAM-U18-HELP-FOR-BENEFIT -->
 
 <!-- teaching: U18-SUP-BENEFIT -->
 
-**Supplied:** for ēowerre ðearfe — For your good / for your benefit. Ēowerre and ðearfe are dative feminine singular. Use the whole phrase visibly.
+**Supplied:** for ēowerre ðearfe — For your good / for your benefit. Ēowerre and ðearfe are dative feminine singular.
 
 <!-- teaching: U18-SUP-SELLING-GOAL -->
 
@@ -2614,13 +2348,9 @@ Fear ye (184) nothing, nor (om. let) it grieve (190) you that ye sold (sęllan) 
 
 **Supplied:** Egypta — Egyptians; genitive, masculine, plural.
 
-**(184)** Reflexive dative ēow belongs with fear; nānes ðinges is the separately licensed genitive feared object. The negation is concordant: do not fear anything, not an affirmative double-negative reading.
+**(184)** Give the reflexive pronoun and the thing feared their respective cases (§4). Compare 46.1.
 
-**(om. let)** Omit a separate Old English word for the marked English expression let. Preserve its grammatical relation through the surrounding selected construction.
-
-**(190)** Ofðynce is third-singular impersonal subjunctive, let it not grieve/displease you. Dative ēow gives the experiencers; the following ðæt clause gives what troubles them. Plural experiencers do not cause plural verbal agreement.
-
-**(om. it was)** Omit a separate Old English word for the marked English expression it was. Preserve its grammatical relation through the surrounding selected construction.
+**(190)** Use an independent negative wish with an impersonal verb. Who feels the grief? What causes it?
 
 <!-- output: EX-XII-XIII-48-06-O001 -->
 
@@ -2630,41 +2360,31 @@ Fear ye (184) nothing, nor (om. let) it grieve (190) you that ye sold (sęllan) 
 
 Now two years has been [was] famine over (172) all (om. the) earth, and (om. there) yet shall (om. be) five, in which one can (mugan) neither (89. a) plow (ęrian, 116) nor reap (rīpan, 102).
 
-**Hint:** mugan.
-
-**Hint:** ęrian.
-
-**Hint:** rīpan.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-48-07 -->
 
 <!-- teaching: NEW-U18-VOC-SCULAN-U18-FUTURE-ELLIPSIS -->
 
 <!-- teaching: U18-SUP-NAHWAETHER-INVARIANT -->
 
-**Supplied:** Nū twā gēar hunger wæs ofer ealle eorðan, and gīet sculon fīf, on ðǣm mann nāhwæðer ne ęrian ne rīpan mæg. — Two years is accusative duration; singular hunger governs wæs. Ofer takes accusative extent ealle eorðan, as 172 requires. Fīf stands for five further years; the source explicitly omits there and be, so sculon has an understood existential complement, not a missing translation item. On ðǣm refers to those years. Indefinite mann is singular subject of mæg; nāhwæðer plus ne...ne excludes both infinitive activities. Cook 89 a supplies the full pronoun; All ellipsis, future use and negative coordination are supplied together.
+**Supplied:** Nū twā gēar hunger wæs ofer ealle eorðan, and gīet sculon fīf, on ðǣm man nāhwæðer nē ęrian nē rīpan mæg. — Twā gēar gives the duration. Hunger is the subject of wæs. Supply “years” in thought with fīf, and understand “be” after sculon. On ðǣm refers to those years. Man, “one”, takes a singular verb.
 
 **Supplied:** sculon — shall; be yet to come (with an omitted be); indicative, present, third person, plural.
 
 **Supplied:** nāhwæðer — neither.
 
-**[was]** Use the bracketed English as the explicit target wording, preserving the complete sentence and every participant: was.
+**(172)** Ofer with the accusative denotes extent.
 
-**(172)** Ofer with accusative ealle eorðan marks extent over all the earth. The noun’s identical weak ending does not make it a dative; the full phrase has the accusative relation required by 172.
+**(89. a)** Nāhwæðer means “neither”. Here nē … nē joins two infinitives. Compare simple ne before a finite verb in 48.6.
 
-**(om. the)** Omit a separate Old English word for the marked English expression the. Preserve its grammatical relation through the surrounding selected construction.
+**(ęrian, 116)** Ęrian is a short-stemmed weak verb of class I.
 
-**(om. there)** Omit a separate Old English word for the marked English expression there. Preserve its grammatical relation through the surrounding selected construction.
-
-**(om. be)** Omit a separate Old English word for the marked English expression be. Preserve its grammatical relation through the surrounding selected construction.
-
-**(89. a)** Nāhwæðer means neither. In the supplied whole clause, nāhwæðer with paired ne ... ne excludes plowing and reaping under singular mæg; mann is the singular indefinite subject. The lexical hint 89 a alone does not teach the coordination, so the complete negative frame is visible.
-
-**(ęrian, 116)** The source spells ęrian, with ogonek, and assigns short weak class I 116. The complete assigned nonfinite pair is ęrian/ęrianne; only plain ęrian occurs after mæg. No new full finite weak class I system is inferred.
-
-**(rīpan, 102)** Rīpan is strongI 102. The complete assigned infinitive pair rīpan/rīpanne preserves the source’s long ī; only plain rīpan occurs after mæg. A class reference does not itself assign all finite forms.
+**(rīpan, 102)** Rīpan belongs to strong class I. Use the plain infinitive after mæg.
 
 <!-- output: EX-XII-XIII-48-07-O001 -->
+
+<!-- output: EX-XII-XIII-48-07-O002 -->
+
+**Change.** Suppose the famine is over. Say “Now we can plow and reap.” Begin with nū.
 
 ### Cook 48.8
 
@@ -2672,29 +2392,23 @@ Now two years has been [was] famine over (172) all (om. the) earth, and (om. the
 
 Go quickly to my father and tell him that God has set me as a (tō) lord (om. to) all (om. the) Egyptians; bid (bēodan) him (164) that he come to me and dwell in this land.
 
-**Hint:** tō.
-
-**Hint:** bēodan.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-48-08 -->
 
 <!-- teaching: NEW-U18-VOC-GESETTAN-U18-APPOINT-LORD -->
 
 <!-- teaching: U18-SUP-EGYPTUM-DAT-PL -->
 
-**Supplied:** God mē tō hlāforde eallum Egyptum gesętte; — God appointed me as lord to all Egyptians. Mē is the accusative appointee, tō hlāforde the role complement, and eallum Egyptum the dative people governed; use the bare dative for the people, following the instruction to omit a separate equivalent of English to. The exact name phrase is supplied.
+<!-- teaching: U18-SUP-TO-U18-APPOINTED-ROLE -->
 
-**Supplied:** hrædlīce — quickly.
+**Supplied:** God mē tō hlāforde eallum Egyptum gesętte; — God appointed me lord over all the Egyptians. Mē is accusative. Tō hlāforde gives the office, eallum Egyptum the people governed.
+
+**Supplied:** hrædlice — quickly.
 
 **Supplied:** Egyptum — Egyptians; dative, masculine, plural.
 
 **Supplied:** gesętte — appoint as lord; indicative, preterite, third person, singular.
 
-**(om. to)** Omit a separate Old English word for the marked English expression to. Preserve its grammatical relation through the surrounding selected construction.
-
-**(om. the)** Omit a separate Old English word for the marked English expression the. Preserve its grammatical relation through the surrounding selected construction.
-
-**(164)** Him is the dative addressee of plural command bēodað; the father is subject of cume and wunie in the commanded ðæt clause. Keep the commanding brothers distinct from the father who is to come and dwell.
+**(164)** The father is the person commanded. Who is the subject of the two subjunctives?
 
 <!-- output: EX-XII-XIII-48-08-O001 -->
 
@@ -2712,23 +2426,23 @@ Do thus, that ye perish not.
 
 Now ye see how it is with me, and ye hear what I say (sprecan) to (tō) you.
 
-**Hint:** sprecan.
-
-**Hint:** tō.
-
 <!-- teaching: NEW-U18-GRAM-U18-H-48-10 -->
 
 <!-- teaching: NEW-U18-VOC-GESEON-U18-STATE-CONTENT -->
 
-**Supplied:** Nū gē gesēoð hū hit mid mē is, and gē hīerað hwæt ic tō ēow sprece. — Hū introduces how things stand with the speaker; this is a state-of-affairs expression, not physical accompaniment. Hwæt is what he says, heard by plural gē. Sprece retains the first-singular speaker, and tō ēow the plural addressee.
+**Supplied:** Nū gē gesēoð hū hit mid mē is, and gē hīerað hwæt ic tō ēow sprece. — Hū hit mid mē is means “how matters stand with me”. Hwæt introduces the words heard. Tō with the dative names the hearers.
 
 **Supplied:** gesēoð — see how a state of affairs stands; indicative, present, second person, plural.
 
 <!-- output: EX-XII-XIII-48-10-O001 -->
 
+<!-- output: EX-XII-XIII-48-10-O002 -->
+
+**Change.** Address one brother. Rewrite the words from the second gē to the end.
+
 ## 7. The gifts and the end of the banquet
 
-The king’s daughter has heard and watched Apollonius. The continuation moves through her gifts, their delivery and the farewells. The exact passage is Cook 175.18–177.2, ending before the following teacher scene. Read it with the original notes and modern help below.
+The king’s daughter has just listened to Apollonius. Read first for the changes of speaker. Then follow the gifts from the king’s treasury to their recipients.
 
 Sōðlice, mid-ðȳ-ðe ðæs cyninges dohtor geseah ðæt Apollonius on eallum gōdum cræftum swā wel wæs getogen,[^P175N10] ðā gefēoll hiere mōd on his lufe. Ðā, æfter ðæs bēorscipes geęndunge, cwæð ðæt mǣden tō ðǣm cyninge: “Lēofa[^P175N11] fæder, ðū līefdest mē, lȳtle[^P176N1] ǣr,[^P176N1] ðæt[^P176N2] ic[^P176N2] mōste[^P176N2] giefan Apollonio swā-hwæt-swā ic wolde of ðīnum goldhorde.” Arcestrates se cyning cwæð tō hiere: “Gief him swā-hwæt-swā ðū wille.[^P176N3]” Hēo ðā swīðe blīðe ūtēode,[^P176N4] and cwæð: “Lārēow[^P176N5] Apolloni, ic giefe ðē, be mīnes fæder lēafe, twā hund punda[^P176N6] goldes,[^P176N7] and fēower hund punda[^P176N6] gewihte[^P176N8] seolfres,[^P176N7] and ðone mǣstan dǣl dēorwurðes[^P176N9] rēafes, and twēntig ðēowa[^P176N10] manna.[^P176N10]” And hēo ðā ðus cwæð tō ðǣm ðēowum mannum: “Berað ðās ðing mid ēow, ðe ic behēt Apollonio mīnum lārēowe, and lęcgeað innan būre[^P176N11] beforan mīnum frēondum.” Ðis wearð ðā ðus gedōn, æfter ðǣre cwēne hǣse[^P176N12]; and ealle ðā męnn hiere giefa hęredon ðe[^P176N13] hīe gesāwon. Ðā sōðlice geęndode se gebēorscipe, and ðā męnn ealle ārison,[^P176N14] and grētton ðone cyning and ðā cwēne, and bǣdon hīe gesunde bēon,[^P176N15] and hām gewęndon. Ēac swilce Apollonius cwæð: “Ðū gōda cyning, and earmra[^P176N16] gemiltsiend, and ðū cwēn, lāre[^P176N16] lufiend, bēon gē gesunde.[^P176N17]” Hē beseah ēac tō ðǣm ðēowum mannum, ðe ðæt mǣden him forgiefen hæfde,[^P176N18] and him cwæð tō: “Nimað ðās ðing mid ēow, ðe mē sēo cwēn forgeaf, and gān[^P177N1] wē sēcean ūre giesthūs, ðæt wē mægen ūs[^P177N2] geręstan.”
 
@@ -2815,7 +2529,7 @@ Berað and lęcgeað are plural commands to the enslaved men: carry the gifts al
 
 <!-- teaching: NEW-U18-GRAM-U18-RSUP-08 -->
 
-All the men who saw the gifts praised her gifts. Original note 13 explicitly identifies męnn as antecedent of ðe. The relative is subject of its clause; hīe is accusative plural, the gifts. The relative stands after the main clause’s object, separated from its own antecedent. Both finite verbs have plural subjects.
+Cook’s note 13 refers ðe back to męnn. Between the antecedent and the relative stand hiere giefa hęredon. Hīe refers to the gifts. Read the sentence again with the relative immediately after męnn.
 
 ### 176.13–16: the guests leave
 
@@ -2833,13 +2547,13 @@ The king and princess are addressed separately and then resumed together by plur
 
 <!-- teaching: NEW-U18-GRAM-U18-RSUP-11 -->
 
-Beseah tō means looked toward, with a dative target. In the relative, the maiden is subject, the enslaved men the object represented by ðe, and singular him the recipient Apollonius. Forgiefen hæfde is active past perfect. The later him is plural and refers to the servants; tō follows the verb but still belongs to that dative addressee.
+Beseah tō, “looked toward”, takes the dative. Forgiefen hæfde is active, “had given”. The maiden is the giver and Apollonius the recipient. In him cwæð tō the preposition follows its object. Notice who is addressed in the words that follow.
 
 ### 177.1–2: the proposed departure
 
 <!-- teaching: NEW-U18-GRAM-U18-RSUP-12 -->
 
-Nimað is a plural command to take the gifts along. Gān wē is a first-plural subjunctive exhortation, let us go; supplied sēcean states the purpose of going. In the gift relative, the princess is subject and mē recipient. Final ðæt expresses purpose, with plural mægen and accusative reflexive ūs before geręstan. The words propose seeking the guesthouse and resting; they do not narrate a completed arrival.
+Nimað is a plural command. Gān wē, “let us go”, is a first plural exhortation. Sēcean tells what they are to do. In the relative clause the princess is the giver and mē the recipient. Final ðæt expresses purpose. Mægen is present subjunctive plural and ūs the reflexive object of geręstan.
 
 ### Supplied expressions and exact word help
 
@@ -2861,7 +2575,7 @@ Nimað is a plural command to take the gifts along. Gān wē is a first-plural s
 
 <!-- teaching: NEW-U18-GRAM-U18-HELP-DELAYED-RELATIVE -->
 
-**ealle ðā męnn hiere giefa hęredon ðe hīe gesāwon** — All the men who saw them praised her gifts. The relative ðe is subject and reaches back to męnn; hīe is the accusative plural gifts. The relative clause is separated from its antecedent. Keep the people and gifts distinct.
+**ealle ðā męnn hiere giefa hęredon ðe hīe gesāwon** — All the men who saw them praised her gifts. Invariant ðe links the relative to męnn. The men are the subject of gesāwon. Hīe denotes the gifts, its direct object. The relative clause is separated from its antecedent. Keep the people and gifts distinct.
 
 <!-- teaching: NEW-U18-GRAM-U18-HELP-FAREWELL-ACC -->
 
@@ -2877,7 +2591,7 @@ Nimað is a plural command to take the gifts along. Gān wē is a first-plural s
 
 <!-- teaching: NEW-U18-GRAM-U18-HELP-SERVANT-RELATIVE -->
 
-**ðēowum mannum ðe ðæt mǣden him forgiefen hæfde** — The enslaved men whom the girl had given to him. Relative ðe is accusative plural; mǣden is the subject; him is Apollonius.
+**ðēowum mannum ðe ðæt mǣden him forgiefen hæfde** — The enslaved men whom the girl had given to him. The maiden is the subject. The men are the object of forgiefen hæfde, and him is the recipient Apollonius. Ðe is invariable.
 
 <!-- teaching: NEW-U18-GRAM-U18-HELP-POSTPOSED-TO -->
 
@@ -3043,7 +2757,7 @@ Nimað is a plural command to take the gifts along. Gān wē is a first-plural s
 
 **gedōn** — do; perform; past, participle.
 
-**ðe** — that; which; who; nominative, masculine, plural.
+**ðe** — who, whom, which. Invariable relative particle.
 
 <!-- teaching: NEW-U18-VOC-GEENDIAN-U18-READING -->
 
@@ -3063,7 +2777,7 @@ Nimað is a plural command to take the gifts along. Gān wē is a first-plural s
 
 ### Reading tasks
 
-Keep the complete text, original notes and modern help available. Translate the whole assigned passage; the analysis questions explain the supplied relations without testing recall of unfamiliar source forms.
+Use the text and notes throughout. In explaining a construction cite the words on which your answer rests.
 
 ### R01
 
@@ -3099,7 +2813,7 @@ For each cited form, name the referent and explain its grammatical role. Keep th
 
 <!-- output: NEW-U18-R02-O003 -->
 
-3. Distinguish him in 176.19 from him in 176.20.
+3. Distinguish him in 176.19 and 176.20. Which words in the next command show the number of the persons addressed? Find a similar command by another speaker.
 
 ### R03
 
@@ -3117,7 +2831,7 @@ Parse the following selected source expressions and explain their functions. Sup
 
 <!-- output: NEW-U18-R03-O003 -->
 
-3. Use original note 13 to explain ðe hīe gesāwon in 176.13 and the role of giefa.
+3. With the help of note 13, translate ðe hīe gesāwon (176.13). What are the functions of giefa and hīe? Compare the part played by the men in the relative clause at 176.19–20. Does ðe change?
 
 <!-- output: NEW-U18-R03-O004 -->
 
@@ -3131,7 +2845,7 @@ Describe the clause relations in the following spans using the complete source a
 
 <!-- output: NEW-U18-R04-O001 -->
 
-1. Analyse the opening sentence 175.18–20: identify the temporal frame, the seeing-content clause and the main event.
+1. Analyze the opening sentence 175.18–20: identify the temporal frame, the seeing-content clause and the main event.
 
 <!-- output: NEW-U18-R04-O002 -->
 
@@ -3139,7 +2853,7 @@ Describe the clause relations in the following spans using the complete source a
 
 <!-- output: NEW-U18-R04-O003 -->
 
-3. Analyse the final ðæt clause 177.2 and explain how it relates to gān wē sēcean.
+3. Analyze the final ðæt clause 177.2 and explain how it relates to gān wē sēcean.
 
 ### R05
 
@@ -3153,11 +2867,11 @@ Explain the passage’s sequence from the actual statements, distinguishing comp
 
 <!-- output: NEW-U18-R05-O002 -->
 
-2. What does the final speech establish about Apollonius’s next action, and what remains unnarrated at this boundary?
+2. Find the words which tell us that the princess’s order was carried out. Do we learn as much about Apollonius’s order? What does he propose to do?
 
 ## Source and editorial notes
 
-The English prompts are Cook, Exercises in Old English, joint Group XII, XIII, Exercises 44–48, printed pages 29–33 (PDF pages 37–41). The original prose is Cook, A First Book in Old English, second edition, Reader XII, printed 175.18–177.2 (PDF 191–193). Modern explanations and lettered tasks are separate teaching material. Note numbers restart by printed page; P175, P176 and P177 identify the page.
+The English prompts are Cook, Exercises in Old English, joint Group XII, XIII, Exercises 44–48, printed pages 29–33 (PDF pages 37–41). The original prose is Cook, A First Book in Old English, second edition, Reader XII, printed 175.18–177.2 (PDF 191–193). Modern explanations and lettered tasks are separate teaching material. Note numbers restart by printed page; P175, P176 and P177 identify the page. In note 14 Cook quotes Bēowulf and prints þā with thorn. In 177.2 we retain Cook’s mægen. Fulk (2020, p. 92) prints magon.
 
 Preserve the selected spellings, including unmarked æcern, læfel and feoh, reading lęcgeað, and ðēowa without added r. The strong servant noun and the acorn plural have separately checked dictionary and manuscript-edition support. Derived paradigm cells apply the given stem and ending rules; their display does not assert that every cell occurs in the passage.
 
@@ -3195,8 +2909,8 @@ The Latin notes mean a little earlier (176 note 1), teacher or master (note 5), 
 
 [^P176N13]: Refers to męnn.
 
-[^P176N14]: So in Beowulf (653–655):
-“Werod eall ārās; grētte ðā . . .
+[^P176N14]: So in Bēowulf (653–655):
+“Werod eall ārās; grētte þā . . .
 guma ōðerne, . . . and him hǣl
 ābēad.”
 

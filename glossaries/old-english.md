@@ -4170,7 +4170,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-ne-conjunction -->
 
-**nē** (conj.). nor. Supplied in 32.5 and 39.7.
+**nē** (conj.). nor. Supplied in 32.5, 39.7 and 48.7.
 
 <!-- entry: OE-neah-adverb -->
 
@@ -5300,7 +5300,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-to -->
 
-**tō** (prep.). to; in order to. With the inflected infinitive; ordinary modal complements use a plain infinitive. for; to serve as. tō + dative function; a separate dative beneficiary may accompany it. to. Endpoint/result death. to. Dative destination. at; in response to. Only the exact at-the-prayers expression. to; toward. Person to whom knees/prayer are directed in the supplied phrase. so that. Only in supplied tō ðon ðætte result connection. for aid; for protection. Whole supplied purpose expressions. to. Postposed in the supplied cwæð him tō speech phrase. at; to. Bounded supplied root expression with genitive dependent and dative root. to. The person addressed in speech. to; into. Result in supplied tō lore, tō sorge or tō nāhte. why; for what purpose. Only in tō hwon. into; to. Resulting language/literary form. toward. Conduct toward a person in the supplied expression. in accordance with. A will as the goal of guidance in the supplied prayer. for; to the benefit of. for ever. Whole fixed tō worulde. for. Care of a body part in the supplied expression. as wife. Only the supplied tō wīfe role phrase. to. Complement of belonging in the supplied frame. to. Resulting condition of youth in the supplied comparison. so; to that degree. Whole supplied tō ðan … ðæt result construction. toward. Target of a look in the supplied frame.
+**tō** (prep.). to; in order to. With the inflected infinitive; ordinary modal complements use a plain infinitive. for; to serve as. tō + dative function; a separate dative beneficiary may accompany it. to. Endpoint/result death. to. Dative destination. at; in response to. Only the exact at-the-prayers expression. to; toward. Person to whom knees/prayer are directed in the supplied phrase. so that. Only in supplied tō ðon ðætte result connection. for aid; for protection. Whole supplied purpose expressions. to. Postposed in the supplied cwæð him tō speech phrase. at; to. Bounded supplied root expression with genitive dependent and dative root. to. The person addressed in speech. to; into. Result in supplied tō lore, tō sorge or tō nāhte. why; for what purpose. Only in tō hwon. into; to. Resulting language/literary form. toward. Conduct toward a person in the supplied expression. in accordance with. A will as the goal of guidance in the supplied prayer. for; to the benefit of. for ever. Whole fixed tō worulde. for. Care of a body part in the supplied expression. as wife. Only the supplied tō wīfe role phrase. to. With a verb of belonging. to. Resulting state of youth. so; to that degree. Whole supplied tō ðan … ðæt result construction. toward. Target of a look. at noon, tō middes dæges. as lord, tō hlāforde.
 
 <!-- entry: OE-toberstan -->
 
@@ -5518,7 +5518,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-thaet-conjunction -->
 
-**ðæt** (conj.). that. Content conjunction, distinct from demonstrative/relative that. so that; in order that. Purpose conjunction with the assigned subjunctive construction. that; so that. Supplied expanded spelling; distinguish content from result by the source clause. that; so that. Asserted result, distinct from intended purpose. that. Cook leaves the source linkage uncertain; do not impose one content/result classification. Also nom. n sg.; acc. n sg.: see **se, sēo, ðæt**.
+**ðæt** (conj.). that. Content conjunction, distinct from demonstrative/relative that. so that; in order that. Purpose conjunction with the assigned subjunctive construction. that; so that. Supplied expanded spelling; distinguish content from result by the source clause. that; so that. Asserted result, distinct from intended purpose. that. Content or result uncertain in Cook. by the time that, ongēan ðætte. Also nom. n sg.; acc. n sg.: see **se, sēo, ðæt**.
 
 <!-- entry: OE-thaet-thaet -->
 

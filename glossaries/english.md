@@ -4804,7 +4804,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-9124a5904787 -->
 
-**neither … nor** — **nāhwæðer** (adverb or particle). Whole supplied nāhwæðer ne … ne with finite negative scope; neither excludes both alternatives.
+**neither … nor** — **nāhwæðer** (adverb or particle). In 48.7 nāhwæðer nē … nē joins two infinitives.
 
 <!-- entry: EN-75ef2e329bdb -->
 
@@ -4888,7 +4888,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-fb14067bfdd0 -->
 
-**nor** — **nē** (conj.). Supplied in 32.5 and 39.7.
+**nor** — **nē** (conj.). Supplied in 32.5, 39.7 and 48.7.
 
 <!-- entry: EN-833a96cd8d60 -->
 

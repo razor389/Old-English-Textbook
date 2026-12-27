@@ -1,14 +1,26 @@
-# Unit 18 exports: independent prose consolidation
+# Unit 18 exports
+
+The [lesson](chapter-18.pdf) has 64 pages and the [answer key](answer-key.pdf) has 32. All 60 items follow the same order in both books. See the [revision notes](../../docs/revisions/farewell-2026-12/README.md), [source corrections](../../docs/revisions/farewell-2026-12/source-amendments.json) and [independent review](../../docs/revisions/farewell-2026-12/ch18-review.md).
+
+Edit the [lesson](../../chapters/ch18/student.md) and [key](../../chapters/ch18/answer-key.md) with the corresponding [lesson TeX](chapter-18.tex) and [key TeX](answer-key.tex). Run LuaLaTeX twice per file in this directory using `-output-directory=build`. Verify and inspect every page before replacing retained exports. From the repository root, verify the accepted edition with the following command.
+
+```powershell
+python -B -X utf8 scripts/check_course_exports.py --chapter 18 --revision docs/revisions/farewell-2026-12/ch18-edition.json --retained --report build/ch18-retained-check.json
+```
+
+The current PDFs linked above are the accepted copies. This unit’s tracked build directory also contains historical output. The review hashes describe the candidate files at inspection, before the approved copies were placed beside the TeX sources.
+
+## Earlier editions
 
 The accepted table-layout revision has a complete [learner PDF](chapter-18.pdf) of **64 pages** and a separate [answer-key PDF](answer-key.pdf) of **32 pages**. The changed pages and heading repairs passed independent visual review. The key is byte-unchanged from its accepted export; only the learner PDF was rebuilt.
 
-Current [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.
+Earlier [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.
 
 Editable masters are [student.md](../../chapters/ch18/student.md) and [answer-key.md](../../chapters/ch18/answer-key.md); complete TeX sources are [chapter-18.tex](chapter-18.tex) and [answer-key.tex](answer-key.tex). The [course presentation revision](../../docs/revisions/table-layout/) records the mapping and checks separately from the original unit review.
 
 Tables follow the shared [layout](../book-layout.tex): 10.5-point type with 13.2-point leading, bold headings, horizontal rules and consistent case/person labels. Identical verbal plural cells share `1–3 pl.`; distinct forms remain separate. Counts of grammatical forms and cells describe the complete logical paradigm, which is unchanged by fewer printed rows. Nominal cases, variants, supported uses and teaching milestones retain their stated scope.
 
-## Reproduction
+### Reproduction of the earlier edition
 
 Run from the repository root with the configured TeX Live, Cambria, Xpdf and Ghostscript installation:
 

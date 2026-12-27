@@ -1,10 +1,10 @@
 # Unit 18. Answer key
 
-The composition models are new teaching material. They retain Cook’s complete Exercises 44–48 under his joint group **XII, XIII**. The connected reading is the separate Apollonius passage, and its translation was prepared independently from the actual Old English before comparison with other complete translations. Each model is one defensible answer; a different grammatical answer can still miss an explicit lexical, mood, number, omission or order target.[^key-sources]
+The answers to Cook, XII, XIII, Exercises 44–48, are new compositions.[^key-sources] Each gives one possible rendering. Other grammatical word orders are acceptable except where the prompt requires a particular order.
 
-Preserve every participant, action, time relation and clause connection. Except where an order is specified, other grammatical orders are acceptable. English translations and analyses may use equivalent precise wording. Documented variants, such as **ðām** beside selected **ðǣm**, are not automatically errors; tasks that expressly require the selected forms still test those forms. The notes below identify the distinctions most likely to change the meaning.
+Preserve the speakers, actions and sequence of events. A variant such as **ðām** for **ðǣm** may be good Old English even where an exercise asks for a particular form. Check the requested construction separately.
 
-The original hints and complete local help remain available. A copied supplied form is not independent recall of an unassigned paradigm. In particular, source names, quantities, rare reading frames and the combined counterfactual in 44.7 are used with their help visible. A simple preterite may render English “did,” “has done” or “had done” where the context establishes the relation; a subjunctive in a report does not by itself make the report false.
+Use the supplied expressions freely. In a **Change** compare the two sentences and account for each altered form. In the reading cite the words that establish your interpretation.
 
 ## A. Clauses and reference
 
@@ -12,7 +12,7 @@ The original hints and complete local help remain available. A copied supplied f
 
 <!-- key: KEY-NEW-U18-A01 -->
 
-**Task:** Analyse the two sentences. No further context identifies the reader.
+**Task:** Analyze the two sentences. No further context identifies the reader.
 
 **Input:** Se cyning sealde ðǣm męnn ðā bōc. Hē hīe rǣdde.
 
@@ -78,7 +78,7 @@ No. Here the subjunctive presents the reported content and does not establish it
 
 <!-- key: KEY-NEW-U18-A03 -->
 
-**Task:** Analyse the sentence, then replace the men by the man and keep the king singular.
+**Task:** Analyze the sentence, then replace the men by the man and keep the king singular.
 
 **Input:** Ðā męnn ðe ðone cyning gesāwon, sungon.
 
@@ -120,7 +120,7 @@ No. Here the subjunctive presents the reported content and does not establish it
 
 **Se mann ðe se cyning geseah, sealde ðǣm cnihte ðā bōc.**
 
-The man is the main nominative subject of **sealde**. Inside the relative, **se cyning** is the subject of **geseah**, and invariant **ðe** represents the man as its accusative object. **Ðǣm cnihte** is the servant receiving the accusative book. Word order may vary while those roles remain clear; making the king give the book changes the meaning.
+The man is the main nominative subject of **sealde**. Inside the relative, **se cyning** is the subject of **geseah**, and the man is the object of **geseah** in the clause linked by invariant **ðe**. **Ðǣm cnihte** is the servant receiving the accusative book. Word order may vary while those roles remain clear; making the king give the book changes the meaning.
 
 ### C02
 
@@ -184,7 +184,7 @@ The mass singular **se hwǣte** governs **is**. **On ðǣm saccum** gives a stat
 
 **Compare the plural noun endings in the first three translations and the location phrase.**
 
-In the plural sentence, **assan** has the weak nominative plural ending **-an**, whereas **saccas** has strong accusative plural **-as**. Both classes have dative plural **-um**: **assum** as recipients and **saccum** after static on. Wheat remains mass singular. A shared dative ending does not make all the forms of the two declensions identical.
+Compare weak nominative plural **assan** in **-an**, strong accusative plural **saccas** in **-as**, and nominative plural **męnn** with a changed vowel and no ending. The dative plurals both end in **-um**, **assum** for the recipients and **saccum** after **on** of place. Wheat remains singular.
 
 ### F02
 
@@ -242,7 +242,7 @@ In the plural sentence, **assan** has the weak nominative plural ending **-an**,
 
 **Se mann undēð ðone sacc.**
 
-**Undēð** is present indicative third singular; the man opens the singular accusative sack. Its anomalous **dēð** stem must not be replaced by the infinitive undōn in a finite assertion.
+**Undēð** is third singular present indicative. Compare **dēð** from **dōn**. The object **ðone sacc** is accusative singular. **Undōn** would be an infinitive.
 
 <!-- output: NEW-U18-F03-O004 -->
 
@@ -250,13 +250,21 @@ In the plural sentence, **assan** has the weak nominative plural ending **-an**,
 
 **Ðā męnn undydon ðā saccas.**
 
-**Undydon** is preterite indicative third plural. Both subject and object are plural: **ðā męnn** opened **ðā saccas**. The preterite **dyde-** system is distinct from present undēð; keeping the singular object or present tense would miss part of the change.
+**Undydon** is third plural preterite indicative. Compare **undyde, undydon** with **dyde, dydon**. Here both the men and the sacks are plural, but it is **ðā męnn** that determines the number of the verb.
 
 <!-- output: NEW-U18-F03-O005 -->
 
 **Identify the direct objects and explain which words change when the subject, object or tense changes.**
 
 The king is the accusative singular object in both recognition sentences. The sack and sacks are accusative objects in the opening sentences. Subject person and number determine finite agreement, and the requested time determines the verb stem; object number determines its own article and noun. The nearer object does not govern the verb’s person or number.
+
+<!-- output: NEW-U18-F03-O006 -->
+
+**6.** **Wē oncnāwað ðone cyning.** Wē takes the present plural oncnāwað. Oncnēowon would put the recognition in the past. The king remains the object.
+
+<!-- output: NEW-U18-F03-O007 -->
+
+**7.** **Ðā męnn undōð ðone sacc.** The men determine the plural undōð. Only one sack is opened. Ðā saccas would change the object as well.
 
 ## Cook 44
 
@@ -270,7 +278,7 @@ Iacob cwæð tō his sunum: Gāð and bycgað ūs sumne dǣl mętes.
 
 **Cook’s prompt:** Jacob (Iacob) said to his sons, Go and buy us a certain amount of food (męte).
 
-**Target and explanation:** **Gāð** and **bycgað** are plural commands to the sons. **Ūs** is dative beneficiary, “for us”; **sumne dǣl mętes** is the accusative amount bought, with genitive mętes specifying the food. The amount phrase, not a bare nominative food noun, preserves “a certain amount.” Jacob’s quoted commands must not become a narrative that the sons already went and bought.
+**Gāð** and **bycgað** address the sons. **Ūs** is dative, “for us”. The amount bought, **sumne dǣl**, is accusative. The genitive **mętes** tells of what the portion consists. Put the sons in the dative after **tō**.
 
 ### Cook 44.2
 
@@ -282,7 +290,7 @@ Iacob cwæð tō his sunum: Gāð and bycgað ūs sumne dǣl mętes.
 
 **Cook’s prompt:** Then said Judah (Iudas), The chief of the land swore oaths before us that we should not (mōtan) come before him, except we bring our youngest brother with us.
 
-**Target and explanation:** Judah reports the chief’s oath. **Swōr** is past indicative; **mōsten** is first-plural past subjunctive in the reported prohibition, with plain **cuman**. It concerns permission to appear before the chief, not inability to travel. Supplied conditional **būtan** introduces the exception, and **bringen** keeps the brothers as first-plural subject. **Ūrne gingstan brōðor** is the accusative companion brought; the chief remains singular **him**, dative after **ætforan** even with **cuman**.
+Judah reports the chief’s oath. **Swōr** is past indicative; **mōsten** is first-plural past subjunctive in the reported prohibition, with plain **cuman**. It concerns permission to appear before the chief, not inability to travel. Supplied conditional **būtan** introduces the exception, and **bringen** keeps the brothers as first-plural subject. **Ūrne gingstan brōðor** is the accusative companion brought; the chief remains singular **him**, dative after **ætforan** even with **cuman**.
 
 **Supplied construction:** The learner is given **ætforan ūs** and **cuman ætforan him**, both with dative complements. The preposition determines the case; movement alone does not license **hine** here.
 
@@ -296,7 +304,7 @@ Gif ðū hine mid ūs sęndan wilt, wē gāð ætgædere and bycgað ðā ðing 
 
 **Cook’s prompt:** If thou wilt send him with us (verb last), we (om. will) go together and buy the things that (87. d) we need (beðurfan, 131).
 
-**Target and explanation:** The stipulated final verb in the condition is **wilt**, governing plain **sęndan**. The two main presents **gāð** and **bycgað** have subject **wē** and express the proposed future actions without an added “will.” **Ðā ðing** is accusative object of buying; invariant **ðe** has the complement role required by **beðurfon** inside the relative. The selected need frame is genitive, although ðe displays no case ending. Treating both main verbs as commands changes the speakers’ undertaking.
+The stipulated final verb in the condition is **wilt**, governing plain **sęndan**. The two main presents **gāð** and **bycgað** have subject **wē** and express the proposed future actions without an added “will.” **Ðā ðing** is accusative object of buying; invariant **ðe** has the complement role required by **beðurfon** inside the relative. The selected need frame is genitive, although ðe displays no case ending. Treating both main verbs as commands changes the speakers’ undertaking.
 
 ### Cook 44.4
 
@@ -308,7 +316,7 @@ Gē earmlice wið mē dydon, ðā gē him sægdon ðæt gē mā brōðra hæfden
 
 **Cook’s prompt:** Ye dealt ill (earmlice) with (wið) me, when ye said to him that ye had more (77) brethren (154).
 
-**Target and explanation:** The complete supplied phrase **earmlice wið mē dydon** means “you dealt badly with me.” Both **dydon** and **sægdon** agree with plural gē. **Hæfden** is second-plural past subjunctive in what they said; **mā brōðra** has a quantity word followed by genitive plural. It does not mean “more to the brothers,” nor does the report’s subjunctive establish that their statement was false.
+The complete supplied phrase **earmlice wið mē dydon** means “you dealt badly with me.” Both **dydon** and **sægdon** agree with plural gē. **Hæfden** is second-plural past subjunctive in what they said; **mā brōðra** has a quantity word followed by genitive plural. It does not mean “more to the brothers,” nor does the report’s subjunctive establish that their statement was false.
 
 ### Cook 44.5
 
@@ -320,7 +328,7 @@ Se mann āscode ūs ealle hwæðer ūre fæder lifde and hwæðer wē brōðor h
 
 **Cook’s prompt:** The man asked (āscian) us all whether our father was living [lived] and whether we had brethren, and we answered him; we knew not that he would (willan) desire (giernan) that (156. a), that we should bring (lǣdan, 194. b) our brother thither.
 
-**Target and explanation:** **Ūs ealle** retains “us all.” The two **hwæðer** clauses are indirect questions: whether the father **lifde**, and whether the speakers **hæfden** brothers. **Wiston** is plural past knowing; **wolde** presents the chief’s contemplated desire. Retain **giernan ðæs ðæt**: genitive ðæs is the thing desired, and the following content clause explains it. **Lǣdden** is first-plural past subjunctive, with their brother as accusative object. Omitting either question, all, or the genitive demonstrative loses a source control.
+The two **hwæðer** clauses depend on **āscode**. Keep **ūs ealle**, “us all”. In **wē brōðor hæfden** the question concerns brothers. In **ūrne brōðor** the possessive shows that one brother is meant. Both objects are accusative. **Wolde giernan** means “would desire”. The genitive **ðæs** anticipates the clause with **lǣdden**, past subjunctive plural, giving the action desired.
 
 ### Cook 44.6
 
@@ -332,7 +340,7 @@ Iudas cwæð: Sęnd ðone cnapan mid mē, ðæt wē mægen bycgan ðā ðing ðe
 
 **Cook’s prompt:** Judah said, Send the boy with me, that we may (mugan) buy the things that we need, that we perish (forweorðan) not; except I bring him back home, may I be (193. a) guilty (scyldig).
 
-**Target and explanation:** Singular **sęnd** addresses Jacob. **Ðæt wē mægen bycgan** gives the purpose of sending the boy, and **ðæt wē ne forweorðen** gives the further purpose, avoiding starvation or death. The needed things retain the relative dependency explained in 44.3. In the new condition the subject changes to **ic**: **bringe** is first-singular present subjunctive, and **sīe ic scyldig** is the resulting self-imprecation, “let me be guilty.” A simple indicative admission of guilt would lose that force.
+Singular **sęnd** addresses Jacob. **Ðæt wē mægen bycgan** gives the purpose of sending the boy, and **ðæt wē ne forweorðen** gives the further purpose, avoiding starvation or death. The needed things retain the relative dependency explained in 44.3. In the new condition the subject changes to **ic**: **bringe** is first-singular present subjunctive, and **sīe ic scyldig** is the resulting self-imprecation, “let me be guilty.” A simple indicative admission of guilt would lose that force.
 
 ### Cook 44.7
 
@@ -344,7 +352,11 @@ Gif ðēos ęlcung nǣre, wē wǣren ōðre sīðe cumen.
 
 **Cook’s prompt:** Were it not for this delay [if this delay were not], we had [were, 188] come (om. a) second time (sīð, 176).
 
-**Target and explanation:** Use the entire supplied counterfactual frame. **Nǣre** is negative past subjunctive third singular with “this delay”; **wǣren** is first-plural past subjunctive auxiliary with past participle **cumen**. Thus the result is “we would have come a second time,” not merely “we were coming.” **Ōðre sīðe** is adverbial instrumental singular under Cook 176; the noun hint sīð does not remove its ending. No article represents English “a.” An ordinary accusative phrase or a finite reading of cumen misses the stipulated construction.
+The brothers have yet to make the second journey. **Nǣre** is negative preterite subjunctive singular. **Wǣren** with the participle **cumen** means “we should have come”. Taking **cumen** as a finite verb would lose the past result. Both words in **ōðre sīðe** are instrumental singular (Cook §176).
+
+<!-- output: EX-XII-XIII-44-07-O002 -->
+
+**Change.** **Wē cōmon ōðre sīðe.** Cōmon states the event. Wǣren … cumen would retain the unreal result. The instrumental still tells on which occasion.
 
 ### Cook 44.8
 
@@ -356,7 +368,7 @@ Gif ðēos ęlcung nǣre, wē wǣren ōðre sīðe cumen.
 
 **Cook’s prompt:** Then said Jacob, If ye needs (nīede, 176) must do so, do as ye will; take of (of) your best fruits in vessels, and carry (bringan) presents (om. to) the man, honey (hunig, 47) and acorns (æcern, 47).
 
-**Target and explanation:** **Nīede** supplies necessity, while **sculon** governs dōn. The following **dōð, nimað, bringað** are plural commands. **Of ēowrum bętstum wæstmum** and **on fatum** use dative plurals; **ðǣm męnn** is the dative recipient without an added tō. **Lāc** is accusative plural “presents,” despite matching its singular spelling; honey is mass singular and **æcernu** is the selected accusative plural “acorns.” Do as you wish is not a statement that they have already acted.
+**Nīede** supplies necessity, while **sculon** governs dōn. The following **dōð, nimað, bringað** are plural commands. **Of ēowrum bętstum wæstmum** and **on fatum** use dative plurals; **ðǣm męnn** is the dative recipient without an added tō. **Lāc** is accusative plural “presents,” despite matching its singular spelling; honey is mass singular and **æcernu** is the selected accusative plural “acorns.” Do as you wish is not a statement that they have already acted.
 
 ## Cook 45
 
@@ -370,7 +382,7 @@ Nimað ēowerne brōðor and gāð tō ðǣm męnn.
 
 **Cook’s prompt:** Take your (plur.) brother and go to the man.
 
-**Target and explanation:** **Nimað** and **gāð** address the brothers collectively. The brother taken is singular accusative **ēowerne brōðor**, with the plural possessors expressed by ēowerne. **Tō ðǣm męnn** gives their destination. A singular command changes the audience; pluralizing brōðor changes the person they are to take.
+**Nimað** and **gāð** address the brothers collectively. The brother taken is singular accusative **ēowerne brōðor**, with the plural possessors expressed by ēowerne. **Tō ðǣm męnn** gives their destination. A singular command changes the audience; pluralizing brōðor changes the person they are to take.
 
 ### Cook 45.2
 
@@ -382,7 +394,7 @@ And mīn Dryhten gedō hine glædne wið ēow, ðæt hē ēow ēowerne brōðor 
 
 **Cook’s prompt:** And my Lord make (gedōn) him gracious (glæd) toward (wið) you, that he may give (āgiefan, 196. f) you your brother, whom he hath with him; I am now bereft [despoiled] of my children (156).
 
-**Target and explanation:** **Gedō** is a third-singular subjunctive wish, “may my Lord make him …,” not an imperative addressed to the Lord. It has accusative **hine** and agreeing predicate **glædne**, here gracious toward them. Purpose **āgiefe** restores the accusative brother to dative **ēow**; the relative says that the chief presently has him. **Eom berēafod** is passive, with genitive **mīnra bearna**, what Jacob is deprived of. Changing that genitive to a nominative subject would reverse the deprivation.
+**Gedō** is a third-singular subjunctive wish, “may my Lord make him …,” not an imperative addressed to the Lord. It has accusative **hine** and agreeing predicate **glædne**, here gracious toward them. Purpose **āgiefe** restores the accusative brother to dative **ēow**; the relative says that the chief presently has him. **Eom berēafod** is passive, with genitive **mīnra bearna**, what Jacob is deprived of. Changing that genitive to a nominative subject would reverse the deprivation.
 
 ### Cook 45.3
 
@@ -394,7 +406,7 @@ And mīn Dryhten gedō hine glædne wið ēow, ðæt hē ēow ēowerne brōðor 
 
 **Cook’s prompt:** Then they took the presents and double (twīfeald) money (feoh, 47), and went to the land of the Egyptians to Joseph (Iosep).
 
-**Target and explanation:** The brothers took both the presents and double money, then travelled to Joseph. **Nōmon** and **fōron** are third-plural preterites. **Twīfeald feoh** is accusative mass singular, not a plural count of coins; retain the source’s ī and unmarked feoh. The whole supplied destination **tō Egypta lande tō Iosepe** distinguishes the land from Joseph as the person approached. It does not require an independently invented foreign-name declension.
+**Nōmon** and **fōron** are plural preterites. The brothers took both gifts and money. **Twīfeald feoh** is accusative singular. With the supplied names construct two destinations, **tō Egypta lande** and **tō Iosepe**. The first names the country, the second the person.
 
 ### Cook 45.4
 
@@ -406,7 +418,7 @@ And mīn Dryhten gedō hine glædne wið ēow, ðæt hē ēow ēowerne brōðor 
 
 **Cook’s prompt:** When he saw them, then said he to (tō) his steward (gerēfa, 53), Lead in these men, and prepare our feast, that they may (mugan) eat with me at noon (tō middes dæges, 158; 166. 1).
 
-**Target and explanation:** Joseph sees the men and speaks to one steward: **lǣd** and **gearca** are singular commands. In the purpose clause **hīe mægen etan**, the brothers become the third-plural subject; **mid mē** refers to Joseph. The supplied time phrase **tō middes dæges** means at noon, with genitive middes agreeing with dæges. The ability form is not a new finite “eat” form, and the noon phrase is not a command to use the ordinary dative after every tō.
+Joseph sees the men and speaks to one steward: **lǣd** and **gearca** are singular commands. In the purpose clause **hīe mægen etan**, the brothers become the third-plural subject; **mid mē** refers to Joseph. The supplied time phrase **tō middes dæges** means at noon, with genitive middes agreeing with dæges. The ability form is not a new finite “eat” form, and the noon phrase is not a command to use the ordinary dative after every tō.
 
 ### Cook 45.5
 
@@ -418,7 +430,11 @@ And hē dyde swā him boden wæs.
 
 **Cook’s prompt:** And he did as he was commanded [was commanded him; cf. p. 177, l. 10].
 
-**Target and explanation:** **Hē dyde** is the steward’s action. **Swā him boden wæs** is the supplied impersonal command passive: “as was commanded him.” **Him** remains dative addressee, not a nominative passive subject. Cook’s cited parallel has hiere beboden wæs; the model uses the separately attested command sense of bēodan. A personal passive paraphrase may be possible, but this exercise expressly supplies the impersonal target.
+The steward carried out the order. In **swā him boden wæs**, “as he was commanded”, **him** is dative singular. The impersonal passive has no expressed subject. Cook’s parallel on p. 177 has **hiere beboden wæs**. The model uses the participle of bēodan.
+
+<!-- output: EX-XII-XIII-45-05-O002 -->
+
+**Change.** **And hīe dydon swā him boden wæs.** Hīe requires dydon. Him now means “to them”. It is still dative, so the impersonal passive remains singular.
 
 ### Cook 45.6
 
@@ -430,7 +446,7 @@ And hē dyde swā him boden wæs.
 
 **Cook’s prompt:** When they were there (ðǣr), then they became greatly frightened, and said to one another (betwēonan him), Because of (for) the money that we found in our sacks (sacc, 43), we (om. have) been led (62) in hither, that he may despoil us of our asses, and of our things, and enslave us (our)selves.
 
-**Target and explanation:** The narrative’s plural **wurdon … āfǣred** describes the brothers becoming frightened; a predicative participle may remain uninflected. Inside their speech, **for ðǣm fēo** is causal, and **on ūrum saccum** is static location. **Wē sindon … lǣded** preserves the passive without adding an English-style have; base lǣded is licensed with plural wē. **Berēafie** takes accusative ūs and genitive possessions **ūrra assena / ūrra ðinga**. **Ūs selfe** is the object of **ðēowie**, here enslave, not serve. Reversing those roles reverses their fear.
+The narrative’s plural **wurdon … āfǣred** describes the brothers becoming frightened; a predicative participle may remain uninflected. Inside their speech, **for ðǣm fēo** is causal, and **on ūrum saccum** is static location. **Wē sindon … lǣded** preserves the passive without adding an English-style have; base lǣded is licensed with plural wē. **Berēafie** takes accusative ūs and genitive possessions **ūrra assena / ūrra ðinga**. **Ūs selfe** is the object of **ðēowie**, here enslave, not serve. Reversing those roles reverses their fear.
 
 ### Cook 45.7
 
@@ -442,9 +458,9 @@ And hē dyde swā him boden wæs.
 
 **Cook’s prompt:** Then said they to (tō) the steward, O sir, we pray (biddan) thee that thou hear (hlystan, 156) our speech; we were here a while ago and bought wheat (hwǣte, 44) for ourselves (161; 184. a).
 
-**Target and explanation:** **Lēof** addresses the steward. **Biddað** is an assertion with wē, “we beseech,” although the spelling can also occur in a command. **Ðē** is the person beseeched; **ðū** is subject of subjunctive **hlyste**, which governs genitive **ūrre sprǣce**. **Bohton ūs hwǣte** means “we bought wheat for ourselves”: ūs is benefactive/reflexive dative, wheat the accusative object. The source gives no instruction to omit “for ourselves.” Confusing the two pronouns’ roles or making the speech accusative misses the assigned government.
+**Wē biddað**, “we beseech”, is a statement. The person entreated is accusative **ðē**. In the following clause **ðū** is the subject of **hlyste**, which governs genitive **ūrre sprǣce**. In **bohton ūs hwǣte** the dative **ūs** means “for ourselves”. The wheat is the object bought.
 
-**Supplied construction:** **Lēof** means “sir” in this supplied respectful address, and **hwīlum ǣr** means “a while ago.” These bounded uses are given beside the task; they are not tests of the earlier senses “dear” and “sometimes.” A grammatical alternative preserving respectful address and earlier time may also satisfy Cook’s prompt.
+**Lēof** addresses the steward as “sir”. **Hwīlum ǣr** means “a while ago”. “Sometimes” would make the buying a repeated event.
 
 ### Cook 45.8
 
@@ -456,7 +472,7 @@ And hē dyde swā him boden wæs.
 
 **Cook’s prompt:** When we had trafficked (cēapian) and were on the way home (hāmweard wǣron), then we undid (undōn) our sacks; then we found the money therein which we had given (see ǣr, adv.).
 
-**Target and explanation:** The first **cēapodon** and later **sealdon** are simple preterites with the anterior meanings “had traded” and “had given”; **ǣr** makes the earlier payment explicit. **Hāmweard wǣron** is the supplied homeward frame. **Undydon** says that the speakers opened their sacks; **fundon** then states their discovery. **Ðe** refers to the money previously given, not the sacks. Adding a perfect auxiliary is unnecessary, while removing the earlier-payment relation loses part of the meaning.
+The first **cēapodon** and later **sealdon** are simple preterites with the anterior meanings “had traded” and “had given”; **ǣr** makes the earlier payment explicit. **Hāmweard wǣron** is the supplied homeward frame. **Undydon** says that the speakers opened their sacks; **fundon** then states their discovery. **Ðe** refers to the money previously given, not the sacks. Adding a perfect auxiliary is unnecessary, while removing the earlier-payment relation loses part of the meaning.
 
 ### Cook 45.9
 
@@ -468,7 +484,7 @@ Nū wē hit ęft brōhton, and ēac ōðer seolfor mid tō cēapianne; and wē n
 
 **Cook’s prompt:** Now we have brought it back, and also other silver to traffic with [with to traffic]; and we know not who put (dōn) it into (on, 172) our sacks.
 
-**Target and explanation:** **Brōhton** expresses the bringing back without requiring an auxiliary have. “Other silver” is a second object of that bringing; **mid tō cēapianne** is the supplied compressed instrument-and-purpose phrase, retaining the requested “with to trade” order. **Hwā** introduces the indirect question about the unknown person who **dyde** the money into the sacks. The movement/destination phrase **on ūre saccas** is accusative plural. Do not interpret the silver as a human trading partner or the final question as a new direct question.
+**Brōhton** means “we brought back” or “we have brought back”. The other silver is a second object of the same verb. Keep **mid tō cēapianne**, “with which to trade”. The indirect question **hwā hit on ūre saccas dyde** asks who put it into the sacks. Use the accusative after **on** for the destination.
 
 ## Cook 46
 
@@ -482,7 +498,7 @@ Nū wē hit ęft brōhton, and ēac ōðer seolfor mid tō cēapianne; and wē n
 
 **Cook’s prompt:** Then said the steward, Peace be with you, fear (ondrǣdan, 184) ye not; your God and your father’s God (om. hath) given you treasure in your sacks.
 
-**Target and explanation:** **Sibb sīe mid ēow** is a wish of peace. **Ondrǣdað ēow** is a negative plural command with reflexive dative, no expressed feared object. The two descriptions “your God” and “your father’s God” refer here to one deity, hence singular **sealde**. **Ēowres** agrees with genitive fæder; the following **ēow** is dative recipient of the treasure. The money is located **on ēowrum saccum**, dative plural. Making two gods or changing the possessive’s case changes the supplied interpretation.
+There are three datives **ēow**. The first follows **mid** in the wish of peace. In **ne ondrǣdað ēow** it refers back to the men addressed. No object of fear is named. The last **ēow** denotes the recipients of the treasure. **Ēowres** agrees with genitive **fæder**. The two descriptions name one God, hence **sealde**. The sacks are the location, with **on** and the dative.
 
 ### Cook 46.2
 
@@ -494,7 +510,7 @@ And hīe ðwōgon hiera fēt, and hē sealde hiera assum fōdor.
 
 **Cook’s prompt:** And they washed (101) their feet, and he gave their asses provender [fodder].
 
-**Target and explanation:** **Ðwōgon** is the contracted verb’s third-plural preterite: the brothers washed their accusative plural **fēt**. The subject then changes to singular **hē**, the steward, who **sealde** fodder to **hiera assum**, dative plural. **Hiera** is a possessor in both phrases; its unchanged spelling does not give the feet and asses the same grammatical role.
+**Ðwōgon** is third plural preterite. The brothers washed their feet, **hiera fēt** (accusative). **Hē sealde** means “he gave”. The steward gave fodder to their asses, **hiera assum** (dative). The possessor is the same in both phrases.
 
 ### Cook 46.3
 
@@ -506,7 +522,7 @@ Hīe lęgdon hiera lāc forð, ongēan ðætte Iosep inēode.
 
 **Cook’s prompt:** They set (lęcgean) forth their presents, against that (ongēan ðætte) Joseph (om. should) enter.
 
-**Target and explanation:** **Lęgdon** is third-plural preterite of lęcgean, with accusative plural **lāc** and forð “forth.” The supplied **ongēan ðætte** clause means in readiness for Joseph’s entering. **Inēode** is past subjunctive third singular in that prospective frame; its identical indicative spelling elsewhere does not settle its mood here. A mere assertion that he had already entered would lose the preparation relation.
+**Lęgdon** is third-plural preterite of lęcgean, with accusative plural **lāc** and forð “forth.” The supplied **ongēan ðætte** clause means in readiness for Joseph’s entering. **Inēode** is past subjunctive third singular in that prospective frame; its identical indicative spelling elsewhere does not settle its mood here. A mere assertion that he had already entered would lose the preparation relation.
 
 ### Cook 46.4
 
@@ -518,7 +534,7 @@ Hīe lęgdon hiera lāc forð, ongēan ðætte Iosep inēode.
 
 **Cook’s prompt:** Then Joseph recognized them, and asked them whether their father was hale, or whether he was living [lived].
 
-**Target and explanation:** Joseph is the singular recognizer and questioner; both accusative **hīe** forms refer to the brothers. **Oncnēow** is the preterite of recognition. In the indirect questions the subject is their father, with third-singular past subjunctives **wǣre** and **lifde**. The question asks whether he was well or alive; it does not assert that he was dead or make the brothers the subject of lifde.
+Joseph is the singular recognizer and questioner; both accusative **hīe** forms refer to the brothers. **Oncnēow** is the preterite of recognition. In the indirect questions the subject is their father, with third-singular past subjunctives **wǣre** and **lifde**. The question asks whether he was well or alive; it does not assert that he was dead or make the brothers the subject of lifde.
 
 ### Cook 46.5
 
@@ -530,7 +546,7 @@ Hīe lęgdon hiera lāc forð, ongēan ðætte Iosep inēode.
 
 **Cook’s prompt:** Then said they, Thy servant (ðēow) our father is well (gesund); he is yet alive [liveth yet].
 
-**Target and explanation:** “Thy servant, our father” names one person, the singular subject of **is** and **leofað**. **Gesund** means well or healthy; **gīet** preserves “yet.” **Ðēow** is the selected strong servant noun, not the weak noun ðēowa or an adjective silently substituted for it. A present assertion of life is needed; past lifde would answer a different temporal question.
+“Thy servant, our father” names one person, the singular subject of **is** and **leofað**. **Gesund** means well or healthy; **gīet** preserves “yet.” **Ðēow** is the selected strong servant noun, not the weak noun ðēowa or an adjective silently substituted for it. A present assertion of life is needed; past lifde would answer a different temporal question.
 
 ### Cook 46.6
 
@@ -542,7 +558,7 @@ Hīe lęgdon hiera lāc forð, ongēan ðætte Iosep inēode.
 
 **Cook’s prompt:** When Joseph saw his brother Benjamin, then said he, Is this (neut.) the lad, (om. of) whom (87. d) ye told me before (foresęcgean)? And he said, God have compassion on thee, my son.
 
-**Target and explanation:** Joseph first speaks of Benjamin in the identification question, then addresses him directly. Retain the requested neuter **ðis** in **is ðis se cnapa**. The relative **ðe** represents the boy mentioned earlier; **mē** is dative hearer after **foresægdon**, and no “of” is inserted. **Gemiltsie** is a third-singular subjunctive wish with dative **ðē**, “may God have compassion on you.” **Mīn sunu** is address, not the subject of that wish.
+Joseph first speaks of Benjamin in the identification question, then addresses him directly. Retain the requested neuter **ðis** in **is ðis se cnapa**. The relative **ðe** represents the boy mentioned earlier; **mē** is dative hearer after **foresægdon**, and no “of” is inserted. **Gemiltsie** is a third-singular subjunctive wish with dative **ðē**, “may God have compassion on you.” **Mīn sunu** is address, not the subject of that wish.
 
 ### Cook 46.7
 
@@ -554,9 +570,9 @@ Hīe lęgdon hiera lāc forð, ongēan ðætte Iosep inēode.
 
 **Cook’s prompt:** Then Joseph commanded (bēodan, 164) his steward, and said, Fill their sacks with wheat, and put the money of each of them into (on, 172) his own sack.
 
-**Target and explanation:** Commanding **bēad** takes dative **his gerēfan**. Singular **gefyl** and **sęte** address that steward. **Mid hwǣte** supplies the sacks’ contents, while **ǣlces hiera feoh** means each one’s money: the money belongs to each brother. **On his āgenne sacc** is the accusative destination, each owner’s own sack. Making all the money belong to the steward or using a static dative for the placement changes the instructions.
+**Bēad** takes dative **his gerēfan**. The singular commands address the steward. **Hiera saccas** means “their sacks”, but **ǣlces hiera feoh** means “the money of each of them”. The first **hiera** is possessive, the second partitive. The money is to go into each brother’s own sack, hence accusative **on his āgenne sacc**.
 
-**Supplied construction:** The visible frame **Gefyl hiera saccas mid hwǣte** supplies the material construction: **saccas** is accusative plural and **hwǣte** dative singular after **mid**. Do not grade recall of this previously untaught lexical frame.
+**Gefyl hiera saccas mid hwǣte** gives the containers in the accusative plural and their contents in the dative singular after **mid**.
 
 ### Cook 46.8
 
@@ -568,7 +584,7 @@ And nim mīnne seolfrenne læfel, and ðæs hwǣtes weorð ðe hē ðē sealde, 
 
 **Cook’s prompt:** And take my silver cup (læfel, 43), and the price (weorð, 47) of the wheat, which he gave thee, and put into the sack of the youngest; and he did so.
 
-**Target and explanation:** The two things to take and put are the silver cup and the wheat-price. Supplied **seolfrenne** agrees with masculine accusative singular **læfel**. **Ðæs hwǣtes** specifies the price, and the relative says that he gave it **ðē**, to thee: preserve the source’s singular addressee. The second imperative **dō** shares the coordinated objects without an inserted singular “it.” **Ðæs gingstan** is the substantival weak genitive, the youngest person as possessor of the sack.
+The two things to take and put are the silver cup and the wheat-price. Supplied **seolfrenne** agrees with masculine accusative singular **læfel**. **Ðæs hwǣtes** specifies the price, and the relative says that he gave it **ðē**, to thee: preserve the source’s singular addressee. The second imperative **dō** shares the coordinated objects without an inserted singular “it.” **Ðæs gingstan** is the substantival weak genitive, the youngest person as possessor of the sack.
 
 ### Cook 46.9
 
@@ -580,7 +596,7 @@ On morgen, ðā hīe fōron, and hīe būtan byrig wǣron, and fōron sumne dǣl
 
 **Cook’s prompt:** In (om. the) morning, as (ðā) they journeyed, and they were without (om. the) city, and had gone (faran) some part of the way, then said Joseph to (tō) his steward, Arise and go after these men, and when you have (196. b) overtaken [caught] them, then ask them why they would (willan) requite good with (mid) evil.
 
-**Target and explanation:** Retain all three circumstances: they travelled, were outside the city, and had gone part of the way. **Būtan byrig** is the supplied spatial outside phrase; **sumne dǣl ðæs weges** expresses distance travelled, and the simple preterite fōron can convey “had gone.” **Ārīs, gā, āsca** address one steward. Future temporal **ðonne ðū hīe fō** has second-singular present subjunctive, “when you have caught them.” In the indirect why-question, **wolden** is plural past subjunctive and **gōd mid yfele forgieldan** means repay good with evil. The evil is what is given in return.
+Retain all three circumstances: they traveled, were outside the city, and had gone part of the way. **Būtan byrig** is the supplied spatial outside phrase; **sumne dǣl ðæs weges** expresses distance traveled, and the simple preterite fōron can convey “had gone.” **Ārīs, gā, āsca** address one steward. Future temporal **ðonne ðū hīe fō** has second-singular present subjunctive, “when you have caught them.” In the indirect why-question, **wolden** is plural past subjunctive and **gōd mid yfele forgieldan** means repay good with evil. The evil is what is given in return.
 
 **Supplied construction:** The fixed phrase **On morgen** is supplied with accusative singular **morgen**. Its temporal case is part of the visible help, not an inference from the earlier numbered-day construction.
 
@@ -596,7 +612,7 @@ Se læfel ðe gē forstǣlon wæs mīnum hlāforde swīðe dēorwierðe.
 
 **Cook’s prompt:** The cup, which ye stole (forstelan, 105), was very precious to my lord (hlāford).
 
-**Target and explanation:** The cup is the singular subject of **wæs**. Relative **ðe** represents it as object of **forstǣlon**, past indicative second plural addressed to the brothers. **Mīnum hlāforde** is dative, the person to whom it was precious. The past plural’s **ǣ** differs from singular forstæl in 47.8. The small isolated mark in the print does not supply an additional word or grammatical instruction.
+The cup is the singular subject of **wæs**. Relative **ðe** represents it as object of **forstǣlon**, past indicative second plural addressed to the brothers. **Mīnum hlāforde** is dative, the person to whom it was precious. The past plural’s **ǣ** differs from singular forstæl in 47.8. The small isolated mark in the print does not supply an additional word or grammatical instruction.
 
 ### Cook 47.2
 
@@ -608,7 +624,7 @@ Hē dyde swā him boden wæs, and ðā hīe fangen wǣron, ðā cwǣdon hīe: Ð
 
 **Cook’s prompt:** He did as was commanded him, and when they were overtaken [caught], they said, The money that we found in our sacks we brought to thee from our country; thinkest (wēnan) thou that we (om. have) stolen (stelan) thy lord’s gold or his silver?
 
-**Target and explanation:** The steward did what was commanded him, using the same impersonal frame as 45.5. **Fangen wǣron** is passive with the brothers as plural subject. Their following claim preserves the money, its discovery in the sacks, the return to the steward and the origin in their country. **Wēnst ðū ðæt … stǣlen** asks whether he thinks they stole the gold or silver. **Stǣlen** is first-plural past subjunctive; it supplies the questioned earlier theft without adding the omitted have. It is not an admission that they stole anything.
+The steward did what was commanded him, using the same impersonal frame as 45.5. **Fangen wǣron** is passive with the brothers as plural subject. Their following claim preserves the money, its discovery in the sacks, the return to the steward and the origin in their country. **Wēnst ðū ðæt … stǣlen** asks whether he thinks they stole the gold or silver. **Stǣlen** is first-plural past subjunctive; it supplies the questioned earlier theft without adding the omitted have. It is not an admission that they stole anything.
 
 ### Cook 47.3
 
@@ -620,7 +636,7 @@ Sēc hit; and sīe hē ofslægen mid ðǣm ðe ðū hit finde.
 
 **Cook’s prompt:** Look for [seek out] it; and let him be slain (ofslēan) with whom thou findest (195) it.
 
-**Target and explanation:** **Sēc** is a singular command. **Sīe hē ofslægen** is a third-singular wish, “let him be slain”; it is not an instruction that the addressee kill himself. In **mid ðǣm ðe ðū hit finde**, mid governs the dative associate and invariant ðe resumes that person. **Finde** is second-singular present subjunctive in the optative/hypothetical relative under Cook 195. **Hit** is neuter accusative singular here, resuming the alleged stolen gold or silver in 47.2 (both neuter). A version directly resuming masculine **læfel** instead uses **hine**; preserve its reference consistently.
+**Sēc** is a singular command. **Sīe hē ofslægen** is a third-singular wish, “let him be slain”; it is not an instruction that the addressee kill himself. In **mid ðǣm ðe ðū hit finde**, mid governs the dative associate and invariant ðe resumes that person. **Finde** is second-singular present subjunctive in the optative/hypothetical relative under Cook 195. **Hit** is neuter accusative singular here, resuming the alleged stolen gold or silver in 47.2 (both neuter). A version directly resuming masculine **læfel** instead uses **hine**; preserve its reference consistently.
 
 ### Cook 47.4
 
@@ -632,19 +648,19 @@ Sēc hit; and sīe hē ofslægen mid ðǣm ðe ðū hit finde.
 
 **Cook’s prompt:** Then said he, With whomsoever I find it, let him be my servant, and let the others be blameless (clǣne).
 
-**Target and explanation:** The free-choice phrase **mid swā hwǣm swā** identifies whichever person has the alleged stolen property; neuter **hit** continues 47.2’s gold/silver reference, while direct reference to **læfel** would use **hine**. **Hē** resumes that person as subject of singular **sīe**. The remaining brothers are plural **ðā ōðre** with **sīen**, and **clǣne** means clear of blame here. “Whoever I find it with” is an equivalent English rendering; making all the brothers guilty or making the indefinite person plural reverses the contrast.
+The free-choice phrase **mid swā hwǣm swā** identifies whichever person has the alleged stolen property; neuter **hit** continues 47.2’s gold/silver reference, while direct reference to **læfel** would use **hine**. **Hē** resumes that person as subject of singular **sīe**. The remaining brothers are plural **ðā ōðre** with **sīen**, and **clǣne** means clear of blame here. “Whoever I find it with” is an equivalent English rendering; making all the brothers guilty or making the indefinite person plural reverses the contrast.
 
 ### Cook 47.5
 
 <!-- key: KEY-EX-XII-XIII-47-05 -->
 
-And hē sōhte fram ðǣm ieldestan oð ðone gingstan; and hē funde ðone læfel on Beniamines sacce; and hīe ęft gewęndon tō ðǣre byrig.
+And hē sōhte fram ðǣm ieldestan ōð ðone gingstan; and hē funde ðone læfel on Beniamines sacce; and hīe ęft gewęndon tō ðǣre byrig.
 
 <!-- output: EX-XII-XIII-47-05-O001 -->
 
 **Cook’s prompt:** And he sought from (fram) the eldest unto [until] the youngest; and he found the cup in Benjamin’s sack; and they turned back to the city.
 
-**Target and explanation:** The search proceeds **fram ðǣm ieldestan oð ðone gingstan**: dative after fram, accusative after oð. **Funde** is the already taught and source-attested third-singular form of findan; it is not an error or necessarily second singular. **Fand** is also attested, but funde is the selected model. The cup is found in supplied **Beniamines sacce**, static dative; plural **gewęndon** then returns the brothers to the city. Do not make the steward the plural returning subject.
+The search runs **fram ðǣm ieldestan ōð ðone gingstan**, from the eldest (dative) to the youngest (accusative). **Funde** can be third singular. **Fand** is also possible. In **on Beniamines sacce** the supplied genitive names the owner and the dative gives the location. The subject changes from one searcher to several men in **gewęndon**.
 
 ### Cook 47.6
 
@@ -656,7 +672,7 @@ And Iudas inēode fyrmest mid his brōðrum tō Iosepe, and hīe ealle ætgæder
 
 **Cook’s prompt:** And Judah went in first (fyrmest) with his brethren to Joseph, and they fell all together before Joseph.
 
-**Target and explanation:** **Iudas inēode fyrmest** says that Judah entered first, with his brothers. **Mid his brōðrum** describes his companions, not a plural subject of inēode. The next clause expressly has **hīe ealle** and plural **fēollon**: all fell together before Joseph. Both the leading entry and the collective prostration must be retained.
+**Iudas inēode fyrmest** says that Judah entered first, with his brothers. **Mid his brōðrum** describes his companions, not a plural subject of inēode. The next clause expressly has **hīe ealle** and plural **fēollon**: all fell together before Joseph. Both the leading entry and the collective prostration must be retained.
 
 ### Cook 47.7
 
@@ -668,19 +684,19 @@ And hē cwæð tō him: Hwȳ gē swā dōn woldon?
 
 **Cook’s prompt:** And he said to (tō) them, Why would ye do so (verb last)?
 
-**Target and explanation:** The direct question keeps **gē** as the plural addressees and **woldon** as the final finite verb, governing plain **dōn**. **Swā** means “so/in that manner,” referring to the alleged conduct. A grammatical question with a different order can miss the explicit verb-last control; a singular modal would change the audience.
+The direct question keeps **gē** as the plural addressees and **woldon** as the final finite verb, governing plain **dōn**. **Swā** means “so/in that manner,” referring to the alleged conduct. A grammatical question with a different order can miss the explicit verb-last control; a singular modal would change the audience.
 
 ### Cook 47.8
 
 <!-- key: KEY-EX-XII-XIII-47-08 -->
 
-Sīe hē mīn ðēow ðe ðone læfel forstæl, and gāð gē frige tō ēowrum fæder.
+Sīe hē mīn ðēow ðe ðone læfel forstæl, and gāð frige tō ēowrum fæder.
 
 <!-- output: EX-XII-XIII-47-08-O001 -->
 
 **Cook’s prompt:** Let him be my servant who stole the cup, and go ye free to your father.
 
-**Target and explanation:** The singular wish **sīe hē mīn ðēow** is restricted by the relative to the one who stole the cup. **Forstæl** is past indicative third singular, unlike plural forstǣlon in 47.1. The rest receive plural command **gāð**, with supplied **frige**, free. Do not change the selected source spelling by silently adding vowel length, and do not extend the servitude to those being released.
+The wish **sīe hē mīn ðēow** applies to the thief alone. He is the subject of **forstæl**. Compare plural **forstǣlon** in 47.1. **Gāð** addresses the others. The plural imperative needs no expressed subject (Cook §§95, 198). Keep the supplied **frige** for the men who are to go free.
 
 ### Cook 47.9
 
@@ -692,7 +708,7 @@ Sīe hē mīn ðēow ðe ðone læfel forstæl, and gāð gē frige tō ēowrum 
 
 **Cook’s prompt:** Then said Judah, Thou askedst us before whether we had father or brother.
 
-**Target and explanation:** Judah addresses Joseph with singular **ðū āscodest**. **Ūs** is the plural people questioned; **hwæðer wē … hæfden** is the embedded question about their family, with first-plural past subjunctive. **Ǣr** retains the earlier time. Converting the embedded question into a present assertion, or making Jacob the person who asked, changes the report.
+Judah addresses Joseph with singular **ðū āscodest**. **Ūs** is the plural people questioned; **hwæðer wē … hæfden** is the embedded question about their family, with first-plural past subjunctive. **Ǣr** retains the earlier time. Converting the embedded question into a present assertion, or making Jacob the person who asked, changes the report.
 
 ### Cook 47.10
 
@@ -704,7 +720,7 @@ And wē cwǣdon: Wē habbað ealdne fæder, and hē hæfð mid him ūrne gingsta
 
 **Cook’s prompt:** And we said, We have (om. an) old father, and he hath with him our youngest brother, and he loveth him alone (ænne) above (ofer) us all.
 
-**Target and explanation:** The brothers are the subject of **habbað**, with accusative **ealdne fæder** and no indefinite article. The father then becomes singular subject of **hæfð** and **lufað**. **Ænne**, as supplied, agrees with accusative hine in the sense “him alone”; it is not the article omitted before father. **Ofer ūs ealle** preserves the comparison “above all of us.” Do not replace the singular youngest brother with several brothers.
+The brothers are the subject of **habbað**, with accusative **ealdne fæder** and no indefinite article. The father then becomes singular subject of **hæfð** and **lufað**. **Ænne**, as supplied, agrees with accusative hine in the sense “him alone”; it is not the article omitted before father. **Ofer ūs ealle** preserves the comparison “above all of us.” Do not replace the singular youngest brother with several brothers.
 
 ### Cook 47.11
 
@@ -716,7 +732,11 @@ And ðū bīetst ūs ðæt wē hine ðē bringen, ðæt ðū hine gesēo, and wi
 
 **Cook’s prompt:** And thou commandest us that we (om. should) bring him to thee, that thou (om. mightest) see him, and know by (be) that that we were not spies (scēawere, 44).
 
-**Target and explanation:** Keep the actual present **bīetst**, “thou commandest.” **Bringen** is first-plural present subjunctive in the commanded action; **gesēo** and **wite** are coordinated second-singular present subjunctives expressing its purpose. **Be ðǣm** means by that evidence, followed by the content **ðæt wē ne wǣren scēaweras**, with past subjunctive preserving “were.” The same-looking bīetst of bēatan is not meant. A silent backshift of commandest, or dropping the knowing clause, loses an explicit part of the prompt.
+**Bīetst** is present, “thou commandest”. **Ūs** names those commanded and **ðē** the recipient. **Bringen** gives the order, **gesēo** and **wite** its purpose. All three are subjunctives. **Be ðǣm** means “by that evidence”. What Joseph is to know follows in **ðæt wē ne wǣren scēaweras**. Retain the past “were”.
+
+<!-- output: EX-XII-XIII-47-11-O002 -->
+
+**Change.** **Bringað hine mē.** Joseph addresses several men, hence bringað. From his lips “to thee” becomes mē. Hine still denotes the boy. Bringað mē hine has the same sense.
 
 ## Cook 48
 
@@ -730,7 +750,7 @@ And ic swōr āðas mīnum fæder ðæt ic hine ęft hām tō him brōhte, and c
 
 **Cook’s prompt:** And I swore oaths (om. to) my father that I (om. would) bring him home again to (tō) him, and said, Except I bring him again back to thee, let me be ever guilty (scyldig) toward (wið) thee.
 
-**Target and explanation:** Judah swore accusative **āðas** to dative **mīnum fæder**, without tō before that recipient. **Brōhte** is first-singular past subjunctive in the promised action. In the subsequent direct quotation **bringe** is first-singular present subjunctive after conditional būtan; **sīe ic ā scyldig** is the enduring self-imprecation. The father referred to as him in the narrative becomes **ðē** in the speech addressed to him. The change of person must not create a new recipient.
+Judah swore accusative **āðas** to dative **mīnum fæder**, without tō before that recipient. **Brōhte** is first-singular past subjunctive in the promised action. In the subsequent direct quotation **bringe** is first-singular present subjunctive after conditional būtan; **sīe ic ā scyldig** is the enduring self-imprecation. The father referred to as him in the narrative becomes **ðē** in the speech addressed to him. The change of person must not create a new recipient.
 
 ### Cook 48.2
 
@@ -742,7 +762,7 @@ Mīn hlāford, lǣt ðone cnapan mid his brōðrum hām gān, and sīe ic ðīn 
 
 **Cook’s prompt:** My lord, let (lǣtan) the lad go home with his brethren, and (om. let) me be thy servant instead of (for, 172) him.
 
-**Target and explanation:** Singular **lǣt** addresses Joseph. **Ðone cnapan** is accusative actor of plain infinitive **gān**: permit the boy to go home with his brothers. The second clause is an independent first-singular wish, **sīe ic ðīn ðēow**, with no repeated lexical “let.” **For hine** is substitution with accusative, “in his place.” Making Judah the person allowed to depart would reverse his offer.
+Singular **lǣt** addresses Joseph. **Ðone cnapan** is accusative actor of plain infinitive **gān**: permit the boy to go home with his brothers. The second clause is an independent first-singular wish, **sīe ic ðīn ðēow**, with no repeated lexical “let.” **For hine** is substitution with accusative, “in his place.” Making Judah the person allowed to depart would reverse his offer.
 
 ### Cook 48.3
 
@@ -754,7 +774,11 @@ Ic ne dearr hām gān būtan ðǣm cnapan, ðȳ-lǣs-ðe ic mīnes fæder sārne
 
 **Cook’s prompt:** I dare not go home without the lad, lest I see my father’s grief.
 
-**Target and explanation:** **Ne dearr … gān** expresses the speaker’s present refusal through lack of daring, with a plain infinitive. **Būtan ðǣm cnapan** means without the boy, a dative prepositional phrase; it is not the unless conjunction used elsewhere. Negative-purpose **ðȳ-lǣs-ðe … gesēo** means “lest I see,” with first-singular present subjunctive. The father is genitive possessor of accusative grief. The feared sight is prospective, not an event that has already occurred.
+In **ne dearr … gān** the speaker dares not go. **Būtan** with the dative means “without”. Taking it as “unless” would leave the clause without a verb. **Ðȳ-lǣs-ðe … gesēo** gives the event feared, with a first singular present subjunctive. **Mīnes fæder** depends on accusative **sārnesse**.
+
+<!-- output: EX-XII-XIII-48-03-O002 -->
+
+**Change.** **Wē ne durron hām gān būtan ðǣm cnapan, ðȳ-lǣs-ðe wē ūres fæder sārnesse gesēon.** Durron is indicative, gesēon subjunctive after ðȳ-lǣs-ðe. Both have wē as subject. The brothers say “our”, but fæder is still singular, hence ūres.
 
 ### Cook 48.4
 
@@ -766,7 +790,7 @@ Ic ne dearr hām gān būtan ðǣm cnapan, ðȳ-lǣs-ðe ic mīnes fæder sārne
 
 **Cook’s prompt:** Then could (mugan) not Joseph conceal (diernan, 113) himself longer, but he drove all the others out, that no foreign man (om. should) be among them.
 
-**Target and explanation:** Past **meahte** governs plain **diernan**; accusative **hine** refers reflexively to Joseph. **Lęng** modifies the duration of concealment. After **ādrāf … ūt**, the final clause gives the purpose that no foreign person be among them, with **wǣre** past subjunctive. **Nān … ne** is concordant negation. Losing either the expulsion or the purpose reduces the sentence to only part of the event.
+Past **meahte** governs plain **diernan**; accusative **hine** refers reflexively to Joseph. **Lęng** modifies the duration of concealment. After **ādrāf … ūt**, the final clause gives the purpose that no foreign person be among them, with **wǣre** past subjunctive. **Nān … ne** is concordant negation. Losing either the expulsion or the purpose reduces the sentence to only part of the event.
 
 ### Cook 48.5
 
@@ -778,7 +802,7 @@ And hē wēop and clēopode hlūdre stefne; and hē cwæð tō his brōðrum: Ic
 
 **Cook’s prompt:** And he wept and cried (clēopian) with a loud (hlūd) voice (160. 1); and he said to (tō) his brethren, I am Joseph; (om. doth) our father live yet (nū gīet)?
 
-**Target and explanation:** Joseph both **wēop** and **clēopode**. The latter retains the long ē of Cook’s exact clēopian hint; it does not rewrite the previously taught unmarked cleopian spelling. **Hlūdre stefne** is dative/instrumental manner, with a loud voice, without an extra preposition. The quoted **eom** identifies Joseph; **leofað … nū gīet?** asks whether the father still lives, without an English-style do auxiliary.
+Joseph wept (**wēop**) and cried out (**clēopode**). Keep the long ē of Cook’s hint here. **Hlūdre stefne** gives the manner, “with a loud voice”, without a preposition. **Ic eom Iosep** identifies the speaker. He asks whether their father is still alive.
 
 ### Cook 48.6
 
@@ -790,31 +814,35 @@ Ne ondrǣdað ēow nānes ðinges, ne ofðynce ēow ðæt gē mē on ðis rīce 
 
 **Cook’s prompt:** Fear ye (184) nothing, nor (om. let) it grieve (190) you that ye sold (sęllan) me into this kingdom; indeed (om. it was) for your benefit God sent me into the land of the Egyptians.
 
-**Target and explanation:** **Ondrǣdað ēow nānes ðinges** combines reflexive dative ēow with genitive of the thing feared. **Ofðynce ēow** is third-singular impersonal subjunctive, “let it not grieve you”; the plural experiencers do not make its verb plural. **Sealdon** here means sold, not gave. **God sęnde** supplies the asserted agent without an added cleft “it was.” The supplied benefit phrase **for ēowerre ðearfe** is dative feminine singular, including the possessive ending. Replacing it with accusative ēowre would miss that agreement.
+In **ne ondrǣdað ēow nānes ðinges** the dative is reflexive and the genitive names the thing feared. Compare 46.1. Accusative **nān ðing** is also possible. In **ne ofðynce ēow** the singular subjunctive expresses a wish. The dative names those grieved. With an explicit “nor” one may say **nē ēow ne ofðynce** (compare Genesis 45.5). **Sealdon** means “sold”. God sent Joseph **for ēowerre ðearfe**, “for your benefit”.
 
 ### Cook 48.7
 
 <!-- key: KEY-EX-XII-XIII-48-07 -->
 
-Nū twā gēar hunger wæs ofer ealle eorðan, and gīet sculon fīf, on ðǣm mann nāhwæðer ne ęrian ne rīpan mæg.
+Nū twā gēar hunger wæs ofer ealle eorðan, and gīet sculon fīf, on ðǣm man nāhwæðer nē ęrian nē rīpan mæg.
 
 <!-- output: EX-XII-XIII-48-07-O001 -->
 
 **Cook’s prompt:** Now two years has been [was] famine over (172) all (om. the) earth, and (om. there) yet shall (om. be) five, in which one can (mugan) neither (89. a) plow (ęrian, 116) nor reap (rīpan, 102).
 
-**Target and explanation:** Use the complete supplied frame. **Twā gēar** gives duration, while singular **hunger** governs **wæs**; **ofer ealle eorðan** is accusative extent without an article. In **gīet sculon fīf**, fīf stands for five further years and the source explicitly omits “there” and “be.” Do not invent an additional written copula. **On ðǣm** refers to those years; indefinite **mann** is singular subject of **mæg**. **Nāhwæðer ne ęrian ne rīpan** excludes both activities. “Neither … nor” must not become “either … or.”
+**Twā gēar** gives the duration. **Hunger** is singular, hence **wæs**. **Ofer ealle eorðan** marks extent. Five more years are meant in **gīet sculon fīf**. Cook directs us to leave “be” unexpressed. **On ðǣm** refers to those years. Indefinite **man** takes singular **mæg**. In **nāhwæðer nē ęrian nē rīpan** both activities are excluded. Contrast preverbal **ne** in 48.6.
+
+<!-- output: EX-XII-XIII-48-07-O002 -->
+
+**Change.** **Nū magon wē ęrian and rīpan.** Magon agrees with wē and governs both infinitives. Join the two possible actions with and. Retaining nāhwæðer would reverse the sense.
 
 ### Cook 48.8
 
 <!-- key: KEY-EX-XII-XIII-48-08 -->
 
-Gāð hrædlīce tō mīnum fæder and sęcgað him ðæt God mē tō hlāforde eallum Egyptum gesętte; bēodað him ðæt hē tō mē cume and on ðissum lande wunie.
+Gāð hrædlice tō mīnum fæder and sęcgað him ðæt God mē tō hlāforde eallum Egyptum gesętte; bēodað him ðæt hē tō mē cume and on ðissum lande wunie.
 
 <!-- output: EX-XII-XIII-48-08-O001 -->
 
 **Cook’s prompt:** Go quickly to my father and tell him that God has set me as a (tō) lord (om. to) all (om. the) Egyptians; bid (bēodan) him (164) that he come to me and dwell in this land.
 
-**Target and explanation:** Plural **gāð, sęcgað, bēodað** address the brothers. In the supplied appointment clause, **mē** is the person appointed, **tō hlāforde** the role, and **eallum Egyptum** the people governed; the last phrase has neither an added article nor tō. The father is dative **him** after bēodað, then singular subject of subjunctives **cume** and **wunie**. The different addressees and actors must not be merged into a single plural command to dwell.
+Plural **gāð, sęcgað, bēodað** address the brothers. In the supplied appointment clause, **mē** is the person appointed, **tō hlāforde** the role, and **eallum Egyptum** the people governed; the last phrase has neither an added article nor tō. The father is dative **him** after bēodað, then singular subject of subjunctives **cume** and **wunie**. The different addressees and actors must not be merged into a single plural command to dwell.
 
 ### Cook 48.9
 
@@ -826,7 +854,7 @@ Dōð swā, ðæt gē ne forweorðen.
 
 **Cook’s prompt:** Do thus, that ye perish not.
 
-**Target and explanation:** **Dōð swā** is a plural command, “do thus.” The following **ðæt gē ne forweorðen** gives its negative purpose, so that they may not perish, with second-plural present subjunctive. The target is an adverb of manner: **swā** or **ðus**, not the object pronoun **ðis** “this.” An indicative statement that they are already perishing reverses the purpose.
+**Dōð swā** is a plural command, “do thus.” The following **ðæt gē ne forweorðen** gives its negative purpose, so that they may not perish, with second-plural present subjunctive. The target is an adverb of manner: **swā** or **ðus**, not the object pronoun **ðis** “this.” An indicative statement that they are already perishing reverses the purpose.
 
 ### Cook 48.10
 
@@ -838,7 +866,11 @@ Nū gē gesēoð hū hit mid mē is, and gē hīerað hwæt ic tō ēow sprece.
 
 **Cook’s prompt:** Now ye see how it is with me, and ye hear what I say (sprecan) to (tō) you.
 
-**Target and explanation:** Both main verbs have plural **gē**: you see the stated circumstances and hear the speech. **Hū hit mid mē is** is the supplied state-of-affairs expression “how it is with me,” not mere physical accompaniment. **Hwæt ic tō ēow sprece** is what Joseph says to them: first-singular speaker, plural addressees. Equivalent English wording such as “how matters stand with me” is acceptable; replacing either embedded clause by a new direct question loses the sentence’s structure.
+The brothers are the subject of both **gesēoð** and **hīerað**. **Hū hit mid mē is** tells how matters stand with Joseph. **Hwæt ic tō ēow sprece** gives what they hear. Joseph speaks throughout, so **ic** and **mē** refer to him.
+
+<!-- output: EX-XII-XIII-48-10-O002 -->
+
+**Change.** **Ðū hīerst hwæt ic tō ðē sprece.** The hearer is subject of hīerst and the dative after tō. Ic and sprece still refer to Joseph. Keeping ēow would leave him speaking to several people.
 
 ## R. The princess’s gifts and the banquet’s end
 
@@ -856,7 +888,7 @@ The assigned reading is Cook 175.18–177.2, ending with **geręstan** before *A
 
 Indeed, when the king’s daughter saw that Apollonius was so well trained in all good accomplishments, her heart fell in love with him. Then, after the end of the banquet, the maiden said to the king: ‘Dear father, a little while ago you allowed me to give Apollonius whatever I wished from your treasure.’
 
-**Target and explanation:** The daughter is the perceiver and the person who falls in love; Apollonius is the person admired. “Accomplishments,” “skills” and “arts” can render the supplied cræft sense here. The permission belongs to an earlier occasion, recalled with “a little while ago”; it does not command a gift at that earlier moment. The free choice and royal treasure remain part of what she recalls.
+The daughter is the perceiver and the person who falls in love; Apollonius is the person admired. “Accomplishments,” “skills” and “arts” can render the supplied cræft sense here. The permission belongs to an earlier occasion, recalled with “a little while ago”; it does not command a gift at that earlier moment. The free choice and royal treasure remain part of what she recalls.
 
 <!-- output: NEW-U18-R01-O002 -->
 
@@ -868,7 +900,7 @@ She then went out very gladly and said: ‘Master Apollonius, with my father’s
 
 This was then done in this way, according to the princess’s command; and all the men who saw them praised her gifts.
 
-**Target and explanation:** Retain the two separate amounts and their materials: two hundred pounds of gold, four hundred pounds by weight of silver. **Ðone mǣstan dǣl** is a superlative: “the greatest part/portion” or “most of the precious clothing,” not merely “a large amount.” The twenty male slaves are also a gift, then become the addressees of the carrying and placing commands. “Teacher” or “master” can render Lārēow; chamber is supplied with the original dining-room note. The princess’s commands are then reported as carried out. The final relative means that the men saw the gifts; original note 13 expressly supplies męnn as its antecedent.
+Retain the two separate amounts and their materials: two hundred pounds of gold, four hundred pounds by weight of silver. **Ðone mǣstan dǣl** is a superlative: “the greatest part/portion” or “most of the precious clothing,” not merely “a large amount.” The twenty male slaves are also a gift, then become the addressees of the carrying and placing commands. “Teacher” or “master” can render Lārēow; chamber is supplied with the original dining-room note. The princess’s commands are then reported as carried out. The final relative means that the men saw the gifts; original note 13 expressly supplies męnn as its antecedent.
 
 <!-- output: NEW-U18-R01-O003 -->
 
@@ -878,7 +910,7 @@ Then the banquet ended, and all the men rose and took leave of the king and the 
 
 He also looked toward the slaves whom the maiden had given him, and said to them: ‘Take with you these things which the princess gave me, and let us go and seek our lodging, so that we may rest.’
 
-**Target and explanation:** The guests’ rising, leave-taking and going home are narrated as completed. “Bade them farewell” can render the wish that they be well; grētton is appropriate to taking leave here. Apollonius first addresses the king and princess, then turns to the slaves given him. His last words are commands and a proposal, followed by the purpose of rest. They do not narrate arrival or sleep. “Inn,” “guesthouse” and “lodging” can render giesthūs in this context. The printed cwēn is the princess, the established king’s daughter, rather than a newly introduced queen.
+The guests’ rising, leave-taking and going home are narrated as completed. “Bade them farewell” can render the wish that they be well; grētton is appropriate to taking leave here. Apollonius first addresses the king and princess, then turns to the slaves given him. His last words are commands and a proposal, followed by the purpose of rest. They do not narrate arrival or sleep. “Inn,” “guesthouse” and “lodging” can render giesthūs in this context. The printed cwēn is the princess, the established king’s daughter, rather than a newly introduced queen.
 
 ### R02
 
@@ -900,9 +932,9 @@ The princess is **ic**, the nominative giver and speaker of this new quotation. 
 
 <!-- output: NEW-U18-R02-O003 -->
 
-**Distinguish him in 176.19 from him in 176.20.**
+**Distinguish him in 176.19 and 176.20. Which words in the next command show the number of the persons addressed? Find a similar command by another speaker.**
 
-In **ðe ðæt mǣden him forgiefen hæfde**, him is dative singular Apollonius, recipient of the slaves. In **and him cwæð tō**, him is dative plural, the slaves whom he now addresses; tō is postposed. The identical spellings have different numbers and referents, established by their clauses and the following plural commands.
+In 176.19 **him** is dative singular, Apollonius, the recipient. In **him cwæð tō** the postposed preposition governs dative plural **him**, the men he addresses. Both **Nimað** and **mid ēow** show the plural. The princess had said **Berað ðās ðing mid ēow** (176.9–10). Her **lęcgeað** is plural too.
 
 ### R03
 
@@ -920,19 +952,19 @@ The subject of **geseah** is **ðæs cyninges dohtor**, the king’s daughter. T
 
 **Explain the relationships expressed by punda and goldes in 176.6.**
 
-**Punda** is genitive plural of the counted weight-unit after **twā hund**. **Goldes** is genitive singular identifying the material measured. The supplied whole phrase means “two hundred pounds of gold.” Calling both simply “possessors” obscures the different dependencies; this task applies the visible quantity analysis rather than testing an unassigned numeral system.
+**Twā hund** counts the pounds, hence genitive plural **punda**. **Goldes** is genitive singular of the material weighed. The whole means “two hundred pounds of gold”.
 
 <!-- output: NEW-U18-R03-O003 -->
 
-**Use original note 13 to explain ðe hīe gesāwon in 176.13 and the role of giefa.**
+**With the help of note 13, translate ðe hīe gesāwon (176.13). What are the functions of giefa and hīe? Compare the part played by the men in the relative clause at 176.19–20. Does ðe change?**
 
-Original note 13 expressly identifies **męnn** as the antecedent of **ðe**. The relative represents those men as the subject of **gesāwon**; **hīe** is accusative plural, the gifts they saw. **Giefa** is accusative plural object of **hęredon**, with genitive hiere naming the princess as their giver/possessor. Thus “all the men who saw them praised her gifts.” The intervening words do not make gifts the relative subject.
+“Who saw them.” Cook’s note 13 takes us back to **męnn**. The men saw the gifts (**hīe**) and praised her gifts (**hiere giefa**). Both objects are accusative plural. In 176.19–20 the maiden is the subject of **forgiefen hæfde** and the men she gave away are its object. The two groups need not be identical. **Ðe** is unchanged. Neither the distance from the antecedent nor the case of **mannum** after **tō** determines the role in the relative clause.
 
 <!-- output: NEW-U18-R03-O004 -->
 
 **Compare the case, number and agreement of gesunde in 176.16 and 176.18.**
 
-In **bǣdon hīe gesunde bēon** (176.16), **gesunde** is accusative plural, agreeing with accusative **hīe**, the king and princess as subject of infinitive bēon. In **bēon gē gesunde** (176.18), it is nominative plural, agreeing with **gē** in a direct second-plural subjunctive wish. Both formulas mean “be well” or “farewell.” The adjective is not an adverb merely because English says “well”; the two bēon forms also have different grammatical functions.
+In **bǣdon hīe gesunde bēon** (176.15–16), **gesunde** is accusative plural, agreeing with accusative **hīe**, the king and princess as subject of infinitive bēon. In **bēon gē gesunde** (176.18), it is nominative plural, agreeing with **gē** in a direct second-plural subjunctive wish. Both formulas mean “be well” or “farewell.” The adjective is not an adverb merely because English says “well”; the two bēon forms also have different grammatical functions.
 
 ### R04
 
@@ -942,7 +974,7 @@ In **bǣdon hīe gesunde bēon** (176.16), **gesunde** is accusative plural, agr
 
 <!-- output: NEW-U18-R04-O001 -->
 
-**Analyse the opening sentence 175.18–20: identify the temporal frame, the seeing-content clause and the main event.**
+**Analyze the opening sentence 175.18–20: identify the temporal frame, the seeing-content clause and the main event.**
 
 **Mid-ðȳ-ðe** introduces the temporal frame, “when the king’s daughter saw ….” Within it, **ðæt Apollonius … wæs getogen** is the content seen: his education and accomplishments. **Ðā gefēoll hiere mōd …** gives the ensuing main event. Geseah and wæs are indicative in this asserted circumstance. These are nested temporal and content relations followed by a main clause, not three interchangeable relative clauses.
 
@@ -950,11 +982,11 @@ In **bǣdon hīe gesunde bēon** (176.16), **gesunde** is accusative plural, agr
 
 **Compare ðæt ic mōste 176.1 with swā-hwæt-swā 176.2 and 176.3–4.**
 
-**Ðæt ic mōste giefan …** is the supplied permission-content construction: “you allowed me to give …,” as original note 2 directs. Mōste expresses permission here, not obligation. **Swā-hwæt-swā** means “whatever,” the freely selected thing given: the daughter recalls what she **wolde**, and the king now says she may give what she **wille**. These are free-choice relatives, not direct questions. The earlier wolde is first-singular past subjunctive; wille is second-singular present subjunctive addressed to her.
+The daughter says “you allowed me to give” (**ðæt ic mōste giefan**, note 2). Permission is meant here. She recalls **swā-hwæt-swā ic wolde**, “whatever I wished”, with the first singular past subjunctive. Her father replies **swā-hwæt-swā ðū wille**, “whatever you wish”, with the second singular present subjunctive. Both clauses leave the choice to her.
 
 <!-- output: NEW-U18-R04-O003 -->
 
-**Analyse the final ðæt clause 177.2 and explain how it relates to gān wē sēcean.**
+**Analyze the final ðæt clause 177.2 and explain how it relates to gān wē sēcean.**
 
 **Gān wē** is a first-plural present-subjunctive exhortation, “let us go.” Plain infinitive **sēcean** gives the action sought by going, finding their lodging. **Ðæt wē mægen ūs geręstan** gives its purpose, “so that we may rest”: mægen is first-plural present subjunctive, geręstan an infinitive, and **ūs** the accusative reflexive directed by original note 177.2 (§184b). Neither the exhortation nor the purpose narrates an arrival or completed rest.
 
@@ -972,9 +1004,9 @@ She invokes her father’s earlier permission, then announces the gifts **be mī
 
 <!-- output: NEW-U18-R05-O002 -->
 
-**What does the final speech establish about Apollonius’s next action, and what remains unnarrated at this boundary?**
+**Find the words which tell us that the princess’s order was carried out. Do we learn as much about Apollonius’s order? What does he propose to do?**
 
-He orders the slaves to take the gifts with them and proposes that they go to seek their lodging so that they can rest. The earlier guests have already gone home, but this last speech does not narrate Apollonius’s arrival, sleep or completed rest. “He plans/proposes to go and rest” is accurate; “he went to sleep” imports an event beyond the selected boundary.
+**Ðis wearð ðā ðus gedōn** (176.11–12), “This was then done”, confirms the princess’s order was carried out. No such statement follows **Nimað**. Apollonius tells the men to take the gifts and proposes that they go in search of their lodging so that they may rest. The guests have gone home. We have yet to learn whether Apollonius reached his lodging or rested.
 
 ### Cook’s original reading notes
 
@@ -1010,8 +1042,8 @@ These twenty-two notes retain Cook’s wording and all twenty-nine anchor relati
 
 **176, note 13** (176.13 ðe). Refers to męnn.
 
-**176, note 14** (176.14 ārison,). So in Beowulf (653–655):
-“Werod eall ārās; grētte ðā . . .
+**176, note 14** (176.14 ārison,). So in Bēowulf (653–655):
+“Werod eall ārās; grētte þā . . .
 guma ōðerne, . . . and him hǣl
 ābēad.”
 
