@@ -1,6 +1,12 @@
 # Status
 
-## Unit 8 · 26 December 2026
+## Unit 9 · 26 December 2026
+
+The [revised Unit 9](docs/revisions/objects-2026-12/README.md) occupies printed pp. 233–274 of the [Learner’s Book](typesetting/full-book/book.pdf#page=245) and pp. 177–202 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=181). Short exercises on statements, questions, infinitives and wishes follow each explanation. A change from one companion to several tests agreement. A past fact and a present wish require the same spelling of **hæfde**.
+
+The [source review](docs/revisions/objects-2026-12/source-review.md) and [curriculum review](docs/revisions/objects-2026-12/curriculum-review.md) document the comparison with Cook, Fulk and Lambdin. The [independent review](docs/revisions/objects-2026-12/ch09-review.md) covers all 97 solutions and 68 standalone pages. Both readings, all 87 paradigms and Cook’s 64 prompts remain intact. The [glossary check](docs/revisions/objects-2026-12/glossary-check.json) covers 5,589 spellings and 1,417 tasks. The [preservation record](book/preservation.json) lists the 13 changes since **82dd40b**. The [export review](typesetting/full-book/objects-2026-12-export-review.json) covers both books and 501 printed index references.
+
+## Unit 8 at 82dd40b · 26 December 2026
 
 The [revised Unit 8](docs/revisions/relatives-2026-12/README.md) occupies printed pp. 203–231 of the [Learner’s Book](typesetting/full-book/book.pdf#page=215) and pp. 153–176 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=157). The student now combines clauses about different people and possessions, changes the number of people addressed and compares the relative **ðā** in the two readings. Case attraction and the use of a personal pronoun referring back after **ðe** remain reading skills throughout the course.
 

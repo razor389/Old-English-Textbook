@@ -1,8 +1,22 @@
 # Unit 9 exports
 
+The revised [learner chapter](chapter-09.pdf) has **42 pages** and the [answer key](answer-key.pdf) **26 pages**. The 97 exercises and answers follow the same order. Both readings and all 64 Cook prompts retain their wording. See the [learning contract](../../docs/revisions/objects-2026-12/ch09-contract.json), [assessment review](../../docs/revisions/objects-2026-12/ch09-assessment.json), [independent solutions](../../docs/revisions/objects-2026-12/ch09-review.md) and [edition record](../../docs/revisions/objects-2026-12/ch09-edition.json).
+
+The editable sources are [student.md](../../chapters/ch09/student.md), [answer-key.md](../../chapters/ch09/answer-key.md), [chapter-09.tex](chapter-09.tex) and [answer-key.tex](answer-key.tex). To verify the retained edition from the repository root, run the following command.
+
+```powershell
+python -B -X utf8 scripts/check_course_exports.py --chapter 9 --revision docs/revisions/objects-2026-12/ch09-edition.json --retained --report build/ch09-retained-check.json
+```
+
+For a new export run LuaLaTeX twice on each complete TeX file in this directory with `-output-directory=build`. Verify the new edition and inspect its pages before replacing the accepted PDFs.
+
+## Earlier editions
+
+The following instructions and receipts apply to their original checkpoints.
+
 The accepted table-layout revision has a complete [learner PDF](chapter-09.pdf) of **42 pages** and a separate [answer-key PDF](answer-key.pdf) of **26 pages**. The changed pages and heading repairs passed independent visual review.
 
-Current [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.
+Earlier [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.
 
 Editable masters are [student.md](../../chapters/ch09/student.md) and [answer-key.md](../../chapters/ch09/answer-key.md); complete TeX sources are [chapter-09.tex](chapter-09.tex) and [answer-key.tex](answer-key.tex). The [course presentation revision](../../docs/revisions/table-layout/) records the mapping and checks separately from the original unit review.
 

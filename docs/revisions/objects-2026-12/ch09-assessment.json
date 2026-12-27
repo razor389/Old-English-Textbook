@@ -1,0 +1,1113 @@
+{
+  "id": "U09-AMEND-02",
+  "base_learning_contract": {
+    "path": "docs/revisions/objects-2026-12/ch09-contract.json",
+    "sha256": "768ed9ccff1467585e321dd3d4fdab1e42510e1d5c93cf3d369bf06fd184440a"
+  },
+  "coverage_before_prose": "eebe5392764cd86926ccf81e7cfabc294aae2bffc5f9b1d23f989ed11c196436",
+  "issue": "oec-502f",
+  "scope": "Review of earlier constructions, address and the strong plural. Keep all prompts, outputs, assignment IDs and milestones. Distinguish the noun and optional adjective in direct address.",
+  "evidence": [
+    {
+      "path": "docs/revisions/objects-2026-12/source-review.md",
+      "sha256": "b0c5205cd39562356f77576664e2a7e3825def2f9417d87ce82ca1bbd9069cb9"
+    },
+    {
+      "path": "docs/revisions/objects-2026-12/curriculum-review.md",
+      "sha256": "c965e312949f0dcabe9dd31b649e0c355e3a1c6b1081f41cabd56954fcf4cbf1"
+    }
+  ],
+  "prerequisites": {
+    "u03-cardinal-four-twelve": "ch03",
+    "u03-comparison-irregular": "ch03",
+    "u03-possessive-agreement": "ch03",
+    "u07-under-dative": "ch07"
+  },
+  "features_changed": {
+    "feature_used_in_tasks": {
+      "added": 40,
+      "removed": 1
+    },
+    "feature_assessed_in": {
+      "added": 40,
+      "removed": 0
+    }
+  },
+  "description": "Use the nominative form of a noun in direct address. An accompanying adjective is ordinarily weak. Cook also has strong plural gōde wyrhtan. Ēalā may introduce the address.",
+  "changes": {
+    "A05": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u03-predicate-adjective",
+        "u07-subjunctive-endings",
+        "u09-content-that",
+        "u09-reported-statement"
+      ]
+    },
+    "Q02": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u07-subjunctive-endings",
+        "u08-direct-questions",
+        "u08-interrogative-case",
+        "u09-dative-speaking-recipient",
+        "u09-dependent-question",
+        "u06-imperative-use"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u07-subjunctive-endings",
+        "u08-direct-questions",
+        "u08-interrogative-case",
+        "u09-dative-speaking-recipient",
+        "u09-dependent-question",
+        "u06-imperative-use"
+      ],
+      "evidence_refs": [
+        "U02-III-HAVE",
+        "U02-WEAK",
+        "U02-PRON",
+        "U02-POSS",
+        "U08-C-88",
+        "U08-F-77",
+        "U08-W-469-470",
+        "U07-C-121",
+        "U07-C-93-95",
+        "U07-F-45-88",
+        "U06-WEAK-III",
+        "U09-G-FB-164",
+        "U09-G-FB-CONTENT",
+        "U09-G-BT-SECGAN",
+        "FB84",
+        "U08-F-78",
+        "U08-C-READ129-130",
+        "U08-BT-hwilc",
+        "U09-G-BT-HWA",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U07-W-477-488",
+        "U09-G-FB-131",
+        "U08-C-168-1",
+        "U02-R-SABBATH",
+        "U02-I-IRREG",
+        "U02-I-TABLE",
+        "U07-C-114",
+        "FB117-GIVE",
+        "U06-COMMAND-SYNTAX",
+        "U06-STRONG-ENDINGS",
+        "U02-DUAL"
+      ]
+    },
+    "Q03": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u07-subjunctive-endings",
+        "u08-direct-questions",
+        "u09-dative-speaking-recipient",
+        "u09-dependent-question",
+        "u09-dependent-whether",
+        "u03-cardinal-two-three",
+        "u06-imperative-use"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u07-subjunctive-endings",
+        "u08-direct-questions",
+        "u09-dative-speaking-recipient",
+        "u09-dependent-question",
+        "u09-dependent-whether",
+        "u03-cardinal-two-three",
+        "u06-imperative-use"
+      ],
+      "evidence_refs": [
+        "LEX-fisc",
+        "FB43",
+        "U07-C-121",
+        "U07-C-93-95",
+        "U07-F-45-88",
+        "FB84",
+        "U06-WEAK-III",
+        "LEX-mann",
+        "FB46",
+        "FB17",
+        "U03-NUMERAL",
+        "U02-III-HAVE",
+        "U02-WEAK",
+        "U02-PRON",
+        "U02-POSS",
+        "U09-G-F-HWAETHER",
+        "U09-G-BT-SECGAN",
+        "U09-G-F-REPORT",
+        "U03-WRIGHT-NUMERAL",
+        "U09-G-FB-164",
+        "U09-G-FB-CONTENT",
+        "U08-F-78",
+        "U08-C-READ129-130",
+        "U08-BT-hwilc",
+        "U09-G-BT-HWA",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U07-W-477-488",
+        "U09-G-FB-131",
+        "U08-C-88",
+        "U08-F-77",
+        "U08-W-469-470",
+        "U08-C-168-1",
+        "U02-R-SABBATH",
+        "U06-COMMAND-SYNTAX",
+        "U06-STRONG-ENDINGS",
+        "U02-DUAL"
+      ]
+    },
+    "EX-II-09-02": {
+      "evidence_refs": [
+        "U09-EX-P4",
+        "FB138",
+        "U03-STRONG",
+        "U03-WEAK",
+        "U03-WRIGHT-SYNCOPE",
+        "U03-LEX-AEMTIG-AEPPEL",
+        "U03-LEX-EARTH",
+        "FB84",
+        "U09-LEX-hus",
+        "U09-FB-P32",
+        "U09-FB-P33",
+        "FB149-150",
+        "READING",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-predicate-adjective"
+      ]
+    },
+    "EX-II-09-03": {
+      "evidence_refs": [
+        "U09-EX-P4",
+        "FB84",
+        "FB138",
+        "U03-STRONG",
+        "U03-WEAK",
+        "U03-WRIGHT-SYNCOPE",
+        "U03-LEX-AEMTIG-AEPPEL",
+        "U03-LEX-EARTH",
+        "U04-SRC-LEX-scip",
+        "U04-SRC-FB47",
+        "FB149-150",
+        "READING",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-predicate-adjective"
+      ]
+    },
+    "EX-II-09-05": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "on-dative-location"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "on-dative-location"
+      ]
+    },
+    "EX-II-09-06": {
+      "evidence_refs": [
+        "U09-EX-P4",
+        "READING",
+        "EX1",
+        "U09-LEX-ele",
+        "U09-FB-P30",
+        "U09-FB-P31",
+        "U09-LEX-win",
+        "U09-FB-P32",
+        "U09-FB-P33",
+        "FB84",
+        "FB138",
+        "U03-STRONG",
+        "U03-WEAK",
+        "FB149-150",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U09-G-F-MIXED",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-mixed-gender-predicate",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-mixed-gender-predicate",
+        "u03-predicate-adjective"
+      ]
+    },
+    "EX-II-09-14": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u09-infinitive-subject",
+        "u09-mid-accompaniment",
+        "u03-comparative-weak"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u09-infinitive-subject",
+        "u09-mid-accompaniment",
+        "u03-comparative-weak"
+      ]
+    },
+    "EX-II-09-15": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u03-comparative-weak",
+        "u03-comparison-thonne",
+        "u03-comparison-irregular"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u03-comparative-weak",
+        "u03-comparison-thonne",
+        "u03-comparison-irregular"
+      ]
+    },
+    "EX-II-10-01": {
+      "evidence_refs": [
+        "U09-EX-P5",
+        "U09-LEX-behefe",
+        "U09-FB-P38",
+        "U09-FB-P39",
+        "U09-FB-P40",
+        "U09-FB-P41",
+        "FB138",
+        "LEX-treo",
+        "FB47",
+        "FB47.3",
+        "FB84",
+        "U09-LEX-treowwyrhta",
+        "U09-FB-P37",
+        "FB149-150",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U09-FB-P129",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-useful-dative",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-useful-dative",
+        "u03-predicate-adjective"
+      ]
+    },
+    "EX-II-10-02": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u03-possessive-agreement"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u03-possessive-agreement"
+      ]
+    },
+    "EX-II-10-03": {
+      "evidence_refs": [
+        "U09-EX-P5",
+        "U09-LEX-godspell",
+        "U09-FB-P32",
+        "U09-FB-P33",
+        "FB84",
+        "U09-LEX-maessepreost",
+        "U09-FB-P28",
+        "U09-FB-P29",
+        "U09-G-FB-CORE",
+        "U09-G-LEX-P309",
+        "U09-G-FB-WI",
+        "U09-G-FB-DENTALS",
+        "U09-FB-P283",
+        "U06-COMMAND-SYNTAX",
+        "U06-STRONG-ENDINGS",
+        "U02-DUAL",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U09-G-FB-GAN",
+        "U09-G-BT-BYCGAN",
+        "U09-FB-P27",
+        "U09-FB-P38",
+        "U09-G-FB-133"
+      ],
+      "application": "Nominative noun in direct address and a singular command. No adjective is requested. The feature covers the noun in address as well as the choice of an adjective when one occurs."
+    },
+    "EX-II-10-06": {
+      "evidence_refs": [
+        "U09-EX-P5",
+        "FB138",
+        "U09-LEX-welig",
+        "U09-FB-P38",
+        "U09-FB-P39",
+        "U09-FB-P40",
+        "U09-FB-P41",
+        "U09-LEX-sunu",
+        "U09-FB-P31",
+        "U02-PRON",
+        "U02-POSS",
+        "FB149-150",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U02-R-SABBATH",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "u09-sunu-u-stem",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "u09-sunu-u-stem",
+        "u03-predicate-adjective"
+      ]
+    },
+    "EX-II-10-07": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u06-imperative-use",
+        "u09-new-commands",
+        "u03-possessive-agreement"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u06-imperative-use",
+        "u09-new-commands",
+        "u03-possessive-agreement"
+      ]
+    },
+    "EX-II-10-08": {
+      "evidence_refs": [
+        "U09-EX-P5",
+        "U02-PRON",
+        "U02-POSS",
+        "U09-LEX-godspell",
+        "U09-FB-P32",
+        "U09-FB-P33",
+        "FB117-GIVE",
+        "U02-I-IRREG",
+        "U02-I-TABLE",
+        "LEX-god",
+        "FB43",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U02-R-SABBATH",
+        "FB160-164",
+        "FB168"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "u02-giving-recipient"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "u02-giving-recipient"
+      ]
+    },
+    "EX-II-10-10": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u03-comparative-weak",
+        "u03-comparison-thonne",
+        "u09-service-genitive",
+        "u03-comparison-irregular"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u03-comparative-weak",
+        "u03-comparison-thonne",
+        "u09-service-genitive",
+        "u03-comparison-irregular"
+      ]
+    },
+    "EX-II-10-12": {
+      "evidence_refs": [
+        "U09-EX-P5",
+        "FB138",
+        "U09-LEX-gestreon",
+        "U09-FB-P32",
+        "U09-FB-P33",
+        "U03-POSSESSIVE",
+        "U03-STRONG",
+        "U03-WRIGHT-POSSESSIVE",
+        "U03-WEAK",
+        "U03-WRIGHT-SYNCOPE",
+        "U03-LEX-LYTEL",
+        "FB149-150",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u03-possessive-agreement",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u03-possessive-agreement",
+        "u03-predicate-adjective"
+      ]
+    },
+    "EX-II-10-13": {
+      "evidence_refs": [
+        "U09-EX-P5",
+        "FB138",
+        "U03-STRONG",
+        "U03-WEAK",
+        "U03-WRIGHT-SYNCOPE",
+        "U03-LEX-MICEL",
+        "U09-LEX-gedeorf",
+        "U09-FB-P32",
+        "U09-FB-P33",
+        "U03-POSSESSIVE",
+        "U03-WRIGHT-POSSESSIVE",
+        "FB149-150",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u03-possessive-agreement",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u03-possessive-agreement",
+        "u03-predicate-adjective"
+      ]
+    },
+    "EX-II-10-15": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u09-unreal-wish",
+        "u03-near-demonstrative"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u09-unreal-wish",
+        "u03-near-demonstrative"
+      ]
+    },
+    "EX-II-11-02": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u06-imperative-use",
+        "u09-new-commands",
+        "u03-possessive-agreement"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u06-imperative-use",
+        "u09-new-commands",
+        "u03-possessive-agreement"
+      ]
+    },
+    "EX-II-11-05": {
+      "evidence_refs": [
+        "U09-EX-P5",
+        "U02-PRON",
+        "U02-POSS",
+        "U02-R-SABBATH",
+        "U02-R-RELATIVE",
+        "U06-SRC-EXCERPT",
+        "U06-SRC-FB-52",
+        "U07-C-READ126",
+        "U08-C-86-87",
+        "U08-F-35",
+        "U08-W-468",
+        "U06-PP",
+        "U06-ANOM",
+        "U06-WRIGHT-IMP-INF",
+        "FB84",
+        "FB138",
+        "FB149-150",
+        "U09-G-FB-133",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U06-BT-CUNNAN",
+        "U06-INFINITIVE-USE",
+        "U06-BT-MAGAN",
+        "U06-BT-THURFAN",
+        "U06-BT-DURRAN",
+        "U06-BT-SCULAN",
+        "U06-BT-MOTAN",
+        "U06-BT-WILLAN",
+        "U06-COMMAND-SYNTAX",
+        "U06-STRONG-ENDINGS",
+        "U02-DUAL"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u06-modal-sculan",
+        "u06-plain-infinitive-complement",
+        "u08-relative-the",
+        "u09-free-relative-that",
+        "u06-imperative-use"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u06-modal-sculan",
+        "u06-plain-infinitive-complement",
+        "u08-relative-the",
+        "u09-free-relative-that",
+        "u06-imperative-use"
+      ]
+    },
+    "EX-II-11-08": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u06-imperative-use",
+        "u09-new-commands",
+        "u09-vocative-weak-adjective",
+        "u03-possessive-agreement"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u06-imperative-use",
+        "u09-new-commands",
+        "u09-vocative-weak-adjective",
+        "u03-possessive-agreement"
+      ]
+    },
+    "EX-II-11-10": {
+      "evidence_refs": [
+        "U09-EX-P5",
+        "U09-G-LEX-P288",
+        "U09-G-FB-131",
+        "FB138",
+        "READING",
+        "U02-PRON",
+        "U02-POSS",
+        "U09-G-FB-CORE",
+        "U09-G-LEX-P309",
+        "U09-G-FB-WI",
+        "U09-G-FB-DENTALS",
+        "U09-LEX-wis",
+        "U09-FB-P38",
+        "U09-FB-P39",
+        "U09-FB-P40",
+        "U09-FB-P41",
+        "U09-FB-P300",
+        "FB149-150",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U09-G-FB-WII",
+        "U09-G-FB-I",
+        "U09-G-FB-VII",
+        "U09-G-FB-GAN",
+        "U02-R-SABBATH",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u09-causal-for-tham",
+        "u09-new-verb-indicatives",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u09-causal-for-tham",
+        "u09-new-verb-indicatives",
+        "u03-predicate-adjective"
+      ]
+    },
+    "EX-II-11-12": {
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u03-comparative-weak",
+        "u03-comparison-thonne",
+        "u03-comparison-irregular"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u03-comparative-weak",
+        "u03-comparison-thonne",
+        "u03-comparison-irregular"
+      ]
+    },
+    "EX-II-11-16": {
+      "evidence_refs": [
+        "U09-EX-P5",
+        "U04-SRC-LEX-scip",
+        "U04-SRC-FB47",
+        "U09-G-FB-CORE",
+        "U09-G-LEX-P276",
+        "U09-G-FB-I",
+        "U09-G-FB-DENTALS",
+        "U09-G-BT-ASTIGAN",
+        "U02-PRON",
+        "U02-POSS",
+        "U09-LEX-ealdormann",
+        "U09-FB-P31",
+        "U09-FB-P32",
+        "LEX-eorthe",
+        "FB53",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U09-G-FB-WI",
+        "U09-G-FB-WII",
+        "U09-G-FB-VII",
+        "U09-G-FB-GAN",
+        "U09-FB-P130",
+        "U02-R-SABBATH",
+        "EX3",
+        "FB153",
+        "FB153i"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "u09-astigan-board",
+        "u09-new-verb-indicatives",
+        "genitive-relationship"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u02-third-person-possessors",
+        "u09-astigan-board",
+        "u09-new-verb-indicatives",
+        "genitive-relationship"
+      ]
+    },
+    "EX-II-12-02": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-comparative-weak",
+        "u03-comparison-thonne",
+        "u03-comparison-irregular"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-comparative-weak",
+        "u03-comparison-thonne",
+        "u03-comparison-irregular"
+      ]
+    },
+    "EX-II-12-03": {
+      "evidence_refs": [
+        "U09-EX-P6",
+        "LEX-fisc",
+        "FB43",
+        "LEX-sae",
+        "SAE-COOK",
+        "U05-CORE",
+        "U05-SOUND",
+        "U05-UMLAUT",
+        "U05-VI",
+        "U05-WRIGHT-VI",
+        "U05-SRC-EX-CREATE",
+        "U05-SRC-FB-SEE-CREATE",
+        "U05-SRC-READ123",
+        "LEX-god",
+        "FB172",
+        "U03-STRONG",
+        "U03-WRIGHT-USE",
+        "U07-LEX-eall",
+        "U07-C-57-62",
+        "U02-R-SABBATH",
+        "U04-SRC-TEXT165",
+        "U04-SRC-TEXT166",
+        "U05-SRC-EX-ALL",
+        "U05-SRC-FB-EALL-EFT",
+        "U05-SRC-SABBATH-COMPARISON",
+        "U07-C-89",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U07-LEX-aelc"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "on-dative-location",
+        "u07-quantifier-agreement"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "on-dative-location",
+        "u07-quantifier-agreement"
+      ]
+    },
+    "EX-II-12-05": {
+      "evidence_refs": [
+        "U09-EX-P6",
+        "U04-CORE",
+        "U04-SOUND",
+        "U04-II",
+        "U04-LEX-II",
+        "U06-STRONG-ENDINGS",
+        "U06-WRIGHT-IMP-INF",
+        "U06-CONTRACTS",
+        "LEX-gaers",
+        "FB47",
+        "FB84",
+        "LEX-god",
+        "FB43",
+        "LEX-eorthe",
+        "FB53",
+        "U09-G-LEX-P288",
+        "READING",
+        "FB189",
+        "U05-CORE",
+        "U05-SOUND",
+        "U05-UMLAUT",
+        "U05-VII",
+        "U05-WRIGHT-VII",
+        "U05-SRC-FB-GROW-HATAN",
+        "U09-G-FB-199",
+        "U09-G-LEX-P315",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U04-HELP-FRAME",
+        "U05-CARRY-FRAME",
+        "U05-TAKE-FRAME",
+        "U05-GIVE-FRAME",
+        "U05-EAT-FRAME",
+        "U02-HIERAN-LEX",
+        "U02-METAN-LEX",
+        "U02-SEND-SET-LEX",
+        "U02-R-SABBATH",
+        "U06-SRC-FB-106",
+        "U06-INFINITIVE-SYNTAX",
+        "U06-INFINITIVE-USE",
+        "U06-BT-WILLAN",
+        "U06-SRC-EXCERPT",
+        "U06-SRC-FB-94",
+        "U06-SRC-FB-96"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-bring-forth",
+        "u09-command-infinitive",
+        "u06-infinitive-government"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-bring-forth",
+        "u09-command-infinitive",
+        "u06-infinitive-government"
+      ]
+    },
+    "EX-II-12-06": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u08-relative-the",
+        "u09-new-verb-indicatives",
+        "u09-temporal-on",
+        "u07-under-dative"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u08-relative-the",
+        "u09-new-verb-indicatives",
+        "u09-temporal-on",
+        "u07-under-dative"
+      ]
+    },
+    "EX-II-12-08": {
+      "evidence_refs": [
+        "U09-EX-P6",
+        "FB84",
+        "U03-STRONG",
+        "U03-WEAK",
+        "LEX-mann",
+        "FB43",
+        "FB46",
+        "FB17",
+        "LEX-god",
+        "U02-I-IRREG",
+        "U02-I-TABLE",
+        "U02-OPTIONAL-E",
+        "U02-PREFIX-LEX-D",
+        "U02-READING",
+        "U09-G-FB-173",
+        "READING",
+        "FB149-150",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-object-predicate",
+        "u03-agreement",
+        "u03-strong-adjectives"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-object-predicate",
+        "u03-agreement",
+        "u03-strong-adjectives"
+      ]
+    },
+    "EX-II-12-09": {
+      "evidence_refs": [
+        "U09-EX-P6",
+        "FB138",
+        "READING",
+        "U02-PRON",
+        "U02-POSS",
+        "U02-R-SABBATH",
+        "U02-R-RELATIVE",
+        "U06-SRC-EXCERPT",
+        "U06-SRC-FB-52",
+        "U07-C-READ126",
+        "U08-C-86-87",
+        "U08-F-35",
+        "U08-W-468",
+        "LEX-leoht",
+        "FB47",
+        "U03-STRONG",
+        "U03-WRIGHT-USE",
+        "U07-LEX-eall",
+        "U07-C-57-62",
+        "U09-G-FB-CORE",
+        "U09-G-LEX-P275",
+        "U09-G-FB-WI",
+        "U09-G-FB-DENTALS",
+        "U09-G-W-WI",
+        "U03-S-EX-THING-THIRD",
+        "U03-S-FB-DICT318",
+        "U03-S-FB47",
+        "U04-SRC-TEXT165",
+        "U04-SRC-TEXT166",
+        "U05-SRC-EX-ALL",
+        "U05-SRC-FB-EALL-EFT",
+        "U05-SRC-SABBATH-COMPARISON",
+        "U07-C-89",
+        "FB149-150",
+        "U09-G-FB-WII",
+        "U09-G-FB-I",
+        "U09-G-FB-VII",
+        "U09-G-FB-GAN",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U07-LEX-aelc"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u08-relative-the",
+        "u09-new-verb-indicatives",
+        "u07-quantifier-agreement"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u08-relative-the",
+        "u09-new-verb-indicatives",
+        "u07-quantifier-agreement"
+      ]
+    },
+    "EX-II-12-10": {
+      "evidence_refs": [
+        "U09-EX-P6",
+        "U08-C-89",
+        "U08-C-57-60",
+        "U08-W-471",
+        "READING",
+        "EX1",
+        "U09-LEX-welig",
+        "U09-FB-P38",
+        "U09-FB-P39",
+        "U09-FB-P40",
+        "U09-FB-P41",
+        "U09-LEX-wis",
+        "FB138",
+        "U02-PRON",
+        "U02-POSS",
+        "U09-G-FB-PARTITIVE",
+        "FB149-150",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U02-R-SABBATH",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u09-partitive-pronoun",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u09-partitive-pronoun",
+        "u03-predicate-adjective"
+      ]
+    },
+    "EX-II-12-12": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "on-dative-location"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "on-dative-location"
+      ]
+    },
+    "EX-II-12-14": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-sunu-u-stem",
+        "u03-cardinal-two-three"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u09-sunu-u-stem",
+        "u03-cardinal-two-three"
+      ]
+    },
+    "EX-II-12-15": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-cardinal-four-twelve"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-cardinal-four-twelve"
+      ]
+    },
+    "EX-II-12-16": {
+      "evidence_refs": [
+        "U09-EX-P6",
+        "U03-STRONG",
+        "U03-WEAK",
+        "U03-WRIGHT-SYNCOPE",
+        "U03-LEX-MICEL",
+        "U09-LEX-pliht",
+        "U09-FB-P28",
+        "U09-FB-P29",
+        "FB138",
+        "FB84",
+        "FB149-150",
+        "U02-AGREE",
+        "U02-OBJECT",
+        "U03-ADJ-USE",
+        "U03-WRIGHT-USE"
+      ],
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-predicate-adjective"
+      ],
+      "tested_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u03-predicate-adjective"
+      ]
+    },
+    "X02": {
+      "required_feature_ids": [
+        "article-agreement",
+        "u02-active-agreement",
+        "u02-pronoun-reference",
+        "u06-infinitive-government",
+        "u09-object-predicate",
+        "u09-perception-infinitive",
+        "u03-agreement",
+        "u03-strong-adjectives",
+        "u02-third-person-possessors"
+      ],
+      "tested_feature_ids": [
+        "u09-object-predicate",
+        "u09-perception-infinitive",
+        "u03-agreement",
+        "u03-strong-adjectives",
+        "u02-third-person-possessors"
+      ]
+    }
+  },
+  "editorial_corrections": [
+    "Add -te to cīep- for cīepte (Cook §§111–117, pp. 68–72 / PDF 84–88). The earlier review ledger writes the resulting cluster as if it were the ending.",
+    "Use Unit 5 slōg for the singular contrast. Recognize earlier īdel and geaf in the key. Specify the strong feminine plural in §6 and make dative government explicit."
+  ],
+  "coverage_after_review_sha256": "15927332d5b1b3e6fc77534d23e26689a2b006f585fd465d8646fb747b4db059"
+}

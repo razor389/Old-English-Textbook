@@ -1,10 +1,10 @@
 # Unit 9. Complements and reported content
 
-A clause can state what someone knows, report what someone says, or ask a question within another sentence. An infinitive can also describe an action that someone commands or observes. This unit distinguishes those constructions and adds the vocabulary of occupations used in Cook II.9–12.
+Compare “I know that the fish is good” and “He says that the fish is good.” English has “is” in both clauses. Old English often distinguishes the statement of fact from the report by the mood of the verb.
 
-The examples and “The fisherman and his companion” are new teaching material. “The Choice of Occupations” is an exact source dialogue with its own help and original notes.
+The examples, the lettered exercises and “The fisherman and his companion” are new. “The Choice of Occupations” is from Cook. In each exercise observe the distinctions of vowel length and of e and ę.
 
-In the tables, 1, 2 and 3 mean first, second and third person. Singular and plural cells are shown even when their spellings coincide. Dual subjects take plural finite forms. Noun and adjective tables give nominative, genitive, dative and accusative. Forms labelled **reference** are for recognition. Keep the written vowel lengths and the distinction between e and ę.
+The numbers 1, 2 and 3 distinguish the persons. A dual subject takes a plural verb. Noun and adjective tables give the nominative, genitive, dative and accusative in that order. Forms marked **reference** are for recognition.
 
 ## 1. Finite content clauses
 
@@ -16,9 +16,9 @@ In the tables, 1, 2 and 3 mean first, second and third person. Singular and plur
 
 <!-- teaching: NEW-U09-VOC-secgan -->
 
-A **content clause** states the content of knowing or saying. After the selected uses of **witan**, “know”, and **sęcgan**, “say, tell”, it may begin with invariant **ðæt**, “that”. The clause has its own subject and finite verb.
+After **witan**, “know”, and **sęcgan**, “say, tell”, a **content clause** gives what is known or said. It has its own subject and finite verb. The conjunction **ðæt**, “that”, introduces it.
 
-This conjunction has no case, gender or number. Distinguish it from the inflected **ðæt** used as a demonstrative or article and from relative **ðæt**. A relative form has a function inside its clause; the content conjunction introduces the clause without being its subject or object.
+The conjunction is invariable. Compare demonstrative **ðæt**, which may agree with a noun, and relative **ðæt**, which has a case of its own in the relative clause.
 
 <!-- example: NEW-U09-EXAMPLE-01 -->
 
@@ -26,13 +26,13 @@ Ic wāt, ðæt se fisc gōd is.
 
 I know that the fish is good.
 
-The speaker presents the fish’s quality as a fact. Se fisc is the subject of is; the whole ðæt clause gives what the speaker knows.
+**Se fisc** is the subject of **is**. The clause introduced by **ðæt** states a fact. Its verb is indicative.
 
 <!-- teaching: NEW-U09-GRAM-u09-reported-statement -->
 
 <!-- teaching: NEW-U09-GRAM-u09-report-reference -->
 
-Reported content commonly takes the subjunctive. The narrator presents someone else’s assertion without separately asserting its truth. The subjunctive does not mean that the assertion is false. Indicative content clauses remain possible when the proposition is presented as fact; an exercise that requires a particular mood will state the intended setting.
+In reporting another’s words we commonly use the subjunctive. We leave open the question of their truth. The indicative is possible when we present the statement as a fact.
 
 <!-- example: NEW-U09-EXAMPLE-02 -->
 
@@ -40,7 +40,7 @@ Hē sægð, ðæt se fisc gōd sīe.
 
 He says that the fish is good.
 
-Sægð reports the present statement; sīe is present subjunctive. English commonly uses “is” in both this translation and the preceding one.
+**Sægð** and **sīe** are both present. The first is indicative, the second subjunctive.
 
 <!-- example: NEW-U09-EXAMPLE-03 -->
 
@@ -48,19 +48,51 @@ Hē sægde, ðæt se fisc gōd wǣre.
 
 He said that the fish was good.
 
-Sægde places the speech in the past. Wǣre is preterite subjunctive: here the fish’s quality belongs to the time of that past speech.
+With **sægde** the report belongs to the past. The preterite subjunctive **wǣre** describes the fish at the time of speaking.
 
-Identify who each pronoun denotes when converting direct speech into a report. The original speaker’s “I” may become “he” if another person reports the words; it need not change if the same person is still speaking. Choose person and tense from the actual setting. The present and past examples above give a useful contrast for simultaneous reported content, not an automatic rule that every tense moves backward after a past verb.
+In reporting a speech ask first who spoke and when. A man says “I.” In giving his words we say “he.” If we report our own words, “I” remains. The tense of the dependent verb likewise depends on the time intended.
 
-The finite verb often comes later, sometimes finally, in a dependent clause. The examples use that common order. Case endings and context remain decisive when a source uses another arrangement.
+The finite verb often stands last in the dependent clause. Other positions occur.
+
+### A. Statements and reports
+
+**A1.**
+
+<!-- item: NEW-U09-A01 -->
+
+Classify every ðæt in these sentences as demonstrative/article, relative, or content conjunction. For each inflected occurrence, give its case and explain whether it agrees with a noun or functions within the relative clause. (a) Ðæt scip is gōd. (b) Ic wāt, ðæt ðæt scip gōd is. (c) Ðæt scip, ðæt ðū hæfst, is gōd.
+
+**A2.**
+
+<!-- item: NEW-U09-A02 -->
+
+I know that the men have two ships. Translate as a statement of fact.
+
+**A3.**
+
+<!-- item: NEW-U09-A03 -->
+
+Se gefēra cwið: “Ic hæbbe twēgen fiscas.” Report his words. Use sęcgan in the present and ðæt with the subjunctive.
+
+**A4.**
+
+<!-- item: NEW-U09-A04 -->
+
+Ðā męnn cwǣdon: “Wē habbað twēgen fiscas.” Report what the men had at the time of speaking. Use sęcgan in the past and ðæt with the subjunctive.
+
+**A5.**
+
+<!-- item: NEW-U09-A05 -->
+
+A task requests a subjunctive report, but a learner writes Hē sægð, ðæt hē gōd is. Is the sentence necessarily ungrammatical? Give the requested form and explain the distinction.
 
 ## 2. Dependent questions
 
 <!-- teaching: NEW-U09-GRAM-u09-dependent-question -->
 
-A **dependent question** gives the question whose answer someone knows or requests. It can follow **witan** or **sęcgan**. A question word such as **hwā**, **hwæt** or **hwǣm** introduces it.
+A **dependent question** may also follow **witan** or **sęcgan**. Compare “What have you?” and “I know what you have.”
 
-Choose the question word’s case from its function within the dependent clause: nominative subject, accusative object, dative recipient or other governed complement, and genitive possessor. Its case does not come from the verb of the main clause. A verb such as helpan still requires its dative complement inside a dependent question.
+The case of **hwā**, “who”, depends on its use in the question. A subject is nominative, a direct object ordinarily accusative, a recipient dative and a possessor genitive. Observe the case governed by the particular verb.
 
 <!-- example: NEW-U09-EXAMPLE-04 -->
 
@@ -68,7 +100,7 @@ Ic wāt, hwæt ðū hæbbe.
 
 I know what you have.
 
-Hwæt is the accusative object of hæbbe. Ðū is the subject, so the verb is second-person singular subjunctive even though its spelling matches other singular subjunctive forms.
+**Hwæt** is the accusative object of **hæbbe**. The subject **ðū** shows that **hæbbe** is second singular.
 
 <!-- teaching: NEW-U09-GRAM-u09-dependent-whether -->
 
@@ -76,9 +108,9 @@ Hwæt is the accusative object of hæbbe. Ðū is the subject, so the verb is se
 
 <!-- teaching: NEW-U09-VOC-hwaether-conjunction -->
 
-Invariant **hwæðer**, “whether”, introduces a dependent yes/no question. It differs from the earlier inflected adjective **hwæðer**, “which of two?”. The conjunction does not agree with a following noun.
+If the answer would be “yes” or “no”, introduce the question with **hwæðer**, “whether”. This conjunction is invariable. The adjective **hwæðer**, “which of two?”, agrees with its noun.
 
-With **sęcgan**, the person addressed is dative. **Saga mē**, “tell me”, can introduce a question about what happened or whether something is so. This dative addressee differs from the accusative actor in the command construction below.
+With **sęcgan** the person addressed is dative. Thus **saga mē**, “tell me”.
 
 <!-- example: NEW-U09-EXAMPLE-05 -->
 
@@ -86,9 +118,41 @@ Saga mē, hwæðer ðā męnn gearwe sīen.
 
 Tell me whether the men are ready.
 
-Mē names the person to be told. Hwæðer introduces the whole question; ðā męnn is the plural subject of sīen.
+**Mē** is the person addressed. **Ðā męnn** is the subject of **sīen**.
 
-Subjunctive is a normal pattern in dependent questions, and is the selected form when the exercises request it. An indicative may be appropriate when the dependent question concerns an asserted fact. The distinction between a dependent question and an ordinary relative clause is one of meaning and construction, not merely the position of a verb.
+The subjunctive is usual in dependent questions. The indicative also occurs, especially when the speaker presents a fact. Use the mood specified in the exercise.
+
+### Q. Dependent questions
+
+**Q1.**
+
+<!-- item: NEW-U09-Q01 -->
+
+Translate both clauses and explain the case of the question word. (a) Ic wāt, hwā ðone fisc hæbbe. (b) Ic wāt, hwǣm ðū ðone fisc sęlle.
+
+**Q2.**
+
+<!-- item: NEW-U09-Q02 -->
+
+Hwæt sęlst ðū? Ask for the same information after Saga mē. Use the present subjunctive.
+
+**Q3.**
+
+<!-- item: NEW-U09-Q03 -->
+
+Turn Hæfð se mann twēgen fiscas? into a dependent yes/no question after Saga mē. Use hwæðer and the present subjunctive.
+
+**Q4.**
+
+<!-- item: NEW-U09-Q04 -->
+
+Translate and distinguish the two uses of hwæðer. In (a), two men are under discussion. (a) Hwæðer mann is ðīn gefēra? (b) Saga mē, hwæðer se mann ðīn gefēra sīe.
+
+**Q5.**
+
+<!-- item: NEW-U09-Q05 -->
+
+I know whom you help. I know whom you see. Translate with singular “you” and the present subjunctive. Use helpan and sēon. Explain the forms of “whom.”
 
 ## 3. Infinitive complements and object predicates
 
@@ -98,7 +162,7 @@ Subjunctive is a normal pattern in dependent questions, and is the selected form
 
 <!-- teaching: NEW-U09-VOC-hatan -->
 
-**Hātan**, “command”, takes an **accusative actor + plain infinitive**. The actor is the person or thing commanded to perform the infinitive’s action. The infinitive has no person ending and no preceding tō. Its own object retains the case required by its verb.
+With **hātan**, “command”, put the person commanded in the accusative and the action in the plain infinitive. The infinitive has no personal ending or preceding **tō**. It governs its own object.
 
 <!-- example: NEW-U09-EXAMPLE-06 -->
 
@@ -106,7 +170,7 @@ Se mann hēt hine ðone fisc beran.
 
 The man ordered him to carry the fish.
 
-Se mann is the subject of hēt. Hine is the commanded actor of beran; ðone fisc is the object carried. Two accusatives need not have the same function.
+Who gave the order? **Se mann**, the subject of **hēt**. Who was to carry the fish? **Hine**, the accusative actor of **beran**. The other accusative, **ðone fisc**, is the object of **beran**.
 
 <!-- example: NEW-U09-EXAMPLE-10 -->
 
@@ -114,9 +178,11 @@ Ic wille ðone fisc beran.
 
 I want to carry the fish.
 
-Here ic is both the subject of wille and the understood actor of beran. The earlier same-subject modal pattern does not need a separate accusative actor.
+Here **ic**, the subject of **wille**, is also to carry the fish.
 
-The same finite form of hātan can also mean “call, name”. Compare the complement that follows it. **Cyning** means “king”; its complete noun pattern is given below.
+<!-- teaching: NEW-U09-VOC-cyning -->
+
+**Hātan** also means “call, name” (Unit 7). Compare the next two examples. **Cyning**, m., “king”, has accusative singular **cyning**. Its other forms follow in §5.
 
 <!-- example: NEW-U09-EXAMPLE-11 -->
 
@@ -124,7 +190,7 @@ Hē hēt ðone mann cyning.
 
 He called the man king.
 
-Cyning is an accusative noun predicate identifying ðone mann. This is the naming construction from Unit 7.
+**Cyning** is a second accusative. It names the person denoted by **ðone mann**.
 
 <!-- example: NEW-U09-EXAMPLE-12 -->
 
@@ -132,7 +198,7 @@ Hē hēt ðone mann gān.
 
 He ordered the man to go.
 
-Gān is a plain infinitive; ðone mann is its commanded actor. The infinitive marks the command construction.
+**Gān** is an infinitive. The man is ordered to perform the action.
 
 ### Perceived actions
 
@@ -140,7 +206,7 @@ Gān is a plain infinitive; ðone mann is its commanded actor. The infinitive ma
 
 <!-- teaching: NEW-U09-VOC-geseon -->
 
-**Gesēon**, “see”, can take an **accusative actor + plain infinitive** describing the action perceived. The construction says that the observer sees the actor performing that action.
+With **gesēon**, “see”, the accusative may likewise denote the person performing the action of an infinitive.
 
 <!-- example: NEW-U09-EXAMPLE-07 -->
 
@@ -148,7 +214,7 @@ Ic gesēo ðone mann ðone fisc beran.
 
 I see the man carrying the fish.
 
-Ðone mann is the actor of beran; ðone fisc is its object. English “carrying” translates the Old English infinitive here. It does not make beran a participle.
+**Ðone mann** denotes the person seen carrying the fish. **Ðone fisc** is the object of **beran**. English here renders the infinitive by “carrying”.
 
 ### A quality predicated of the object
 
@@ -156,39 +222,85 @@ I see the man carrying the fish.
 
 <!-- teaching: NEW-U09-VOC-gewyrcean -->
 
-With **gewyrcean**, “make”, an accusative object may be followed by an adjective predicated of that object. The adjective agrees with the object in case, gender and number. It is strong in this predicate use; an article belonging to the object noun does not make the separate predicate adjective weak.
+After **gewyrcean**, “make”, an adjective may state what the object becomes. This predicate adjective agrees with the object in case, gender and number.
 
 <!-- example: NEW-U09-EXAMPLE-08 -->
 
-God geworhte ðone mann gōdne.
+God geworhte ðā eorðan gōde.
 
-God made the man good.
+God made the earth good.
 
-Gōdne is masculine accusative singular because it describes ðone mann. Its form is not controlled by nominative God.
+**Gōde** is strong, feminine accusative singular. The article **ðā** belongs to **eorðan**. The adjective tells us what the earth became.
+
+### I. Infinitives and object predicates
+
+**I1.**
+
+<!-- item: NEW-U09-I01 -->
+
+Translate both sentences. Who carries the fish in each? Why does beran have no personal ending? (a) Ic wille ðā fiscas beran. (b) Ic hāte hine ðā fiscas beran.
+
+**I2.**
+
+<!-- item: NEW-U09-I02 -->
+
+The man said to two companions, “Berað ðone fisc.” Report his order with hātan. Refer to both companions by a single pronoun.
+
+**I3.**
+
+<!-- item: NEW-U09-I03 -->
+
+I see the companions carrying the fish (sing.). Translate with gesēon. Explain the two accusatives.
+
+**I4.**
+
+<!-- item: NEW-U09-I04 -->
+
+He made the companion ready. He made the companions ready. Translate with gewyrcean. Which forms show the change of number?
+
+**I5.**
+
+<!-- item: NEW-U09-I05 -->
+
+Translate and explain the last word in each sentence. (a) Ðā męnn hēton hine cyning. (b) Ðā męnn hēton hine gān.
 
 ## 4. Wishes, preference and related expressions
 
 <!-- teaching: NEW-U09-GRAM-u09-unreal-wish -->
 
-The preterite subjunctive can express an unreal wish about the present. The past form need not refer to past time. In such a wish, **wǣre** means “were” in “would that I were”, and **hæfde** can mean “had” in “would that I had”. The verb commonly stands first.
+The preterite subjunctive may express a wish contrary to present fact. The verb often comes first.
 
 <!-- example: NEW-U09-EXAMPLE-09 -->
 
-Wǣre ic cyning!
+Wǣre ic gearu!
 
-Would that I were king!
+Would that I were ready!
 
-The speaker is not king now. This is an unreal present wish, not a statement about a former reign.
+The man who says this is unprepared. **Wǣre** refers to the present.
 
-Some indicative and subjunctive forms are identical. In particular, first-person singular hæfde can state actual past possession or express an unreal wish. The construction and the stated situation distinguish them; its spelling alone cannot.
+Compare English “I had” and “if only I had”. In the first person singular of **habban** the preterite indicative and subjunctive are alike. The circumstances distinguish them.
 
-The earlier present-subjunctive wishes and exhortations remain available, including first-person plural “let us …” and third-person “let …”. These do not require the English verb “let” to be translated by an additional Old English verb.
+For “let us …” and “let him …” use the present subjunctive as in Unit 7. The verb itself expresses the exhortation.
+
+### W. Unreal wishes
+
+**W1.**
+
+<!-- item: NEW-U09-W01 -->
+
+You have no ship. Express the present unreal wish “Would that I had one ship!” using the preterite subjunctive of habban.
+
+**W2.**
+
+<!-- item: NEW-U09-W02 -->
+
+Say “I had two fish” of last year. Now you have none. Express the wish “If only I had two fish!” Explain how you distinguish the two verbs.
 
 <!-- teaching: NEW-U09-GRAM-u09-volitional-refusal -->
 
 <!-- teaching: NEW-U09-VOC-willan -->
 
-**Ne + willan** can express unwillingness or refusal: “does not wish to”, “will not”. Use the familiar positive forms of willan with ne before the finite verb. Here English “will not” can concern someone’s willingness; it need not predict the future. No new contracted negative forms are needed in these exercises.
+**Ne** before the finite forms of **willan** may express refusal. English “he will not” may mean “he is unwilling”. Use the uncontracted forms here.
 
 <!-- teaching: NEW-U09-GRAM-u09-infinitive-subject -->
 
@@ -198,17 +310,17 @@ The earlier present-subjunctive wishes and exhortations remain available, includ
 
 <!-- teaching: NEW-U09-VOC-mid -->
 
-The preference expression **ūs is lēofre wician …**, “it is preferable to us to sojourn …”, has a dative experiencer, **ūs**, and the neuter comparative **lēofre**. The infinitive names what is preferable. **Wician** means “sojourn, lodge”. English “we had rather” can express this present preference; its word “had” does not require a past verb.
+**Ūs is lēofre wician …**, “we had rather sojourn …”, means literally “to sojourn is dearer to us”. The infinitive **wician**, “sojourn, lodge”, names what is preferable. **Ūs** is dative and **lēofre** a neuter comparative. Observe the present **is**.
 
-**Mid + dative** names an accompanying person or cargo. In the preference construction, compare parallel mid phrases on either side of **ðonne**, “than”: staying with one person is compared with staying with another. Use the dative after each mid. The accompaniment use also covers going aboard with one’s wares.
+**Mid**, “with”, takes the dative of a companion or of the goods one takes aboard. In comparing a stay with one person to a stay with another, repeat **mid** with the dative after **ðonne**, “than”.
 
 <!-- teaching: NEW-U09-GRAM-u09-free-relative-that -->
 
 <!-- teaching: NEW-U09-VOC-se -->
 
-In the expression “be what you ought to be”, **ðæt ðe** means “what, that which”, without an expressed noun antecedent. The expression identifies a role or condition and functions as a predicate with “be”. It is distinct from the statement conjunction ðæt.
+**Ðæt ðe** may mean “what, that which” without an expressed antecedent. In “be what you ought to be” this relative expression tells what the subject is to be. Cook also has **ðæt** alone in this use.
 
-The familiar **sculan + plain infinitive** expresses obligation, including “ought to be”. Keep the person and number of sculan appropriate to its subject. This unit uses the predicative ðæt ðe expression in those be/ought-to-be clauses.
+Use **sculan** with the plain infinitive for “ought to”. Make **sculan** agree with its own subject.
 
 <!-- teaching: NEW-U09-GRAM-u09-partitive-pronoun -->
 
@@ -218,9 +330,9 @@ The familiar **sculan + plain infinitive** expresses obligation, including “ou
 
 <!-- teaching: NEW-U09-VOC-thu -->
 
-A personal genitive can identify the group from which a member is selected: **hwilc ēower**, “which of you”, and **sume hiera**, “some of them”. Here **ēower** is the genitive plural personal pronoun, not an agreeing possessive adjective. The word selecting from the group still has the case required by its own clause.
+A genitive may name a group from which a member is selected. In **hwilc ēower**, “which of you”, **ēower** is the genitive plural of the personal pronoun. Compare **sume hiera**, “some of them”. The case of **hwilc** or **sume** depends on its use in the sentence.
 
-Cook also gives **hīe sume**, “some of them”. In this expression hīe and sume are both nominative plural, standing in apposition. Do not parse hīe as genitive. The appositional expression and the genitive construction are two ways to express the selection; Cook’s reference to §151 asks for the former.
+Cook also gives **hīe sume**, “some of them” (§151). Here both words are nominative plural. They stand in apposition.
 
 ## 5. Nouns: complete patterns and vocabulary
 
@@ -278,8 +390,6 @@ The regular masculine has genitive singular -es and dative -e. Its plural has -a
 <!-- teaching: NEW-U09-VOC-elp -->
 
 <!-- teaching: NEW-U09-NOM-CYNING -->
-
-<!-- teaching: NEW-U09-VOC-cyning -->
 
 <!-- teaching: NEW-U09-NOM-MUNUC -->
 
@@ -810,7 +920,7 @@ Distinguish **beorn**, “warrior”, from **cęmpa**, “soldier”. **Mæssepr
 
 ## 6. Adjectives and agreement
 
-The complete strong and weak forms follow. Use strong adjectives in ordinary predication or unmarked attribution, weak adjectives after the article/demonstrative and in direct address. Comparatives are weak. The tables preserve the selected feminine plural -a; the familiar -e alternative is also valid.
+Use the strong forms in ordinary predication and unmarked attribution, the weak after an article or demonstrative and ordinarily in address. Comparatives are weak. In the strong feminine nominative and accusative plural the tables give -a. The ending -e is also possible.
 
 The distinct instrumental is not added to these four-case practice patterns.
 
@@ -1064,11 +1174,11 @@ Add the comparative r to wīs-, without changing the vowel, and use weak endings
 
 <!-- teaching: NEW-U09-GRAM-USEFUL -->
 
-**Behēfe**, “useful”, can name the person to whom something is useful in the dative. The adjective itself agrees with the subject; the recipient remains dative regardless of that subject’s gender.
+With **behēfe**, “useful”, put the person who benefits in the dative. The adjective agrees with the subject.
 
 <!-- teaching: NEW-U09-GRAM-u09-mixed-gender-predicate -->
 
-A predicate adjective referring jointly to nouns of different grammatical genders normally takes the neuter plural. Thus the combination of masculine **ęle** and neuter **wīn** calls for the selected neuter plural **gōd**. The zero ending does not make gōd singular in that use.
+When one predicate adjective refers to two nouns of different grammatical genders, use the neuter plural. A neuter plural with no ending can look like a singular. Check the number of the verb.
 
 <!-- teaching: NEW-U09-GRAM-ADDRESS -->
 
@@ -1076,7 +1186,7 @@ A predicate adjective referring jointly to nouns of different grammatical gender
 
 <!-- teaching: NEW-U09-VOC-EALA -->
 
-In direct address, use the noun’s nominative form and a weak accompanying adjective. The number still matters: address one person with singular forms, more than one with plural forms. **Ēalā**, “O”, is an invariant interjection that may introduce an address or an exclamation.
+For direct address use the nominative, singular or plural, with the weak adjective. The strong plural also occurs. Cook has **gōde wyrhtan**, “good workmen”. **Ēalā**, “O”, may introduce an address or exclamation.
 
 ## 7. Verbs: complete finite forms
 
@@ -1092,7 +1202,7 @@ The infinitives heading these tables name the verbs. This unit adds their finite
 
 <!-- teaching: NEW-U09-VOC-ciepan -->
 
-Weak I. The object sold is accusative. The preterite has -pte after p: cīepte.
+Weak I. The object sold is accusative. Add -te to cīep- for the preterite cīepte.
 
 <!-- teaching: NEW-U09-PAR-ciepan-IND -->
 
@@ -1402,11 +1512,11 @@ Strong. The person or thing beaten is accusative. Present second and third singu
 
 ### The prefixed gān pattern
 
-#### begān — ply; practise
+#### begān — ply, practice
 
 <!-- teaching: NEW-U09-VOC-began -->
 
-Begān follows the earlier gān pattern with a prefix. The occupation practised is accusative. Keep begǣst/begǣð in the present and beēode/beēodest/beēodon in the preterite; the prefix does not turn the verb into a weak verb.
+**Begān** follows **gān**. The occupation practiced is accusative. Observe the prefix in present **begǣst**, **begǣð** and preterite **beēode**, **beēodest**, **beēodon**.
 
 <!-- teaching: NEW-U09-PAR-began-IND -->
 
@@ -1548,181 +1658,71 @@ Use **tēon … forð**, “bring forth, produce”, with an accusative thing pr
 
 **Godes ðēowdōm** means “service of God”: God is the one served. A genitive relationship need not be simple ownership. This expression uses the new service sense of ðēowdōm.
 
-## 9. Practice in forms and constructions
+## 9. Review of forms
 
-All exercises labelled with a letter are new teaching material. Preserve vowel length and the selected forms in recall tasks. In translation, preserve the stated meaning and requested construction. When a task specifies a mood, a grammatically possible sentence using another mood may still fail that particular target.
+Give the forms from memory. Keep the vowel lengths. Where two forms are alike, give both uses.
 
-### Forms and case use
+### F. Forms and case use
 
-**F01.**
+**F1.**
 
 <!-- item: NEW-U09-F01 -->
 
 Give the nominative, genitive, dative and accusative singular and plural of sunu. Distinguish the dative singular from the nominative and accusative singular.
 
-**F02.**
+**F2.**
 
 <!-- item: NEW-U09-F02 -->
 
 Give the complete present and preterite indicative of bycgan. Name all three persons in each number, including cells with identical spellings.
 
-**F03.**
+**F3.**
 
 <!-- item: NEW-U09-F03 -->
 
 Give the singular and plural commands of rōwan and bycgan. State which forms address one person and which address more than one.
 
-**F04.**
+**F4.**
 
 <!-- item: NEW-U09-F04 -->
 
 Give the nominative, genitive, dative and accusative singular and plural of rīce and geðeahtend. Identify the characteristic plural endings of each pattern.
 
-**F05.**
+**F5.**
 
 <!-- item: NEW-U09-F05 -->
 
 Translate the nominative noun phrase ‘the kingdoms of the counsellors’, placing the genitive dependent first and omitting a separate article for the head noun. Then translate ‘I give the fish (sing.) to the counsellors.’ Explain the different cases of ‘counsellors’.
 
-### Content and report
-
-**A01.**
-
-<!-- item: NEW-U09-A01 -->
-
-Classify every ðæt in these sentences as demonstrative/article, relative, or content conjunction. For each inflected occurrence, give its case and explain whether it agrees with a noun or functions within the relative clause. (a) Ðæt scip is gōd. (b) Ic wāt, ðæt ðæt scip gōd is. (c) Ðæt scip, ðæt ðū hæfst, is gōd.
-
-**A02.**
-
-<!-- item: NEW-U09-A02 -->
-
-Translate: I know that the ships are empty. Present their emptiness as an asserted fact and use the indicative in the content clause.
-
-**A03.**
-
-<!-- item: NEW-U09-A03 -->
-
-Se fiscere cwið: “Ic hæbbe twēgen fiscas.” Report his words beginning Se fiscere sægð and using ðæt with the present subjunctive. The fisherman is the possessor in both versions.
-
-**A04.**
-
-<!-- item: NEW-U09-A04 -->
-
-Se mann cwæð: “Ic hæbbe twēgen fiscas.” Report the same state at the time of his past speech, beginning Se mann sægde. Use ðæt and the preterite subjunctive; the same man possessed the fish.
-
-**A05.**
-
-<!-- item: NEW-U09-A05 -->
-
-A task requests a subjunctive report, but a learner writes Hē sægð, ðæt hē gōd is. Is the sentence necessarily ungrammatical? Give the requested form and explain the distinction.
-
-### Dependent questions
-
-**Q01.**
-
-<!-- item: NEW-U09-Q01 -->
-
-Translate both clauses and explain the case of the question word. (a) Ic wāt, hwā ðone fisc hæbbe. (b) Ic wāt, hwǣm ðū ðone fisc sęlle.
-
-**Q02.**
-
-<!-- item: NEW-U09-Q02 -->
-
-Turn Hwæt hæfst ðū? into a dependent question after Saga mē. Keep the same addressee and use the present subjunctive.
-
-**Q03.**
-
-<!-- item: NEW-U09-Q03 -->
-
-Turn Hæfð se mann twēgen fiscas? into a dependent yes/no question after Saga mē. Use hwæðer and the present subjunctive.
-
-**Q04.**
-
-<!-- item: NEW-U09-Q04 -->
-
-Translate and distinguish the two uses of hwæðer. In (a), two men are under discussion. (a) Hwæðer mann is ðīn gefēra? (b) Saga mē, hwæðer se mann ðīn gefēra sīe.
-
-**Q05.**
-
-<!-- item: NEW-U09-Q05 -->
-
-Translate: I know whom you (sing.) help. Use a dependent question with hwǣm and the present subjunctive.
-
-### Infinitives and object predicates
-
-**I01.**
-
-<!-- item: NEW-U09-I01 -->
-
-Translate both sentences and identify who carries the fish. (a) Ic wille ðone fisc beran. (b) Ic hāte hine ðone fisc beran. Explain why beran has no person ending in either sentence.
-
-**I02.**
-
-<!-- item: NEW-U09-I02 -->
-
-The fisherman told two companions, “Berað ðone fisc.” Report this as a past command using hātan, hīe for the companions, and a plain infinitive.
-
-**I03.**
-
-<!-- item: NEW-U09-I03 -->
-
-Translate: I see the men carrying the fish (sing.). Use gesēon with an accusative actor and a plain infinitive; label both accusative noun phrases.
-
-**I04.**
-
-<!-- item: NEW-U09-I04 -->
-
-Translate both sentences using gewyrcean followed by an object and an agreeing predicate adjective: God made the man good. God made the men good. Explain the adjective endings.
-
-**I05.**
-
-<!-- item: NEW-U09-I05 -->
-
-Translate and distinguish the two complements: Hē hēt ðone mann cyning. Hē hēt ðone mann gān. State the case/function of cyning and the form/function of gān.
-
-### Unreal wishes
-
-**W01.**
-
-<!-- item: NEW-U09-W01 -->
-
-You have no ship. Express the present unreal wish “Would that I had one ship!” using the preterite subjunctive of habban.
-
-**W02.**
-
-<!-- item: NEW-U09-W02 -->
-
-Translate these in their stated settings: (a) a report about last year, Ic hæfde ān scip.; (b) a wish by someone who has no ship now, Hæfde ic ān scip! Explain what the shared spelling hæfde can and cannot show.
-
 ## 10. The fisherman and his companion
 
-New teaching material. Read the connected exchange, then answer the questions below.
+Read the exchange once to identify the speakers. Then follow the companion through the change from “his companion” to “you”.
 
 <!-- composition: NEW-U09-READING-01 -->
 
 Se fiscere and his gefēra standað on ðǣm strande. Se gefēra cwið: “Saga mē, hwæt ðū hæbbe.” Se fiscere sægð, ðæt hē męte hæbbe. Hē hǣtt his gefēran ðone fisc beran. Se gefēra birð ðone fisc. Se fiscere cwið: “Ic gesēo ðē ðone fisc beran. Nū wāt ic, ðæt ðū mē hilpst.”
 
-### Reading practice
+### R. The dialogue
 
-**R01.**
+**R1.**
 
 <!-- item: NEW-U09-R01 -->
 
 In the controlled reading, who requests information, and who is reported to have food? Answer in English and cite the two relevant clauses.
 
-**R02.**
+**R2.**
 
 <!-- item: NEW-U09-R02 -->
 
 In the controlled reading, compare hwæt ðū hæbbe, ðæt hē męte hæbbe, and ðæt ðū mē hilpst. Identify each clause type and explain the selected moods.
 
-**R03.**
+**R3.**
 
 <!-- item: NEW-U09-R03 -->
 
 Identify the commanded actor in Hē hǣtt his gefēran ðone fisc beran and the observed actor in Ic gesēo ðē ðone fisc beran. For each sentence, distinguish that actor from the fish and identify the finite verb.
 
-**R04.**
+**R4.**
 
 <!-- item: NEW-U09-R04 -->
 
@@ -1830,35 +1830,35 @@ The numbers are Cook’s original note numbers. “Lat.” identifies his Latin 
 | 22 | ierðling | Lat. arator. |
 | 23 | fēt | See fēdan. |
 
-### Supported source practice
+### S. The dialogue
 
 Use the text, vocabulary and local helps. These tasks ask you to understand the supported source; they do not require unaided recall of the unfamiliar source forms.
 
-**S01.**
+**S1.**
 
 <!-- item: NEW-U09-S01 -->
 
 In the source dialogue, which occupation receives first place overall, and which receives first place among worldly occupations? Explain why the two answers do not contradict one another.
 
-**S02.**
+**S2.**
 
 <!-- item: NEW-U09-S02 -->
 
 Identify the beginning and end of the Gospel quotation in the source dialogue. What does it command, and what does it promise? Use the printed helps for unfamiliar forms.
 
-**S03.**
+**S3.**
 
 <!-- item: NEW-U09-S03 -->
 
 In Ic sęcge ðē, mē is geðūht, explain the different roles of ðē and mē using the local help. Who is addressed, and whose judgment follows?
 
-**S04.**
+**S4.**
 
 <!-- item: NEW-U09-S04 -->
 
 What reason does the Counsellor give for agriculture's place? Explain the reference of ūs ealle in the final turn and identify the subject of fēt.
 
-**S05.**
+**S5.**
 
 <!-- item: NEW-U09-S05 -->
 
@@ -1868,7 +1868,7 @@ Translate all four source turns, including the complete Gospel quotation. Preser
 
 Translate the complete English prompts into Old English. Cook’s numbering, parentheses, brackets and grammar references are retained. “Sing.” and “plur.” specify number; “om.” asks you to omit the English word indicated. Section numbers refer to Cook’s grammar. Use the local help printed with the three supported expressions.
 
-In a “let us” or “let …” exhortation, use the appropriate present subjunctive unless another construction is expressly requested. Direct address uses the nominative-shaped noun and a weak accompanying adjective. In the reported-speech item, follow the prompt as printed; a content conjunction has not been silently added.
+Use the present subjunctive for exhortations unless otherwise directed. For address use the weak adjective as a rule. In II.11.9 observe how the speaker introduces the statement.
 
 ### Exercise 9
 
@@ -2280,21 +2280,21 @@ The peril was great.
 
 ## 13. Cumulative practice
 
-### Combining the constructions
+### X. Combining the constructions
 
 The second task contains deliberate errors to diagnose and correct; its input is not a model of correct Old English.
 
-**X01.**
+**X1.**
 
 <!-- item: NEW-U09-X01 -->
 
 Translate this connected account: The fisherman commanded the men to carry the fish (sing.). I saw them carry it. I know that they helped him. Use hātan and gesēon with plain infinitives, then an indicative factual content clause.
 
-**X02.**
+**X2.**
 
 <!-- item: NEW-U09-X02 -->
 
-Repair the case relations in these intended sentences and explain each repair: (a) ‘I see him carrying the fish’, written Ic gesēo hē ðone fisc beran.; (b) ‘God made the man good’, written God geworhte ðone mann gōd. Keep the selected complements.
+Correct one form in each sentence and explain the change. (a) “I see him carrying the fish.” Ic gesēo hē ðone fisc beran. (b) “The king made his son rich.” Se cyning geworhte his sunu welig.
 
 ## Sources and editorial notes
 
@@ -2302,7 +2302,7 @@ The principal editions are Albert S. Cook, *A First Book in Old English: Grammar
 
 “The Choice of Occupations” is on *First Book* p. 131 / PDF p. 147. The four selected turns occupy prose lines 7–15 counted from the top of the page, with printed marginal numbers 10 and 15 anchoring the count. Cook’s words, spelling and conjectural insertions are retained. Source line breaks and superscript note cues are replaced by paragraphs and the separately printed original notes, whose numbers and anchors identify their locations. The preceding goods catalogue and price exchange are outside this excerpt.
 
-The complement and wish constructions follow Cook §§164–165, 169, 172–173, 193–196 and 199–200, with the partitive and appositional contrast in §§151 and 154b. R. D. Fulk, *An Introductory Grammar of Old English with an Anthology of Readings*, author-corrected open-access reprint (2020), §§44–45 and 58, corroborates the mood and infinitive distinctions; his note on þrēo, p. 47, supports neuter agreement with mixed-gender groups. The preference, trade and service frames have contextual witnesses on Cook pp. 130–133.
+For complements and wishes see Cook §§164–165, 169, 172–173, 193–196, 199–200 and Fulk, *An Introductory Grammar of Old English with an Anthology of Readings* (2020), §§44–45, 58. On neuter agreement with mixed groups see Fulk p. 47, under **þrēo**. Compare Cook §§151, 154b on apposition and the partitive. For the trades see Cook pp. 130–133. On p. 133 (PDF p. 149) compare **gōde wyrhtan** just above line 5 with §§55, 60 and Fulk §56, **ðās geflītu** in line 5 with the regular plural **geflīt** (§47), and relative **ðæt** in lines 13–15 with §87 and Fulk §35.
 
 The noun and adjective patterns use Cook pp. 27–43 and the individual vocabulary entries. The verbal systems use §§92–119 and 141, with the stem alternations in §§15–19 and 33–37. Complete tables combine these rules with the checked lexical stems; they do not claim that every cell occurs in the reading. Joseph and Elizabeth Mary Wright, *Old English Grammar*, second edition (1914), §§521–530, corroborates the weak-I forms. The selected wīsra genitive plural applies Wright §259.3, p. 130, on simplifying doubled r after another consonant.
 
