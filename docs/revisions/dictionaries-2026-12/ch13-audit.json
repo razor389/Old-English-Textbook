@@ -1,0 +1,232 @@
+{
+  "chapter": "ch13",
+  "revision": "dictionaries-2026-12",
+  "issues": [
+    "oec-rkfq",
+    "oec-tvhx"
+  ],
+  "prior_checkpoint": "fba29ff",
+  "contract": {
+    "path": "docs/revisions/dictionaries-2026-12/ch13-contract.json",
+    "sha256": "17becb68c70702903d91c891f539bf3c84420ba53caddd82c1f343ddc89f0388"
+  },
+  "active_coverage": {
+    "path": "chapters/ch13/coverage.json",
+    "sha256": "41939a854eb1fbd37be3b07cfa0ff1c29d317919648e7de2eddaeb13c2e746d3"
+  },
+  "registers": [
+    {
+      "path": "lexicon/entries.json",
+      "sha256": "b267e27524aea6d5252a8d9711d399f1375e90e244d9876d16d9a50d77826aa4"
+    },
+    {
+      "path": "curriculum/grammar.json",
+      "sha256": "b4f9aeadbef61fdaa7d0d6917de7d5215c19fc587f053d3c15957e1b51cc4c7b"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "docs/revisions/dictionaries-2026-12/ch13-review.md",
+      "sha256": "0bd74d30a4b132a35c14a0a1c2f4e2134031781fa0e4e1058e060d20894bdbbe"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/source-amendments.json",
+      "sha256": "703526bbb144163a543e6082219d78e9adc88b355dc46846e3ef739c04cd165b"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/curriculum-review.md",
+      "sha256": "bc4452f05bc251636066f18fefcc2126312afe90eaa4423e20a4de37087515d5"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/source-review.md",
+      "sha256": "a1975acf7140989915c588d8d4a7158363e1849c380f6bbdd68ec0c4f0ff645c"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/model-bindings.json",
+      "sha256": "67f305781a56c675f03b98254a1a54f125951257dc44f1687da188b765d412df"
+    }
+  ],
+  "unchanged_from_prior": [
+    "90 tasks and all prompts in order",
+    "52 Cook IDs",
+    "76 paradigms and their cells",
+    "All requirements, assessment decisions, output positions, grading obligations, and marked reading passages",
+    "Two earlier model corrections"
+  ],
+  "counts": {
+    "tasks": 90,
+    "cook_items": 52,
+    "paradigms": 76,
+    "cells": 1008,
+    "matrices": 43,
+    "literal_cells": 562,
+    "derived_cells": 446,
+    "nominal_diagnostic_rows": 42,
+    "new_examples": 12,
+    "new_reading_words": [
+      87
+    ],
+    "source_words": [
+      236
+    ],
+    "source_notes": 24
+  },
+  "task_change": "EX-VII-22-02",
+  "source_checks": "FB 284a and Exercises 46a agree on the length of the first vowel. Reader VII at 150.1 retains its own spelling in a different case. See source-amendments.json.",
+  "assessment": {
+    "previously_taught": [
+      "cyning-gen-sg",
+      "wesan-pret-3-sg",
+      "cyning-source",
+      "wesan-be",
+      "nested-genitive-phrase"
+    ],
+    "new_production": [
+      "dohtor-1",
+      "dohtor-nom-sg",
+      "u13-clause-role-parsing"
+    ],
+    "new_recognition": [],
+    "supplied": [
+      "aethelthryth-nom-sg-u13-source",
+      "eastengle-gen-pl-u13-source",
+      "aethelthryth-u13-source",
+      "eastengle-u13-source",
+      "U13-COOK-LOCAL-NAMES"
+    ],
+    "unresolved": [],
+    "scope": "VII.22.2 as assigned, including analysis of the relation between members."
+  },
+  "learner_control": "Both supplied names are visible. The key prompts the reader to identify the king and the people in succession. The model is absent from the learner text. No new independent recall is required.",
+  "tasks_in_key_and_lookup_order": true,
+  "course_check": {
+    "script": "docs/audits/course-2026-12/check.py",
+    "items": 1392,
+    "cook": 644,
+    "exercises": 48,
+    "reading_spans": 22,
+    "guide": 25
+  },
+  "dictionary": {
+    "source": {
+      "path": "glossaries/entries.json",
+      "sha256": "cc0924684d5914ec7f252ce6efcf5118d9f2b111d36dc52c9e295b1d8efbff59"
+    },
+    "old_english_lemmas": 1306,
+    "oe_senses": 1735,
+    "english_headings": 2055,
+    "english_routes": 3243,
+    "all_prior_senses_and_routes_retained": true,
+    "added_sense_routes": {
+      "not have": "nabban-1",
+      "did": "don-1",
+      "does": "don-1",
+      "went": "gan-1",
+      "one of": "ic-u15-partitive-dual"
+    },
+    "added_task_links": {
+      "not have": 18,
+      "did": 43,
+      "does": 36,
+      "went": 84,
+      "one of": 2
+    },
+    "tasks_with_more_links": 113,
+    "removed_extra_stops": {
+      "old-english.md": {
+        "?.": 8,
+        "!.": 2
+      },
+      "english.md": {
+        "?.": 11,
+        "!.": 2
+      }
+    },
+    "new_examples": {
+      "category": "new teaching material",
+      "phrases": [
+        "his fugol",
+        "his fugles",
+        "uncer weorc"
+      ],
+      "forms": [
+        "fugol-nom-sg",
+        "fugol-gen-sg",
+        "weorc-nom-sg",
+        "he-m-gen-sg",
+        "uncer-poss-nom-n-sg-strong"
+      ],
+      "scope": "Unit 1 nouns, Unit 2 invariant genitive and Unit 3 agreeing neuter singular possessive. Preserve the question about his weorc and the Unit 6 sentence pair as independent practice."
+    },
+    "open_transcription": "oec-n865",
+    "evidence": [
+      {
+        "path": "glossaries/dictionary-presentation.json",
+        "sha256": "a45756220ed0d7dab29a589e1f2dff51098d28377325434c89a5ec371bddfe14"
+      },
+      {
+        "path": "docs/revisions/dictionaries-2026-12/glossary-supplement.json",
+        "sha256": "e4826b510e0ac7b5c582948a2508f06c9fe060d2983afa657c63c6b5405fd9f0"
+      },
+      {
+        "path": "docs/revisions/dictionaries-2026-12/glossary-edition.json",
+        "sha256": "e96fe652b59188fa9ca617584b29eec8a366ae1ad6817e7336b42ff86bbaca21"
+      },
+      {
+        "path": "docs/revisions/dictionaries-2026-12/english-review.md",
+        "sha256": "ebb5f7029933fe30aede31a5e5299571da9ee6778dad8ae9fda8e7ae481502e9"
+      },
+      {
+        "path": "docs/revisions/dictionaries-2026-12/old-english-review.md",
+        "sha256": "2308d817de8148a48d11a76919c747d3b6636f725aad1f0f6eae1f5959501a1b"
+      }
+    ],
+    "additional_usage_checks": [
+      {
+        "senses": [
+          "swa-equative-degree",
+          "swa-equative-standard"
+        ],
+        "places": [
+          "chapters/ch12/student.md:1473",
+          "chapters/ch15/student.md:750"
+        ],
+        "result": "Degree first and standard second in the equative. Each clause in the proportional construction uses the comparative."
+      },
+      {
+        "senses": [
+          "to-daeg-1",
+          "todaeg-u17-local-sense"
+        ],
+        "places": [
+          "chapters/ch12/student.md:1370",
+          "chapters/ch17/student.md:3649"
+        ],
+        "result": "Distinguish tō-dæg from the supplied tōdæg."
+      },
+      {
+        "senses": [
+          "thin-poss-1",
+          "incer-poss-1",
+          "eower-poss-1"
+        ],
+        "places": [
+          "chapters/ch03/student.md:414–460"
+        ],
+        "result": "A single addressee calls for ðīn with the adjective endings. Distinguish dual and plural possessors."
+      }
+    ],
+    "lookup_receipts": [
+      {
+        "path": "glossaries/form-lookup.json",
+        "sha256": "37f07b8e86e9716c9abdd260ac28fed0d6c55fdcedb8518d7bba3ac40cb35206"
+      },
+      {
+        "path": "glossaries/exercise-lookup.json",
+        "sha256": "ba801895567f8eef42255ce55640d4941c154baa00c9721ae083bb082bf4db27"
+      }
+    ],
+    "updated_english_proof": "Tighten as … as, thy, thine and today after inspection of the earlier English proof. The final English page retains all remaining headings and the volume marker. All 2,055 entries have a definition."
+  },
+  "status": "passed"
+}

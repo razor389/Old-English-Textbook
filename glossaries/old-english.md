@@ -8,7 +8,7 @@ Nouns give gender, genitive singular and nominative plural where established. Ad
 
 The order is a, æ, b … t, þ/ð, u … z. Length marks and hooks do not affect alphabetization; they remain essential parts of the printed spelling. Thorn and eth share a sorting position. Words beginning ge- are under g. Ordinary forms are listed in lowercase; proper-name capitalization is retained. Sentence-initial capitals do not create separate entries.
 
-Abbreviations: n. noun; v. verb; adj. adjective; adv. adverb; prep. preposition; conj. conjunction; pron. pronoun; interj. interjection; m., f., n. masculine, feminine, neuter; gen. genitive; nom. nominative; pres. present; pret. preterite; ptcp. participle; sg. singular; pl. plural; comp. comparative; superl. superlative. Numbers 1 and 3 identify persons. Parenthesized (ge) preserves the source's optional prefix notation; it does not license adding ge- to other words.
+Abbreviations: n. noun; v. verb; adj. adjective; adv. adverb; prep. preposition; conj. conjunction; pron. pronoun; interj. interjection; m., f., n. masculine, feminine, neuter; gen. genitive; nom. nominative; pres. present; pret. preterite; ptcp. participle; sg. singular; pl. plural; comp. comparative; superl. superlative. Numbers 1, 2 and 3 identify persons. Parenthesized (ge) preserves the source's optional prefix notation; it does not license adding ge- to other words.
 
 Case and construction notes qualify the meaning beside them. A supplied expression is not a general word-for-word translation rule. Source spellings corrected in the course, deliberately wrong examples and reconstructed forms are identified separately at the end.
 
@@ -1288,7 +1288,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-don -->
 
-**dōn** (v. irregular); pres. 1 sg. dō; pres. 3 sg. dēð; pres. pl. dōð; pret. 1 sg. dyde; pret. pl. dydon; past ptcp. (ge)dōn. do; perform. do for; do to. Dative beneficiary/affected person; thing done is accusative when expressed. put; place. Accusative object; on + accusative goal in the assigned frame. make; render. Accusative object with agreeing object predicate. do. Replaces an action already mentioned; distinct from English dummy do. cause; bring about. With a finite ðæt clause; its actor is nominative within that clause. fulfil; carry out. A word or command is fulfilled. deal with; behave toward. Assigned wið person frame; manner is separately expressed.
+**dōn** (v. irregular); pres. 1 sg. dō; pres. 2 sg. dēst; pres. 3 sg. dēð; pres. pl. dōð; pret. 1 sg. dyde; pret. pl. dydon; past ptcp. (ge)dōn. do; perform. do for; do to. Dative beneficiary/affected person; thing done is accusative when expressed. put; place. Accusative object; on + accusative goal in the assigned frame. make; render. Accusative object with agreeing object predicate. do. Replaces an action already mentioned; distinct from English dummy do. cause; bring about. With a finite ðæt clause; its actor is nominative within that clause. fulfil; carry out. A word or command is fulfilled. deal with; behave toward. Assigned wið person frame; manner is separately expressed.
 
 <!-- entry: XREF-29b98568a064 -->
 
@@ -1374,7 +1374,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-eala -->
 
-**ēalā** (interj.). O!. Interjection in address, exclamation or wish.
+**ēalā** (interj.). O! Interjection in address, exclamation or wish.
 
 <!-- entry: OE-eald -->
 
@@ -1434,7 +1434,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-eastengle -->
 
-**Eastęngle** (proper name). East Anglians.
+**Ēastęngle** (proper name, pl.). East Anglians. Gen. pl. Ēastęngla, supplied in 22.2.
 
 <!-- entry: OE-eastnortherne -->
 
@@ -1470,7 +1470,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-efne -->
 
-**efne** (interj.). behold!. Interjection, distinct from the verb behealdan look at. just; precisely; even.
+**efne** (interj.). behold! Interjection, distinct from the verb behealdan look at. just; precisely; even.
 
 <!-- entry: OE-eft -->
 
@@ -2106,7 +2106,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-gan -->
 
-**gān** (v. irregular); pres. 1 sg. gā; pres. 3 sg. gǣð; pres. pl. gāð; pret. 1 sg. ēode; pret. pl. ēodon; past ptcp. (ge)gān. go; walk. go. Supplied imperative gang.
+**gān** (v. irregular); pres. 1 sg. gā; pres. 2 sg. gǣst; pres. 3 sg. gǣð; pres. pl. gāð; pret. 1 sg. ēode; pret. pl. ēodon; past ptcp. (ge)gān. go, walk. The imperative gang is supplied in Unit 13.
 
 <!-- entry: OE-gangan -->
 
@@ -2394,7 +2394,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-gelimpan -->
 
-**gelimpan** (v.); pres. 3 sg. gelimpð. happen; befall. Supplied preterite subjunctive in might befall us. happen; come about. Supplied preterite source form. happen; come about.
+**gelimpan** (v.). happen, come about, befall. Supplied forms include pres. 3 sg. gelimpð, pret. sg. gelamp and pret. subj. gelumpe, “might befall” (Unit 11).
 
 <!-- entry: OE-gelogian -->
 
@@ -2944,7 +2944,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-he -->
 
-**hē** (personal pron.). he; she; it; they. Personal pronoun; gender/number and governed case determine the selected form and reference. his; her; its; their. Invariant genitive possessors, unlike agreeing possessive adjectives. their. Source genitive possessor.
+**hē** (personal pron.). he, she, it, they. The nominatives are hē, hēo, hit, pl. hīe. A pronoun usually follows the gender of its antecedent. With persons natural gender may prevail. For his, her, its, their use the genitive of the possessor. His (m. or n. sg.), hiere (f. sg.) and hiera (pl.) remain unchanged. See Unit 2 §1.
 
 <!-- entry: OE-heaclif -->
 
@@ -3120,7 +3120,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: XREF-9ca87e15f316 -->
 
-**hīera** — gen. pl., source spelling: see **hē**.
+**hīera** — gen. pl., read hiera: see **hē**.
 
 <!-- entry: XREF-a3e94eb22b36 -->
 
@@ -3284,11 +3284,11 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-hu -->
 
-**hū** (adv.). how?.
+**hū** (adv.). how?
 
 <!-- entry: OE-hulic -->
 
-**hūlic** (interrogative adjective). of what sort?.
+**hūlic** (interrogative adjective). of what sort?
 
 <!-- entry: OE-hund -->
 
@@ -3324,7 +3324,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-hwa -->
 
-**hwā, hwæt** (interrogative/indefinite pron.). who? what?. Case follows role/government; distinguish personal and neuter reference. anyone. what reason. Instrumental hwon in the supplied why expressions.
+**hwā, hwæt** (interrogative/indefinite pron.). who? what? Case follows role/government; distinguish personal and neuter reference. anyone. what reason. Instrumental hwon in the supplied why expressions.
 
 <!-- entry: XREF-1532ec6c8e02 -->
 
@@ -3368,7 +3368,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-hwaether -->
 
-**hwæðer** (interrogative pronoun/adjective). which of two?. whichever of two. In swā hwæðer swā; the supplied attraction example has a special case arrangement.
+**hwæðer** (interrogative pronoun/adjective). which of two? whichever of two. In swā hwæðer swā; the supplied attraction example has a special case arrangement.
 
 <!-- entry: OE-hwaether-conjunction -->
 
@@ -3388,7 +3388,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-hwilc -->
 
-**hwilc** (interrogative/indefinite adj. or pron.). which? of what kind?. which. Selection from a group expressed in genitive. any; some. Indefinite adjective, distinct from an interrogative.
+**hwilc** (interrogative/indefinite adj. or pron.). which? of what kind? which. Selection from a group expressed in genitive. any; some. Indefinite adjective, distinct from an interrogative.
 
 <!-- entry: OE-hwilum -->
 
@@ -3408,11 +3408,11 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-hwonne -->
 
-**hwonne** (adv.). when?. Direct interrogative.
+**hwonne** (adv.). when? Direct interrogative.
 
 <!-- entry: OE-hwy -->
 
-**hwȳ** (adv.). why?. Also instr. n. sg.: see **hwā, hwæt**.
+**hwȳ** (adv.). why? Also instr. n. sg.: see **hwā, hwæt**.
 
 <!-- entry: XREF-1dfcd96bac79 -->
 
@@ -3454,7 +3454,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-ic -->
 
-**ic** (personal pron.). I; me; we; us. Singular, dual and plural personal forms; select governed case. of me; of us. Personal genitive citation forms identifying person/number; this record alone does not teach an attributive possessive use. of us two. Personal genitive dual after a selection word.
+**ic** (personal pron.). I, me. Dual wit, unc (we two, us two). Plural wē, ūs (we, us). Personal genitives are mīn (of me), uncer (of us two) and ūre (of us). In ānum uncer, “to one of us two,” uncer names the pair. See 31.13.
 
 <!-- entry: OE-idel -->
 
@@ -3574,7 +3574,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-israelites-name -->
 
-**Israela** (proper name). Israelites. Supplied genitive plural name form. Israela is the supplied genitive plural name-form, of the Israelites. Cook also prints Isræla.
+**Israela** (proper name). of the Israelites. Supplied genitive plural. Cook also prints Isræla.
 
 <!-- entry: XREF-2ad8a7049d7c -->
 
@@ -4078,7 +4078,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-nabban -->
 
-**nabban** (v. weak); pret. 1 sg. næfde; past ptcp. (ge)næfd; pres. 3 sg. næfð. have not.
+**nabban** (v. weak); pres. 1 sg. næbbe; pres. 2 sg. næfst; pres. 3 sg. næfð; pres. pl. nabbað; pret. 1 sg. næfde; past ptcp. (ge)næfd. have not.
 
 <!-- entry: OE-nacod -->
 
@@ -4412,11 +4412,9 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-oth -->
 
-**ōð** (prep.). as far as; up to. Of distance.
-
 <!-- entry: OE-oth-preposition -->
 
-**ōð** (prep.). up to; until. With accusative. Of place or time.
+**ōð** (prep.). as far as, up to, until. With the accusative of a limit in space or time. Also written oð. For a following clause see oð-ðæt.
 
 <!-- entry: OE-other -->
 
@@ -4424,7 +4422,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-oth-thaet -->
 
-**oð-ðæt** (conj.). until. Also ōð-ðæt.
+**oð-ðæt** (conj.). until. Also ōð-ðæt. Fulk writes oð ðæt. See 33.2.
 
 <!-- entry: OE-othothe -->
 
@@ -5360,7 +5358,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-top -->
 
-**top** (n. m.). ball?. Tentative source interpretation; retain the question mark and uncertainty.
+**top** (n. m.). ball? Cook tentatively compares ðoðor (p. 169, n. 10).
 
 <!-- entry: OE-torr -->
 
@@ -5908,7 +5906,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-up-ahebban -->
 
-**ūp-ā-hębban** (v. strong); pret. 1 sg. ūpāhōf; pret. pl. ūpāhōfon; past ptcp. ūpāhafen; pres. 3 sg. ūpāhęfð. lift up. Supplied source form. lift up. Supplied first-plural preterite. raise; exalt. Cook also prints ūpāhebban in 40.6.
+**ūp-ā-hębban** (v. strong); pret. 1 sg. ūpāhōf; pret. pl. ūpāhōfon; past ptcp. ūpāhafen; pres. 3 sg. ūpāhęfð. lift up, raise, exalt. The readings supply ūpāhōf (3 sg.) and ūpāhōfon (1 pl.). Cook also prints ūpāhebban in 40.6.
 
 <!-- entry: XREF-a63a0842cced -->
 
@@ -6198,7 +6196,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-willan -->
 
-**willan** (v. irregular); pres. 1/3 sg. wille; pres. pl. willað; pret. 1 sg. wolde; pret. pl. woldon; negative pres. 3 sg. nele; negative pret. 1 sg. nolde; negative pret. pl. noldon; negative pres. 1 sg. nelle; negative pres. pl. nellað. wish; want to. be unwilling; refuse. With ne or a licensed negative contraction; followed by plain infinitive. might. Only in the exact supplied purpose construction with watching/seeing infinitives. The checked source paradigm gives no past participle.
+**willan** (v. irregular); pres. 1/3 sg. wille; pres. 2 sg. wilt; pres. pl. willað; pret. 1 sg. wolde; pret. pl. woldon; negative pres. 1 sg. nelle; negative pres. 2 sg. nelt; negative pres. 3 sg. nele; negative pres. pl. nellað; negative pret. 1 sg. nolde; negative pret. pl. noldon. wish; want to. be unwilling; refuse. With ne or a licensed negative contraction; followed by plain infinitive. might. Only in the exact supplied purpose construction with watching/seeing infinitives. Use wille in Unit 6. Wile also occurs in the third singular. Cook gives no past participle.
 
 <!-- entry: OE-win -->
 

@@ -11,6 +11,8 @@ import re
 import subprocess
 import unicodedata
 
+from build_glossary_exports import glossary_punctuation
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -53,6 +55,19 @@ def master_blocks(raw):
             continue
         result.append(md_plain(re.sub(r"^#{1,3} ", "", " ".join(chunk.splitlines()))))
     return result
+
+
+def entry_paragraphs(raw):
+    """Consecutive entry markers may share a single printed definition."""
+    pending = []
+    for block in re.split(r"\n\s*\n", raw.strip()):
+        marker = re.fullmatch(r"<!-- entry: (.*?) -->", block.strip())
+        if marker:
+            pending.append(marker[1])
+        elif pending:
+            for eid in pending:
+                yield eid, block.strip()
+            pending.clear()
 
 
 def main():
@@ -191,6 +206,7 @@ def main():
             check(set(actual["english_entry_ids"]) <= set(en), "Dangling task English entry: " + t["task_id"])
             check(not actual.get("missing_senses"), "Unresolved current exercise lookup: " + t["task_id"])
             check(set(actual["required_sense_ids"]) == set(t["required_sense_ids"]), "Stale current exercise sense set: " + t["task_id"])
+            check(set(actual["english_entry_ids"]) == set(t["english_entry_ids"]), "Stale exercise lookup: " + t["task_id"])
             if t["chapter_id"] == "pronunciation":
                 check(not actual["required_sense_ids"] and not actual["english_entry_ids"],
                       "Sound-only task gained translation requirements: " + t["task_id"])
@@ -215,9 +231,14 @@ def main():
         expected_ids = set(oe) | {x["entry_id"] for x in data["cross_references"] if x["disposition"] == "standalone"} if stem == "old-english" else set(en)
         ids = re.findall(r"<!-- entry: (.*?) -->", raw)
         check(set(ids) == expected_ids and len(ids) == len(expected_ids), stem + " entry identity mismatch")
+        check(glossary_punctuation(raw) == raw, stem + " redundant full stop after ? or !")
+        paragraphs = dict(entry_paragraphs(raw))
+        check(set(paragraphs) == expected_ids, stem + " missing dictionary paragraph")
+        for eid, entry in (oe if stem == "old-english" else en).items():
+            if "printed_entry" in entry:
+                check(entry["printed_entry"] == paragraphs.get(eid), "Stale printed wording: " + eid)
         if stem == "old-english":
             check("Forms in this book:" not in raw, "Exhaustive inflection list printed in dictionary")
-            paragraphs = dict(re.findall(r"<!-- entry: (.*?) -->\s*\n\n([^\n]+)", raw))
             for eid, e in oe.items():
                 paragraph = normalized(md_plain(paragraphs.get(eid, "")))
                 for sense in e["senses"]:

@@ -35,6 +35,11 @@ def inline(text):
     return "".join(result)
 
 
+def glossary_punctuation(text):
+    """A question mark or exclamation point already ends the gloss."""
+    return re.sub(r"([?!])\.(?=\s|$)", r"\1", text)
+
+
 def blocks(text):
     for chunk in re.split(r"\n\s*\n", text.strip()):
         chunk = chunk.strip()
@@ -47,7 +52,7 @@ def blocks(text):
         elif chunk.startswith("### "):
             yield "subheading", chunk[4:]
         else:
-            yield "paragraph", " ".join(chunk.splitlines())
+            yield "paragraph", glossary_punctuation(" ".join(chunk.splitlines()))
 
 
 def main():

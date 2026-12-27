@@ -1,0 +1,83 @@
+{
+  "chapter_id": "ch13",
+  "date": "2026-12-27",
+  "issue": "oec-rkfq",
+  "baseline": "fba29ff",
+  "evidence": [
+    {
+      "path": "docs/revisions/dictionaries-2026-12/source-review.md",
+      "sha256": "a1975acf7140989915c588d8d4a7158363e1849c380f6bbdd68ec0c4f0ff645c"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/curriculum-review.md",
+      "sha256": "bc4452f05bc251636066f18fefcc2126312afe90eaa4423e20a4de37087515d5"
+    }
+  ],
+  "source_item": {
+    "printed_pages": [
+      11
+    ],
+    "pdf_pages_one_based": [
+      19
+    ],
+    "original_identifier": "VII.22.2"
+  },
+  "source_prompt": "Etheldred was (om. the) daughter of the king of the East Anglians.",
+  "source_text_changes": [],
+  "citations": [
+    {
+      "source_id": "cook_fb_1895_2",
+      "printed": "284a",
+      "pdf": 300,
+      "original": "Ēast-ęngle",
+      "identifier": "§44.4",
+      "category": "exact source"
+    },
+    {
+      "source_id": "cook_ex_1895",
+      "printed": "46a",
+      "pdf": 54,
+      "original": "Ēast-\nęngle",
+      "identifier": "§44.4",
+      "category": "exact source"
+    },
+    {
+      "source_id": "cook_fb_1895_2",
+      "printed": "150.1",
+      "pdf": 166,
+      "original": "Eastęnglum",
+      "identifier": "Reader VII, dative after of",
+      "category": "exact source"
+    }
+  ],
+  "display": {
+    "original_course_headword": "Eastęngle",
+    "corrected": "Ēastęngle",
+    "category": "declared normalization",
+    "method": "Join the two elements of the marked vocabulary entry. Preserve the independent dative witness."
+  },
+  "origin_category": "new teaching material",
+  "corrections": [
+    {
+      "task_id": "EX-VII-22-02",
+      "amendment_id": "dictionaries-2026-12-ch13",
+      "record": "docs/revisions/dictionaries-2026-12/model-bindings.json",
+      "original": "Æðelðrȳð wæs Eastęngla cyninges dohtor.",
+      "replacement": "Æðelðrȳð wæs Ēastęngla cyninges dohtor.",
+      "added_form_ids": [],
+      "added_sense_ids": [],
+      "evidence_refs": [
+        "U13-EX-P11",
+        "U13-FB-P284",
+        "U13-DICT-EX46",
+        "U13-FB-P30",
+        "U13-FB-P31"
+      ],
+      "positions": [
+        3
+      ],
+      "basis": "Cook gives the plural name Ēast-ęngle. Join the compound and use genitive plural -a in the course model."
+    }
+  ],
+  "pagination": "PDF pages one-based. Cook FB adds 16 and Exercises adds 8 to printed page numbers."
+}

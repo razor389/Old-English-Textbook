@@ -1,0 +1,789 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "revision": "dictionaries-2026-12",
+  "status": "accepted",
+  "prior_checkpoint": "fba29ff",
+  "issues": [
+    "oec-rkfq",
+    "oec-tvhx"
+  ],
+  "volumes": {
+    "learner": {
+      "pdf": "typesetting/full-book/book.pdf",
+      "sha256": "b59fbf33b828d83bd1501f35f502f63a5c70d6a356f1daccc4eee3540cbee2ee",
+      "pages": 967,
+      "front_matter_pages": 12,
+      "index_first_physical": 951
+    },
+    "key": {
+      "pdf": "typesetting/full-book/answer-key.pdf",
+      "sha256": "15f7a08f2ac534bdf48f20f05a9e4dd65e3e6c49fce445eaaf6b0bbca3c0d9a1",
+      "pages": 488,
+      "front_matter_pages": 4,
+      "index_first_physical": null
+    }
+  },
+  "scope": "Check both directions of lookup and the supplied genitive in VII.22.2.",
+  "inputs": [
+    {
+      "path": "book/contents.json",
+      "sha256": "5fd2321cb918b57fb4acbec2302b6c7fe7f1b30380ffe7079677acdda4d7accb"
+    },
+    {
+      "path": "book/proposals/dictionaries-components.json",
+      "sha256": "10b8e3d030db9958bbcf89d3752475592e055bf8a8756478566c8c398e9393bd"
+    },
+    {
+      "path": "book/preservation.json",
+      "sha256": "17585a9aa4b3d184973e40b63a0ceac20cd4f2ec5c086dd4e7ce9e4c9a72ad27"
+    },
+    {
+      "path": "book/grammar-index.json",
+      "sha256": "a31ec855f52b8b5f7b2ec882052fa48bc2ef3fc0e99f10e689f5f7082f9b1300"
+    },
+    {
+      "path": "scripts/render_full_book.py",
+      "sha256": "1ad9dbc584de2abdee6b17293950113ecc33d76a8da62475ec7a33f32e51d208"
+    },
+    {
+      "path": "scripts/check_course_exports.py",
+      "sha256": "51319f9fb22b64a0328e5897d48584d0c4b6e55ddd0396805a7a475010b1d374"
+    },
+    {
+      "path": "scripts/build_full_book.py",
+      "sha256": "d6f5988ef118b49b9a448ee1c256d77e00e5d674fb9e7d3da186b9d05253dbb8"
+    },
+    {
+      "path": "scripts/check_full_book.py",
+      "sha256": "1f11fd3f2f41bb17ebf8cf547de13ce7443763466cae3fb3f222f0157778334e"
+    },
+    {
+      "path": "scripts/build_glossary_exports.py",
+      "sha256": "f3e264e5b4ebb8ef937db62b891a543b0924ebc042fbfc0f583806de5364b317"
+    },
+    {
+      "path": "scripts/check_glossary_exports.py",
+      "sha256": "256c0cccefa94f0cfdcb3e7ac45aaabd04d75df3f32d5cb9fffe1b86cb49ba15"
+    },
+    {
+      "path": "docs/audits/course-2026-12/check.py",
+      "sha256": "c92f8c033de959c03ce81be013f67ee52aacb659c158b22f2f3ef856ec540751"
+    },
+    {
+      "path": "chapters/ch13/coverage.json",
+      "sha256": "41939a854eb1fbd37be3b07cfa0ff1c29d317919648e7de2eddaeb13c2e746d3"
+    },
+    {
+      "path": "lexicon/entries.json",
+      "sha256": "b267e27524aea6d5252a8d9711d399f1375e90e244d9876d16d9a50d77826aa4"
+    },
+    {
+      "path": "curriculum/grammar.json",
+      "sha256": "b4f9aeadbef61fdaa7d0d6917de7d5215c19fc587f053d3c15957e1b51cc4c7b"
+    },
+    {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "37f07b8e86e9716c9abdd260ac28fed0d6c55fdcedb8518d7bba3ac40cb35206"
+    },
+    {
+      "path": "glossaries/exercise-lookup.json",
+      "sha256": "ba801895567f8eef42255ce55640d4941c154baa00c9721ae083bb082bf4db27"
+    },
+    {
+      "path": "glossaries/coverage.json",
+      "sha256": "ffabbb28449fcd44adf39feed005d3d58d29e03679b01fb702a033d7dd7b7121"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/glossary-supplement.json",
+      "sha256": "e4826b510e0ac7b5c582948a2508f06c9fe060d2983afa657c63c6b5405fd9f0"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/glossary-edition.json",
+      "sha256": "e96fe652b59188fa9ca617584b29eec8a366ae1ad6817e7336b42ff86bbaca21"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/ch13-edition.json",
+      "sha256": "4346ea6d81d1b4af734dda324e926da3243972c1a3edd81dc889c0d724291689"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/ch13-contract.json",
+      "sha256": "17becb68c70702903d91c891f539bf3c84420ba53caddd82c1f343ddc89f0388"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/model-bindings.json",
+      "sha256": "67f305781a56c675f03b98254a1a54f125951257dc44f1687da188b765d412df"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/source-amendments.json",
+      "sha256": "703526bbb144163a543e6082219d78e9adc88b355dc46846e3ef739c04cd165b"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/ch13-audit.json",
+      "sha256": "ff53bcaf774a91159c916e6b3c2bb2ee3f78a5fc0ca52181a60fb50e7a9ac791"
+    },
+    {
+      "path": "glossaries/dictionary-presentation.json",
+      "sha256": "a45756220ed0d7dab29a589e1f2dff51098d28377325434c89a5ec371bddfe14"
+    },
+    {
+      "path": "glossaries/entries.json",
+      "sha256": "cc0924684d5914ec7f252ce6efcf5118d9f2b111d36dc52c9e295b1d8efbff59"
+    },
+    {
+      "path": "typesetting/glossaries/content-map.json",
+      "sha256": "d82819e549b66c905da8f523bc973669a0256b73d56e8a97ee540d831b5f91f4"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "typesetting/full-book/content-map.json",
+      "sha256": "e24793ce02ba8135ad55dbc29a96a9b1e11bb31f1574aa719fe43baea7ff0c98"
+    },
+    {
+      "path": "typesetting/full-book/pagination.json",
+      "sha256": "e82c26350f9f698422f176c5e0b9e52662fb61d9e09674359dbb44452f45be2d"
+    },
+    {
+      "path": "typesetting/full-book/text-parity.json",
+      "sha256": "ed838c0dcccb77cb209ae9abddd104263088078b14eecea6bf6f3def9c41697c"
+    },
+    {
+      "path": "typesetting/full-book/navigation.json",
+      "sha256": "338ae6793242c33f97430f0811555e10dc2809fab9c3bb207cc4b10511071b2a"
+    },
+    {
+      "path": "typesetting/full-book/index-locations.json",
+      "sha256": "e507640813170f59173787485e52166b29fc8116862b8f41d6a1dfcba7983a43"
+    },
+    {
+      "path": "typesetting/full-book/checks.json",
+      "sha256": "7ba45514dda8b043caeb821e508449f24e0087f785057c3e54779ef7b2d40995"
+    },
+    {
+      "path": "typesetting/full-book/raster-comparison.json",
+      "sha256": "e437ee4ede3589a0bd985c9e347c325894be5d69feb5c077e550c49e4aa7da24"
+    },
+    {
+      "path": "typesetting/full-book/dictionaries-2026-12-proofs.json",
+      "sha256": "369625c6fe55a76d3c2998ee6dded5a16675df1239ceed9d32017ca70fd0ca8e"
+    },
+    {
+      "path": "typesetting/full-book/coordination-2026-12-proofs.json",
+      "sha256": "32520ded5380ebb97c616c2257005d32777f2bbef6f53866481673c7f33d6e92"
+    },
+    {
+      "path": "typesetting/full-book/coordination-2026-12-export-review.json",
+      "sha256": "2ee22b94a0ae2ddee1f900699159d7b0a7c6cb5e645a9054489b3dbdd0b655a5"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/glossary-check.json",
+      "sha256": "8a425375a95a93c239b3910b0b3e284fba1574d24ed8e97d572de8ab88899afc"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/ch13-check.json",
+      "sha256": "63a72c8485fc0c2a0a3273bb7edb82f579df0105de82f2b7f04c5571f9cbddd0"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "path": "docs/revisions/dictionaries-2026-12/source-review.md",
+      "sha256": "a1975acf7140989915c588d8d4a7158363e1849c380f6bbdd68ec0c4f0ff645c"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/curriculum-review.md",
+      "sha256": "bc4452f05bc251636066f18fefcc2126312afe90eaa4423e20a4de37087515d5"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/ch13-review.md",
+      "sha256": "0bd74d30a4b132a35c14a0a1c2f4e2134031781fa0e4e1058e060d20894bdbbe"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/old-english-review.md",
+      "sha256": "2308d817de8148a48d11a76919c747d3b6636f725aad1f0f6eae1f5959501a1b"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/english-review.md",
+      "sha256": "ebb5f7029933fe30aede31a5e5299571da9ee6778dad8ae9fda8e7ae481502e9"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/volume-review.md",
+      "sha256": "6f0835f725576917b0315ad7be0385156a82e64696f2fd6d15ca1c039e836b5f"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/navigation-review.md",
+      "sha256": "ceb2856a360bb9009a99703418c58f15b2da2c479b9f27dbfa36eebaf2f6f657"
+    },
+    {
+      "path": "docs/revisions/dictionaries-2026-12/sheets-review.md",
+      "sha256": "506be678b7c3aac5a7a14715dbe7dd343a30042081bbed205d4c62ea07a2837e"
+    }
+  ],
+  "checks": {
+    "retained_status": "passed",
+    "protected_files": 221,
+    "protected_changes": 23,
+    "component_sources": 123,
+    "index": {
+      "semantic_sha256": "a31ec855f52b8b5f7b2ec882052fa48bc2ef3fc0e99f10e689f5f7082f9b1300",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 501,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 787,
+      "first_physical_page": 951,
+      "first_printed_page": 939,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20500,
+        "numeric_annotations_checked_one_for_one": 501,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "totals": {
+      "accepted_sources": 41,
+      "source_pages": 1411,
+      "combined_pages": 1455,
+      "retained_pages": 1411,
+      "exact_body_header_matches": 1411,
+      "mismatches": 0,
+      "new_pages": 44,
+      "guard_flags": 0
+    },
+    "all_component_text_pages": 1411,
+    "pixel_self_test": true,
+    "glossaries": {
+      "oe_entries": 1306,
+      "english_entries": 2055,
+      "surfaces": 5591,
+      "cross_references": 300,
+      "tasks": 1417,
+      "register_senses": 1693,
+      "protected_files": 137
+    },
+    "assignment_link_audit": {
+      "script": "docs/audits/course-2026-12/check.py",
+      "items": 1392,
+      "cook": 644,
+      "exercises": 48,
+      "reading_spans": 22,
+      "guide": 25
+    },
+    "unit_index_references": 16,
+    "prior_index_locations_identical": true,
+    "assignment_review": "The name and both genitives in 22.2 are reconciled. All 90 tasks, 52 Cook prompts and 76 paradigms are preserved. The English dictionary adds five routes to existing senses. No task changes its required senses."
+  },
+  "page_inspection": {
+    "component_pages": 235,
+    "changed_standalone_pages": {
+      "ch13/learner": [
+        36,
+        37
+      ],
+      "glossary/old-english": [
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        22,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        36,
+        40,
+        48,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "ch13/key": [
+        9
+      ],
+      "glossary/english": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ]
+    },
+    "matching_standalone_pages_in_affected_components": 129,
+    "unchanged_full_page_images": 1331,
+    "changed_body_pages": 106,
+    "changed_navigation_pages": 18,
+    "changed_page_accounting": {
+      "key": {
+        "previous": 488,
+        "current": 488,
+        "identical": 487,
+        "changed_physical_pages": [
+          305
+        ],
+        "changed_navigation": [],
+        "changed_components": [
+          305
+        ],
+        "other": []
+      },
+      "learner": {
+        "previous": 971,
+        "current": 967,
+        "identical": 844,
+        "changed_physical_pages": [
+          12,
+          450,
+          451,
+          797,
+          809,
+          810,
+          811,
+          812,
+          813,
+          815,
+          818,
+          823,
+          824,
+          825,
+          826,
+          827,
+          828,
+          832,
+          836,
+          844,
+          848,
+          849,
+          850,
+          851,
+          852,
+          853,
+          862,
+          863,
+          864,
+          865,
+          866,
+          867,
+          875,
+          878,
+          879,
+          880,
+          881,
+          882,
+          883,
+          884,
+          885,
+          886,
+          887,
+          888,
+          889,
+          890,
+          891,
+          892,
+          893,
+          894,
+          895,
+          896,
+          897,
+          898,
+          899,
+          900,
+          901,
+          902,
+          903,
+          904,
+          905,
+          906,
+          907,
+          908,
+          909,
+          910,
+          911,
+          912,
+          913,
+          914,
+          915,
+          916,
+          917,
+          918,
+          919,
+          920,
+          921,
+          922,
+          923,
+          924,
+          925,
+          926,
+          927,
+          928,
+          929,
+          930,
+          931,
+          932,
+          933,
+          934,
+          935,
+          936,
+          937,
+          938,
+          939,
+          940,
+          941,
+          942,
+          943,
+          944,
+          945,
+          946,
+          947,
+          948,
+          949,
+          950,
+          951,
+          952,
+          953,
+          954,
+          955,
+          956,
+          957,
+          958,
+          959,
+          960,
+          961,
+          962,
+          963,
+          964,
+          965,
+          966,
+          967
+        ],
+        "changed_navigation": [
+          12,
+          951,
+          952,
+          953,
+          954,
+          955,
+          956,
+          957,
+          958,
+          959,
+          960,
+          961,
+          962,
+          963,
+          964,
+          965,
+          966,
+          967
+        ],
+        "changed_components": [
+          450,
+          451,
+          797,
+          809,
+          810,
+          811,
+          812,
+          813,
+          815,
+          818,
+          823,
+          824,
+          825,
+          826,
+          827,
+          828,
+          832,
+          836,
+          844,
+          848,
+          849,
+          850,
+          851,
+          852,
+          853,
+          862,
+          863,
+          864,
+          865,
+          866,
+          867,
+          875,
+          878,
+          879,
+          880,
+          881,
+          882,
+          883,
+          884,
+          885,
+          886,
+          887,
+          888,
+          889,
+          890,
+          891,
+          892,
+          893,
+          894,
+          895,
+          896,
+          897,
+          898,
+          899,
+          900,
+          901,
+          902,
+          903,
+          904,
+          905,
+          906,
+          907,
+          908,
+          909,
+          910,
+          911,
+          912,
+          913,
+          914,
+          915,
+          916,
+          917,
+          918,
+          919,
+          920,
+          921,
+          922,
+          923,
+          924,
+          925,
+          926,
+          927,
+          928,
+          929,
+          930,
+          931,
+          932,
+          933,
+          934,
+          935,
+          936,
+          937,
+          938,
+          939,
+          940,
+          941,
+          942,
+          943,
+          944,
+          945,
+          946,
+          947,
+          948,
+          949,
+          950
+        ],
+        "other": []
+      }
+    },
+    "proof_counts": {
+      "contact": 92,
+      "folio": 62,
+      "full_size": 44
+    },
+    "earlier_combined_render_manifest_sha256": "27bda5f059c20ef4904f3ba7c57e46fb6a648137a7878927eb6d1c3afbd0c80c",
+    "current_combined_render_manifest_sha256": "a355254255bef60dbc94efe39be83da9a50c9f9c190b8ca3cac3cb03af46a1f1",
+    "proof_differences": {
+      "changed": {
+        "contact": [
+          "learner-contact-001.png",
+          "learner-contact-029.png",
+          "learner-contact-050.png",
+          "learner-contact-051.png",
+          "learner-contact-052.png",
+          "learner-contact-053.png",
+          "learner-contact-054.png",
+          "learner-contact-055.png",
+          "learner-contact-056.png",
+          "learner-contact-057.png",
+          "learner-contact-058.png",
+          "learner-contact-059.png",
+          "learner-contact-060.png",
+          "learner-contact-061.png",
+          "key-contact-020.png"
+        ],
+        "folio": [
+          "learner-folio-040.png",
+          "learner-folio-041.png"
+        ],
+        "full_size": [
+          "learner-page-0012.png",
+          "learner-page-0951.png",
+          "learner-page-0952.png",
+          "learner-page-0953.png",
+          "learner-page-0954.png",
+          "learner-page-0955.png",
+          "learner-page-0956.png",
+          "learner-page-0957.png",
+          "learner-page-0958.png",
+          "learner-page-0959.png",
+          "learner-page-0960.png",
+          "learner-page-0961.png",
+          "learner-page-0962.png",
+          "learner-page-0963.png",
+          "learner-page-0964.png",
+          "learner-page-0965.png",
+          "learner-page-0966.png",
+          "learner-page-0967.png"
+        ]
+      },
+      "dropped": [
+        "learner-page-0968.png",
+        "learner-page-0969.png",
+        "learner-page-0970.png",
+        "learner-page-0971.png"
+      ]
+    },
+    "folio_sheets_identical": 60,
+    "method": "Compare SHA-256 of each complete 150 dpi PNG against the preceding edition in physical order. Review changed standalone and combined pages and proof sheets. Check each combined body and header above the folio against its standalone page. The shorter English glossary moves the 17-page index forward four pages."
+  },
+  "observations": [
+    "The English glossary now closes on printed page 938. The grammatical index occupies 939–955. All 501 numbered links retain their targets.",
+    "The end marker fell on the first index page in a preliminary proof. Consolidating the remaining duplicate wording left room on the final dictionary page. The final check verifies the exact 96-page span.",
+    "The cross-reference from hīera leads to hiera. Correct the prayer itself in the Unit 15 follow-up."
+  ],
+  "later_work": {
+    "oec-ravz": "Limit the plural rule for ðīestru to its assigned use in Unit 1.",
+    "oec-cg40": "Review English spelling, apostrophes, repeated directions and the placement of the glosses for 42.7 and 43.5.",
+    "oec-pgkm": "Combine repeated usage notes under draw near, each, would have come and would rather.",
+    "oec-n865": "Correct the supplied hiera of Alfred’s prayer at FB 163.5 and align Unit 15 and its dependent records."
+  },
+  "unresolved_material_findings": [],
+  "retained_copy_verification": {
+    "schema_version": 1,
+    "status": "passed",
+    "protected_files": 221,
+    "component_sources": 123,
+    "components": 41,
+    "retained_body_pages_compared": 1411,
+    "volumes": {
+      "learner": {
+        "pdf": "typesetting/full-book/book.pdf",
+        "sha256": "b59fbf33b828d83bd1501f35f502f63a5c70d6a356f1daccc4eee3540cbee2ee",
+        "pages": 967,
+        "front_matter_pages": 12,
+        "index_first_physical": 951
+      },
+      "key": {
+        "pdf": "typesetting/full-book/answer-key.pdf",
+        "sha256": "15f7a08f2ac534bdf48f20f05a9e4dd65e3e6c49fce445eaaf6b0bbca3c0d9a1",
+        "pages": 488,
+        "front_matter_pages": 4,
+        "index_first_physical": null
+      }
+    },
+    "index": {
+      "semantic_sha256": "a31ec855f52b8b5f7b2ec882052fa48bc2ef3fc0e99f10e689f5f7082f9b1300",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 501,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 787,
+      "first_physical_page": 951,
+      "first_printed_page": 939,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20500,
+        "numeric_annotations_checked_one_for_one": 501,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "errors": []
+  }
+}

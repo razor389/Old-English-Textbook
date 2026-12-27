@@ -426,7 +426,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-a7c9e0b9c9f9 -->
 
-**as … as** — Swā + adjective/adverb + swā frames equal degree, as … as: the first swā marks degree and the second introduces the standard. Swā + adjective/adverb + swā frames equal degree, as … as. The first swā marks degree; the second introduces the standard. Comparative the … the uses a separate construction.
+**as … as** — **swā** before the adjective or adverb marks the degree. The second **swā** introduces the standard of comparison. For “the … the” with comparatives use the separate construction in Unit 15.
 
 <!-- entry: EN-2ea802eeb448 -->
 
@@ -434,7 +434,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-5c5273e559fa -->
 
-**as far as** — **ōð** (prep.). as far as; up to.
+**as far as** — **ōð** (prep.) with the accusative of the limit reached.
 
 <!-- entry: EN-f6595ed4e298 -->
 
@@ -458,7 +458,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-c62bc89b2ac2 -->
 
-**as long as** — The whole phrase swā lange swā means as long as and has inasmuch-as force in the assigned biblical context. Lange alone means long. Swā lange swā is the complete supplied phrase as long as; in the assigned biblical context it has inasmuch-as force. Swā lange swā is the complete supplied phrase as long as; in the assigned biblical context it has inasmuch-as force. Lange alone means long.
+**as long as** — **swā lange swā**, supplied in 15.15. Here the phrase means “inasmuch as.” **Lange** by itself means “long.”
 
 <!-- entry: EN-0a41f140d39a -->
 
@@ -608,7 +608,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-e9de08263f4a -->
 
-**ball** — **ðoðor** (n.).  **top** (n.). ball?. Tentative source interpretation; retain the question mark and uncertainty.
+**ball** — **ðoðor** (n.). Also **top** (n.), ball? Cook’s interpretation is uncertain (p. 169, n. 10).
 
 <!-- entry: EN-f4549a19d619 -->
 
@@ -748,7 +748,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-7a12a78600c4 -->
 
-**befall** — **becuman** (v.). come upon; befall. Retain the source's affected participant. **gelimpan** (v.). happen; befall. Supplied preterite subjunctive in might befall us. **geweorðan** (v.). come to pass; befall.
+**befall** — **becuman** (v.). come upon; befall. Retain the source's affected participant. **gelimpan** (v.). Supplied **gelumpe**, “might befall” (pret. subj.). **geweorðan** (v.). come to pass; befall.
 
 <!-- entry: EN-6db7d803e74f -->
 
@@ -792,7 +792,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-30b69f6a31d4 -->
 
-**behold** — **behealdan** (v.). behold; look at. Accusative object seen. behealdan takes accusative objects; distinguish interjection efne behold. **efne** (interj.). behold!. Interjection, distinct from the verb behealdan look at.
+**behold** — **behealdan** (v.). behold; look at. Accusative object seen. behealdan takes accusative objects; distinguish interjection efne behold. **efne** (interj.). behold! Interjection, distinct from the verb behealdan look at.
 
 <!-- entry: EN-c2089f6386f7 -->
 
@@ -1450,7 +1450,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-ddf695370a72 -->
 
-**come about** — **becuman** (v.). occur; come about. Of the calm in the source. **gelimpan** (v.). happen; come about. Supplied preterite source form. happen; come about. **geweorðan** (v.). become; come about. **weorðan** (v.). arise; come about. Intransitive with a nominative subject, including the arising of a calm. come about; result. Supplied resultative expression.
+**come about** — **becuman** (v.). occur; come about. Of the calm in the source. **gelimpan** (v.). happen. Compare supplied **gelamp** and **gelimpð**. **geweorðan** (v.). become; come about. **weorðan** (v.). arise; come about. Intransitive with a nominative subject, including the arising of a calm. come about; result. Supplied resultative expression.
 
 <!-- entry: EN-3e19c42bfe37 -->
 
@@ -1848,7 +1848,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-3026a0ca485e -->
 
-**deny** — **forwiernan** (v.). deny; refuse. Dative person denied, genitive thing denied. Dative person denied, genitive thing denied.
+**deny** — **forwiernan** (v.). Put the person in the dative and the thing denied in the genitive.
 
 <!-- entry: EN-a43ac7b069a3 -->
 
@@ -1912,7 +1912,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-75ca3ca2ece2 -->
 
-**did** — Dōn can replace an action already mentioned, as do/did in a comparison. This substitute verb is distinct from English auxiliary do in questions and negatives.
+**did** — **dyde**, preterite of **dōn** (2 sg. **dydest**, pl. **dydon**). It may also stand for a previous action. For the helping verb in questions and negatives see **do**.
 
 <!-- entry: EN-e2172d9e3a41 -->
 
@@ -1996,11 +1996,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-ac0b52a2ae6e -->
 
-**do** — **āwyrcean** (v.). do; deserve. In the source, deserving through one's conduct; retain the complete local frame. Lexical dōn means do/perform. English auxiliary do/does/did in questions or negatives has no matching dōn: inflect the lexical verb and use the taught question order or ne. **dōn** (v.). do for; do to. Dative beneficiary/affected person; thing done is accusative when expressed. dōn can replace the action already mentioned in a comparison; distinguish modern English dummy do. Dōn can replace an action already mentioned, as do/did in a comparison. This substitute verb is distinct from English auxiliary do in questions and negatives. **gedōn** (v.). do; make. Supplied passive fulfilment formula. do; perform. No dummy dōn: inflect the lexical verb, with ne for negation and the taught question order. Lexical do/perform and substitute dōn are separate.
+**do** — **dōn** (v.), do, perform. Put the thing done in the accusative and the person for whom it is done in the dative. **Dōn** may also stand for a previous action. In questions and negatives omit the helping verb do, does or did and inflect the main verb. Use question order or **ne** as required. **gedōn** (v.), do, make, perform, also in the supplied passive expression of fulfilment. **āwyrcean** (v.), do, deserve by one’s conduct in the passage.
 
 <!-- entry: EN-961eb4369973 -->
 
-**does** — No dummy dōn: inflect the lexical verb, with ne for negation and the taught question order. Lexical do/perform and substitute dōn are separate.
+**does** — **dēð**, third singular of **dōn**, “do, perform.” For the helping verb in questions and negatives see **do**.
 
 <!-- entry: EN-9bd963811558 -->
 
@@ -2130,7 +2130,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-fbb2f75a1f38 -->
 
-**East Anglians** — **Eastęngle** (proper name).
+**East Anglians** — **Ēastęngle** (pl.). The genitive plural **Ēastęngla** is supplied in 22.2.
 
 <!-- entry: EN-e57bd924047e -->
 
@@ -2962,7 +2962,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-4cd0e21a9a07 -->
 
-**go** — **faran** (v.). go; travel. **gān** (v.). go; walk. Supplied imperative gang. **gangan** (v.). go; enter. Supplied circumstantial participial phrase.
+**go** — **gān** (v.), go, walk. Preterite **ēode**, pl. **ēodon**. The imperative **gang** is supplied in Unit 13. **faran** (v.), go, travel. **gangan** (v.), go, enter, in the supplied participial phrase.
 
 <!-- entry: EN-73bf638c0d52 -->
 
@@ -3184,7 +3184,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-9ecfb3a042a2 -->
 
-**happen** — **gelimpan** (v.). happen; befall. Supplied preterite subjunctive in might befall us. happen; come about. Supplied preterite source form. happen; come about.
+**happen** — **gelimpan** (v.). happen, come about, befall. The passages supply **gelumpe** (pret. subj.), **gelamp** (pret. sg.) and **gelimpð** (pres. 3 sg.).
 
 <!-- entry: EN-489f719cadf9 -->
 
@@ -3260,7 +3260,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-83be58df8d5e -->
 
-**have not** — **nabban** (v.).
+**have not** — **nabban**, the negative of **habban**. See Unit 15.
 
 <!-- entry: EN-6b6bc164ebf3 -->
 
@@ -3276,7 +3276,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-372f7e2fd2d0 -->
 
-**he** — Hē is masculine singular nominative. Third-person pronouns follow the grammatical gender of their referent. Grammatical gender and antecedent determine reference; it may be represented by masculine/feminine forms for a gendered inanimate noun.
+**he** — **hē**, masculine nominative singular. A pronoun usually follows the gender of the antecedent. For a person natural gender may prevail. See Unit 2 §1.
 
 <!-- entry: EN-9f2e6d33a371 -->
 
@@ -3356,7 +3356,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-354cbfc81426 -->
 
-**her** — Hīe is feminine singular accusative; hiere is dative or genitive. Possessive hiere remains invariant before the possessed noun. **hē** (personal pron.). his; her; its; their. Invariant genitive possessors, unlike agreeing possessive adjectives. Invariant personal genitive possessor; distinguish the same surface used as a governed personal case. Grammatical gender and antecedent determine reference; it may be represented by masculine/feminine forms for a gendered inanimate noun.
+**her** — **hīe** (acc.), **hiere** (dat. or gen.), feminine singular. As a possessor **hiere** remains unchanged whatever the case or number of the noun that follows. See Unit 2 §1.
 
 <!-- entry: EN-25852c87d6e4 -->
 
@@ -3368,7 +3368,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-ced636336aac -->
 
-**herself** — An ordinary reflexive uses the personal pronoun in the case governed by its verb or preposition. Agreeing self adds the taught emphasis; English -self does not automatically require a separate self. Ordinary reflexive personal pronouns take the governed case; agreeing self adds the taught emphasis. English -self does not automatically require self.
+**herself** — For a reflexive object use **hīe** (acc.) or **hiere** (dat.) in the case required by the verb or preposition. For emphasis add **self** in agreement with the word emphasized.
 
 <!-- entry: EN-84fb63f1f694 -->
 
@@ -3424,11 +3424,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-5a7cf4ac1380 -->
 
-**him** — Hine is masculine singular accusative; him is masculine/neuter singular dative. Choose the governed case. Grammatical gender and antecedent determine reference; it may be represented by masculine/feminine forms for a gendered inanimate noun.
+**him** — **hine** (acc.), **him** (dat.), masculine singular. The verb or preposition determines the case. See Unit 2 §1.
 
 <!-- entry: EN-442c621dafad -->
 
-**himself** — An ordinary reflexive uses the personal pronoun in the case governed by its verb or preposition. Agreeing self adds the taught emphasis; English -self does not automatically require a separate self. Ordinary reflexive personal pronouns take the governed case; agreeing self adds the taught emphasis. English -self does not automatically require self.
+**himself** — For a reflexive object use **hine** (acc.) or **him** (dat.) in the case required by the verb or preposition. For emphasis add **self** in agreement with the word emphasized.
 
 <!-- entry: EN-bf90ace460be -->
 
@@ -3436,7 +3436,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-73c9c98668a3 -->
 
-**his** — **hē** (personal pron.). his; her; its; their. Invariant genitive possessors, unlike agreeing possessive adjectives. Invariant personal genitive possessor; distinguish the same surface used as a governed personal case.
+**his** — **his**, genitive singular of hē. Compare **his fugol**, his bird, and **his fugles**, of his bird. The genitive of the possessor stays the same. See Unit 2 §1.
 
 <!-- entry: EN-2d4cf9a044ee -->
 
@@ -3540,7 +3540,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-8044aae1f868 -->
 
-**how** — **hū** (adv.). how?.
+**how** — **hū** (adv.). how?
 
 <!-- entry: EN-2bc0ec0568c0 -->
 
@@ -3594,7 +3594,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-a83dd0ccbffe -->
 
-**I** — Ic is the nominative singular subject I. The governed object form me is mē in both dative and accusative. Select case from the verb/preposition and preserve dual versus plural; dual subjects use plural verb forms.
+**I** — **ic**, nominative singular. The corresponding object form is **mē** (dat. or acc.).
 
 <!-- entry: EN-4cb0b250c625 -->
 
@@ -3662,7 +3662,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-3a246a150186 -->
 
-**inasmuch as** — Swā lange swā is the complete supplied phrase as long as; in the assigned biblical context it has inasmuch-as force. Swā lange swā is the complete supplied phrase as long as; in the assigned biblical context it has inasmuch-as force. Lange alone means long.
+**inasmuch as** — **swā lange swā** in 15.15, literally “as long as.” Both occurrences of **swā** belong to the supplied expression.
 
 <!-- entry: EN-18fafc8ea073 -->
 
@@ -3902,7 +3902,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-a913a5ba345a -->
 
-**Israelites** — **Israela** (proper name). Supplied genitive plural name form.
+**Israelites** — **Israela**, “of the Israelites” (gen. pl., supplied). Cook also prints **Isræla**.
 
 <!-- entry: EN-83217cafe52b -->
 
@@ -3910,7 +3910,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-2ad8a7049d7c -->
 
-**it** — Hit is neuter singular nominative/accusative; dative is him and genitive his. An inanimate referent of masculine or feminine grammatical gender takes the corresponding gendered pronoun instead. Grammatical gender and antecedent determine reference; it may be represented by masculine/feminine forms for a gendered inanimate noun.
+**it** — Use the gender of the noun referred to. In the order nominative, accusative, dative, genitive the forms are masculine **hē, hine, him, his**, neuter **hit, hit, him, his**, feminine **hēo, hīe, hiere, hiere**. See Unit 2 §1.
 
 <!-- entry: EN-0bdab217ab98 -->
 
@@ -3918,7 +3918,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-ea103d6cb5c3 -->
 
-**its** — **hē** (personal pron.). his; her; its; their. Invariant genitive possessors, unlike agreeing possessive adjectives. Invariant personal genitive possessor; distinguish the same surface used as a governed personal case.
+**its** — **his** for a masculine or neuter possessor, **hiere** for a feminine one. The gender of the thing possessed makes no difference. See Unit 2 §1.
 
 <!-- entry: EN-5a41ac42ee7e -->
 
@@ -4244,7 +4244,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-c591434a8795 -->
 
-**lift up** — **ūp-ā-hębban** (v.). Supplied source form. Supplied first-plural preterite. Accusative people raised; the prefixed verb supplies up.
+**lift up** — **ūp-ā-hębban** (v.). lift up, raise. The person raised stands in the accusative. The readings supply **ūpāhōf** (3 sg.) and **ūpāhōfon** (1 pl.).
 
 <!-- entry: EN-99a7026172d4 -->
 
@@ -4486,7 +4486,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-2744ccd10c75 -->
 
-**me** — Mē is first-person singular dative or accusative me; choose its case from the verb or preposition. Select case from the verb/preposition and preserve dual versus plural; dual subjects use plural verb forms.
+**me** — **mē**, dative or accusative singular. The verb or preposition determines the case.
 
 <!-- entry: EN-aec6c3d03f01 -->
 
@@ -4570,7 +4570,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-3fd30542fe3f -->
 
-**mine** — **mīn** (possessive adjective). my; mine. Mīn my/mine: one first-person possessor; the possessive agrees with the possessed noun.
+**mine** — **mīn**, for one possessor. The possessive adjective agrees with the noun in gender, number and case. See Unit 3 §6.
 
 <!-- entry: EN-69a42ae42074 -->
 
@@ -4714,11 +4714,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-038468518ad8 -->
 
-**my** — **mīn** (possessive adjective). my; mine. Mīn my/mine: one first-person possessor; the possessive agrees with the possessed noun.
+**my** — **mīn**, for one possessor. The possessive adjective agrees with the noun in gender, number and case. See Unit 3 §6.
 
 <!-- entry: EN-e06e309b66b3 -->
 
-**myself** — An ordinary reflexive uses the personal pronoun in the case governed by its verb or preposition. Agreeing self adds the taught emphasis; English -self does not automatically require a separate self. Ordinary reflexive personal pronouns take the governed case; agreeing self adds the taught emphasis. English -self does not automatically require self.
+**myself** — For a reflexive object use **mē** in the case required by the verb or preposition. For emphasis add **self** in agreement with the word emphasized.
 
 ### N
 
@@ -4768,7 +4768,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-be8dff00b0d4 -->
 
-**need** — **beðurfan** (v.). need; require. Genitive thing needed. Genitive thing needed; a relative particle may represent that governed relation. **ðearf** (n.). benefit; good; need. Source contextual nouns; retain the local expression.
+**need** — **beðurfan** (v.). The thing needed stands in the genitive. A relative particle may represent it. **ðearf** (n.). benefit, good, need. Keep the sense of the passage.
 
 <!-- entry: EN-09881f6ed933 -->
 
@@ -4908,7 +4908,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-6ff9caa002c5 -->
 
-**not have** — **nāgan** (v.). not have; not possess. Negative possessive verb in its supplied forms.
+**not have** — **nabban**, the negative of **habban**. See Unit 15. For “not possess” see also **nāgan**. The form **nāh** is supplied in 20.4.
 
 <!-- entry: EN-1785cfc3bc6a -->
 
@@ -4920,7 +4920,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-55a6fe831d86 -->
 
-**not possess** — **nāgan** (v.). not have; not possess. Negative possessive verb in its supplied forms.
+**not possess** — **nāgan**, negative of **āgan**. The third singular **nāh** is supplied in 20.4.
 
 <!-- entry: EN-df19064d9667 -->
 
@@ -4942,7 +4942,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-c4694f2e93d5 -->
 
-**O** — **ēalā** (interj.). O!. Interjection in address, exclamation or wish.
+**O** — **ēalā** (interj.). O! Interjection in address, exclamation or wish.
 
 <!-- entry: EN-c044f5159556 -->
 
@@ -4954,7 +4954,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-d3a4871f6478 -->
 
-**obey** — **gehīersumian** (v.). serve; obey. Supplied source form and government. **hīeran** (v.). Dative person obeyed. Dative person obeyed; distinct from hearing a sound/object.
+**obey** — **gehīersumian** (v.). The form and construction are supplied. **hīeran** (v.) takes the dative of the person obeyed. Compare the accusative of a sound heard.
 
 <!-- entry: EN-74e892c91130 -->
 
@@ -5018,7 +5018,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-238198f53fd6 -->
 
-**of me** — Mīn is the first-person singular personal genitive, of me. Do not add the preposition of; attributive my is a separately taught agreeing possessive.
+**of me** — **mīn**, personal genitive singular of **ic**. For the agreeing adjective see **my**.
 
 <!-- entry: EN-32ebaaec5491 -->
 
@@ -5034,15 +5034,15 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-49b6dbfad70d -->
 
-**of us** — Uncer is the personal genitive of us two; ūre is plural of us. Do not add the preposition of; attributive our uses separately taught agreeing possessives.
+**of us** — **ūre**, personal genitive plural. For two use **uncer**. The genitive alone expresses “of.” See **our** for the agreeing forms.
 
 <!-- entry: EN-edf37098b19a -->
 
-**of us two** — **ic** (personal pron.). Personal genitive dual after a selection word.
+**of us two** — **uncer**, genitive dual of **ic**. Use after a word of selection, as in 31.13. For the agreeing adjective see **our**.
 
 <!-- entry: EN-6132a943e995 -->
 
-**of what sort** — **hūlic** (interrogative adjective). of what sort?.
+**of what sort** — **hūlic** (interrogative adjective). of what sort?
 
 <!-- entry: EN-10b98badde98 -->
 
@@ -5050,7 +5050,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-71f74e191872 -->
 
-**of you** — Personal genitive ðīn refers to one addressee, incer to two, ēower to plural addressees. English of is expressed by the genitive, not an added preposition; attributive your is separately taught.
+**of you** — **ðīn** (sg.), **incer** (dual), **ēower** (pl.). The personal genitive alone expresses “of.” Compare the adjectives under **your**.
 
 <!-- entry: EN-ab7902bcbd91 -->
 
@@ -5102,7 +5102,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-a590b1b27cd4 -->
 
-**one of** — The supplied partitive expression combines the required word for one with of + dative whole. Of alone means of/from, not one of.
+**one of** — With the supplied **of** put the whole group in the dative. Compare **ān of ðissum lǣstum bebodum**, “one of these least commandments.” For the personal genitive in 31.13 see **of us two**.
 
 <!-- entry: EN-88ac160948be -->
 
@@ -5202,15 +5202,15 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-a6556e4852e2 -->
 
-**our** — **uncer** (possessive adjective). our; ours. Two possessors; agreeing possessive. **ūre** (possessive adjective). our; ours. Plural possessors; agreeing possessive. **uncer** (possessive adjective), **ūre** (possessive adjective). Uncer means belonging to us two; ūre belonging to us in the plural. The possessive agrees with the possessed noun.
+**our** — **uncer** for two possessors, **ūre** for the plural. Compare **uncer weorc**, “our work” (belonging to us two). The possessive adjective agrees with the noun in gender, number and case. See Unit 3 §6.
 
 <!-- entry: EN-ae0bec9e9d33 -->
 
-**ours** — **uncer** (possessive adjective). our; ours. Two possessors; agreeing possessive. **ūre** (possessive adjective). our; ours. Plural possessors; agreeing possessive. **uncer** (possessive adjective), **ūre** (possessive adjective). Uncer means belonging to us two; ūre belonging to us in the plural. The possessive agrees with the possessed noun.
+**ours** — **uncer** for two possessors, **ūre** for the plural. Compare **uncer weorc**, “our work” (belonging to us two). The possessive adjective agrees with the noun in gender, number and case. See Unit 3 §6.
 
 <!-- entry: EN-591e97a713a2 -->
 
-**ourselves** — An ordinary reflexive uses the personal pronoun in the case governed by its verb or preposition. Agreeing self adds the taught emphasis; English -self does not automatically require a separate self. Ordinary reflexive personal pronouns take the governed case; agreeing self adds the taught emphasis. English -self does not automatically require self.
+**ourselves** — For a reflexive object use **ūs** (pl.) or **unc** (dual) in the case required by the verb or preposition. For emphasis add **self** in agreement with the word emphasized.
 
 <!-- entry: EN-762069bc07a6 -->
 
@@ -5764,7 +5764,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-e49b5c7a9e73 -->
 
-**raise** — **āhębban** (v.). raise; lift. **hębban** (v.). raise; lift. **ūp-ā-hębban** (v.). lift up. Supplied source form. lift up. Supplied first-plural preterite. raise; exalt. Accusative people raised; the prefixed verb supplies up.
+**raise** — **āhębban** (v.), **hębban** (v.). raise, lift. **ūp-ā-hębban** (v.). lift up, raise, exalt. The person raised stands in the accusative. The readings supply **ūpāhōf** (3 sg.) and **ūpāhōfon** (1 pl.).
 
 <!-- entry: EN-d1ffaf0265bb -->
 
@@ -5828,7 +5828,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-5fde095c479b -->
 
-**refuse** — **forwiernan** (v.). deny; refuse. Dative person denied, genitive thing denied. Dative person denied, genitive thing denied. **willan** (v.). be unwilling; refuse. With ne or a licensed negative contraction; followed by plain infinitive.
+**refuse** — **forwiernan** (v.). Put the person in the dative and the thing denied in the genitive. **willan** with ne or a contracted negative and a plain infinitive means “be unwilling to.”
 
 <!-- entry: EN-b4176d3821b1 -->
 
@@ -5916,7 +5916,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-c4d0cf241a1b -->
 
-**require** — **beðurfan** (v.). need; require. Genitive thing needed. Genitive thing needed; a relative particle may represent that governed relation.
+**require** — **beðurfan** (v.). The thing needed stands in the genitive. A relative particle may represent it.
 
 <!-- entry: EN-08a44cbced32 -->
 
@@ -6076,7 +6076,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-8d496ae10dd2 -->
 
-**rule over** — **gīeman** (v.). Genitive of what is ruled; no additional over preposition. gīeman governs genitive of what is ruled; English over supplies no additional preposition.
+**rule over** — **gīeman** (v.). Use the genitive of what is ruled. Omit the English preposition.
 
 <!-- entry: EN-b2eb0fa2b016 -->
 
@@ -6346,7 +6346,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-2cda85e504e1 -->
 
-**she** — Hēo is feminine singular nominative. Third-person pronouns follow the grammatical gender of their referent. Grammatical gender and antecedent determine reference; it may be represented by masculine/feminine forms for a gendered inanimate noun.
+**she** — **hēo**, feminine nominative singular. A pronoun usually follows the gender of the antecedent. For a person natural gender may prevail. See Unit 2 §1.
 
 <!-- entry: EN-cecad425e080 -->
 
@@ -7092,7 +7092,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-75a8dadc8969 -->
 
-**thee** — Ðē is singular dative or accusative thee/you; the governed case follows the verb or preposition. Singular ðū, dual git and plural gē systems; thou/thee mark singular, ye plural. Unspecified you allows appropriate choices unless the task specifies number.
+**thee** — **ðē**, dative or accusative singular. The subject form is **ðū**.
 
 <!-- entry: EN-6b0666a163c8 -->
 
@@ -7116,7 +7116,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-fd963e4fd459 -->
 
-**their** — **hē** (personal pron.). his; her; its; their. Invariant genitive possessors, unlike agreeing possessive adjectives. Source genitive possessor. Invariant personal genitive possessor; distinguish the same surface used as a governed personal case.
+**their** — **hiera**, genitive plural of hē, for all genders. The form remains the same whether one thing or several are possessed. See Unit 2 §1.
 
 <!-- entry: EN-cb71315400de -->
 
@@ -7132,7 +7132,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-c9a8dc336964 -->
 
-**them** — Hīe is plural accusative; him is plural dative. These plural forms serve all genders. Grammatical gender and antecedent determine reference; it may be represented by masculine/feminine forms for a gendered inanimate noun.
+**them** — **hīe** (acc.), **him** (dat.), plural for all genders. Select the case required by the verb or preposition. See Unit 2 §1.
 
 <!-- entry: EN-6c4357a343ab -->
 
@@ -7144,7 +7144,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-42ea40f608ce -->
 
-**themselves** — An ordinary reflexive uses the personal pronoun in the case governed by its verb or preposition. Agreeing self adds the taught emphasis; English -self does not automatically require a separate self. Ordinary reflexive personal pronouns take the governed case; agreeing self adds the taught emphasis. English -self does not automatically require self.
+**themselves** — For a reflexive object use **hīe** (acc.) or **him** (dat.) in the case required by the verb or preposition. For emphasis add **self** in agreement with the word emphasized.
 
 <!-- entry: EN-21af6f1260f9 -->
 
@@ -7228,11 +7228,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-151e58a83130 -->
 
-**they** — Hīe is plural nominative they for all genders. The plural dative is him, accusative hīe, genitive hiera. Grammatical gender and antecedent determine reference; it may be represented by masculine/feminine forms for a gendered inanimate noun.
+**they** — **hīe**, nominative plural for all genders. The other plural forms are **hīe** (acc.), **him** (dat.) and **hiera** (gen.). See Unit 2 §1.
 
 <!-- entry: EN-38bc7205e892 -->
 
-**thine** — **ðīn** (possessive adjective). your; yours. One possessor; agrees with the possessed noun. ðīn identifies one possessor and agrees with the possessed noun. ēower and incer mark plural and dual possessors separately.
+**thine** — **ðīn**, for one addressee. This possessive adjective agrees with the noun in gender, number and case. Compare **incer** (dual) and **ēower** (pl.). See Unit 3 §6.
 
 <!-- entry: EN-5de94d691ae3 -->
 
@@ -7276,7 +7276,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-f69c374d0b52 -->
 
-**thou** — Ðū is the singular nominative subject thou/you. Singular ðū, dual git and plural gē systems; thou/thee mark singular, ye plural. Unspecified you allows appropriate choices unless the task specifies number.
+**thou** — **ðū**, nominative singular. Compare **ðē** (dat. or acc.).
 
 <!-- entry: EN-a9bbc0222075 -->
 
@@ -7336,7 +7336,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-8bee59f51154 -->
 
-**thy** — **ðīn** (possessive adjective). your; yours. One possessor; agrees with the possessed noun. ðīn identifies one possessor and agrees with the possessed noun. ēower and incer mark plural and dual possessors separately.
+**thy** — **ðīn**, for one addressee. This possessive adjective agrees with the noun in gender, number and case. Compare **incer** (dual) and **ēower** (pl.). See Unit 3 §6.
 
 <!-- entry: EN-6f595eba3f46 -->
 
@@ -7360,7 +7360,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-e0f4f767ac88 -->
 
-**today** — **tō-dæg** (adv.).  **tōdæg** (adv.).  **tō-dæg** (adv.), **tōdæg** (adv.). Tō-dæg and tōdæg are the retained source/course spellings of today.
+**today** — **tō-dæg** (adv.). The spelling **tōdæg** is supplied in Unit 17.
 
 <!-- entry: EN-c65f5cf7d423 -->
 
@@ -7634,7 +7634,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-2e3200de84b9 -->
 
-**until** — **oð-ðæt** (conj.). Also ōð-ðæt. Oð-ðæt introduces until; an anticipated endpoint takes the taught subjunctive construction. **ōð** (prep.). up to; until. With accusative.
+**until** — **ōð** (prep.) with the accusative. Before a clause use **oð-ðæt**, also **ōð-ðæt**. An anticipated event takes the subjunctive. See 33.2.
 
 <!-- entry: EN-dd6934703813 -->
 
@@ -7650,11 +7650,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-9c8dade5f4eb -->
 
-**up to** — **ōð** (prep.). as far as, until. With accusative.
+**up to** — **ōð** (prep.) with the accusative of a limit in space or time.
 
 <!-- entry: EN-79adb2a2fce5 -->
 
-**us** — Ūs is first-person plural dative or accusative us; unc is the explicitly dual us two. Select case from the verb/preposition and preserve dual versus plural; dual subjects use plural verb forms.
+**us** — **ūs** (pl.), **unc** (us two). Either may be dative or accusative.
 
 <!-- entry: EN-a62ed7b95a2f -->
 
@@ -7662,7 +7662,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-1668c958886b -->
 
-**us two** — Unc is first-person dual dative or accusative us two. Select case from the verb/preposition and preserve dual versus plural; dual subjects use plural verb forms.
+**us two** — **unc**, dative or accusative dual. Compare **wit**, we two, and **uncer**, of us two.
 
 <!-- entry: EN-41ab9c7887e3 -->
 
@@ -7762,7 +7762,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-a20eab33b7b8 -->
 
-**want to** — **willan** (v.). wish; want to. willan + plain infinitive denotes volition; intention does not assert the action occurred.
+**want to** — **willan** with a plain infinitive expresses intention. The preterite is **wolde** (Unit 6).
 
 <!-- entry: EN-637f8041e292 -->
 
@@ -7806,7 +7806,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-dc7c811b9561 -->
 
-**we** — Wē is nominative plural we; wit is the explicitly dual we two. Both take a plural verb form. Select case from the verb/preposition and preserve dual versus plural; dual subjects use plural verb forms.
+**we** — **wē** (pl.), **wit** (we two). Both are nominative and take a plural verb.
 
 <!-- entry: EN-739bf484f7f1 -->
 
@@ -7842,7 +7842,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-bd7e83102fa3 -->
 
-**went** — **węndan** (v.). Supplied preterite węnde in the pronunciation contrast.
+**went** — **ēode**, preterite of **gān** (2 sg. **ēodest**, pl. **ēodon**). See Unit 6 and **go**. In the pronunciation exercise **węnde** is supplied from **węndan**.
 
 <!-- entry: EN-910adfb42464 -->
 
@@ -7854,7 +7854,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-d72515354241 -->
 
-**we two** — Wit is nominative dual we two and takes a plural verb form. Select case from the verb/preposition and preserve dual versus plural; dual subjects use plural verb forms.
+**we two** — **wit**, nominative dual. Use a plural verb. For the object form see **us two**.
 
 <!-- entry: EN-a5d2ae286d0d -->
 
@@ -7862,7 +7862,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-749ab2c0d06c -->
 
-**what** — **hwā, hwæt** (interrogative/indefinite pron.). who? what?. Case follows role/government; distinguish personal and neuter reference. Inflect the interrogative by its role/government; dependent questions and relatives are separate constructions. **se, sēo, ðæt** (article; demonstrative; relative pron.). what; that which. **ðæt-ðæt** (pron.). that which; what.
+**what** — **hwā, hwæt** (interrogative/indefinite pron.). who? what? Case follows role/government; distinguish personal and neuter reference. Inflect the interrogative by its role/government; dependent questions and relatives are separate constructions. **se, sēo, ðæt** (article; demonstrative; relative pron.). what; that which. **ðæt-ðæt** (pron.). that which; what.
 
 <!-- entry: EN-85738f8f9a7f -->
 
@@ -7886,7 +7886,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-15eaa75240ae -->
 
-**when** — **hwonne** (adv.). when?. Direct interrogative. **mid-ðȳ** (conj.). when; while. **ðā** (conj.). when; factual past time. **ðonne** (conj.). when; recurring or future time. **ðā** (conj.), **ðonne** (conj.), **hwonne** (adv.). Ðā introduces factual past when; ðonne recurring/future when; hwonne asks when? Clause mood follows the particular temporal construction.
+**when** — **hwonne** (adv.). when? Direct interrogative. **mid-ðȳ** (conj.). when; while. **ðā** (conj.). when; factual past time. **ðonne** (conj.). when; recurring or future time. **ðā** (conj.), **ðonne** (conj.), **hwonne** (adv.). Ðā introduces factual past when; ðonne recurring/future when; hwonne asks when? Clause mood follows the particular temporal construction.
 
 <!-- entry: EN-f109f448a636 -->
 
@@ -7918,11 +7918,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-e2ea58270feb -->
 
-**which of two** — **hwæðer** (interrogative pronoun/adjective). which of two?. Interrogative hwæðer asks which of two; its case follows its role.
+**which of two** — **hwæðer** (interrogative pronoun/adjective). which of two? Interrogative hwæðer asks which of two; its case follows its role.
 
 <!-- entry: EN-6df6f45a829d -->
 
-**which? of what kind** — **hwilc** (interrogative/indefinite adj. or pron.). which? of what kind?.
+**which? of what kind** — **hwilc** (interrogative/indefinite adj. or pron.). which? of what kind?
 
 <!-- entry: EN-e95a86283f61 -->
 
@@ -7942,7 +7942,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-6ed0337140bd -->
 
-**who** — **hwā, hwæt** (interrogative/indefinite pron.). who? what?. Case follows role/government; distinguish personal and neuter reference. Inflect the interrogative by its role/government; dependent questions and relatives are separate constructions. **se, sēo, ðæt** (article; demonstrative; relative pron.). who; which; that. Inflected relative; case follows its clause role. **ðe** (relative particle; clause marker). that; which; who. **ðe** (relative particle; clause marker), **se, sēo, ðæt** (article; demonstrative; relative pron.). Relative ðe is invariant; the inflected relative/demonstrative se takes the form required by its role in the relative clause. The antecedent’s case does not automatically determine that form.
+**who** — **hwā, hwæt** (interrogative/indefinite pron.). who? what? Case follows role/government; distinguish personal and neuter reference. Inflect the interrogative by its role/government; dependent questions and relatives are separate constructions. **se, sēo, ðæt** (article; demonstrative; relative pron.). who; which; that. Inflected relative; case follows its clause role. **ðe** (relative particle; clause marker). that; which; who. **ðe** (relative particle; clause marker), **se, sēo, ðæt** (article; demonstrative; relative pron.). Relative ðe is invariant; the inflected relative/demonstrative se takes the form required by its role in the relative clause. The antecedent’s case does not automatically determine that form.
 
 <!-- entry: EN-bb5d54010a1c -->
 
@@ -7958,7 +7958,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-8e5efdde68f0 -->
 
-**whom** — **hwā, hwæt** (interrogative/indefinite pron.). who? what?. Case follows role/government; distinguish personal and neuter reference. Inflect the interrogative by its role/government; dependent questions and relatives are separate constructions. **se, sēo, ðæt** (article; demonstrative; relative pron.). who; which; that. Inflected relative; case follows its clause role.
+**whom** — **hwā, hwæt** (interrogative/indefinite pron.). who? what? Case follows role/government; distinguish personal and neuter reference. Inflect the interrogative by its role/government; dependent questions and relatives are separate constructions. **se, sēo, ðæt** (article; demonstrative; relative pron.). who; which; that. Inflected relative; case follows its clause role.
 
 <!-- entry: EN-ef2491e161d9 -->
 
@@ -7966,7 +7966,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-55efa0938f9f -->
 
-**whose** — **hwā, hwæt** (interrogative/indefinite pron.). who? what?. Case follows role/government; distinguish personal and neuter reference. Inflect the interrogative by its role/government; dependent questions and relatives are separate constructions. **se, sēo, ðæt** (article; demonstrative; relative pron.). who; which; that. Inflected relative; case follows its clause role.
+**whose** — **hwā, hwæt** (interrogative/indefinite pron.). who? what? Case follows role/government; distinguish personal and neuter reference. Inflect the interrogative by its role/government; dependent questions and relatives are separate constructions. **se, sēo, ðæt** (article; demonstrative; relative pron.). who; which; that. Inflected relative; case follows its clause role.
 
 <!-- entry: EN-1bc7b8448b60 -->
 
@@ -7974,7 +7974,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-2be23c585f15 -->
 
-**why** — **for** (prep.). why; for what reason. In for hwȳ or for hwon. **hwā, hwæt** (interrogative/indefinite pron.). what reason. Instrumental hwon in the supplied why expressions. **hwȳ** (adv.). why?. Tō hwon is the whole expression why/for what purpose.
+**why** — **for** (prep.). why; for what reason. In for hwȳ or for hwon. **hwā, hwæt** (interrogative/indefinite pron.). what reason. Instrumental hwon in the supplied why expressions. **hwȳ** (adv.). why? Tō hwon is the whole expression why/for what purpose.
 
 <!-- entry: EN-0abaa40b1043 -->
 
@@ -8162,7 +8162,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-c6323a211701 -->
 
-**would** — Select intention, obligation, reported prospect or counterfactual context; English spelling alone does not determine tense, mood or an OE modal.
+**would** — **wolde** (from **willan**) may express past intention. For obligation compare **sculan**. In reported speech or a condition consider the time and mood of the whole clause.
 
 <!-- entry: EN-28079837d00b -->
 
@@ -8204,7 +8204,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-ee425df98582 -->
 
-**ye** — Gē is plural nominative ye/you; dative/accusative plural is ēow. Singular ðū, dual git and plural gē systems; thou/thee mark singular, ye plural. Unspecified you allows appropriate choices unless the task specifies number.
+**ye** — **gē**, nominative plural. Compare **ēow** (dat. or acc.).
 
 <!-- entry: EN-4cb4ea25583c -->
 
@@ -8224,7 +8224,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-bb0347a468d9 -->
 
-**you** — Singular: nominative ðū, dative/accusative ðē; dual: nominative git, dative/accusative inc; plural: nominative gē, dative/accusative ēow. Dual subjects take plural verb forms. Singular ðū, dual git and plural gē systems; thou/thee mark singular, ye plural. Unspecified you allows appropriate choices unless the task specifies number.
+**you** — Singular **ðū**, dual **git**, plural **gē** are nominatives. The corresponding dative and accusative forms are **ðē, inc, ēow**. A dual subject takes a plural verb. Observe the number indicated by thou, thee or ye.
 
 <!-- entry: EN-dbba921ce205 -->
 
@@ -8244,19 +8244,19 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-4d040d3f6466 -->
 
-**your** — **ēower** (possessive adjective). your; yours. Plural possessors; inflection agrees with the possessed noun. **incer** (possessive adjective). your; yours. Two possessors; agreeing possessive. **ðīn** (possessive adjective). your; yours. One possessor; agrees with the possessed noun. ðīn identifies one possessor and agrees with the possessed noun. ēower and incer mark plural and dual possessors separately. **ðīn** (possessive adjective), **incer** (possessive adjective), **ēower** (possessive adjective). Ðīn is for one second-person possessor, incer for two, ēower for plural possessors. The possessive agrees with the possessed noun.
+**your** — **ðīn** for one addressee, **incer** for two, **ēower** for the plural. The possessive adjective agrees with the noun in gender, number and case. See Unit 3 §6.
 
 <!-- entry: EN-5eb2da9c26b6 -->
 
-**yours** — **ēower** (possessive adjective). your; yours. Plural possessors; inflection agrees with the possessed noun. **incer** (possessive adjective). your; yours. Two possessors; agreeing possessive. **ðīn** (possessive adjective). your; yours. One possessor; agrees with the possessed noun. ðīn identifies one possessor and agrees with the possessed noun. ēower and incer mark plural and dual possessors separately. **ðīn** (possessive adjective), **incer** (possessive adjective), **ēower** (possessive adjective). Ðīn is for one second-person possessor, incer for two, ēower for plural possessors. The possessive agrees with the possessed noun.
+**yours** — **ðīn** for one addressee, **incer** for two, **ēower** for the plural. The possessive adjective agrees with the noun in gender, number and case. See Unit 3 §6.
 
 <!-- entry: EN-d00d825bba6b -->
 
-**yourself** — An ordinary reflexive uses the personal pronoun in the case governed by its verb or preposition. Agreeing self adds the taught emphasis; English -self does not automatically require a separate self. Ordinary reflexive personal pronouns take the governed case; agreeing self adds the taught emphasis. English -self does not automatically require self.
+**yourself** — For a reflexive object use **ðē** in the case required by the verb or preposition. For emphasis add **self** in agreement with the word emphasized.
 
 <!-- entry: EN-c18696709825 -->
 
-**yourselves** — An ordinary reflexive uses the personal pronoun in the case governed by its verb or preposition. Agreeing self adds the taught emphasis; English -self does not automatically require a separate self. Ordinary reflexive personal pronouns take the governed case; agreeing self adds the taught emphasis. English -self does not automatically require self.
+**yourselves** — For a reflexive object use **ēow** (pl.) or **inc** (dual) in the case required by the verb or preposition. For emphasis add **self** in agreement with the word emphasized.
 
 <!-- entry: EN-b5bdafe95dec -->
 

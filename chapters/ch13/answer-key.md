@@ -352,9 +352,9 @@ The brothers are subject of **cwǣdon**. Speaking for themselves, they use **wē
 
 **Prompt:** Etheldred was (om. the) daughter of the king of the East Anglians.
 
-**Model:** Æðelðrȳð wæs Eastęngla cyninges dohtor.
+**Model:** Æðelðrȳð wæs Ēastęngla cyninges dohtor.
 
-**Explanation:** The supplied nominative name is **Æðelðrȳð**. The nested genitives mean “daughter [of the king [of the East Anglians]]”: **Eastęngla** depends on **cyninges**, and that king phrase depends on predicate **dohtor**. Cook expressly omits the article before “daughter”. Preserve the selected short **o** of **dohtor**; no inflection of the supplied name is tested.
+**Explanation:** Whose daughter? **Cyninges**, “the king’s.” King of whom? **Ēastęngla**, “of the East Anglians.” The first genitive in the sentence thus depends on the second. **Dohtor** is nominative, with short **o**. Omit the article as directed.
 
 **22.3.**
 

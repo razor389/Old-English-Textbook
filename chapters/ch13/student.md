@@ -1847,7 +1847,7 @@ Etheldred was (om. the) daughter of the king of the East Anglians.
 
 <!-- support: U13-COOK-HELP-NAMES -->
 
-**Supplied help.** Supply Æðelðrȳð as the nominative personal name and Eastęngla as the genitive plural “of the East Anglians.” No productive proper-name system is assigned.
+**Supplied help.** Æðelðrȳð (nom. sg.), Etheldred. Ēastęngla (gen. pl.), of the East Anglians.
 
 <!-- teaching: NEW-U13-VOC-AETHELTHRYTH -->
 <!-- teaching: NEW-U13-VOC-EASTENGLE -->

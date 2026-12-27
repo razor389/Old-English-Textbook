@@ -1,10 +1,18 @@
 # Status
 
+## Dictionaries and Unit 13 · 27 December 2026
+
+The [dictionary revision](docs/revisions/dictionaries-2026-12/README.md) restores *Ēastęngla* in the [help for 22.2](typesetting/full-book/book.pdf#page=450). The [key](typesetting/full-book/answer-key.pdf#page=305) works through the two genitives. The English prompt and all 90 assignments remain unchanged.
+
+The [Old English dictionary](typesetting/glossaries/old-english.pdf) has 58 pages and the [English dictionary](typesetting/glossaries/english.pdf) has 96. The new entries distinguish possessors, the two uses of *uncer* and the preterites of *gān* and *dōn*. The [lookup check](docs/revisions/dictionaries-2026-12/glossary-check.json) covers all 1,417 tasks and 5,591 spellings. The [export review](typesetting/full-book/dictionaries-2026-12-export-review.json) verifies the 967-page learner volume and 488-page key.
+
+The [handoff](docs/HANDOFF.md) lists four follow-ups. Cook prints *hiera* in Alfred’s prayer. The dictionary points to that spelling. The Unit 15 reading still has *hīera*.
+
 ## Unit 15 · Cook IX.30.1–2 · 27 December 2026
 
 In [30.1](typesetting/full-book/book.pdf#page=545) one command covers three phrases. *Ne* negates *swęre*. Each *nē* means “nor”. Compare 30.2, where *swęre* and *meaht* each take *ne*. See the [key](typesetting/full-book/answer-key.pdf#page=366) and [source review](docs/revisions/coordination-2026-12/source-review.md).
 
-The [follow-up](docs/revisions/coordination-2026-12/README.md) preserves all 105 tasks, 339 responses, 50 Cook prompts and three readings. Both [dictionaries](docs/revisions/coordination-2026-12/glossary-review.md) identify 30.1 as the first of four items with supplied *nē*. The [register review](docs/revisions/coordination-2026-12/register-review.md) confirms that the later assignments and all production and recognition dates stand. The [export review](typesetting/full-book/coordination-2026-12-export-review.json) covers the five changed pages in the two volumes. See the [handoff](docs/HANDOFF.md) for the four remaining follow-ups.
+The [follow-up](docs/revisions/coordination-2026-12/README.md) preserves all 105 tasks, 339 responses, 50 Cook prompts and three readings. Both [dictionaries](docs/revisions/coordination-2026-12/glossary-review.md) identify 30.1 as the first of four items with supplied *nē*. The [register review](docs/revisions/coordination-2026-12/register-review.md) confirms that the later assignments and all production and recognition dates stand. The [export review](typesetting/full-book/coordination-2026-12-export-review.json) covers the five changed pages in the two volumes.
 
 ## Unit 18 at 806ed12 · 27 December 2026
 

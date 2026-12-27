@@ -1,0 +1,156 @@
+{
+  "chapter_id": "ch13",
+  "private": true,
+  "pre_key_excluded": true,
+  "source": {
+    "path": "curriculum/proposals/unit13/author-only-cook-sequence-bindings.json",
+    "sha256": "fb79fbf425250c00f19084db427f16e02b050cbb482536bda2e6df21106f0077"
+  },
+  "amendment_id": "dictionaries-2026-12-ch13",
+  "corrections": [
+    {
+      "task_id": "EX-VII-22-02",
+      "amendment_id": "dictionaries-2026-12-ch13",
+      "record": "docs/revisions/dictionaries-2026-12/model-bindings.json",
+      "original": "Æðelðrȳð wæs Eastęngla cyninges dohtor.",
+      "replacement": "Æðelðrȳð wæs Ēastęngla cyninges dohtor.",
+      "added_form_ids": [],
+      "added_sense_ids": [],
+      "evidence_refs": [
+        "U13-EX-P11",
+        "U13-FB-P284",
+        "U13-DICT-EX46",
+        "U13-FB-P30",
+        "U13-FB-P31"
+      ],
+      "positions": [
+        3
+      ],
+      "basis": "Cook gives the plural name Ēast-ęngle. Join the compound and use genitive plural -a in the course model."
+    }
+  ],
+  "corrected_sequences": [
+    {
+      "sequence_id": "EX-VII-22-02-MODEL",
+      "owner_id": "EX-VII-22-02",
+      "kind": "private_cook_model",
+      "text": "Æðelðrȳð wæs Ēastęngla cyninges dohtor.",
+      "tokens": [
+        {
+          "token_index": 1,
+          "literal": "Æðelðrȳð",
+          "surface": "Æðelðrȳð",
+          "lemma_id": "aethelthryth",
+          "form_id": "aethelthryth-nom-sg-u13-source",
+          "sense_id": "aethelthryth-u13-source",
+          "form": "Æðelðrȳð",
+          "analysis": {
+            "source_analysis": "nominative singular personal name"
+          },
+          "contextual_analysis": {
+            "case": "nom",
+            "number": "sg"
+          },
+          "form_status": "supplied",
+          "sense_status": "supplied"
+        },
+        {
+          "token_index": 2,
+          "literal": "wæs",
+          "surface": "wæs",
+          "lemma_id": "wesan",
+          "form_id": "wesan-pret-3-sg",
+          "sense_id": "wesan-be",
+          "form": "wæs",
+          "analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "singular"
+          },
+          "contextual_analysis": {
+            "tense": "preterite",
+            "mood": "indicative",
+            "person": 3,
+            "number": "sg"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "token_index": 3,
+          "literal": "Ēastęngla",
+          "surface": "Ēastęngla",
+          "lemma_id": "eastengle",
+          "form_id": "eastengle-gen-pl-u13-source",
+          "sense_id": "eastengle-u13-source",
+          "form": "Ēastęngla",
+          "analysis": {
+            "source_analysis": "genitive plural ethnic name, Cook44.4"
+          },
+          "contextual_analysis": {
+            "case": "gen",
+            "number": "pl"
+          },
+          "form_status": "supplied",
+          "sense_status": "supplied"
+        },
+        {
+          "token_index": 4,
+          "literal": "cyninges",
+          "surface": "cyninges",
+          "lemma_id": "cyning",
+          "form_id": "cyning-gen-sg",
+          "sense_id": "cyning-source",
+          "form": "cyninges",
+          "analysis": {
+            "case": "gen",
+            "number": "sg",
+            "gender": "m"
+          },
+          "contextual_analysis": {
+            "case": "gen",
+            "number": "sg"
+          },
+          "form_status": "previously_taught",
+          "sense_status": "previously_taught"
+        },
+        {
+          "token_index": 5,
+          "literal": "dohtor.",
+          "surface": "dohtor",
+          "lemma_id": "dohtor",
+          "form_id": "dohtor-nom-sg",
+          "sense_id": "dohtor-1",
+          "form": "dohtor",
+          "analysis": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "f"
+          },
+          "contextual_analysis": {
+            "case": "nom",
+            "number": "sg"
+          },
+          "form_status": "new_production",
+          "sense_status": "new_production"
+        }
+      ],
+      "required_form_ids": [
+        "aethelthryth-nom-sg-u13-source",
+        "cyning-gen-sg",
+        "dohtor-nom-sg",
+        "eastengle-gen-pl-u13-source",
+        "wesan-pret-3-sg"
+      ],
+      "required_sense_ids": [
+        "aethelthryth-u13-source",
+        "cyning-source",
+        "dohtor-1",
+        "eastengle-u13-source",
+        "wesan-be"
+      ]
+    }
+  ],
+  "rule": "Replace position 3 only in the private VII.22.2 composition. Preserve the two corrections already recorded in chapters/ch13/author-only-model-corrections.json."
+}

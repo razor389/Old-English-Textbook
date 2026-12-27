@@ -1,11 +1,11 @@
 # Unit 13 exports
 
-The [lesson](chapter-13.pdf) has 51 pages and the [answer key](answer-key.pdf) has 30. All 90 items follow the same order in both books. See the [revision notes](../../docs/revisions/word-order-2026-12/README.md), [source corrections](../../docs/revisions/word-order-2026-12/source-amendments.json) and [independent review](../../docs/revisions/word-order-2026-12/ch13-review.md).
+The [lesson](chapter-13.pdf) has 51 pages and the [answer key](answer-key.pdf) has 30. All 90 items follow the same order in both books. See the [revision notes](../../docs/revisions/word-order-2026-12/README.md), [source corrections](../../docs/revisions/word-order-2026-12/source-amendments.json) and [independent review](../../docs/revisions/word-order-2026-12/ch13-review.md). The [current revision](../../docs/revisions/dictionaries-2026-12/README.md) corrects the initial vowel of *Ēastęngla* in 22.2. See the [page review](../../docs/revisions/dictionaries-2026-12/ch13-review.md).
 
 Edit the [lesson](../../chapters/ch13/student.md) and [key](../../chapters/ch13/answer-key.md) with the corresponding [lesson TeX](chapter-13.tex) and [key TeX](answer-key.tex). Run LuaLaTeX twice per file in this directory using `-output-directory=build`. Verify and inspect every page before replacing retained exports. From the repository root, verify the accepted edition with the following command.
 
 ```powershell
-python -B -X utf8 scripts/check_course_exports.py --chapter 13 --revision docs/revisions/word-order-2026-12/ch13-edition.json --retained --report build/ch13-retained-check.json
+python -B -X utf8 scripts/check_course_exports.py --chapter 13 --revision docs/revisions/dictionaries-2026-12/ch13-edition.json --retained --report build/ch13-retained-check.json
 ```
 
 ## Earlier editions

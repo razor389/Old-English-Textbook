@@ -9764,17 +9764,6 @@
       "route": "register_or_explicit_resolution"
     },
     {
-      "surface": "eastęngla",
-      "entry_ids": [
-        "OE-eastengle"
-      ],
-      "first_location": {
-        "path": "chapters/ch13/student.md",
-        "line": 1850
-      },
-      "route": "register_or_explicit_resolution"
-    },
-    {
       "surface": "ecg",
       "entry_ids": [
         "OE-GLOSS-PRON-05"
@@ -27543,7 +27532,8 @@
         "path": "chapters/ch15/student.md",
         "line": 4506
       },
-      "route": "register_or_explicit_resolution"
+      "route": "register_or_explicit_resolution",
+      "note": "Follow this Unit 15 spelling to hiera. Cook FB 163.5 and 299a use hiera."
     },
     {
       "surface": "hīeran",
@@ -37500,7 +37490,7 @@
         "line": 270
       },
       "route": "register_or_explicit_resolution",
-      "note": "The first raw occurrence is an ending in Unit 5. See the preposition in Unit 18, 47.5 and the conjunction oð ðæt in Unit 16, 33.2."
+      "note": "The first occurrence is the verb ending -oð in Unit 5. Look up the preposition under ōð (47.5). For oð ðæt see the conjunction oð-ðæt (33.2)."
     },
     {
       "surface": "oð-ðæt",
@@ -37511,7 +37501,8 @@
         "path": "chapters/ch11/student.md",
         "line": 89
       },
-      "route": "register_or_explicit_resolution"
+      "route": "register_or_explicit_resolution",
+      "note": "Fulk 299b has oð ðæt. Unit 16, 33.2 has oð-ðæt."
     },
     {
       "surface": "oððe",
@@ -59058,6 +59049,17 @@
       "route": "register_or_explicit_resolution"
     },
     {
+      "surface": "ēastęngla",
+      "entry_ids": [
+        "OE-eastengle"
+      ],
+      "first_location": {
+        "path": "chapters/ch13/student.md",
+        "line": 1850
+      },
+      "route": "register_or_explicit_resolution"
+    },
+    {
       "surface": "ēaðmōd",
       "entry_ids": [
         "OE-eadmod"
@@ -62445,7 +62447,7 @@
       }
     }
   },
-  "source_inventory": "docs/revisions/opening/coordination-2026-12/glossary-current-inventory.json",
+  "source_inventory": "docs/revisions/opening/dictionaries-2026-12/glossary-current-inventory.json",
   "practice_revision": {
     "prior": {
       "path": "glossaries/form-lookup.json",
@@ -63612,5 +63614,22 @@
       "sha256": "71447b188d6f8d3908dd157abecca399a80fa47e5afd3f6aab7e0260fedabf7a"
     },
     "scope": "Refresh 96 first occurrences. Distinguish nē from ne. Locate the first supply in Unit 15."
+  },
+  "dictionaries_revision": {
+    "prior": {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "4ab81ac3c5bc9a61de336687650f6b84f880b103b717befcd8f48e62b3a4a4f0",
+      "checkpoint": "fba29ff"
+    },
+    "revision_id": "dictionaries-2026-12",
+    "current": {
+      "path": "docs/revisions/opening/dictionaries-2026-12/glossary-current-inventory.json",
+      "projection_sha256": "899803f8ce475389a8d69698860899f47c6ba2d609b76384ea298ae5f277d85b"
+    },
+    "bridge": {
+      "path": "docs/revisions/dictionaries-2026-12/glossary-supplement.json",
+      "sha256": "e4826b510e0ac7b5c582948a2508f06c9fe060d2983afa657c63c6b5405fd9f0"
+    },
+    "scope": "Replace eastęngla by ēastęngla at VII.22.2 and refresh 0 other locations. Clarify oð, the separate conjunction and hiera."
   }
 }
