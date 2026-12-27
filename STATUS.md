@@ -1,6 +1,12 @@
 # Status
 
-## Unit 16 · 27 December 2026
+## Unit 17 · 27 December 2026
+
+[Unit 17](docs/revisions/feast-2026-12/README.md) occupies printed pp. 617–708 of the [Learner’s Book](typesetting/full-book/book.pdf#page=629) and pp. 407–451 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=411). Four supplied Cook sentences now lead to a change in speaker, case or number. In the final reading students cite both the novelty of the performance and the audience’s response.
+
+The [audit](docs/revisions/feast-2026-12/ch17-audit.json) covers 103 tasks, 151 responses, 110 paradigms and all 82 Cook items. The [source review](docs/revisions/feast-2026-12/source-review.md) and [amendment](docs/revisions/feast-2026-12/ch17-amendment.json) document the printed hints, *mægenu*, *palmtwigu*, *nē* and the 21 note references in the 252-word reading. The [independent review](docs/revisions/feast-2026-12/ch17-review.md) covers all 137 standalone pages. Both dictionaries cover 5,592 spellings and 1,417 tasks in the [lookup check](docs/revisions/feast-2026-12/glossary-check.json). The [preservation record](book/preservation.json) accounts for 20 changes since **ff401b3**. Both volumes and 501 index references passed the [export review](typesetting/full-book/feast-2026-12-export-review.json).
+
+## Unit 16 at ff401b3 · 27 December 2026
 
 [Unit 16](docs/revisions/requests-2026-12/README.md) occupies printed pp. 553–616 of the [Learner’s Book](typesetting/full-book/book.pdf#page=565) and pp. 375–406 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=379). Students begin with a change of speaker. They return to this problem in the game at the baths and in the king’s invitation. The [audit](docs/revisions/requests-2026-12/ch16-audit.json) accounts for 76 tasks, 195 responses, 56 paradigms, 59 Cook prompts and a reading of 444 words. Each of four supplied models now leads to a separate task.
 

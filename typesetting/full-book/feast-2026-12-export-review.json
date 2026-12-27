@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "revision": "feast-2026-12",
+  "status": "accepted",
+  "prior_checkpoint": "ff401b3",
+  "issues": [
+    "oec-kfgk"
+  ],
+  "volumes": {
+    "learner": {
+      "pdf": "typesetting/full-book/book.pdf",
+      "sha256": "3dddb5645f853ccc6e493b852619f96438cd7cb86b08698c618632de87af70dd",
+      "pages": 971,
+      "front_matter_pages": 12,
+      "index_first_physical": 955
+    },
+    "key": {
+      "pdf": "typesetting/full-book/answer-key.pdf",
+      "sha256": "39f0d608bc55361341a444aa21d977fbc2be6be723a596507e4b36ea5432cb0f",
+      "pages": 488,
+      "front_matter_pages": 4,
+      "index_first_physical": null
+    }
+  },
+  "scope": "Unit 17 praise, contrasts and the musical performance. Restore five printed hints, correct mægenu and palmtwigu, and distinguish supplied clauses from graded changes.",
+  "prior_tex_checkout_line_endings": [],
+  "inputs": [
+    {
+      "path": "book/contents.json",
+      "sha256": "32605c57c3d6574a77d2b7d6617762c042a9a3affb7fcb7726ecccf7a0c8e86f"
+    },
+    {
+      "path": "book/proposals/feast-components.json",
+      "sha256": "80e8777ba1c0aa6854cee480a05c77bded51af6e1aa55e48a95a5457914f4956"
+    },
+    {
+      "path": "book/preservation.json",
+      "sha256": "873e123505c5f62338f18793b96e1ccfb7a478ba4a30b07b1045350e82825c5d"
+    },
+    {
+      "path": "book/grammar-index.json",
+      "sha256": "bf843a5707e693a25d76ff2bdbda493cf5744fe8c762ac006749425698c6a2f6"
+    },
+    {
+      "path": "scripts/render_full_book.py",
+      "sha256": "1ad9dbc584de2abdee6b17293950113ecc33d76a8da62475ec7a33f32e51d208"
+    },
+    {
+      "path": "scripts/check_course_exports.py",
+      "sha256": "b199e63c77958b8e312bb8c60cc527f7c5be0038b0be27e1e848ed2c94b1db15"
+    },
+    {
+      "path": "scripts/check_full_book.py",
+      "sha256": "1f11fd3f2f41bb17ebf8cf547de13ce7443763466cae3fb3f222f0157778334e"
+    },
+    {
+      "path": "scripts/build_full_book.py",
+      "sha256": "d6f5988ef118b49b9a448ee1c256d77e00e5d674fb9e7d3da186b9d05253dbb8"
+    },
+    {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "af18df1b018e7866663702cacf8924a7675bd64fa0438a274b0143fff5488064"
+    },
+    {
+      "path": "glossaries/exercise-lookup.json",
+      "sha256": "60f2cf794710ea3dad1d8ea9330d92f0d3b864be948d929363c4abfa03102ea6"
+    },
+    {
+      "path": "glossaries/coverage.json",
+      "sha256": "e1dfca124b29536e910dcc003ef22657d4c1c0c2f0fcfa14b1da5b8e24219018"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/glossary-supplement.json",
+      "sha256": "63ddf4380041c3b0c1d104fbdd39b859a5c418db75775f222605c946341aca8a"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/ch17-edition.json",
+      "sha256": "118b07547135fd4b0b1c214df70e5253f6f7288dc66ebe8ef82571694e822808"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/ch17-contract.json",
+      "sha256": "e968c5865735c2546a95e1b92742231c49234f51c1981afa044b8a62a74ef868"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/ch17-amendment.json",
+      "sha256": "a1d6ae83029f165dd601e296acff4ad5bc3f92a36daa365b8146609e207902ac"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/ch17-audit.json",
+      "sha256": "248dd4101212777df84c96cd9d91549c21c54c91b321710194d7310bcfe2567d"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/source-amendments.json",
+      "sha256": "09ada15e85a1108cad6e43ae094ac017b956366440c4259e46063c6f577af2e3"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/model-bindings.json",
+      "sha256": "5612e2403a29809b4546315f83a4e54eec5a3b064f31bb21745f49eb87ce2ed3"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/reviewed-model-bindings.json",
+      "sha256": "7c8ff1643e6715c33433190b35ca560445ce8f624effe1b3176bed27b95de9cd"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/glossary-edition.json",
+      "sha256": "b7932aef1d405b0621f316729228a57d6c5318d100d9c2b46b297c854f946b3b"
+    },
+    {
+      "path": "glossaries/entries.json",
+      "sha256": "8e32ea6ff3700ddefe3ed6c5814d5d6eaa43e4d40cebd4965a6dbbf9d7b4b4ed"
+    },
+    {
+      "path": "typesetting/glossaries/content-map.json",
+      "sha256": "922a538a1ea869f438ed2aff422475ada1abf1e5687c75c15ddb4d66c79379d2"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "typesetting/full-book/content-map.json",
+      "sha256": "7c1a19c587803cfa350b2f604cdd4c068167cfd243cdd54a4fcd40b51dfe985c"
+    },
+    {
+      "path": "typesetting/full-book/pagination.json",
+      "sha256": "741f9a24af4c9fe04c80099f312eb9a8f45c2cc60cefc247116135e984368eab"
+    },
+    {
+      "path": "typesetting/full-book/text-parity.json",
+      "sha256": "c20c24256733418c9141addcc63074be4bf30e4bc8fbc4014b97fb7ca772c67c"
+    },
+    {
+      "path": "typesetting/full-book/navigation.json",
+      "sha256": "b5de4713f9448ef79a0927ab70aaa1af5751ef26a93ff17839235d6fe2340fec"
+    },
+    {
+      "path": "typesetting/full-book/index-locations.json",
+      "sha256": "4e6ce888a4ec409270719601d8b797dd183e57c80cd83189205f5db7b455a1f1"
+    },
+    {
+      "path": "typesetting/full-book/checks.json",
+      "sha256": "5ce188abc5d9a6bdff729190ed7e27300f61b4accca7e4b248963983ffbaaa70"
+    },
+    {
+      "path": "typesetting/full-book/raster-comparison.json",
+      "sha256": "b2de6eb5a37c2199bc64958bfb13f2c6fe0306f43496218d1e360b5a2c5ac1ef"
+    },
+    {
+      "path": "typesetting/full-book/feast-2026-12-proofs.json",
+      "sha256": "a8c0c3fdd3bfc9625b5d87d55837534e058df08cb602450ee412c99583513e78"
+    },
+    {
+      "path": "typesetting/full-book/requests-2026-12-proofs.json",
+      "sha256": "0a7f1b6fda5ced2ae7d1a9fa678c0a284038d1e2bf233e858b8118377e33d624"
+    },
+    {
+      "path": "typesetting/full-book/requests-2026-12-export-review.json",
+      "sha256": "ad2d22c96f37aaf24ed9bb6c03f4b482493339b6cd235c2b4670ac90590efafb"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/glossary-check.json",
+      "sha256": "fe67bf150b9b8fbb02f70ebc76ab89a9f2817da3becf6cfc41b0d8e3c4d5ea84"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/ch17-check.json",
+      "sha256": "c8b03deaf67f35652f0dbd4d41b7c76f5069aedb54e2ec8de466283cce013938"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "path": "docs/revisions/feast-2026-12/ch17-review.md",
+      "sha256": "5057627142f938f51581dabb0deda22dbc440c816309f853116ff65e1e737ec3"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/source-review.md",
+      "sha256": "526795f7356cf2b7db32410bba405339189b5380db0dcac7dc92ec8ef17f2821"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/curriculum-review.md",
+      "sha256": "0b9e7c42885e3c8f37d686a41cc495b9a2efc72833394dd35b6760c056fffe33"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/volume-review.md",
+      "sha256": "20ea1fe509fefca7231c700a1a386af3e6824a42fbe75abb4445becf786b0645"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/navigation-review.md",
+      "sha256": "f4fffcf8f968abecd617eb0ab0442ff830313b3bf1ec43b29f129302ef4b524b"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/sheets-review.md",
+      "sha256": "74217b3b3ce8838951c77a588fcd0ff8d9a9aed24e4e7a007acf7170539d84ec"
+    },
+    {
+      "path": "docs/revisions/feast-2026-12/glossary-review.md",
+      "sha256": "dbcf6441b80cf0c336da88d6abdc93536a154ae151c90477008804c2b5ba4bda"
+    }
+  ],
+  "checks": {
+    "retained_status": "passed",
+    "protected_files": 221,
+    "protected_changes": 20,
+    "component_sources": 123,
+    "index": {
+      "semantic_sha256": "bf843a5707e693a25d76ff2bdbda493cf5744fe8c762ac006749425698c6a2f6",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 501,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 787,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20500,
+        "numeric_annotations_checked_one_for_one": 501,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "totals": {
+      "accepted_sources": 41,
+      "source_pages": 1415,
+      "combined_pages": 1459,
+      "retained_pages": 1415,
+      "exact_body_header_matches": 1415,
+      "mismatches": 0,
+      "new_pages": 44,
+      "guard_flags": 0
+    },
+    "all_component_text_pages": 1415,
+    "pixel_self_test": true,
+    "glossaries": {
+      "oe_entries": 1306,
+      "english_entries": 2055,
+      "surfaces": 5592,
+      "cross_references": 300,
+      "tasks": 1417,
+      "register_senses": 1690,
+      "protected_files": 137
+    },
+    "assignment_links_changed": {
+      "ch17": 1101
+    },
+    "assignment_link_audit": {
+      "required_form_ids": {
+        "links": 2140,
+        "distinct": 785,
+        "changes": 49
+      },
+      "tested_form_ids": {
+        "links": 811,
+        "distinct": 439,
+        "changes": 23
+      },
+      "required_sense_ids": {
+        "links": 1776,
+        "distinct": 494,
+        "changes": 54
+      },
+      "tested_sense_ids": {
+        "links": 655,
+        "distinct": 229,
+        "changes": 18
+      },
+      "required_feature_ids": {
+        "links": 565,
+        "distinct": 182,
+        "changes": 514
+      },
+      "tested_feature_ids": {
+        "links": 468,
+        "distinct": 134,
+        "changes": 443
+      }
+    },
+    "course_audit_script_lf_sha256": "c92f8c033de959c03ce81be013f67ee52aacb659c158b22f2f3ef856ec540751",
+    "assignment_review": "Checked all required and assessed task and example links against the registers. The 1,101 changes cover 72 form, 72 sense and 957 feature links. All 110 paradigms and 103 task IDs remain. The supplied expressions in Cook’s exercises are distinguished from independent recall.",
+    "index_tex": {
+      "path": "typesetting/full-book/grammar-index.tex",
+      "sha256": "1cf6a62915e1b1d919a0f1891dce57b6cca1a4c6cb60b3bc3dd4b4f47145cf4f"
+    },
+    "application_models_verified": 5
+  },
+  "page_inspection": {
+    "standalone_reviewed": 137,
+    "changed_dictionary_pages_reviewed": 8,
+    "combined_unit_pages_reviewed": 137,
+    "unchanged_full_page_images": 1309,
+    "changed_body_pages": 142,
+    "changed_navigation_pages": 8,
+    "changed_page_accounting": {
+      "key": {
+        "identical": 446,
+        "changed_physical_pages": [
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          418,
+          419,
+          420,
+          421,
+          422,
+          423,
+          424,
+          425,
+          426,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          449,
+          453,
+          454,
+          455
+        ],
+        "changed_navigation": [],
+        "changed_components": [
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          418,
+          419,
+          420,
+          421,
+          422,
+          423,
+          424,
+          425,
+          426,
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          449,
+          453,
+          454,
+          455
+        ],
+        "other": []
+      },
+      "learner": {
+        "identical": 863,
+        "changed_physical_pages": [
+          10,
+          11,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          635,
+          636,
+          637,
+          638,
+          639,
+          640,
+          641,
+          642,
+          643,
+          644,
+          645,
+          646,
+          647,
+          648,
+          649,
+          650,
+          651,
+          652,
+          653,
+          654,
+          655,
+          656,
+          657,
+          658,
+          659,
+          660,
+          661,
+          662,
+          663,
+          664,
+          665,
+          666,
+          667,
+          668,
+          669,
+          670,
+          671,
+          672,
+          673,
+          674,
+          675,
+          676,
+          677,
+          678,
+          679,
+          680,
+          681,
+          682,
+          683,
+          684,
+          685,
+          686,
+          687,
+          688,
+          689,
+          690,
+          691,
+          692,
+          693,
+          694,
+          695,
+          696,
+          697,
+          698,
+          699,
+          700,
+          701,
+          702,
+          703,
+          704,
+          705,
+          706,
+          707,
+          708,
+          709,
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716,
+          717,
+          718,
+          719,
+          720,
+          808,
+          828,
+          830,
+          833,
+          836,
+          849,
+          913,
+          917,
+          960,
+          962,
+          963,
+          964,
+          967,
+          968
+        ],
+        "changed_navigation": [
+          10,
+          11,
+          960,
+          962,
+          963,
+          964,
+          967,
+          968
+        ],
+        "changed_components": [
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          635,
+          636,
+          637,
+          638,
+          639,
+          640,
+          641,
+          642,
+          643,
+          644,
+          645,
+          646,
+          647,
+          648,
+          649,
+          650,
+          651,
+          652,
+          653,
+          654,
+          655,
+          656,
+          657,
+          658,
+          659,
+          660,
+          661,
+          662,
+          663,
+          664,
+          665,
+          666,
+          667,
+          668,
+          669,
+          670,
+          671,
+          672,
+          673,
+          674,
+          675,
+          676,
+          677,
+          678,
+          679,
+          680,
+          681,
+          682,
+          683,
+          684,
+          685,
+          686,
+          687,
+          688,
+          689,
+          690,
+          691,
+          692,
+          693,
+          694,
+          695,
+          696,
+          697,
+          698,
+          699,
+          700,
+          701,
+          702,
+          703,
+          704,
+          705,
+          706,
+          707,
+          708,
+          709,
+          710,
+          711,
+          712,
+          713,
+          714,
+          715,
+          716,
+          717,
+          718,
+          719,
+          720,
+          808,
+          828,
+          830,
+          833,
+          836,
+          849,
+          913,
+          917
+        ],
+        "other": []
+      }
+    },
+    "proof_counts": {
+      "contact": 92,
+      "folio": 62,
+      "full_size": 44
+    },
+    "earlier_combined_render_manifest_sha256": "074f0f452b5b28672342ae542710d09e5bb2672a9233818b6c462bfd60ce44ce",
+    "current_combined_render_manifest_sha256": "8e17c24f3f75fbcf86438893b9b2db53f99e492f7159554af95c2357e88e7ac2",
+    "proof_differences": {
+      "changed": {
+        "contact": [
+          "learner-contact-001.png",
+          "learner-contact-040.png",
+          "learner-contact-041.png",
+          "learner-contact-042.png",
+          "learner-contact-043.png",
+          "learner-contact-044.png",
+          "learner-contact-045.png",
+          "learner-contact-051.png",
+          "learner-contact-052.png",
+          "learner-contact-053.png",
+          "learner-contact-054.png",
+          "learner-contact-058.png",
+          "learner-contact-060.png",
+          "learner-contact-061.png",
+          "key-contact-026.png",
+          "key-contact-027.png",
+          "key-contact-028.png",
+          "key-contact-029.png"
+        ],
+        "folio": [],
+        "full_size": [
+          "learner-page-0010.png",
+          "learner-page-0011.png",
+          "learner-page-0960.png",
+          "learner-page-0962.png",
+          "learner-page-0963.png",
+          "learner-page-0964.png",
+          "learner-page-0967.png",
+          "learner-page-0968.png"
+        ]
+      },
+      "dropped": []
+    },
+    "folio_sheets_identical": 62,
+    "method": "Compared each 150 dpi page image with the same physical page in the prior edition. Independent reviewers inspected the whole unit in both volumes, contents, all 17 index pages and every changed proof sheet. Unchanged sheets match the earlier reviewed proofs by filename and image digest."
+  },
+  "observations": [
+    "Unit 17 occupies printed learner pp. 617–708 and key pp. 407–451. No component boundary moved.",
+    "Unit 17 has 8 index references on 5 pages for eight targets. Keep the lesson and key in the same order.",
+    "Refresh 592 first occurrences. Distinguish nē from ne. Keep the printed hints and selected inflections searchable, including mægenu and palmtwigu.",
+    "Refresh 103 Unit 17 exercise records, including 14 changes to English entry references.",
+    "Keep all 82 prompts with five restored printed hints. Grade the changes after four supplied models and in A01. Use nē for the coordinated subjects in 39.7 and ne with the modal in 41.4."
+  ],
+  "unresolved_material_findings": [],
+  "later_work": {
+    "oec-cg40": "Review English spelling, apostrophes, repeated directions and the placement of the glosses for 42.7 and 43.5.",
+    "oec-tj9v": "Check coordination in 30.1.",
+    "oec-y0n5": "Check nē in 48.7 and the supplied spelling in 48.8.",
+    "oec-rkfq": "Check East Angles, dual and negative lookup, and punctuation.",
+    "oec-tvhx": "Consider the two ōð entries and review pronoun and verb entries, repeated government under deny and rule over, the duplicate glosses under gelimpan and punctuation in ball, how and of what sort."
+  },
+  "retained_copy_verification": {
+    "schema_version": 1,
+    "status": "passed",
+    "protected_files": 221,
+    "component_sources": 123,
+    "components": 41,
+    "retained_body_pages_compared": 1415,
+    "volumes": {
+      "learner": {
+        "pdf": "typesetting/full-book/book.pdf",
+        "sha256": "3dddb5645f853ccc6e493b852619f96438cd7cb86b08698c618632de87af70dd",
+        "pages": 971,
+        "front_matter_pages": 12,
+        "index_first_physical": 955
+      },
+      "key": {
+        "pdf": "typesetting/full-book/answer-key.pdf",
+        "sha256": "39f0d608bc55361341a444aa21d977fbc2be6be723a596507e4b36ea5432cb0f",
+        "pages": 488,
+        "front_matter_pages": 4,
+        "index_first_physical": null
+      }
+    },
+    "index": {
+      "semantic_sha256": "bf843a5707e693a25d76ff2bdbda493cf5744fe8c762ac006749425698c6a2f6",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 501,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 787,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20500,
+        "numeric_annotations_checked_one_for_one": 501,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "errors": []
+  }
+}

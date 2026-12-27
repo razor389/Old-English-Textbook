@@ -1,0 +1,113 @@
+{
+  "chapter": "ch17",
+  "revision": "feast-2026-12-ch17",
+  "issue": "oec-kfgk",
+  "prior_checkpoint": "ff401b3",
+  "contract": {
+    "path": "chapters/ch17/coverage.json",
+    "sha256": "294db5a0238f43b45c3fba9d9dde178bd3f4609d66ba47764a9882641fde405f"
+  },
+  "registers": [
+    {
+      "path": "lexicon/entries.json",
+      "sha256": "1912ab480d1bf1fe48613324e471d9a51c72c3a6ce17ecea7217990e851e6e07"
+    },
+    {
+      "path": "curriculum/grammar.json",
+      "sha256": "b058be192d616ee2dc148ea49b08751cb46b7488c3021980370a8ea402caae99"
+    }
+  ],
+  "evidence": {
+    "form": {
+      "prior_records": 479,
+      "distinct": 1389,
+      "evidence_references": 122
+    },
+    "sense": {
+      "prior_records": 297,
+      "distinct": 229,
+      "evidence_references": 127
+    },
+    "feature": {
+      "prior_records": 132,
+      "distinct": 64,
+      "evidence_references": 61
+    }
+  },
+  "unchanged_from_prior": [
+    "source_alias_assignments",
+    "deferred_source_items",
+    "excluded_source_items"
+  ],
+  "source_checks": "82 complete prompts, five printed hint corrections. Check all 1095 model tokens. Keep all 252 reading words, 19 notes and the 21 verified attachments.",
+  "amendments": {
+    "path": "docs/revisions/feast-2026-12/source-amendments.json",
+    "sha256": "09ada15e85a1108cad6e43ae094ac017b956366440c4259e46063c6f577af2e3"
+  },
+  "exercise_model_revisions": {
+    "path": "docs/revisions/feast-2026-12/reviewed-model-bindings.json",
+    "sha256": "7c8ff1643e6715c33433190b35ca560445ce8f624effe1b3176bed27b95de9cd"
+  },
+  "assignments": 103,
+  "outputs": 151,
+  "paradigms": 110,
+  "supported_cells": 1234,
+  "worked_examples": 4,
+  "changed_examples": [
+    1,
+    3
+  ],
+  "application_groups_verified": 5,
+  "new_applications": 5,
+  "tasks_in_key_and_lookup_order": true,
+  "all_recall_links_productive_by_unit": true,
+  "recognition_scope": "All reading vocabulary remains visible. R03 distinguishes a result from the reports it introduces. R06 distinguishes novelty from approval.",
+  "review_amendment": {
+    "path": "docs/revisions/feast-2026-12/ch17-amendment.json",
+    "sha256": "a1d6ae83029f165dd601e296acff4ad5bc3f92a36daa365b8146609e207902ac"
+  },
+  "assessment_basis": "Separate occurrences when an ID is supplied in one position and assessed in another. The four complete original models test no independent forms.",
+  "counts": {
+    "required_form_ids": {
+      "links": 2140,
+      "distinct": 785,
+      "changes": 49
+    },
+    "tested_form_ids": {
+      "links": 811,
+      "distinct": 439,
+      "changes": 23
+    },
+    "required_sense_ids": {
+      "links": 1776,
+      "distinct": 494,
+      "changes": 54
+    },
+    "tested_sense_ids": {
+      "links": 655,
+      "distinct": 229,
+      "changes": 18
+    },
+    "required_feature_ids": {
+      "links": 565,
+      "distinct": 182,
+      "changes": 514
+    },
+    "tested_feature_ids": {
+      "links": 468,
+      "distinct": 134,
+      "changes": 443
+    }
+  },
+  "lookups": {
+    "forms": {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "af18df1b018e7866663702cacf8924a7675bd64fa0438a274b0143fff5488064"
+    },
+    "exercises": {
+      "path": "glossaries/exercise-lookup.json",
+      "sha256": "60f2cf794710ea3dad1d8ea9330d92f0d3b864be948d929363c4abfa03102ea6"
+    },
+    "boundary": "Retain the printed variants beside the forms used for inflection."
+  }
+}

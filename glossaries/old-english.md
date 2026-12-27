@@ -1200,7 +1200,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-daeghwamlic -->
 
-**dæghwāmlīc** (adj.). daily.
+**dæghwāmlīc** (adj.). daily. Cook also prints dæghwāmlic.
 
 <!-- entry: OE-dael -->
 
@@ -3570,11 +3570,11 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-israel -->
 
-**Israel** (proper name); gen. sg. Israeles. Israel.
+**Israel** (proper name); gen. sg. Israeles. Israel. Cook also prints Isræl.
 
 <!-- entry: OE-israelites-name -->
 
-**Israela** (proper name). Israelites. Supplied genitive plural name form. Israela is the supplied genitive plural name-form, of the Israelites.
+**Israela** (proper name). Israelites. Supplied genitive plural name form. Israela is the supplied genitive plural name-form, of the Israelites. Cook also prints Isræla.
 
 <!-- entry: XREF-2ad8a7049d7c -->
 
@@ -3868,7 +3868,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-maegen -->
 
-**mægen** (n. n.); gen. sg. mægenes; nom. pl. mægnu. power; strength. Heavenly powers in 37.2 is the contextual plural use.
+**mægen** (n. n.); gen. sg. mægenes; nom. pl. mægenu. power; strength. Heavenly powers in 37.2 is the contextual plural use.
 
 <!-- entry: OE-maegenthrymm -->
 
@@ -4170,7 +4170,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-ne-conjunction -->
 
-**nē** (conj.). nor. Supplied in 32.5.
+**nē** (conj.). nor. Supplied in 32.5 and 39.7.
 
 <!-- entry: OE-neah-adverb -->
 
@@ -4434,7 +4434,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-palmtwig -->
 
-**palmtwīg** (n. n.); gen. sg. palmtwīges; nom. pl. palmtwīg. palm twig; palm branch.
+**palmtwig** (n. n.); gen. sg. palmtwiges; nom. pl. palmtwigu. palm twig; palm branch.
 
 <!-- entry: OE-pening -->
 
@@ -5908,7 +5908,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-up-ahebban -->
 
-**ūp-ā-hębban** (v. strong); pret. 1 sg. ūpāhōf; pret. pl. ūpāhōfon; past ptcp. ūpāhafen; pres. 3 sg. ūpāhęfð. lift up. Supplied source form. lift up. Supplied first-plural preterite. raise; exalt.
+**ūp-ā-hębban** (v. strong); pret. 1 sg. ūpāhōf; pret. pl. ūpāhōfon; past ptcp. ūpāhafen; pres. 3 sg. ūpāhęfð. lift up. Supplied source form. lift up. Supplied first-plural preterite. raise; exalt. Cook also prints ūpāhebban in 40.6.
 
 <!-- entry: XREF-a63a0842cced -->
 

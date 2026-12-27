@@ -164,6 +164,49 @@ def check_table_cells(doc,groups,error):
 
 def practice_tables(doc):
     """Apply declared editorial changes after checking the original table map."""
+    if doc['path'] == 'chapters/ch17/student.md':
+        # §47.1 (p. 33) retains the medial e in both plural cells.
+        table = doc['tables'][20]
+        block, = table['output_blocks']
+        if (table['marker'] != 'NEW-U17-NOM-MAEGEN-DISPLAY'
+                or [block['rows'][n][2] for n in (0, 3)] != ['mægnu', 'mægnu']):
+            raise ValueError('Unexpected Unit 17 mægen plural')
+        for n in (0, 3):
+            block['rows'][n][2] = 'mægenu'
+        table['revised'] = block['raw'] = block['raw'].replace('mægnu', 'mægenu')
+        # Cook Exercises 27, hint 42.3. Use the light neuter plural
+        # selected in the Unit 17 source review.
+        table = doc['tables'][25]
+        block, = table['output_blocks']
+        if table['marker'] != 'NEW-U17-NOM-PALMTWIG-DISPLAY' or block['rows'] != [
+            ['Nominative', 'palmtwīg', 'palmtwīg'],
+            ['Genitive', 'palmtwīges', 'palmtwīga'],
+            ['Dative', 'palmtwīge', 'palmtwīgum'],
+            ['Accusative', 'palmtwīg', 'palmtwīg'],
+        ]:
+            raise ValueError('Unexpected Unit 17 palm branch paradigm')
+        for row in block['rows']:
+            original = ' | '.join(row)
+            row[1:] = [word.replace('twīg', 'twig') for word in row[1:]]
+            if row[0] in ('Nominative', 'Accusative'):
+                row[2] += 'u'
+            block['raw'] = block['raw'].replace(original, ' | '.join(row))
+        table['revised'] = block['raw']
+        for number in (75, 80, 86, *range(96, 102), *range(118, 124)):
+            table = doc['tables'][number]
+            block, = table['output_blocks']
+            if block['headers'][1] != 'Literal surface':
+                raise ValueError('Unexpected Unit 17 verb table')
+            block['headers'][1] = 'Old English'
+            raw = block['raw'].replace('Literal surface', 'Old English')
+            if number in (118, 119, 120):
+                for row, label in zip(block['rows'], ('Plain infinitive', 'Inflected infinitive'), strict=True):
+                    if row[0] != 'verb form ' + label.lower():
+                        raise ValueError('Unexpected Unit 17 infinitive label')
+                    raw = raw.replace(row[0], label)
+                    row[0] = label
+            table['revised'] = block['raw'] = raw
+        return
     if doc['path'] == 'chapters/ch16/student.md':
         # Place each set of supplied headwords with its exercise. The
         # participles must precede F02, while F03 follows the commands.
@@ -370,7 +413,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

@@ -106,6 +106,23 @@ def cook_sources():
             or note["corrected_text"] != corrected):
         raise ValueError(f"{tid}: check the printed noun hint")
     sources[tid] = [corrected]
+    # Restore five misread hints. All of Cook's English remains fixed.
+    notes = data("docs/revisions/feast-2026-12/source-amendments.json")["corrections"]
+    for item, old_hint, new_hint in [
+        ("37-14", "(Israel)", "(Isræl)"),
+        ("39-01", "(Israela)", "(Isræla)"),
+        ("40-06", "(ūpāhębban)", "(ūpāhebban)"),
+        ("41-08", "(dæghwāmlīc, 55)", "(dæghwāmlic, 55)"),
+        ("42-03", "(palmtwīg, 47)", "(palmtwig, 47)"),
+    ]:
+        tid = f"EX-XII-XIII-{item}"
+        original, = sources[tid]
+        note, = (row for row in notes if row.get("task_id") == tid)
+        corrected = original.replace(old_hint, new_hint)
+        if (original.count(old_hint) != 1 or note["original_text"] != original
+                or note["corrected_text"] != corrected):
+            raise ValueError(f"{tid}: check the printed hint")
+        sources[tid] = [corrected]
     return sources
 
 

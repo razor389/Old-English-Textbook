@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "documents": [
+    {
+      "id": "old-english",
+      "pages": 58,
+      "blocks": 1642,
+      "master_sha256": "762c7762613d7df91cca0980d2e230543482de549d9b926ba225e8eab45e0da9",
+      "tex_sha256": "2ade2a0e3ba36b63b2ce3ab0e7ab1c794afa93a6290118673a1748b3e42c2ddb",
+      "pdf_sha256": "ca6b45e19b44acd262af8a805fb692f401ee300c5850833142ce67f3326b26f2"
+    },
+    {
+      "id": "english",
+      "pages": 100,
+      "blocks": 2086,
+      "master_sha256": "2e015773a863ae3b5085c34c1e8a783c37ba647e2514833aa26323f113ac3a3b",
+      "tex_sha256": "9751a5c23ac767c19dff79510be66e63094c2cee817766bb717670d6135b9925",
+      "pdf_sha256": "6b08337b4610d2f690884291322cb53dc1ab02f0acf0b307e9d4a2b147d0ae45"
+    }
+  ],
+  "counts": {
+    "oe_entries": 1306,
+    "english_entries": 2055,
+    "surfaces": 5592,
+    "cross_references": 300,
+    "tasks": 1417,
+    "register_senses": 1690,
+    "protected_files": 137
+  },
+  "errors": [],
+  "limits": "Structural/text checks only; independent linguistic and every-page visual review are required.",
+  "revision": {
+    "id": "feast-2026-12",
+    "bridge": "docs/revisions/feast-2026-12/glossary-supplement.json",
+    "bridge_sha256": "63ddf4380041c3b0c1d104fbdd39b859a5c418db75775f222605c946341aca8a",
+    "inventories": {
+      "surface_inventory": "docs/revisions/opening/feast-2026-12/glossary-current-inventory.json",
+      "task_inventory": "docs/revisions/opening/feast-2026-12/glossary-current-exercises.json",
+      "occurrences": "build/opening/glossary/feast-occurrences.jsonl"
+    },
+    "sense_display_aliases": {
+      "ic-subject": {
+        "entry_id": "OE-ic",
+        "target_sense_id": "ic-personal"
+      },
+      "thu-subject": {
+        "entry_id": "OE-thu",
+        "target_sense_id": "thu-personal"
+      },
+      "he-subject": {
+        "entry_id": "OE-he",
+        "target_sense_id": "he-1"
+      }
+    },
+    "protected_files_checked": 137
+  }
+}

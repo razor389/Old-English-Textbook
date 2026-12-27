@@ -4888,7 +4888,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-fb14067bfdd0 -->
 
-**nor** — **nē** (conj.). Supplied in 32.5.
+**nor** — **nē** (conj.). Supplied in 32.5 and 39.7.
 
 <!-- entry: EN-833a96cd8d60 -->
 
@@ -5256,11 +5256,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-970b7fa747f2 -->
 
-**palm branch** — **palmtwīg** (n.). palm twig; palm branch.
+**palm branch** — **palmtwig** (n.). palm twig; palm branch.
 
 <!-- entry: EN-898e9f3341f2 -->
 
-**palm twig** — **palmtwīg** (n.). palm twig; palm branch.
+**palm twig** — **palmtwig** (n.). palm twig; palm branch.
 
 <!-- entry: EN-a551794a2186 -->
 

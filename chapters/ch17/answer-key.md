@@ -1,10 +1,10 @@
 # Unit 17. Answer key
 
-The composition models are new teaching material. The reading translation renders Cook's actual Old English and was prepared independently before comparison with other authorial translations. Each model is one defensible answer: preserve the participants, essential meaning, case relations, agreement, mood and clause connections, together with the task's explicit lexical, number, omission and order controls. A grammatical alternative can miss a stated target. All seven Cook sets retain the original joint group **XII, XIII**.
+Each model gives one way of expressing the required sense. Check who performs each action, who receives it and how the clauses are joined.
 
-The supplied phrases and exact dictionary hints remain visible. Copying a given citation is not a test of independent recall; selecting the required ending, person, number or role may still be the task. The complete local numeral expressions, unusual reading frames and figurative supports are not invitations to reconstruct an untaught system unaided. English analytical answers may use equivalent precise terminology.
+A given form may be copied. Where a change is requested, check the forms affected by it. Allow a grammatical alternative and indicate separately any departure from Cook’s instructions.
 
-Except where an order is specified, grammatical rearrangements that preserve the relationships are acceptable. Documented spelling and inflectional variants must be distinguished from mistakes: for example, **ðām** beside selected **ðǣm**, or a licensed feminine plural **-e** beside a selected **-a**. Such variants do not excuse wrong case, person or sense. The selected tables govern tasks that expressly ask for their forms.[^key-sources]
+Accept documented variants, e.g. ðām beside ðǣm. Word order may vary unless the exercise specifies it.[^key-sources]
 
 ## A. Clauses and participants
 
@@ -12,7 +12,7 @@ Except where an order is specified, grammatical rearrangements that preserve the
 
 <!-- key: KEY-NEW-U17-A01 -->
 
-**Task:** Analyse the report. The man’s goodness is presented as simultaneous with the king’s past statement.
+**Task:** The king is speaking of the man as he was at the time. Analyse the sentence.
 
 **Input:** Se cyning sægde ðæt se mann wǣre gōd.
 
@@ -20,25 +20,29 @@ Except where an order is specified, grammatical rearrangements that preserve the
 
 **Identify the two subjects and their finite verbs.**
 
-**Se cyning** is the nominative subject of **sægde**, preterite indicative third singular. **Se mann** is the nominative subject of **wǣre**, preterite subjunctive third singular. The king speaks; the reported goodness belongs to the man.
+**Se cyning** is the subject of **sægde**, third singular preterite indicative. **Se mann** is the subject of **wǣre**, third singular preterite subjunctive.
 
 <!-- output: NEW-U17-A01-O002 -->
 
 **Classify ðæt and explain the reported time relation.**
 
-**Ðæt** introduces the content of the statement, “that the man was good”; it is a conjunction here. The task places that goodness at the time of the king's past statement. Thus past **wǣre** does not by itself mean that the goodness preceded the statement. Calling ðæt a relative pronoun would give it an unneeded participant role.
+**Ðæt** is a conjunction introducing the substance of the statement. In the king’s account the man was good at the time the king spoke. The past form alone does not put his goodness at an earlier date.
 
 <!-- output: NEW-U17-A01-O003 -->
 
 **Does wǣre require the conclusion that the man was not good? Explain.**
 
-No. The subjunctive marks the embedded report; it does not establish that the man was bad or that the report was false. A translation such as “The king said that the man was good” preserves both the report and the stated simultaneity. An interpretation of earlier goodness or present contrary fact misses the supplied context.
+No. The king said that the man was good. The speaker who reports this leaves the truth of the king’s statement open.
+
+<!-- output: NEW-U17-A01-O004 -->
+
+**Change.** **Se cyning sægde ðæt ðā męnn wǣren gōde.** Only the subject of wǣren has changed. With ðā męnn put the verb and the predicate adjective in the plural. Sægde still has a singular subject.
 
 ### A02
 
 <!-- key: KEY-NEW-U17-A02 -->
 
-**Task:** Analyse the comparison; then replace the first subject by the men while keeping the king singular.
+**Task:** Translate. Then substitute the men for the first subject. Leave the king in the singular.
 
 **Input:** Se mann sang bęt ðonne se cyning dyde.
 
@@ -60,13 +64,13 @@ No. The subjunctive marks the embedded report; it does not establish that the ma
 
 **Ðā męnn sungon bęt ðonne se cyning dyde.**
 
-**Ðā męnn** and **sungon** replace the first singular subject and verb. The singular **se cyning dyde** stays intact. Pluralizing dyde would change the second performer; retaining sang would leave the first clause without the requested plural agreement.
+**Ðā męnn** and **sungon** replace the subject and verb of the first clause. The singular **se cyning dyde** stays intact. Pluralizing dyde would change the second performer; retaining sang would leave the first clause without the requested plural agreement.
 
 ### A03
 
 <!-- key: KEY-NEW-U17-A03 -->
 
-**Task:** Analyse the relative clause; then replace the man by the men.
+**Task:** Analyse the two clauses. Then substitute the men for the man.
 
 **Input:** Ic geseah ðone mann ðe sang.
 
@@ -104,19 +108,19 @@ The object becomes **ðā męnn** and the relative verb becomes **sungon**. **Ic
 
 **Translate A and name the mood of each verb.**
 
-A: “If he comes, I shall go.” **Cymð** is present indicative third singular; **fare** is present indicative first singular in this stated setting. Tomorrow supplies future reference. An indicative condition is possible after gif; no separate future auxiliary is needed.
+A. “If he comes, I shall go.” **Cymð** is present indicative, third singular. Take **fare** as present indicative, first singular. The first singular subjunctive has the same spelling. Tomorrow gives both forms future reference.
 
 <!-- output: NEW-U17-A04-O002 -->
 
 **Translate B and name the tense and mood of each verb.**
 
-B: “If he were coming now, I would go,” or “If he came now, I would go.” **Cōme** is preterite subjunctive third singular and **fōre** preterite subjunctive first singular. Here those past forms express the stipulated contrary-to-fact present situation, not a completed past visit.
+B. “If he were coming now, I would go.” **Cōme** and **fōre** are preterite subjunctives, third and first singular respectively. With hē an indicative preterite would be cōm. The second person indicative cōme would require ðū.
 
 <!-- output: NEW-U17-A04-O003 -->
 
 **Explain which evidence supplies the time and factual status.**
 
-The task's possible visit tomorrow versus contrary-to-fact coming now supplies the time and factual setting. The forms distinguish the two selected constructions, but **gif** alone fixes neither a universal mood nor a time. A translation of B as “If he had come, I would have gone” changes the given time relation.
+Gif by itself fixes neither time nor mood. In A the visit is possible tomorrow. In B the speaker rules it out now. “If he had come, I would have gone” moves the imagined visit into the past.
 
 ## F. Forms and grammatical roles
 
@@ -124,7 +128,7 @@ The task's possible visit tomorrow versus contrary-to-fact coming now supplies t
 
 <!-- key: KEY-NEW-U17-F01 -->
 
-**Task:** Use cniht in its explicitly taught servant sense and bōc book. Translate the four expressions. In each, choose the noun's case from its role rather than from an English word ending.
+**Task:** Translate. Use cniht “servant” and bōc “book.”
 
 <!-- output: NEW-U17-F01-O001 -->
 
@@ -162,7 +166,7 @@ The task's possible visit tomorrow versus contrary-to-fact coming now supplies t
 
 <!-- key: KEY-NEW-U17-F02 -->
 
-**Task:** Use the selected endingless accusative of cwēn queen, while retaining its genitive/dative ending. Translate the three expressions, then explain the contrast.
+**Task:** Translate, using the forms of cwēn “queen” given above.
 
 <!-- output: NEW-U17-F02-O001 -->
 
@@ -198,7 +202,7 @@ The queen is the accusative object of seeing: **ðā cwēn**. The endingless cw�
 
 <!-- key: KEY-NEW-U17-F03 -->
 
-**Task:** Use fox fox, hol hole and nest nest. Translate each sentence. Keep ordinary locative on with the dative and distinguish the two neuter plural patterns.
+**Task:** Translate, using on for “in.” Compare the plurals of hol and nest.
 
 <!-- output: NEW-U17-F03-O001 -->
 
@@ -244,71 +248,71 @@ The short neuter **hol** has nominative plural **holu**, whereas heavy **nest** 
 
 <!-- key: KEY-NEW-U17-F04 -->
 
-**Task:** Use hęrian praise. Supply only the finite form required in each stated setting, then explain the contrast. The dictionary form is visible reference help.
+**Task:** Supply the form of hęrian in each sentence. Then account for the endings.
 
 <!-- output: NEW-U17-F04-O001 -->
 
-**A narrator states: they praise. Give present indicative third plural.**
+**The servants praise the queen.**
 
 **hęriað**
 
-Present indicative third plural: several people praise. This is the narrator's assertion, not a wish.
+The servants are spoken of. Use the third person plural of the present indicative.
 
 <!-- output: NEW-U17-F04-O002 -->
 
-**A speaker commands several listeners: praise! Give second-plural imperative.**
+**Servants, praise the queen!**
 
 **hęriað**
 
-Second-plural imperative: several listeners are commanded to praise. Its spelling coincides with the indicative answer, but its addressees and function differ.
+The servants are addressed. Use the plural imperative.
 
 <!-- output: NEW-U17-F04-O003 -->
 
-**A speaker wishes: may they praise. Give present subjunctive third plural.**
+**May the servants praise the queen!**
 
 **hęrien**
 
-Present subjunctive third plural: may they praise. The wish is expressed by the **-en** form; adding a verb meaning “be permitted” would change the construction.
+The speaker wishes the servants to act. Use the third person plural of the present subjunctive.
 
 <!-- output: NEW-U17-F04-O004 -->
 
 **Which answers are spelled alike, and what distinguishes their functions?**
 
-The first two answers, **hęriað**, are spelled alike. The assertion has third-plural subject reference; the command addresses the second plural. **Hęrien** has the separate subjunctive ending. The supplied infinitive identifies the verb; choosing the finite ending and analysis is the work required.
+In the first sentence the servants are the subject. In the second the subject “you” is understood. Both forms end in **-að**. The wish has **-ien**.
 
 ### F05
 
 <!-- key: KEY-NEW-U17-F05 -->
 
-**Task:** Use the explicitly taught present participles of ondrǣdan fear and hyngran be hungry. Translate the two nominal phrases, then distinguish each phrase's outer case from any object governed inside it.
+**Task:** You are giving books away. Name the recipients in Old English, using the present participles of ondrǣdan “fear” and hyngran “be hungry.”
 
 <!-- output: NEW-U17-F05-O001 -->
 
-**to those fearing him: use a dative plural participle without an expressed people noun; him is the one feared**
+**to those fearing the king (omit the article before the participle)**
 
-**hine ondrǣdendum**
+**ðone cyning ondrǣdendum**
 
-The nominalized participle **ondrǣdendum** is dative plural, naming the beneficiaries. **Hine** is accusative singular, the person they fear. No separate people noun or finite fear verb is required.
+Those who fear the king receive the books. The strong participle stands alone in the dative plural. The king is the person feared.
 
 <!-- output: NEW-U17-F05-O002 -->
 
-**the hungry: give the weak accusative plural phrase used as a direct object**
+**to the hungry (use the article)**
 
-**ðā hyngrendan**
+**ðǣm hyngrendum**
 
-**Ðā hyngrendan** is the article plus weak accusative plural participle: the hungry people as direct object. It does not express an impersonal finite “they hunger” construction.
+The article requires the weak form. Here strong and weak participles alike end in **-um**. Compare the accusative plural **ðā hyngrendan**, as in Cook 40.7.
 
 <!-- output: NEW-U17-F05-O003 -->
 
-**State the two grammatical relations in the fear phrase.**
+**Account for the cases of the king and of the participle in the first phrase.**
 
-The whole fear phrase is dative because of its beneficiary role. Within that phrase, **ondrǣdan** governs accusative **hine**. The dependent object does not copy the phrase's outer dative case.
+The giver gives to the people, hence dative **ondrǣdendum**. They fear the king, hence accusative **ðone cyning**. Making the king dative would make him a recipient.
 
 <!-- output: NEW-U17-F05-O004 -->
 
 **Explain why a present participle can name people here without being a finite verb.**
 
-A participle can be used substantivally for people characterized by an action or condition. It then takes the case, number and strong/weak endings required by that noun phrase. “Present participle” names its form; it does not supply finite person agreement or an independent present-tense assertion.
+Each participle names people by an action or a condition. It declines like an adjective. Neither form by itself states that the people fear or are hungry.
 
 ## C. Composition
 
@@ -384,19 +388,19 @@ Hęriað Dryhten of heofonum; hęriað hine on hēanessum.
 
 **Cook's prompt:** Praise ye the Lord from (of) the heavens; praise him in the heights.
 
-**Target and explanation:** Both **hęriað** forms are plural commands. **Dryhten** and **hine** are the persons praised, in the accusative. **Of heofonum** gives the origin and **on hēanessum** the location, both with dative plurals. Adding a second-person subject or an article would miss the whole exercise's omission rule; treating praise as an assertion would change its force.
+Both **hęriað** forms are plural commands. **Dryhten** and **hine** are the persons praised, in the accusative. **Of heofonum** gives the origin and **on hēanessum** the location, both with dative plurals. Adding a second-person subject or an article would miss the whole exercise's omission rule; treating praise as an assertion would change its force.
 
 ### Cook 37.2
 
 <!-- key: KEY-EX-XII-XIII-37-02 -->
 
-Hęriað hine, ealle his ęnglas; hęriað hine, eall his mægnu.
+Hęriað hine, ealle his ęnglas; hęriað hine, eall his mægenu.
 
 <!-- output: EX-XII-XIII-37-02-O001 -->
 
 **Cook's prompt:** Praise ye him, all his angels; praise him, all his powers (mægen).
 
-**Target and explanation:** The angels and powers are the groups addressed, not extra objects of praise. **Ealle ęnglas** is masculine plural; **eall mægnu** is neuter plural, with the explicitly taught sense “powers.” **His** belongs to both groups. Neither the English collective sense nor the familiar strength gloss licenses a singular reading here.
+**Ealle his ęnglas** and **eall his mægenu** are the groups addressed. The object is hine. Ealle is masculine plural, eall neuter plural. Mægenu retains the e of mægen (§47.1).
 
 ### Cook 37.3
 
@@ -408,7 +412,7 @@ Hęriað hine, sunne and mōna; hęriað hine, ealle steorran and lēoht.
 
 **Cook's prompt:** Praise ye him, sun and moon; praise him, all ye stars and light (lēoht).
 
-**Target and explanation:** Sun and moon are singular entities in the address; **steorran** is plural, while **lēoht** is the supplied mass noun “light.” **Ealle** modifies the stars. Keep both commands and all four named entities. English ye does not override the instruction to omit the second-person pronoun.
+Sun and moon are singular entities in the address; **steorran** is plural, while **lēoht** is the supplied mass noun “light.” **Ealle** modifies the stars. Keep both commands and all four named entities. English ye does not override the instruction to omit the second-person pronoun.
 
 ### Cook 37.4
 
@@ -420,7 +424,7 @@ Hęriað hine, heofonas heofona, and wæteru ðe ofer heofonas sindon.
 
 **Cook's prompt:** Praise him, ye heavens of heavens, and ye waters that are above (ofer, 172) the heavens.
 
-**Target and explanation:** **Heofona** is genitive plural dependent on the addressed **heofonas**. **Wæteru** supplies the plural antecedent of **ðe**, the subject of **sindon** inside the relative clause. The selected **ofer heofonas** retains the local accusative target. A genitive near the relative does not determine its internal subject role.
+**Heofona** is genitive plural dependent on the addressed **heofonas**. **Wæteru** supplies the plural antecedent of **ðe**, the subject of **sindon** inside the relative clause. The selected **ofer heofonas** retains the local accusative target. A genitive near the relative does not determine its internal subject role.
 
 ### Cook 37.5
 
@@ -432,7 +436,7 @@ Hęrien hīe naman Dryhtnes, for-ðon-ðe hē gecwæð and hīe wǣron worhte; h
 
 **Cook's prompt:** Let them praise [praise they] the name of the Lord; because he spake (gecweðan), and they were made (wyrcean); he commanded, and they were created (p. 190, l. 19).
 
-**Target and explanation:** **Hęrien hīe** is a third-plural wish, “may they praise,” rather than a command addressed to them or a permission construction. **Naman** is the accusative object and **Dryhtnes** its genitive dependent. Keep the specified **gecwæð** and both passive predicates. **Worhte/gesceapene** are selected plural predicate participles after **wǣron**; worhte here is not a second finite past verb. Uninflected predicate participles are also attested, but the model illustrates the assigned plural forms.
+**Hęrien hīe** is a third-plural wish, “may they praise,” rather than a command addressed to them or a permission construction. **Naman** is the accusative object and **Dryhtnes** its genitive dependent. Keep the specified **gecwæð** and both passive predicates. **Worhte/gesceapene** are selected plural predicate participles after **wǣron**; worhte here is not a second finite past verb. Uninflected predicate participles are also attested, but the model illustrates the assigned plural forms.
 
 ### Cook 37.6
 
@@ -444,7 +448,7 @@ Hē sętte hīe ā ā ā; hē sętte bebod and ne gewīt.
 
 **Cook's prompt:** He hath appointed them for ever and ever; he (om. hath) made (sęttan) a decree (bebod, 47), and (om. it) shall not pass (gewītan).
 
-**Target and explanation:** The two **sętte** predicates appoint the entities and establish a decree. The simple preterite may render English hath appointed; the second clause expressly omits hath. The final understood subject is **bebod**, the decree, not God or plural hīe. **Ne gewīt** has future reference here. The entire compressed ending and **ā ā ā** remain supplied; restoring it would miss the explicit omission.
+The two **sętte** predicates appoint the entities and establish a decree. The simple preterite may render English hath appointed; the second clause expressly omits hath. The final understood subject is **bebod**, the decree, not God or plural hīe. **Ne gewīt** has future reference here. The entire compressed ending and **ā ā ā** remain supplied; restoring it would miss the explicit omission.
 
 ### Cook 37.7
 
@@ -456,7 +460,7 @@ Hęriað Dryhten of eorðan, dracan and ealla nēowolnessa.
 
 **Cook's prompt:** Praise the Lord from the earth, ye dragons (draca, 53), and all deeps (nēowolnes).
 
-**Target and explanation:** **Dracan** and **ealla nēowolnessa** are plural addressees; **Dryhten** is the object praised. **Of eorðan** gives the origin. The selected feminine plural quantifier is ealla. A documented -e variant need not be ungrammatical, but differs from that selected table form. Do not turn the dragons and deeps into the things being praised.
+**Dracan** and **ealla nēowolnessa** are plural addressees; **Dryhten** is the object praised. **Of eorðan** gives the origin. The selected feminine plural quantifier is ealla. A documented -e variant need not be ungrammatical, but differs from that selected table form. Do not turn the dragons and deeps into the things being praised.
 
 ### Cook 37.8
 
@@ -468,7 +472,7 @@ Fȳr and hægel, snāw and īs; gāstas ȳsta ðe his word dōð;
 
 **Cook's prompt:** Fire and hail (hægel, 43); snow (snāw, 43) and ice (īs, 47); spirits of the storms (ȳst, 51. b) which fulfil (dōn) his word;
 
-**Target and explanation:** This catalogue continues the preceding address. **Ȳsta** is genitive plural, “of storms”; **ðe** represents the spirits as the subject of plural **dōð**. **His word** is their accusative object in the taught fulfilment sense of dōn. The source fragment needs neither an invented new main verb nor an added “things” noun for the listed substances.
+This catalogue continues the preceding address. **Ȳsta** is genitive plural, “of storms”; **ðe** represents the spirits as the subject of plural **dōð**. **His word** is their accusative object in the taught fulfilment sense of dōn. The source fragment needs neither an invented new main verb nor an added “things” noun for the listed substances.
 
 ### Cook 37.9
 
@@ -480,7 +484,7 @@ Muntas and ealle hyllas; wæstmbǣran trēowu and ealle cēderbēamas;
 
 **Cook's prompt:** Mountains, and all hills (hyll, 43); fruitful (wæstmbǣre, 59) trees, and all cedars;
 
-**Target and explanation:** All four groups remain plural. **Wæstmbǣran** is the selected weak adjective in direct address, agreeing with **trēowu**; the given dictionary form wæstmbǣre does not itself supply that ending. **Ealle** follows its own strong pattern with hills and cedars. Strong **wæstmbǣru** is a real neuter plural form, but does not instantiate the selected weak-address construction. Keep short **æ** in wæstm.
+All four groups remain plural. **Wæstmbǣran** is the selected weak adjective in direct address, agreeing with **trēowu**; the given dictionary form wæstmbǣre does not itself supply that ending. **Ealle** follows its own strong pattern with hills and cedars. Strong **wæstmbǣru** is a real neuter plural form, but does not instantiate the selected weak-address construction. Keep short **æ** in wæstm.
 
 ### Cook 37.10
 
@@ -492,7 +496,7 @@ Dēor and eall nīetenu; nædran and gefiðredan fuglas;
 
 **Cook's prompt:** (Wild) beasts, and all cattle; serpents, and winged (gefiðred) fowl;
 
-**Target and explanation:** **Dēor** is endingless neuter plural here; **eall nīetenu** also has neuter plural agreement. **Nædran** names the serpents. The birds are plural **fuglas**, with supplied weak address adjective **gefiðredan**. English cattle and fowl do not independently determine OE gender or allow singular agreement. The parenthetical wild does not require adding a separate adjective to dēor.
+**Dēor** is endingless neuter plural here; **eall nīetenu** also has neuter plural agreement. **Nædran** names the serpents. The birds are plural **fuglas**, with supplied weak address adjective **gefiðredan**. English cattle and fowl do not independently determine OE gender or allow singular agreement. The parenthetical wild does not require adding a separate adjective to dēor.
 
 ### Cook 37.11
 
@@ -504,7 +508,7 @@ Cyningas eorðan and eall folc; ealdormęnn and ealle dēman eorðan;
 
 **Cook's prompt:** Kings of the earth, and all peoples; princes, and all judges of the earth;
 
-**Target and explanation:** Kings, peoples, princes and judges form four addressed plural groups. **Eorðan** depends on kings and judges where it occurs. **Eall folc** is neuter plural despite the endingless noun; **ealle dēman** is masculine plural. Changing the outer case because a noun has a genitive dependent confuses the two relations.
+Kings, peoples, princes and judges form four addressed plural groups. **Eorðan** depends on kings and judges where it occurs. **Eall folc** is neuter plural despite the endingless noun; **ealle dēman** is masculine plural. Changing the outer case because a noun has a genitive dependent confuses the two relations.
 
 ### Cook 37.12
 
@@ -516,7 +520,7 @@ Geongan and fǣmnan; ealdan mid bearnum;
 
 **Cook's prompt:** Young (om. men), and maidens (fǣmne); old (om. men), with children;
 
-**Target and explanation:** **Geongan** and **ealdan** are weak plural adjectives used for the addressed young and old people. Do not restore the expressly omitted men. **Fǣmnan** is the plural noun “maidens,” while **mid bearnum** is dative plural accompaniment. Calling the adjectives substantival explains their use without creating separate new nouns.
+**Geongan** and **ealdan** are weak plural adjectives used for the addressed young and old people. Do not restore the expressly omitted men. **Fǣmnan** is the plural noun “maidens,” while **mid bearnum** is dative plural accompaniment. Calling the adjectives substantival explains their use without creating separate new nouns.
 
 ### Cook 37.13
 
@@ -528,7 +532,7 @@ Hęrien hīe naman Dryhtnes; for-ðon-ðe his ānes nama is ūpāhafen; his wuld
 
 **Cook's prompt:** Let them praise the name of the Lord; for the name of him alone is exalted (ūpāhębban), his glory (wuldor) is above (ofer, 172) the earth and heaven.
 
-**Target and explanation:** The opening is again a third-plural wish. **His ānes** means “of him alone”; it does not mean merely “his only name.” **Ūpāhafen** is a passive participle after **is**, distinct from the finite present in 37.14. Glory is above both earth and heaven in the selected **ofer** phrase. Preserve all three predications and the causal connection.
+The opening is again a third-plural wish. **His ānes** means “of him alone”; it does not mean merely “his only name.” **Ūpāhafen** is a passive participle after **is**, distinct from the finite present in 37.14. Glory is above both earth and heaven in the selected **ofer** phrase. Preserve all three predications and the causal connection.
 
 ### Cook 37.14
 
@@ -538,9 +542,9 @@ Hē ūpāhęfð horn his folces, lof ealra his hālgena, bearna Israeles, folces
 
 <!-- output: EX-XII-XIII-37-14-O001 -->
 
-**Cook's prompt:** He exalteth the horn (horn, 43) of his people, the praise of all his saints (hālga, 53), of the children (bearn) of Israel (Israel), of the people drawing nigh (om. unto) him.
+**Cook's prompt:** He exalteth the horn (horn, 43) of his people, the praise of all his saints (hālga, 53), of the children (bearn) of Israel (Isræl), of the people drawing nigh (om. unto) him.
 
-**Target and explanation:** Retain literal **horn**. Raising it in this praise context can be understood as exalting the people's strength or power; that interpretation explains the image without establishing a replacement dictionary gloss. **Lof** is appositional praise, followed by the chain of genitives. **Hālgena** is from the explicitly cited weak noun **hālga**, not the adjective hālig. In **folces him nēalǣcendes**, the participle agrees with genitive singular folces, while him is the dative person approached. The whole dense phrase is supplied; removing the image or making him genitive loses a distinct relation.
+Retain literal **horn**. Raising it in this praise context can be understood as exalting the people's strength or power; that interpretation explains the image without establishing a replacement dictionary gloss. **Lof** is appositional praise, followed by the chain of genitives. **Hālgena** is from the explicitly cited weak noun **hālga**, not the adjective hālig. In **folces him nēalǣcendes**, the participle agrees with genitive singular folces, while him is the dative person approached. The whole dense phrase is supplied; removing the image or making him genitive loses a distinct relation.
 
 ## Cook 38
 
@@ -554,7 +558,7 @@ Se cyning worhte micel elpenbǣnen setl and oferworhte hit mid ðǣm bętstan go
 
 **Cook's prompt:** The king made a great ivory (elpenbǣnen, 57. 3) throne, and overlaid (oferwyrcean) it with (mid) the best gold.
 
-**Target and explanation:** **Micel elpenbǣnen setl** is the neuter accusative throne, resumed by **hit**. **Oferworhte** meets the explicit oferwyrcean target; another grammatical verb for covering would not meet that lexical instruction. **Mid ðǣm bętstan golde** gives the material, with the selected weak superlative after the article. Keep both making and overlaying.
+**Micel elpenbǣnen setl** is the neuter accusative throne, resumed by **hit**. **Oferworhte** meets the explicit oferwyrcean target; another grammatical verb for covering would not meet that lexical instruction. **Mid ðǣm bętstan golde** gives the material, with the selected weak superlative after the article. Keep both making and overlaying.
 
 ### Cook 38.2
 
@@ -566,7 +570,7 @@ Sumu cwēn wæs on ðǣm dagum be sūðan, hāten Saba.
 
 **Cook's prompt:** There (om.) was a certain queen in those days in the south, called (hātan) Sheba (Saba).
 
-**Target and explanation:** The subject is feminine singular **sumu cwēn**; the existential dummy there is omitted. **On ðǣm dagum** and **be sūðan** are the supplied temporal and southern-location phrases. **Hāten Saba** identifies her name; it does not mean that she was ordered to act. The foreign name is local reference help, not an inferred productive naming paradigm.
+The subject is feminine singular **sumu cwēn**; the existential dummy there is omitted. **On ðǣm dagum** and **be sūðan** are the supplied temporal and southern-location phrases. **Hāten Saba** identifies her name; it does not mean that she was ordered to act. The foreign name is local reference help, not an inferred productive naming paradigm.
 
 ### Cook 38.3
 
@@ -578,7 +582,7 @@ Sumu cwēn wæs on ðǣm dagum be sūðan, hāten Saba.
 
 **Cook's prompt:** Then she heard the fame (hlīsa) of Solomon (Salomones), and came from the southern (sūðerne, 59) boundaries to Solomon within Jerusalem, and her camels bore southern spices [herbs], and precious gems, and a quantity (unrīm) of gold (154. a).
 
-**Target and explanation:** Solomon possesses the fame; the queen comes from the southern boundaries to Solomon within Jerusalem. **Olfendas** is the plural camel subject of **bǣron**. Preserve herbs, gems and the quantity of gold as three coordinated loads; **goldes** is genitive after **unrīm**. The local **sūðerne wyrta** uses an evidenced feminine plural -e variant, not an error merely because another selected table uses -a. The supplied Salomones and foreign place-name remain available.
+Solomon possesses the fame; the queen comes from the southern boundaries to Solomon within Jerusalem. **Olfendas** is the plural camel subject of **bǣron**. Preserve herbs, gems and the quantity of gold as three coordinated loads; **goldes** is genitive after **unrīm**. The local **sūðerne wyrta** uses an evidenced feminine plural -e variant, not an error merely because another selected table uses -a. The supplied Salomones and foreign place-name remain available. After ðǣm the adjective is weak. The dative plural -um alone would fit either declension.
 
 ### Cook 38.4
 
@@ -590,7 +594,7 @@ Sēo cwēn hæfde ðā sprǣce wið Salomon and sægde him swā hwæt swā hēo 
 
 **Cook's prompt:** The queen then (ðā) had speech with (wið) Solomon, and said (om. to) him whatsoever she thought in her heart (verb last).
 
-**Target and explanation:** **Wið Salomon** is the supplied speech-partner frame, not hostility toward Solomon. **Him** is the dative person told; the content is whatever the queen thought. Keep **ðōhte** last in that subordinate clause, as directed, and retain the thought in her heart. A supported dative conversation-partner variant can be valid; it does not change the recipient/content distinction.
+**Wið Salomon** is the supplied speech-partner frame, not hostility toward Solomon. **Him** is the dative person told; the content is whatever the queen thought. Keep **ðōhte** last in that subordinate clause, as directed, and retain the thought in her heart. A supported dative conversation-partner variant can be valid; it does not change the recipient/content distinction.
 
 ### Cook 38.5
 
@@ -602,7 +606,7 @@ Salomon hīe ðā lǣrde and sægde hiere ðæt andgiet ealra ðāra worda ðe h
 
 **Cook's prompt:** Solomon then taught her, and told (sęcgean) her the meaning of all the words that (87. d) she asked (āscian) him.
 
-**Target and explanation:** The person taught is accusative **hīe**; the person told is dative **hiere**. **Andgiet** is the meaning communicated, with dependent **ealra ðāra worda**. Inside the relative, the queen is subject and **hine** the person she asked; **ðe** represents the things asked about. Its role is not determined simply by the genitive worda outside the clause.
+The person taught is accusative **hīe**; the person told is dative **hiere**. **Andgiet** is the meaning communicated, with dependent **ealra ðāra worda**. Inside the relative, the queen is subject and **hine** the person she asked; **ðe** represents the things asked about. Its role is not determined simply by the genitive worda outside the clause.
 
 ### Cook 38.6
 
@@ -614,7 +618,7 @@ Salomon hīe ðā lǣrde and sægde hiere ðæt andgiet ealra ðāra worda ðe h
 
 **Cook's prompt:** Then the queen saw the wisdom of Solomon, and the great (mǣre) temple that (87. d) he (om. had) built, and the king’s manifold services.
 
-**Target and explanation:** The queen sees three things: Solomon's wisdom, the temple, and the king's services. **Mǣre** retains the named adjective. The relative's **geworhte** is simple preterite under om. had; earlier building is inferred from the context, without adding a forbidden auxiliary. **Manigfealda ðēnunga** is the selected feminine accusative plural. **Tempel** remains the full nominative/accusative stem despite syncope in other cells.
+The queen sees three things: Solomon's wisdom, the temple, and the king's services. **Mǣre** retains the named adjective. The relative's **geworhte** is simple preterite under om. had; earlier building is inferred from the context, without adding a forbidden auxiliary. **Manigfealda ðēnunga** is the selected feminine accusative plural. **Tempel** remains the full nominative/accusative stem despite syncope in other cells.
 
 ### Cook 38.7
 
@@ -626,7 +630,7 @@ Hēo wæs tō ðan swīðe ofwundrod, ðæt hēo nānne gāst furðor næfde.
 
 **Cook's prompt:** She was so (tō ðan) greatly astonished (ofwundrian, 118), that she had no spirit more (furðor).
 
-**Target and explanation:** The supplied **tō ðan … ðæt** relates degree of astonishment to its result. **Ofwundrod** describes the astonished subject; **nānne gāst … næfde** is one negative predication, with accusative gāst. **Furðor** preserves the “more” reference. “She was left breathless” may explain the effect, but replacing the whole literal structure with a report of her death is unsupported.
+The supplied **tō ðan … ðæt** relates degree of astonishment to its result. **Ofwundrod** describes the astonished subject; **nānne gāst … næfde** is one negative predication, with accusative gāst. **Furðor** preserves the “more” reference. “She was left breathless” may explain the effect, but replacing the whole literal structure with a report of her death is unsupported.
 
 ### Cook 38.8
 
@@ -638,7 +642,7 @@ Hēo sægde ðā tō ðǣm cyninge: Sōð is ðæt word ðe ic on mīnum ēðle 
 
 **Cook's prompt:** She said then to (tō) the king, True is the word that (87. d) I heard in my country concerning thee and thy wisdom (wīsdōm); but I would not believe before I (om. my)self saw (196. b) it (verb last).
 
-**Target and explanation:** Keep both the truth of the report and the queen's former refusal to believe before seeing personally. **Self** remains: om. my does not omit it. **Gesāwe** is first-singular past subjunctive in the prospective before-clause viewed from that earlier refusal, not a claim that she never saw it. Only the final saw-clause is explicitly marked verb last; **hīerde** is also clause-final in this model, but that placement is not separately mandated. The supplied topic phrases do not make thee the object of hearing.
+Keep both the truth of the report and the queen's former refusal to believe before seeing personally. **Self** remains: om. my does not omit it. **Gesāwe** is first-singular past subjunctive in the prospective before-clause viewed from that earlier refusal, not a claim that she never saw it. Only the final saw-clause is explicitly marked verb last; **hīerde** is also clause-final in this model, but that placement is not separately mandated. Be introduces the topic. The queen heard the report about Solomon.
 
 ### Cook 38.9
 
@@ -650,7 +654,11 @@ Māra is ðīn wīsdōm and ðīn weorc ðonne se hlīsa wǣre ðe ic hīerde.
 
 **Cook's prompt:** Greater (micel, 66) is thy wisdom and thy work than the report (hlīsa) was (wǣre) that I heard.
 
-**Target and explanation:** **Māra** supplies the comparative, and the model treats wisdom with its work as a combined singular subject. A defensible plural matrix formulation can be grammatical if its agreement is coherent. The explicitly given **wǣre** belongs to singular **se hlīsa**, the report, not to the wisdom/work subject. Its exact spelling is visible reference help; this one supplied comparison does not require subjunctive after every ðonne.
+**Māra** supplies the comparative, and the model treats wisdom with its work as a combined singular subject. A defensible plural matrix formulation can be grammatical if its agreement is coherent. The explicitly given **wǣre** belongs to singular **se hlīsa**, the report, not to the wisdom/work subject. Its exact spelling is visible reference help; this one supplied comparison does not require subjunctive after every ðonne.
+
+<!-- output: EX-XII-XIII-38-09-O002 -->
+
+**Change.** **ðe wē hīerdon**. Use wē for more than two speakers. Hīerdon agrees with wē. The hearers have changed, but ðīn still refers to Solomon alone.
 
 ### Cook 38.10
 
@@ -662,7 +670,7 @@ Māra is ðīn wīsdōm and ðīn weorc ðonne se hlīsa wǣre ðe ic hīerde.
 
 **Cook's prompt:** Blessed (ēadig) are thy vassals and thy servants (ðēowa, 53), that always (simle) stand before (ætforan) thee, and hear thy wisdom.
 
-**Target and explanation:** Both **ðegnas** and **ðēowan** are plural subjects of **sindon**, with plural **ēadige**. They also supply the relative subject of **standað** and **hīerað**. **Ætforan ðē** locates them before the addressee; **ðīnne wīsdōm** is the masculine accusative object heard. Preserve always and both groups rather than reducing the statement to one servant.
+Both **ðegnas** and **ðēowan** are plural subjects of **sindon**, with plural **ēadige**. They also supply the relative subject of **standað** and **hīerað**. **Ætforan ðē** locates them before the addressee; **ðīnne wīsdōm** is the masculine accusative object heard. Preserve always and both groups rather than reducing the statement to one servant.
 
 ## Cook 39
 
@@ -676,9 +684,9 @@ Blētsod sīe se ælmihtiga God, ðe ðē cēas and ðē ofer ðæt rīce Israel
 
 <!-- output: EX-XII-XIII-39-01-O001 -->
 
-**Cook's prompt:** Blessed (blētsian) be the almighty God, who (87. d) selected thee, and placed (gesęttan) thee over (ofer, 172) the kingdom of the Israelites (Israela), that thou (om. mightest) establish (sęttan) judgments and righteousness.
+**Cook's prompt:** Blessed (blētsian) be the almighty God, who (87. d) selected thee, and placed (gesęttan) thee over (ofer, 172) the kingdom of the Israelites (Isræla), that thou (om. mightest) establish (sęttan) judgments and righteousness.
 
-**Target and explanation:** **Blētsod sīe** expresses the blessing wish. God is the relative subject who chose and placed the addressee; **ðē** is accusative in those actions. The final **ðæt** introduces purpose, and **sętte** is present subjunctive second singular with **ðū**, “that you establish.” It is not a new past assertion about God. Keep **gesętte**, the accusative authority phrase after ofer, and the omission of mightest.
+**Blētsod sīe** expresses the blessing wish. God is the relative subject who chose and placed the addressee; **ðē** is accusative in those actions. The final **ðæt** introduces purpose, and **sętte** is present subjunctive second singular with **ðū**, “that you establish.” It is not a new past assertion about God. Keep **gesętte**, the accusative authority phrase after ofer, and the omission of mightest.
 
 ### Cook 39.2
 
@@ -690,7 +698,7 @@ Hēo forgeaf ðǣm cyninge hund and twēntig punda goldes and męnigeo dēorwier
 
 **Cook's prompt:** She gave (forgiefan) the king (om. a) hundred and twenty pounds (154. c) of gold (154. a), and (om. a) multitude of precious spices (wyrt) and of precious stones.
 
-**Target and explanation:** The king is dative recipient. The whole supplied amount is **hund and twēntig punda goldes**, with genitive pounds after the high number and genitive gold as material. **Męnigeo** has the dependent genitive spice and stone phrases. Retain all three gifts and omit the two articles as directed. This local 120 expression does not test a general high-numeral system.
+The king is dative recipient. The whole supplied amount is **hund and twēntig punda goldes**, with genitive pounds after the high number and genitive gold as material. **Męnigeo** has the dependent genitive spice and stone phrases. Retain all three gifts and omit the two articles as directed. This local 120 expression does not test a general high-numeral system.
 
 ### Cook 39.3
 
@@ -702,7 +710,7 @@ Salomon ēac forgeaf ðǣre cwēne eall ðæt ðe hēo æt him giernde; and hēo
 
 **Cook's prompt:** Solomon also gave the queen whatsoever she desired (giernan) of (æt) him; and she returned (gewęndan) again (ongēan) to her country with her retainers.
 
-**Target and explanation:** The queen is dative recipient of Solomon's gift; **eall ðæt** is its accusative object. Within the relative, **giernan** has the taught desired-thing relation and **æt him** names the person asked. The invariant ðe allows the inner relation without forcing the outer object into genitive. The return keeps both her own homeland and her accompanying retainers; changing the possessor to Solomon changes the event.
+The queen is dative recipient of Solomon's gift; **eall ðæt** is its accusative object. Within the relative, **giernan** has the taught desired-thing relation and **æt him** names the person asked. The invariant ðe allows the inner relation without forcing the outer object into genitive. The return keeps both her own homeland and her accompanying retainers; changing the possessor to Solomon changes the event.
 
 ### Cook 39.4
 
@@ -714,7 +722,7 @@ Salomon wæs ðā mǣrsod ofer eallum eorðlicum cyningum; and ealla ðēoda gew
 
 **Cook's prompt:** Solomon then was magnified (mǣrsian, 118) above (ofer, 166) all earthly kings; and all nations (ðēod) desired (gewilnian) to see [that they might see, 194. b] him, and hear his wisdom.
 
-**Target and explanation:** **Ofer eallum eorðlicum cyningum** is the explicitly required dative rank comparison. The desire is expressed by the bracketed finite structure: **ðæt hīe … gesāwen … hīerden**, past subjunctive plurals after **gewilnodon**. An infinitive could express a similar meaning in an appropriate frame but misses this finite-clause target. **Ealla ðēoda** is the selected feminine plural subject.
+**Ofer eallum eorðlicum cyningum** is the explicitly required dative rank comparison. The desire is expressed by the bracketed finite structure: **ðæt hīe … gesāwen … hīerden**, past subjunctive plurals after **gewilnodon**. An infinitive could express a similar meaning in an appropriate frame but misses this finite-clause target. **Ealla ðēoda** is the selected feminine plural subject.
 
 ### Cook 39.5
 
@@ -726,7 +734,7 @@ Swā hwā swā ofer ðissum grundwealle wyrcð gold oððe seolfor oððe dēorw
 
 **Cook's prompt:** Whosoever buildeth upon (ofer, 166) this foundation (grundweall, 43) gold, or silver, or precious stones, or trees, straw (strēaw, 47) or chaff (ceaf, 47), every one’s (ānes gehwilces) work shall be manifested.
 
-**Target and explanation:** Keep all six materials and the dative foundation after the specified ofer. **Swā hwā swā** is the indefinite builder; **ānes gehwilces** is the exact supplied genitive “of each one,” dependent on **weorc**. **Bið gesweotolod** expresses the future manifestation of that work. In particular, the prompt says trees: substituting a different material sense is unnecessary. Replacing the given genitive phrase with a synonym can miss a reference target.
+Keep all six materials and the dative foundation after the specified ofer. **Swā hwā swā** is the indefinite builder; **ānes gehwilces** is the exact supplied genitive “of each one,” dependent on **weorc**. **Bið gesweotolod** expresses the future manifestation of that work. In particular, the prompt says trees: substituting a different material sense is unnecessary. Replacing the given genitive phrase with a synonym can miss a reference target.
 
 ### Cook 39.6
 
@@ -738,19 +746,19 @@ Gif sēo getimbrung ðurhwunað and ðǣm fȳre wiðstęnt, ðonne onfēhð se w
 
 **Cook's prompt:** If the building (getimbrung, 51. 3) continues (ðurhwunian, 118), and withstands the fire (164. m), then shall the workman receive (om. a) reward (edlēan, 47) from (æt) God for his work (153. e).
 
-**Target and explanation:** Feminine **sēo getimbrung** is the subject of both present indicatives; this is an open condition. **Wiðstęnt** governs dative **ðǣm fȳre**. The workman receives dative **edlēane** in the selected onfōn frame, from **æt Gode**; **his weorces** gives the causal genitive “for his work.” A documented accusative receiving frame is not universally wrong, but differs from the selected dative construction here.
+Feminine **sēo getimbrung** is the subject of both present indicatives; this is an open condition. **Wiðstęnt** governs dative **ðǣm fȳre**. The workman receives dative **edlēane** in the selected onfōn frame, from **æt Gode**; **his weorces** gives the causal genitive “for his work.” A documented accusative receiving frame is not universally wrong, but differs from the selected dative construction here.
 
 ### Cook 39.7
 
 <!-- key: KEY-EX-XII-XIII-39-07 -->
 
-Nān ēage ne mæg on ðissum līfe gesēon, ne nān ēare hīeran, ne nānes mannes heorte āsmēan ðā ðing ðe God gearcað ðǣm ðe hine lufiað.
+Nān ēage ne mæg on ðissum līfe gesēon, nē nān ēare hīeran, nē nānes mannes heorte āsmēan ðā ðing ðe God gearcað ðǣm ðe hine lufiað.
 
 <!-- output: EX-XII-XIII-39-07-O001 -->
 
 **Cook's prompt:** No (183) eye can in this life see, nor any (183) ear (53. 2) hear, nor any (183) man’s heart conceive (āsmēan, 113), the things that God prepares (gearcian, 118) (om. for) those that love him.
 
-**Target and explanation:** Retain **mæg**: eye, ear and heart cannot see, hear or conceive the things prepared. The coordinated infinitives share that modal; **āsmēan** is a visible citation reference in a supplied frame. **Gearcað** is present, “prepares,” not a past preparation. The people who love God are dative beneficiaries without an added for. The repeated negatives express one negative scope, not cancellation.
+**Ne mæg** means “cannot.” **Nē** means “nor” before each of the other subjects. The three infinitives share mæg and the object ðā ðing. Nān reinforces the negative. God **gearcað**, “prepares,” in the present. The people for whom he prepares the things are in the dative.
 
 ## Cook 40
 
@@ -766,7 +774,7 @@ Se ęngel grētte Marian and sægde ðæt hēo mid Godes giefe āfylled wǣre, a
 
 **Cook's prompt:** The angel saluted Mary, and said that she was (194. b) filled (āfyllan, 113) with God’s grace [gift], and that God was with her (preposition last); and she was blessed (blētsian) among women.
 
-**Target and explanation:** The two **wǣre** clauses report what the angel said; **hēo** is the filled person, while **God** is the subject of the second reported clause. Keep the postposed **hiere mid** as required. **Godes giefe** is the supplied grace/gift expression, not an independently inferred extension of an earlier gift gloss. The final **hēo wæs blētsod** is the separate assertion about Mary among women. The complete supplied **betwēox wīfum** gives the dative plural complement; independent recall of this government is not assessed.
+The two **wǣre** clauses report what the angel said; **hēo** is the filled person, while **God** is the subject of the second reported clause. Keep the postposed **hiere mid** as required. **Godes giefe** is the supplied grace/gift expression, not an independently inferred extension of an earlier gift gloss. The final **hēo wæs blētsod** is the separate assertion about Mary among women. The complete supplied **betwēox wīfum** gives the dative plural complement; independent recall of this government is not assessed.
 
 ### Cook 40.2
 
@@ -778,7 +786,7 @@ Mīn sāwol mǣrsað Dryhten, and mīn gāst blissode on Gode mīnum Hǣlende.
 
 **Cook's prompt:** My soul (om. doth) magnify (mǣrsian) the Lord, and my spirit (om. hath) rejoiced in God my Saviour.
 
-**Target and explanation:** **Mǣrsað** is present, magnifying in praise; **blissode** is preterite, rejoiced. The English helpers are omitted as directed. The whole **blissode on Gode mīnum Hǣlende** frame supplies rejoicing in God, with the dative apposition “my Saviour.” It neither describes physical enlargement of the Lord nor follows automatically from a previously known but different rejoicing preposition.
+**Mǣrsað** is present, magnifying in praise; **blissode** is preterite, rejoiced. The English helpers are omitted as directed. The whole **blissode on Gode mīnum Hǣlende** frame supplies rejoicing in God, with the dative apposition “my Saviour.” It neither describes physical enlargement of the Lord nor follows automatically from a previously known but different rejoicing preposition.
 
 ### Cook 40.3
 
@@ -790,7 +798,7 @@ For-ðon-ðe hē geseah his ðīnenne ēaðmōdnesse; sōðlice, heonanforð eal
 
 **Cook's prompt:** For he regarded (gesēon) the humility of his handmaiden (ðīnen, 51. 5); verily (sōðlice), hence forth all generations (cnēoris) shall call (sęcgean) me blessed (ēadig).
 
-**Target and explanation:** **Geseah** has the taught regard sense, with the handmaid's humility as object. In the second clause **ealla cnēorissa** is feminine nominative plural and controls **sęcgað**. **Mē** is the person called, accusative, and **ēadige** is the agreeing feminine accusative description of Mary. The future reference does not require a future auxiliary. A saying/quotation interpretation that loses the object predicate misses “call me blessed.”
+**Geseah** has the taught regard sense, with the handmaid's humility as object. In the second clause **ealla cnēorissa** is feminine nominative plural and controls **sęcgað**. **Mē** is the person called, accusative, and **ēadige** is the agreeing feminine accusative description of Mary. The future reference does not require a future auxiliary. A saying/quotation interpretation that loses the object predicate misses “call me blessed.”
 
 ### Cook 40.4
 
@@ -802,7 +810,7 @@ For-ðon-ðe se ðe mihtig is dyde mē miclu ðing; and hālig is his nama.
 
 **Cook's prompt:** For he that (sē ðe) is mighty hath done (om. to) me great things; and holy is his name.
 
-**Target and explanation:** **Se ðe mihtig is** names the mighty one; **mē** is the dative beneficiary of **dyde**, without the omitted to. **Miclu ðing** is neuter accusative plural, “great things.” Do not substitute a masculine plural adjective simply because English things is plural. **Hālig** is the predicate of singular **his nama**; both predications remain.
+**Se ðe mihtig is** names the mighty one; **mē** is the dative beneficiary of **dyde**, without the omitted to. **Miclu ðing** is neuter accusative plural, “great things.” Do not substitute a masculine plural adjective simply because English things is plural. **Hālig** is the predicate of singular **his nama**; both predications remain.
 
 ### Cook 40.5
 
@@ -814,7 +822,7 @@ And his mildheortnes is hine ondrǣdendum of cnēorisse on cnēorisse.
 
 **Cook's prompt:** And his mercy is (om. on those) fearing (161) him from (of) generation to (on) generation.
 
-**Target and explanation:** **Ondrǣdendum** is a dative plural human substantive, the beneficiaries of mercy, while its internal object **hine** is accusative. Do not restore the expressly omitted on those. The complete **of cnēorisse on cnēorisse** phrase supplies the temporal range from generation to generation; its local uses are not inferred from spatial motion rules. The two case relations in the fear phrase match F05.
+**Ondrǣdendum** is a dative plural human substantive, the beneficiaries of mercy, while its internal object **hine** is accusative. Do not restore the expressly omitted on those. The complete **of cnēorisse on cnēorisse** phrase supplies the temporal range from generation to generation; its local uses are not inferred from spatial motion rules. The two case relations in the fear phrase match F05.
 
 ### Cook 40.6
 
@@ -824,9 +832,9 @@ Hē āwearp ðā mihtgan of setle and ūpāhōf ðā ēaðmōdan.
 
 <!-- output: EX-XII-XIII-40-06-O001 -->
 
-**Cook's prompt:** He hath put down (āweorpan) the powerful from (of) (om. their) seat, and lifted up (ūpāhębban) the lowly.
+**Cook's prompt:** He hath put down (āweorpan) the powerful from (of) (om. their) seat, and lifted up (ūpāhebban) the lowly.
 
-**Target and explanation:** **Ðā mihtgan** and **ðā ēaðmōdan** are weak accusative plural substantives, the people displaced and raised. The two strong preterites **āwearp** and **ūpāhōf** retain the reversal. **Of setle** is the source, with no possessive their under the omission control. Abstract “power” and “humility” would lose the affected people.
+**Ðā mihtgan** and **ðā ēaðmōdan** are weak accusative plural substantives, the people displaced and raised. The two strong preterites **āwearp** and **ūpāhōf** retain the reversal. **Of setle** is the source, with no possessive their under the omission control. Abstract “power” and “humility” would lose the affected people.
 
 ### Cook 40.7
 
@@ -838,7 +846,7 @@ Hē āfylde ðā hyngrendan mid gōdum, and ðā rīcan hē forlēt ǣmtige.
 
 **Cook's prompt:** He hath filled the hungering (om. ones) with good (om. things), and the rich (rīce) he hath let go empty.
 
-**Target and explanation:** **Ðā hyngrendan** is the hungry people as weak accusative plural. **Mid gōdum** uses the previously taught lexical noun “good things,” dative plural, without restoring the omitted things. **Ðā rīcan** is the object of **forlēt** in the let-go/dismiss sense; **ǣmtige** describes their condition. Do not turn hungry into an impersonal finite clause or make empty agree with singular hē.
+**Ðā hyngrendan** is the hungry people as weak accusative plural. **Mid gōdum** uses the previously taught lexical noun “good things,” dative plural, without restoring the omitted things. **Ðā rīcan** is the object of **forlēt** in the let-go/dismiss sense; **ǣmtige** describes their condition. Do not turn hungry into an impersonal finite clause or make empty agree with singular hē.
 
 ### Cook 40.8
 
@@ -850,7 +858,7 @@ Hē onfēng his cnihte Israel and gemunde his mildheortnesse.
 
 **Cook's prompt:** He hath accepted his servant (cniht) Israel, and remembered his mercy.
 
-**Target and explanation:** **Onfēng his cnihte Israel** uses the selected dative person-acceptance frame, with cniht in the servant sense and the supplied name Israel. **Gemunde** preserves the distinct remembering action and its object mercy. The attested care/protection sense explains the reception, but “helped” need not replace the prompt's accepted. The foreign name does not license an invented general declension.
+**Onfēng his cnihte Israel** uses the selected dative person-acceptance frame, with cniht in the servant sense and the supplied name Israel. **Gemunde** preserves the distinct remembering action and its object mercy. The attested care/protection sense explains the reception, but “helped” need not replace the prompt's accepted. The foreign name does not license an invented general declension.
 
 ### Cook 40.9
 
@@ -862,7 +870,7 @@ Swā hē spræc tō ūrum fæderum, Abrahame and his sǣde, ā ā ā.
 
 **Cook's prompt:** As he spake (sprecan) to (tō) our fathers, Abraham and his seed, for ever and ever.
 
-**Target and explanation:** The comparison **swā** introduces what he spoke. **Tō** governs the fathers, Abraham and his seed; **his** refers to Abraham. The newly taught collective seed sense is offspring or descendants, not agricultural produce. Retaining “seed” preserves the image, while descendants is an acceptable explanatory translation. Keep the full perpetuity expression and do not turn the genitive possessor into the speaker.
+The comparison **swā** introduces what he spoke. **Tō** governs the fathers, Abraham and his seed; **his** refers to Abraham. The newly taught collective seed sense is offspring or descendants, not agricultural produce. Retaining “seed” preserves the image, while descendants is an acceptable explanatory translation. Keep the full perpetuity expression and do not turn the genitive possessor into the speaker.
 
 ### Cook 40.10
 
@@ -874,7 +882,7 @@ Maria wunode hiere mid swilce ðrīe mōnaðas and gewęnde ðā tō hiere āgnu
 
 **Cook's prompt:** Mary dwelt with her about (swilce) three months, and returned (gewęndan) then to her own house.
 
-**Target and explanation:** **Hiere mid** gives the woman with whom Mary stayed; **swilce** supplies approximation here. **Ðrīe mōnaðas** is accusative duration, not a location or a dative after mid. The destination **tō hiere āgnum hūse** is Mary's own house. The two actions are dwelling and returning; omitting own or assigning its possessor to the other woman changes the reference.
+**Hiere mid** gives the woman with whom Mary stayed; **swilce** supplies approximation here. **Ðrīe mōnaðas** is accusative duration, not a location or a dative after mid. The destination **tō hiere āgnum hūse** is Mary's own house. The two actions are dwelling and returning; omitting own or assigning its possessor to the other woman changes the reference.
 
 ## Cook 41
 
@@ -888,7 +896,7 @@ God wæs ǣfre, and ǣfre wæs his wīsdōm of him ācęnned; and se wīsdōm is
 
 **Cook's prompt:** God was ever, and ever was his wisdom begotten of (of) him, and the wisdom is his Son, just as mighty as the Father.
 
-**Target and explanation:** Keep all three relations: God's everlasting existence, the everlasting begetting of his wisdom, and that wisdom's identity with his Son. The supplied **of him ācęnned** is this specific source relation, not a general newly taught passive-agent rule. **Swā mihtig swā** expresses equality with the Father. Nothing in the repeated ever requires inventing a chronological beginning for the begetting.
+Keep all three relations: God's everlasting existence, the everlasting begetting of his wisdom, and that wisdom's identity with his Son. The supplied **of him ācęnned** is this specific source relation, not a general newly taught passive-agent rule. **Swā mihtig swā** expresses equality with the Father. Nothing in the repeated ever requires inventing a chronological beginning for the begetting.
 
 ### Cook 41.2
 
@@ -900,7 +908,7 @@ Godes Gāst gefylð ealne ymbhwyrft middangeardes, and hē hielt eall ðing.
 
 **Cook's prompt:** The Spirit of God filleth all the circuit of the world, and he maintaineth all things.
 
-**Target and explanation:** **Gefylð** uses the fill sense, with accusative **ealne ymbhwyrft middangeardes**, the entire circuit of the world. **Hielt** is the selected present third singular of healdan in the explicitly taught sustain/maintain sense. **Eall ðing** is neuter accusative plural. Finishing a task and merely grasping objects would substitute different senses for the two predicates.
+**Gefylð** uses the fill sense, with accusative **ealne ymbhwyrft middangeardes**, the entire circuit of the world. **Hielt** is the selected present third singular of healdan in the explicitly taught sustain/maintain sense. **Eall ðing** is neuter accusative plural. Finishing a task and merely grasping objects would substitute different senses for the two predicates.
 
 ### Cook 41.3
 
@@ -912,7 +920,7 @@ Se ðe mīnes Fæder willan wyrcð, hē is mīn brōðor and mīn mōdor and mī
 
 **Cook's prompt:** He that doeth (wyrcean) my Father’s will, he is my brother, and my mother, and my sister.
 
-**Target and explanation:** **Se ðe** names whoever performs the Father's will; **hē** resumes that subject in the main clause. **Mīnes Fæder willan** is the accusative will with its genitive possessor. Keep all three predicate relations—brother, mother and sister. The figurative kinship does not require altering the grammar to claim literal biological identity.
+**Se ðe** names whoever performs the Father's will; **hē** resumes that subject in the main clause. **Mīnes Fæder willan** is the accusative will with its genitive possessor. Keep all three predicate relations—brother, mother and sister. The figurative kinship does not require altering the grammar to claim literal biological identity.
 
 ### Cook 41.4
 
@@ -924,7 +932,7 @@ Wē nān ðing tō ðissum middangearde ne brōhton, ne magon wē nān ðing heo
 
 **Cook's prompt:** We brought (bringan) no thing to this world, nor can we take (lǣdan) any (183) thing hence with us.
 
-**Target and explanation:** The first clause denies bringing anything into the world; the second denies ability to carry anything away. **Brōhton** is past plural; **magon … lǣdan** is present plural modal plus infinitive. **Nān … ne** preserves negative concord, and **ūs mid** means with us. Do not replace the carrying-things sense with an unrelated leading-people interpretation or omit hence.
+The first clause denies bringing anything into the world; the second denies ability to carry anything away. **Brōhton** is past plural; **magon … lǣdan** is present plural modal plus infinitive. **Nān … ne** preserves negative concord, and **ūs mid** means with us. Do not replace the carrying-things sense with an unrelated leading-people interpretation or omit hence. Take ne with magon here. Compare the conjunction nē before a noun group in 39.7.
 
 ### Cook 41.5
 
@@ -936,7 +944,7 @@ Biddað, and ēow bið seald; sēcað, and gē findað; cnuciað, and ēow bið 
 
 **Cook's prompt:** Ask (biddan), and (om. it shall) be given you; seek, and ye shall find; knock (cnucian, 118), and it shall be opened (om. to) you.
 
-**Target and explanation:** Keep all three command/result pairs. **Biddað, sēcað, cnuciað** address several people; **gē findað** asserts the resulting finding with future reference. **Ēow bið seald/geopenod** are the supplied passives with dative recipients. Om. it shall does not remove the OE finite passive auxiliary: it prevents a mechanical English calque. Restoring a dummy it or a preposition before ēow misses the stated targets.
+Keep all three command/result pairs. **Biddað, sēcað, cnuciað** address several people; **gē findað** asserts the resulting finding with future reference. **Ēow bið seald/geopenod** are the supplied passives with dative recipients. Om. it shall does not remove the OE finite passive auxiliary: it prevents a mechanical English calque. Restoring a dummy it or a preposition before ēow misses the stated targets.
 
 ### Cook 41.6
 
@@ -948,7 +956,7 @@ Biddað, and ēow bið seald; sēcað, and gē findað; cnuciað, and ēow bið 
 
 **Cook's prompt:** Our Father, thou which (87. d) art in heaven(s), be thy name hallowed.
 
-**Target and explanation:** **Ūre Fæder** is direct address. The relative refers to **ðū**, so its verb is second-singular **eart**, despite English which. The name is the subject of the wish **sīe … gehālgod**. A third-person relative verb or a plain assertion that the name is holy would miss the specified person or the wish.
+**Ūre Fæder** is direct address. The relative refers to **ðū**, so its verb is second-singular **eart**, despite English which. The name is the subject of the wish **sīe … gehālgod**. A third-person relative verb or a plain assertion that the name is holy would miss the specified person or the wish.
 
 ### Cook 41.7
 
@@ -960,7 +968,7 @@ Tōcume ðīn rīce; geweorðe ðīn willa on eorðan swā-swā on heofonum.
 
 **Cook's prompt:** Thy kingdom (rīce) come (tōcuman; verb first); thy will befall (geweorðan) on earth as (swā-swā) in heaven(s) (verb first).
 
-**Target and explanation:** Both clauses are wishes, with present subjunctive verbs first. **Tōcume** retains the explicitly required prefix; bare cuman may be grammatical in another formulation but does not meet that lexical target. **Geweorðe** means come to pass here. Keep will as the second subject and the supplied **swā-swā** comparison between earth and heavens.
+Both clauses are wishes, with present subjunctive verbs first. **Tōcume** retains the explicitly required prefix; bare cuman may be grammatical in another formulation but does not meet that lexical target. **Geweorðe** means come to pass here. Keep will as the second subject and the supplied **swā-swā** comparison between earth and heavens.
 
 ### Cook 41.8
 
@@ -970,9 +978,9 @@ Sęle ūs tōdæg ūrne dæghwāmlīcan hlāf; and forgief ūs ūre gyltas, swā
 
 <!-- output: EX-XII-XIII-41-08-O001 -->
 
-**Cook's prompt:** Give (sęllan) us to-day our daily (dæghwāmlīc, 55) bread; and forgive (forgiefan) us our debts (gylt, 43), as we forgive (164) our debtors (gyltend, 43. 6).
+**Cook's prompt:** Give (sęllan) us to-day our daily (dæghwāmlic, 55) bread; and forgive (forgiefan) us our debts (gylt, 43), as we forgive (164) our debtors (gyltend, 43. 6).
 
-**Target and explanation:** **Sęle** and **forgief** are singular commands, addressed to God; **ūs** is dative. The daily bread is accusative **ūrne dæghwāmlīcan hlāf**. This model chooses a weak adjective after the possessive; strong **ūrne dæghwāmlīcne hlāf** is also valid and meets the prompt, which specifies neither choice. **Gyltas** are the debts, but **gyltendum** are the dative debtors forgiven in the comparison clause. **Wē … forgiefað** is first-plural assertion. Exchanging debts and debtors changes both participants and government.
+**Sęle** and **forgief** are singular commands, addressed to God; **ūs** is dative. The daily bread is accusative **ūrne dæghwāmlīcan hlāf**. This model chooses a weak adjective after the possessive; strong **ūrne dæghwāmlīcne hlāf** is also valid and meets the prompt, which specifies neither choice. **Gyltas** are the debts, but **gyltendum** are the dative debtors forgiven in the comparison clause. **Wē … forgiefað** is first-plural assertion. Exchanging debts and debtors changes both participants and government.
 
 ### Cook 41.9
 
@@ -984,7 +992,7 @@ And ne lǣd ðū ūs on costnunge, ac ālīes ūs of yfele.
 
 **Cook's prompt:** And lead thou us not into (on, 172) temptation (costnung), but deliver us from evil.
 
-**Target and explanation:** **Ne lǣd ðū** is a negative singular command; **ālīes** is its positive counterpart, deliver. **Ūs** is accusative in both actions. **On costnunge** gives the directed temptation phrase, while **of yfele** gives the source of deliverance. Do not turn these into assertions about what God is doing or reverse the two prepositional relations.
+**Ne lǣd ðū** is a negative singular command; **ālīes** is its positive counterpart, deliver. **Ūs** is accusative in both actions. **On costnunge** gives the directed temptation phrase, while **of yfele** gives the source of deliverance. Do not turn these into assertions about what God is doing or reverse the two prepositional relations.
 
 ### Cook 41.10
 
@@ -996,7 +1004,7 @@ Sīe hit swā.
 
 **Cook's prompt:** Be it so.
 
-**Target and explanation:** **Sīe** is present subjunctive third singular in an independent wish or assent formula, with **hit** as subject: “May it be so.” A simple “It is so” would turn the wish into an assertion. No permission verb is needed.
+**Sīe** is present subjunctive third singular in an independent wish or assent formula, with **hit** as subject: “May it be so.” A simple “It is so” would turn the wish into an assertion. No permission verb is needed.
 
 ### Cook 41.11
 
@@ -1008,7 +1016,7 @@ Hwilc fæder sęlð his bearne stān, gif hit hine hlāfes bitt?
 
 **Cook's prompt:** What (hwilc) father will give to his child (164. a) a stone, if it asks (156. b; 159. b) bread of him?
 
-**Target and explanation:** The father gives to dative **his bearne**. Inside the condition **hit** refers to that child and is the asker; **hine** is the father asked, accusative, and **hlāfes** the thing requested, genitive. **Bitt** agrees with the singular child. Giving and asking therefore have different case frames; English of does not require an added OE preposition.
+The father gives to dative **his bearne**. Inside the condition **hit** refers to that child and is the asker; **hine** is the father asked, accusative, and **hlāfes** the thing requested, genitive. **Bitt** agrees with the singular child. Giving and asking therefore have different case frames; English of does not require an added OE preposition.
 
 ### Cook 41.12
 
@@ -1020,7 +1028,7 @@ God āwrāt ðā ealdan ǣ mid his fingre on ðǣm stānenum tabelum.
 
 **Cook's prompt:** God wrote (āwrītan) the old law (ǣ) with his finger (finger, 43) on the stone tables (tabele, 53).
 
-**Target and explanation:** **Āwrāt** retains the prefixed write lexeme and its strong past stem. **Ðā ealdan ǣ** is the law written; **mid his fingre** is the instrument. The tablets are the dative plural surface **on ðǣm stānenum tabelum**, with stānen specifying stone material. Do not reinterpret tables as furniture or make God's finger the thing written.
+**Āwrāt** retains the prefixed write lexeme and its strong past stem. **Ðā ealdan ǣ** is the law written; **mid his fingre** is the instrument. The tablets are the dative plural surface **on ðǣm stānenum tabelum**, with stānen specifying stone material. Do not reinterpret tables as furniture or make God's finger the thing written.
 
 ## Cook 42
 
@@ -1036,7 +1044,11 @@ Keep the complete supplied frames available, especially the genitive harper phra
 
 **Cook's prompt:** The young man fell in love with the girl (p. 175, l. 20; cf. mīn lufu befielð on ðē, ‘my love falls on thee,’ ‘I fall in love with thee’).
 
-**Target and explanation:** The supplied idiom makes **lufu**, love, the grammatical subject; **ðæs geongan mannes** is its genitive possessor. **On ðæt mǣden** is the accusative person toward whom the love falls. **Befēoll** retains the exercise's be-prefix and the checked long past vowel. A translation with the man as literal falling subject misses the idiom, even if modern English says “the man fell in love.”
+The supplied idiom makes **lufu**, love, the grammatical subject; **ðæs geongan mannes** is its genitive possessor. **On ðæt mǣden** is the accusative person toward whom the love falls. **Befēoll** retains the exercise's be-prefix and the checked long past vowel. A translation with the man as literal falling subject misses the idiom, even if modern English says “the man fell in love.”
+
+<!-- output: EX-XII-XIII-42-01-O002 -->
+
+**Change.** **Ðæs mǣdenes lufu befēoll on ðone geongan mann.** The genitive names the person in love. Put the person loved in the accusative after on. Mǣden is neuter, hence ðæs mǣdenes.
 
 ### Cook 42.2
 
@@ -1048,19 +1060,19 @@ Ic hīerde ðāra hearpera stefne mid hiera hearpum hearpiendra; and hīe sungon
 
 **Cook's prompt:** I heard the voice of harpers harping with their harps; and they sung a new song before the throne, and before the four beasts; and no man could learn that song except the hundred and forty and four thousand.
 
-**Target and explanation:** The speaker hears; the harpers harp and sing. **Hearpera** and **hearpiendra** are genitive plural around accusative **stefne**; **hiera hearpum** is dative after mid. The new song is accusative **nīwne sang**; **ðone sang** refers back to it. Preserve the throne, four beasts and negative learning clause. The whole **būton … ðūsendo** expression supplies exactly 144,000; neither its ordering nor its unfamiliar shapes are recall tests. Do not label that whole exception dative or derive a general būton case rule from it.
+The speaker hears; the harpers harp and sing. **Hearpera** and **hearpiendra** are genitive plural around accusative **stefne**; **hiera hearpum** is dative after mid. The new song is accusative **nīwne sang**; **ðone sang** refers back to it. Preserve the throne, four beasts and negative learning clause. The whole **būton … ðūsendo** expression supplies exactly 144,000; neither its ordering nor its unfamiliar shapes are recall tests. Do not label that whole exception dative or derive a general būton case rule from it.
 
 ### Cook 42.3
 
 <!-- key: KEY-EX-XII-XIII-42-03 -->
 
-Ic geseah swā micle męnigu swā nān mann gerīman ne mæg, of eallum ðēodum and of ǣlcre mǣgðe, standende beforan Godes ðrymsetle, ealle mid hwītum gegierelum gescrȳdde and palmtwīg on hiera handum healdende.
+Ic geseah swā micle męnigu swā nān mann gerīman ne mæg, of eallum ðēodum and of ǣlcre mǣgðe, standende beforan Godes ðrymsetle, ealle mid hwītum gegierelum gescrȳdde and palmtwigu on hiera handum healdende.
 
 <!-- output: EX-XII-XIII-42-03-O001 -->
 
-**Cook's prompt:** I saw so great (om. a) company (męnigu), as no man can number (gerīman), of all nations and of every tribe (mǣgð), standing before the throne (ðrymsetl) of God, all clothed (gescrȳdan) with white garments (gegierela), and holding palm-twigs (palmtwīg, 47) in their hands.
+**Cook's prompt:** I saw so great (om. a) company (męnigu), as no man can number (gerīman), of all nations and of every tribe (mǣgð), standing before the throne (ðrymsetl) of God, all clothed (gescrȳdan) with white garments (gegierela), and holding palm-twigs (palmtwig, 47) in their hands.
 
-**Target and explanation:** The seen company, **micle męnigu**, is accusative feminine singular. The subsequent people stand, are clothed, and hold palm twigs; **ealle**, plural **gescrȳdde**, and **hiera** refer to the members by sense. Keep both origin phrases and all three descriptions. **Palmtwīg** is accusative plural despite its zero ending. This complete supplied collective construction does not establish a general freedom to mix singular and plural agreement.
+The seen company, **micle męnigu**, is accusative feminine singular. The subsequent people stand, are clothed, and hold palm twigs; **ealle**, plural **gescrȳdde**, and **hiera** refer to the members by sense. Keep both origin phrases and all three descriptions. This complete supplied collective construction does not establish a general freedom to mix singular and plural agreement. **Palmtwigu** is accusative plural, the object of healdende.
 
 ### Cook 42.4
 
@@ -1072,7 +1084,7 @@ And hīe sungon mid hlūdre stefne: Hǣlu sīe ūrum Gode, ðe ofer his ðrymset
 
 **Cook's prompt:** And they sang with (om. a) loud (hlūd) voice, Be salvation (om. to) our God which sitteth upon (ofer, 166) his throne.
 
-**Target and explanation:** The singers are plural, but the embedded praise is **Hǣlu sīe ūrum Gode**, with God as dative recipient and singular sīe. **Mid hlūdre stefne** gives the loud manner of singing. In the relative, God is the singular subject of **sitt**, and the prescribed **ofer his ðrymsetle** is dative. Keep the praise formula rather than substituting an unrelated rescue event.
+The singers are plural, but the embedded praise is **Hǣlu sīe ūrum Gode**, with God as dative recipient and singular sīe. **Mid hlūdre stefne** gives the loud manner of singing. In the relative, God is the singular subject of **sitt**, and the prescribed **ofer his ðrymsetle** is dative. Keep the praise formula rather than substituting an unrelated rescue event.
 
 ### Cook 42.5
 
@@ -1084,7 +1096,7 @@ And ealle ęnglas stōdon on ymbhwyrfte his ðrymsetles and Gode āluton, ðus c
 
 **Cook's prompt:** And all (om. the) angels stood round about [in circuit of] his throne, and bowed (ālūtan, 103) to God, thus saying,
 
-**Target and explanation:** The angels stand in the circuit of the throne and bow to dative **Gode**. **Āluton** is the plural strong preterite of the intransitive bow verb, not the transitive bend verb used in 42.8. The complete supplied **ðus cweðende** accompanies their actions and introduces the following speech. It is a participle, not an additional finite verb with its own tense. Its accompanying-speech construction is not an independent recall target.
+The angels stand in the circuit of the throne and bow to dative **Gode**. **Āluton** is the plural strong preterite of the intransitive bow verb, not the transitive bend verb used in 42.8. The complete supplied **ðus cweðende** accompanies their actions and introduces the following speech. It is a participle, not an additional finite verb with its own tense. Its accompanying-speech construction is not an independent recall target.
 
 ### Cook 42.6
 
@@ -1096,7 +1108,11 @@ And ealle ęnglas stōdon on ymbhwyrfte his ðrymsetles and Gode āluton, ðus c
 
 **Cook's prompt:** Be (om. to) our God blessing and brightness, wisdom and thanksgiving (ðancung), dignity and strength, for ever and ever.
 
-**Target and explanation:** Retain all six coordinated qualities: blessing, brightness, wisdom, thanksgiving, dignity and strength, together with the dative recipient and perpetuity formula. The supplied doxology has singular optative **sīe**. Its local formula does not establish a universal singular-agreement rule for every list of subjects. Omitting a near-synonym still loses a requested element.
+Retain all six coordinated qualities: blessing, brightness, wisdom, thanksgiving, dignity and strength, together with the dative recipient and perpetuity formula. The supplied doxology has singular optative **sīe**. Its local formula does not establish a universal singular-agreement rule for every list of subjects. Omitting a near-synonym still loses a requested element.
+
+<!-- output: EX-XII-XIII-42-06-O002 -->
+
+**Change.** **Ūrum cyningum sīe wīsdōm.** Ūrum is now dative plural, though its spelling is unchanged. The kings receive the wish. Wīsdōm, the subject, remains singular.
 
 ### Cook 42.7
 
@@ -1108,7 +1124,7 @@ Foxas habbað holu, and heofones fuglas nest; sōðlice Mannes Sunu næfð hwǣr
 
 **Cook's prompt:** Foxes (fox, 43) have holes (hol, 47), and the birds of heaven nests (nest, 47); but (sōðlice) the Son of Man hath not where (hwǣr) he (om. may) lay (āhyldan, 113) his head.
 
-**Target and explanation:** **Holu** and **nest** are different neuter accusative plural patterns; the second possession clause shares the first clause's have. **Næfð hwǣr … āhylde** supplies the negative indefinite-place frame: he has no place where he might lay his head. **Āhylde** is present subjunctive third singular, without a separate may. **Hwǣr** is dependent here, not a direct question asking where he is.
+**Holu** and **nest** are different neuter accusative plural patterns; the second possession clause shares the first clause's have. **Næfð hwǣr … āhylde** supplies the negative indefinite-place frame: he has no place where he might lay his head. **Āhylde** is present subjunctive third singular, without a separate may. **Hwǣr** is dependent here, not a direct question asking where he is. Here Cook’s **sōðlice** introduces the contrast, “but.” Compare “truly” in 40.3.
 
 ### Cook 42.8
 
@@ -1120,7 +1136,7 @@ Foxas habbað holu, and heofones fuglas nest; sōðlice Mannes Sunu næfð hwǣr
 
 **Cook's prompt:** The soldiers platted (windan, 104) (om. a) crown of (of) thorns (ðorn, 43), and placed on (172) his head, and a reed (hrēod, 47) in his right (om. hand), and bowed their knee before him, thus saying, Hale be thou, King of the Jews (Iudea).
 
-**Target and explanation:** The soldiers plait, place, and bend their knee; keep each action and the shared crown object where the English omits repetition. **Of ðornum** gives material; **on his hēafod** is the placement goal. The supplied **on his swīðran** names his right hand without restoring the omitted noun. **Hiera cnēo** retains the singular knee in the prompt. The complete supplied **ðus cweðende** accompanies the soldiers' actions and introduces their words; independent recall of that construction is not assessed. The final salute addresses one man as King of the Jews; it is the soldiers' speech, not the narrator's approval.
+The soldiers plait, place, and bend their knee; keep each action and the shared crown object where the English omits repetition. **Of ðornum** gives material; **on his hēafod** is the placement goal. Here **on his swīðran** names his right hand without restoring the omitted noun. **Hiera cnēo** retains the singular knee in the prompt. The complete supplied **ðus cweðende** accompanies the soldiers' actions and introduces their words; independent recall of that construction is not assessed. The final salute addresses one man as King of the Jews; it is the soldiers' speech, not the narrator's approval.
 
 ### Cook 42.9
 
@@ -1132,7 +1148,7 @@ And hīe spǣtton on hine and nōmon hrēod and bēoton his hēafod.
 
 **Cook's prompt:** And they spit (spǣtan, 113) on (on, 172) him, and took (om. a) reed and smote (bēatan) his head.
 
-**Target and explanation:** The same plural subject performs three past actions: **spǣtton**, **nōmon**, **bēoton**. **On hine** is the target of spitting; **hrēod** is the reed taken; **his hēafod** is the direct object struck. Preserve that change of object. Bēatan means beat/strike here; replacing it with a killing sense would add an outcome the prompt does not state.
+The same plural subject performs three past actions: **spǣtton**, **nōmon**, **bēoton**. **On hine** is the target of spitting; **hrēod** is the reed taken; **his hēafod** is the direct object struck. Preserve that change of object. Bēatan means beat/strike here; replacing it with a killing sense would add an outcome the prompt does not state.
 
 ## Cook 43
 
@@ -1146,7 +1162,11 @@ And hīe spǣtton on hine and nōmon hrēod and bēoton his hēafod.
 
 **Cook's prompt:** All [each] flesh is grass, and the glory (wuldor) of the flesh is like [as if] the blossom of herbs.
 
-**Target and explanation:** **Ǣlc flǣsc is gærs** retains the each-flesh/grass image. **Ðæs flǣsces wuldor** is the glory of the flesh, compared by **swilce** with the blossom of the plants. The whole figurative comparison is supplied. “Human life is brief” can explain an implication but is not a complete translation of both clauses. See A05 for the distinction between their structures.
+**Ǣlc flǣsc is gærs** retains the each-flesh/grass image. **Ðæs flǣsces wuldor** is the glory of the flesh, compared by **swilce** with the blossom of the plants. The whole figurative comparison is supplied. “Human life is brief” can explain an implication but is not a complete translation of both clauses. See A05 for the distinction between their structures.
+
+<!-- output: EX-XII-XIII-43-01-O002 -->
+
+**Change.** **Ðāra wyrta blōstman sindon fægere.** Keep the genitive ðāra wyrta. Blōstman is nominative plural, so the verb is plural and fægere is masculine plural. The number of the flowers determines both forms.
 
 ### Cook 43.2
 
@@ -1158,7 +1178,7 @@ Nān mann ne hīerde his stefne on strǣtum.
 
 **Cook's prompt:** No man heard (183) his voice in (om. the) streets.
 
-**Target and explanation:** **Nān mann ne hīerde** is one negation: no one heard. **His stefne** is the accusative thing heard, while **on strǣtum** is the dative place, without the expressly omitted article. The negative words do not cancel one another. A paraphrase that restores the article may convey the meaning but misses the omission target.
+**Nān mann ne hīerde** is one negation: no one heard. **His stefne** is the accusative thing heard, while **on strǣtum** is the dative place, without the expressly omitted article. The negative words do not cancel one another. A paraphrase that restores the article may convey the meaning but misses the omission target.
 
 ### Cook 43.3
 
@@ -1170,7 +1190,7 @@ Cleopa and ne geswīc ðū; āhęfe ðīne stefne swā-swā bieman.
 
 **Cook's prompt:** Cry (cleopian), and cease thou not, lift up (āhębban) thy voice like (swā-swā) (om. a) trumpet.
 
-**Target and explanation:** Keep all three singular commands: cry, do not cease, lift up the voice. **Cleopa** uses the cry-aloud sense; **ðīne stefne** is accusative. **Swā-swā bieman** is the supplied elliptical trumpet comparison. The exact comparative cue remains visible. It compares the lifted voice to the trumpet image; it does not replace voice by an actual trumpet as the command's object.
+Keep all three singular commands: cry, do not cease, lift up the voice. **Cleopa** uses the cry-aloud sense; **ðīne stefne** is accusative. **Swā-swā bieman** is the supplied elliptical trumpet comparison. The exact comparative cue remains visible. It compares the lifted voice to the trumpet image; it does not replace voice by an actual trumpet as the command's object.
 
 ### Cook 43.4
 
@@ -1182,7 +1202,7 @@ Hlǣfdige, hwider gǣst ðū?
 
 **Cook's prompt:** Lady, whither goest thou?
 
-**Target and explanation:** **Hlǣfdige** addresses the lady; **hwider** asks direction, whither. **Gǣst ðū** is second-singular present. A static where-question would change the requested destination sense, while a plural verb would change the addressee's number.
+**Hlǣfdige** addresses the lady; **hwider** asks direction, whither. **Gǣst ðū** is second-singular present. A static where-question would change the requested destination sense, while a plural verb would change the addressee's number.
 
 ### Cook 43.5
 
@@ -1194,7 +1214,7 @@ Hlǣfdige, hwider gǣst ðū?
 
 **Cook's prompt:** Thou doest ill (yfele).
 
-**Target and explanation:** **Dēst** is second-singular present, and **yfele** is the adverb ill/badly, describing the action. The sentence says that the addressee acts badly; it is not a predicate-adjective construction requiring an adjective to agree with thou.
+**Dēst** is second-singular present, and **yfele** is the adverb ill/badly, describing the action. The sentence says that the addressee acts badly; it is not a predicate-adjective construction requiring an adjective to agree with thou.
 
 ### Cook 43.6
 
@@ -1206,7 +1226,7 @@ Hē dyde yfele, for-ðon-ðe hē tǣlde ðā cwēn, ðæs cyninges dohtor.
 
 **Cook's prompt:** He did ill, because he censured the princess, the king’s daughter.
 
-**Target and explanation:** Both **dyde** and **tǣlde** are past singular, connected causally. **Ðā cwēn** is the selected endingless accusative with the specifically taught princess sense. **Ðæs cyninges dohtor** identifies that princess in apposition. Rendering her merely as a queen would lose the contextual sense even though the headword can bear it elsewhere.
+Both **dyde** and **tǣlde** are past singular, connected causally. **Ðā cwēn** is the selected endingless accusative with the specifically taught princess sense. **Ðæs cyninges dohtor** identifies that princess in apposition. Rendering her merely as a queen would lose the contextual sense even though the headword can bear it elsewhere.
 
 ### Cook 43.7
 
@@ -1218,7 +1238,7 @@ Hīe nǣfre gerīmcræft wel ne leornodon.
 
 **Cook's prompt:** They never learned arithmetic well.
 
-**Target and explanation:** **Leornodon** is preterite plural. **Nǣfre … ne** supplies never, and **wel** retains the quality of the learning. **Gerīmcræft** is arithmetic, not any unspecified learning. Neither the two negative expressions nor the later adverb cancels the negative scope.
+**Leornodon** is preterite plural. **Nǣfre … ne** supplies never, and **wel** retains the quality of the learning. **Gerīmcræft** is arithmetic, not any unspecified learning. Neither the two negative expressions nor the later adverb cancels the negative scope.
 
 ### Cook 43.8
 
@@ -1230,7 +1250,7 @@ Gē witon sōna hwæt gē gīet ne witon.
 
 **Cook's prompt:** You (plur.) will soon know what you do not yet know.
 
-**Target and explanation:** Both subjects are plural **gē**, so both finite verbs are **witon**. The first present has future reference with soon; the second, with **gīet ne**, states what is not yet known. The dependent **hwæt** clause is the content of that knowledge. No future auxiliary or independently recalled contracted nytan form is required.
+Both subjects are plural **gē**, so both finite verbs are **witon**. The first present has future reference with soon; the second, with **gīet ne**, states what is not yet known. The dependent **hwæt** clause is the content of that knowledge. No future auxiliary or independently recalled contracted nytan form is required.
 
 ### Cook 43.9
 
@@ -1242,7 +1262,7 @@ Plega mid ðoðore!
 
 **Cook's prompt:** Play (with) ball!
 
-**Target and explanation:** **Plega** is the selected singular command; **mid ðoðore** is the dative ball used in the play frame. The English prompt does not fix the number of listeners, so an accurately formed plural command is also defensible with that setting. The parenthetical with is an English construction cue, not an OE dictionary form or a demand to invent a different ball noun.
+**Plega** is the selected singular command; **mid ðoðore** is the dative ball used in the play frame. The English prompt does not fix the number of listeners, so an accurately formed plural command is also defensible with that setting. The parenthetical with is an English construction cue, not an OE dictionary form or a demand to invent a different ball noun.
 
 ### Cook 43.10
 
@@ -1254,7 +1274,7 @@ Ic nān ðing ne ete, ðēah ðe ōðre męnn eten and blīðe sīen.
 
 **Cook's prompt:** I eat nothing, although other men eat and are merry.
 
-**Target and explanation:** The speaker's **ne ete** is first-singular present indicative under nān ðing. The others have third-plural **eten** and **sīen**, present subjunctives in the admitted concession. This mood does not say that they fail to eat or be merry. The supplied **ðēah ðe** is the conjunction although; its second element is not a relative pronoun meaning who.
+The speaker's **ne ete** is first-singular present indicative under nān ðing. The others have third-plural **eten** and **sīen**, present subjunctives in the admitted concession. This mood does not say that they fail to eat or be merry. The supplied **ðēah ðe** is the conjunction although; its second element is not a relative pronoun meaning who.
 
 ### Cook 43.11
 
@@ -1266,7 +1286,7 @@ Ic gewilnie ðæt ic of ēow ðæt andgiet leornie ðe gē habbað.
 
 **Cook's prompt:** I desire to learn [that I may learn] from you the knowledge that you have.
 
-**Target and explanation:** **Ic gewilnie** introduces the explicitly requested finite content clause, with first-singular subjunctive **leornie**. **Of ēow** names the plural people from whom the speaker learns. The knowledge is the antecedent of **ðe**, with **gē habbað** in the relative. An infinitive could express a desire to learn in another construction but misses the bracketed finite-clause target here.
+**Ic gewilnie** introduces the explicitly requested finite content clause, with first-singular subjunctive **leornie**. **Of ēow** names the plural people from whom the speaker learns. The knowledge is the antecedent of **ðe**, with **gē habbað** in the relative. An infinitive could express a desire to learn in another construction but misses the bracketed finite-clause target here.
 
 ### Cook 43.12
 
@@ -1278,7 +1298,7 @@ Cēos hwilc hiera ðū wille.
 
 **Cook's prompt:** Choose which of them you (sing.) will.
 
-**Target and explanation:** **Cēos** commands one addressee. **Hwilc** represents the choice; **hiera** is a partitive genitive, of them. **Wille** is present subjunctive second singular in the indefinite choice clause. It is not an English-style future auxiliary, and the genitive is not an adjective agreeing with the selected object.
+**Cēos** commands one addressee. **Hwilc** represents the choice; **hiera** is a partitive genitive, of them. **Wille** is present subjunctive second singular in the indefinite choice clause. It is not an English-style future auxiliary, and the genitive is not an adjective agreeing with the selected object. The model assumes a neuter choice. Allow hwilcne if the object chosen is masculine.
 
 ### Cook 43.13
 
@@ -1290,7 +1310,7 @@ Binnan fēawum tīdum cōmon twēgen gelǣrede and æðelborene męnn him tōgē
 
 **Cook's prompt:** Within a few hours, two educated and high-born men came toward him.
 
-**Target and explanation:** **Binnan fēawum tīdum** supplies the temporal limit. **Twēgen** agrees with masculine **męnn**; both **gelǣrede** and **æðelborene** are plural descriptions of those men. Gelǣrede is the already taught lexical adjective educated/trained. The complete supplied **him tōgēanes** expresses motion toward him, with a dative complement before the preposition; independent recall of this construction is not assessed. Keep both education and birth.
+**Binnan fēawum tīdum** supplies the temporal limit. **Twēgen** agrees with masculine **męnn**; both **gelǣrede** and **æðelborene** are plural descriptions of those men. Gelǣrede is the already taught lexical adjective educated/trained. The complete supplied **him tōgēanes** expresses motion toward him, with a dative complement before the preposition; independent recall of this construction is not assessed. Keep both education and birth.
 
 ### Cook 43.14
 
@@ -1302,7 +1322,7 @@ Ic gierne ðǣre æðelan fǣmnan.
 
 **Cook's prompt:** I woo the illustrious maiden.
 
-**Target and explanation:** **Gierne** is first-singular present in the marriage-seeking sense. **Ðǣre æðelan fǣmnan** is the genitive maiden wooed, with weak adjective agreement. An accusative inferred from the modern English transitive verb would miss the taught giernan government. Familiar desire vocabulary alone would not establish this particular wooing sense.
+**Gierne** is first-singular present in the marriage-seeking sense. **Ðǣre æðelan fǣmnan** is the genitive maiden wooed, with weak adjective agreement. An accusative inferred from the modern English transitive verb would miss the taught giernan government. Familiar desire vocabulary alone would not establish this particular wooing sense.
 
 ### Cook 43.15
 
@@ -1314,7 +1334,7 @@ Wē ealle sęcgað ðæt nān mann hēr Gode swā gecwēme sīe swā hē.
 
 **Cook's prompt:** We all say that no one here is (194. b) so acceptable to God as he.
 
-**Target and explanation:** **Wē ealle** are the plural speakers. Within their report, **nān mann** is singular and **sīe** is present subjunctive third singular, as the source reference directs. The complete supplied **Gode swā gecwēme** gives dative **Gode**, the person to whom acceptable; independent recall of that adjective's government is not assessed. **Swā … swā hē** preserves the degree comparison with him. The subjunctive reports their judgment without proving that it is false; the negative stays inside the reported clause. **Nān** supplies negation here; the earlier negative-concord pattern with **ne sīe** is also valid.
+**Wē ealle** are the plural speakers. Within their report, **nān mann** is singular and **sīe** is present subjunctive third singular, as the source reference directs. The complete supplied **Gode swā gecwēme** gives dative **Gode**, the person to whom acceptable; independent recall of that adjective's government is not assessed. **Swā … swā hē** preserves the degree comparison with him. The subjunctive reports their judgment without proving that it is false; the negative stays inside the reported clause. **Nān** supplies negation here; the earlier negative-concord pattern with **ne sīe** is also valid.
 
 ### Cook 43.16
 
@@ -1326,7 +1346,7 @@ Wē ealle sęcgað ðæt nān mann hēr Gode swā gecwēme sīe swā hē.
 
 **Cook's prompt:** At first he thought that he should be slain [that one should slay him].
 
-**Target and explanation:** **Hē** is the thinker, while indefinite **man** is the singular actor inside the reported clause and **hine** its accusative victim. **Slōge** is past subjunctive in the expected killing. An appropriate passive could preserve the broad meaning, but the explicit bracketed target requires this active impersonal formulation. The sentence does not assert that the killing occurred.
+**Hē** is the thinker, while indefinite **man** is the singular actor inside the reported clause and **hine** its accusative victim. **Slōge** is past subjunctive in the expected killing. An appropriate passive could preserve the broad meaning, but the explicit bracketed target requires this active impersonal formulation. The sentence does not assert that the killing occurred.
 
 ### Cook 43.17
 
@@ -1338,7 +1358,7 @@ Wē ealle feallað tō ðīnum fōtum.
 
 **Cook's prompt:** We all fall at (tō) your (sing.) feet.
 
-**Target and explanation:** **Wē ealle feallað** is first-plural present. **Tō ðīnum fōtum** has the dative plural feet but a singular addressee as their possessor. The contextual gesture is falling at that person's feet. A plural possessive would change the addressee, not merely agree more fully with plural fōtum.
+**Wē ealle feallað** is first-plural present. **Tō ðīnum fōtum** has the dative plural feet but a singular addressee as their possessor. The contextual gesture is falling at that person's feet. A plural possessive would change the addressee, not merely agree more fully with plural fōtum.
 
 ### Cook 43.18
 
@@ -1350,7 +1370,7 @@ Ic ne gelīefe ðæt ðū mīn wīf sīe.
 
 **Cook's prompt:** I (om. do) not believe that you are (194. b) my wife.
 
-**Target and explanation:** The speaker negates believing, **ic ne gelīefe**, without translating English do. In the content clause **ðū** controls second-singular subjunctive **sīe**; its spelling also serves other persons, but its subject fixes the analysis here. **Mīn wīf** is the predicate wife. Negated belief is not itself a proof that the reported proposition is false.
+The speaker negates believing, **ic ne gelīefe**, without translating English do. In the content clause **ðū** controls second-singular subjunctive **sīe**; its spelling also serves other persons, but its subject fixes the analysis here. **Mīn wīf** is the predicate wife. Negated belief is not itself a proof that the reported proposition is false.
 
 ### Cook 43.19
 
@@ -1362,7 +1382,7 @@ Hwǣr is mīn wer?
 
 **Cook's prompt:** Where is my husband?
 
-**Target and explanation:** **Hwǣr** asks location, with singular **is**. **Mīn wer** is the speaker's husband in the newly taught spouse sense. Whither would change a location question to one of direction; generic man alone would leave out the marital relation.
+**Hwǣr** asks location, with singular **is**. **Mīn wer** is the speaker's husband in the newly taught spouse sense. Whither would change a location question to one of direction; generic man alone would leave out the marital relation.
 
 ### Cook 43.20
 
@@ -1374,7 +1394,7 @@ Ic lifde endleofan gēar on Ægypta lande.
 
 **Cook's prompt:** I lived eleven years in the land of the Egyptians.
 
-**Target and explanation:** **Lifde** is preterite first singular with ic. **Endleofan gēar** is the accusative duration, eleven years. **On Ægypta lande** is dative location with the supplied genitive plural ethnonym, “in the land of the Egyptians.” The duration is not another location, and the foreign people's name is not a test of an independently reconstructed ethnic paradigm.
+**Lifde** is preterite first singular with ic. **Endleofan gēar** is the accusative duration, eleven years. **On Ægypta lande** is dative location with the supplied genitive plural ethnonym, “in the land of the Egyptians.” The duration is not another location, and the foreign people's name is not a test of an independently reconstructed ethnic paradigm.
 
 ## A. Figurative meaning
 
@@ -1534,7 +1554,7 @@ The two clauses are the contents of **wēndon**, “they supposed”: that he wa
 
 **Explain swīgende 174.13 using original note 12a.**
 
-Original note 12a says “For **swīgiende**.” Printed **swīgende** is a present participle: remaining silent accompanies the addressee's censure. It is not an independent finite verb. Preserve the edition's swīgende in the source and identify the supplied expansion in analysis.
+Cook’s text has **swīgende**, and note 12a reads “For swigiende.” The participle agrees with ðū. The king takes Apollonius’s silence as a criticism of his daughter.
 
 <!-- output: NEW-U17-R04-O002 -->
 
@@ -1546,13 +1566,13 @@ Original note 12a says “For **swīgiende**.” Printed **swīgende** is a pres
 
 **Account for singular ungecnāwen wæs and ungewunelic 175.16.**
 
-The source construes the display of **fela fægerra ðinga** collectively in the following singular predicate **ungecnāwen wæs and ungewunelic**. Retain that wording and its supplied local explanation. It does not license a universal rule making every plural subject singular, nor does a smoother English plural authorize silently changing the Old English.
+The performance as a whole is called unfamiliar and unusual. The relative particle **ðe** stands for the subject of **wæs**. The preceding **fela** takes the genitive plural **fægerra ðinga** (note 7). Do not change the singular wæs to agree with that genitive.
 
 <!-- output: NEW-U17-R04-O004 -->
 
 **Identify the subject of līcode 175.17 and distinguish it from him eallum.**
 
-The subject is **ǣlc ðāra ðinga**, each of those things, hence singular **līcode**. **Him eallum** is dative plural, the people to whom each performance was pleasing. Its plurality does not control the verb.
+**Ǣlc ðāra ðinga**, “each of those things,” is singular, hence **līcode**. Note 7 occurs again after the partitive genitive. **Him eallum** is dative plural, the people pleased. The last ðe stands for the object of forðtēah. Its subject is hē.
 
 ### R05
 
@@ -1576,7 +1596,7 @@ The image is of falling upon musical art; original note 15 gives the contextual 
 
 **Explain the function of Apollines 175.8.**
 
-**Apollines** identifies Apollo, as original note 2 states. It is the name used in what the spectators suppose. Preserve that reported identification and the source form; do not mistake it for a second occurrence of Apollonius's name or claim that the man really became Apollo.
+**Apollines** is the name Apollo (note 2). It is the predicate in the spectators’ report of who they supposed Apollonius to be. The name belongs to the god.
 
 ### R06
 
@@ -1594,12 +1614,12 @@ The king treats Apollonius's silence as blame and therefore as bad conduct towar
 
 **Identify two kinds of evidence by which Apollonius answers the criticism of his conduct.**
 
-He demonstrates skilled harp playing joined with pleasant song, then displays further striking performances after putting down the harp. The listeners respond by shouting praise and taking pleasure in what he presents. Equivalent answers can describe the two kinds of performance in their own words; a bare claim that he is talented does not identify the evidence in the passage.
+He plays and sings, then lays down the harp and gives other displays. One may also distinguish his spoken judgment of the princess’s training from his demonstration of his own skill. In either case identify what he says or does. The praise comes from his listeners.
 
 <!-- output: NEW-U17-R06-O003 -->
 
-**Explain how the final sentence combines novelty with approval.**
+**What was new to the audience, and how did they receive it? Cite the last two sentences.**
 
-The performances are unfamiliar and unusual to the people, yet each greatly pleases all of them. Novelty and approval coexist. “Unknown” does not mean bad or displeasing here, and the final dative experiencers identify the approving audience.
+In 175.14–16 Apollonius shows them many fine things. The display **ðǣm folce ungecnāwen wæs and ungewunelic**, “was unfamiliar and unusual to the people.” Then in 175.16–17 **him eallum ðearle līcode ǣlc ðāra ðinga**, “each of those things greatly pleased them all.” The first sentence tells what was new, the second how it was received.
 
 [^key-sources]: Cook, *Exercises in Old English* (1895), XII, XIII.37–43, printed pp. 22–28 (PDF 30–36); *A First Book in Old English*, second edition (1895), especially §§55, 153–166, 183, 188, 194–197 and Reader XII, 174.7–175.17 (PDF 190–191). Individual line references count physical prose lines from the edition's printed marginal anchors. The supplied 144,000 expression is independently attested in Bosworth–Toller, main dictionary p. 1082, **þūsend** I(2)(a), citing *Pastoral Care* 52; its acute length signs are represented by Cook-style macrons. The readings and original note numbers remain those of the selected editions.

@@ -1,26 +1,26 @@
 # Unit 17. Connected exposition, praise and figurative language
 
-A connected passage uses familiar clauses for different purposes: to report what happened, compare people or actions, praise, request, and interpret an event. Keep the grammar of each clause distinct from the meaning supplied by its setting. A word can retain its ordinary inflection while taking a new contextual sense.
+A king speaks of a man’s goodness. A queen tells Solomon what she has heard of him. In each clause ask who speaks, who acts, and to whom the words refer.
 
-Work through the clause review first, then study the new systems in manageable groups before the form and composition practice. Cook’s complete joint Group XII, XIII, Exercises 37–43 follow. The final reading contains a complete musical performance, criticism, demonstration and audience response. The four translated examples and the lettered tasks are new teaching material.
+Begin with A01–A04. As you study the nouns in §2, do F01–F03 in §5. Do F04 after hęrian and F05 after the participles and their uses. Then translate C01–C04.
 
-**How to use the help.** A dictionary form gives a word and meaning; you may still need to form the required inflection. A complete expression labelled **Supplied** stays available while you answer and requires no independent recall of its unfamiliar parts. A familiar form does not automatically supply a new meaning. Reference-only and recognition forms are identified with their tables. In verb tables, 1, 2 and 3 denote person; singular and plural address remain distinct.
+In Cook 37–43 keep the help beside you. A headword may need an ending. An expression marked **Supplied** may be used as it stands.
 
 ## 1. Follow the clauses
 
-First identify each finite verb, its subject and its complements. Then identify how the clauses are joined. A relative expression can represent a different role inside its clause from the role of its antecedent outside. A content clause reports a proposition. A comparison can repeat an earlier action with dōn. A condition establishes a setting for the following statement or command.
+Compare the subjects of the two verbs in each of the first three examples.
 
 <!-- teaching: NEW-U17-GRAM-U17-LITERAL-CONTEXTUAL-INTERPRETATION -->
 
-Interpretation comes after this grammatical account. Distinguish an ordinary word meaning, a supplied idiom, and an image whose force depends on context. A complete translation retains the participants and relations as well as the image; an explanation of the image’s point cannot replace the translated sentence.
+In a report ðæt introduces the words reported. In a relative clause look for the place of the antecedent in the clause itself.
 
 <!-- teaching: NEW-U17-EXAMPLE-01-TEACHING -->
 
-**Se cyning sægde ðæt se mann wǣre gōd.**
+**Ic sægde ðæt se cyning wīs wǣre.**
 
-The king said that the man was good.
+I said that the king was wise.
 
-Report the man’s condition at the time of the king’s statement; the subjunctive does not itself pronounce the report false.
+Ic is the subject of sægde, se cyning of wǣre. The king’s wisdom is here referred to the time of my statement.
 
 <!-- teaching: NEW-U17-EXAMPLE-02-TEACHING -->
 
@@ -28,15 +28,15 @@ Report the man’s condition at the time of the king’s statement; the subjunct
 
 The king sang better than the man did.
 
-Dōn repeats singing and has its own subject and tense; bęt modifies the action.
+Dyde stands for sang. Bęt tells how well the king sang.
 
 <!-- teaching: NEW-U17-EXAMPLE-03-TEACHING -->
 
-**Ic geseah ðone mann ðe sang.**
+**Se mann ðe ic geseah sang.**
 
-I saw the man who sang.
+The man whom I saw sang.
 
-The man is the object of saw and the subject inside the relative clause; the invariant particle shows no separate case ending.
+Se mann is the subject of sang. In the relative clause ic is the subject, and the man is the object of geseah.
 
 <!-- teaching: NEW-U17-EXAMPLE-04-TEACHING -->
 
@@ -44,15 +44,15 @@ The man is the object of saw and the subject inside the relative clause; the inv
 
 If he comes, rejoice.
 
-An open condition can use the indicative; the plural command addresses the listeners.
+Cymð refers to one person. Blissiað addresses several.
 
-A subjunctive in a report does not by itself say that the report is false. A past form can be simultaneous with a past statement; anteriority needs further evidence. In a condition, establish time and the speaker’s view of its possibility from the whole context. In an equal comparison, swā … swā gives the two sides; in an unequal comparison, identify what the comparative modifies and the standard introduced by ðonne.
+A past subjunctive may refer to the time of the statement itself. It leaves the truth of the report open. In a condition distinguish the time of the action from the speaker’s view of its likelihood.
 
 ### A01
 
 <!-- item: NEW-U17-A01 -->
 
-Analyse the report. The man’s goodness is presented as simultaneous with the king’s past statement.
+The king is speaking of the man as he was at the time. Analyse the sentence.
 
 Se cyning sægde ðæt se mann wǣre gōd.
 
@@ -68,11 +68,15 @@ Se cyning sægde ðæt se mann wǣre gōd.
 
 3. Does wǣre require the conclusion that the man was not good? Explain.
 
+<!-- output: NEW-U17-A01-O004 -->
+
+4. Let the king speak of several men. Rewrite the whole sentence.
+
 ### A02
 
 <!-- item: NEW-U17-A02 -->
 
-Analyse the comparison; then replace the first subject by the men while keeping the king singular.
+Translate. Then substitute the men for the first subject. Leave the king in the singular.
 
 Se mann sang bęt ðonne se cyning dyde.
 
@@ -92,7 +96,7 @@ Se mann sang bęt ðonne se cyning dyde.
 
 <!-- item: NEW-U17-A03 -->
 
-Analyse the relative clause; then replace the man by the men.
+Analyse the two clauses. Then substitute the men for the man.
 
 Ic geseah ðone mann ðe sang.
 
@@ -536,16 +540,16 @@ Nominative and accusative are alike in each number. The singular genitive has -e
 
 <!-- teaching: NEW-U17-NOM-MAEGEN -->
 
-Neuter; stem **mægen-**. Retain the full stem mægen- in mægenes, mægene, mægena and mægenum. The exceptional nominative/accusative plural is mægnu. In the praise catalogue the plural denotes heavenly powers; the singular denotes power or strength.
+Neuter. Keep **mægen-** throughout. The nominative and accusative plural are **mægenu** (§47.1). In the catalogue the plural means “heavenly powers.”
 
 <!-- table: NEW-U17-NOM-MAEGEN-DISPLAY -->
 
 | Case | Singular | Plural |
 | --- | --- | --- |
-| Nominative | mægen | mægnu |
+| Nominative | mægen | mægenu |
 | Genitive | mægenes | mægena |
 | Dative | mægene | mægenum |
-| Accusative | mægen | mægnu |
+| Accusative | mægen | mægenu |
 
 ### andgiet
 
@@ -625,24 +629,24 @@ Neuter; stem **ðrymsetl-**. Retain the source spelling ðrymsetl. The final ste
 | Dative | ðrymsetle | ðrymsetlum |
 | Accusative | ðrymsetl | ðrymsetl |
 
-### palmtwīg
+### palmtwig
 
 <!-- teaching: NEW-U17-VOC-PALMTWIG-U17-SENSE -->
 
-**palmtwīg** — palm twig; palm branch.
+**palmtwig** — palm twig; palm branch.
 
 <!-- teaching: NEW-U17-NOM-PALMTWIG -->
 
-Neuter; stem **palmtwīg-**. Long ī makes palmtwīg a heavy neuter. The nominative/accusative plural is palmtwīg.
+Neuter. The final member **twig** has a short vowel followed by one consonant. Compare hol below. The nominative and accusative plural are **palmtwigu**.
 
 <!-- table: NEW-U17-NOM-PALMTWIG-DISPLAY -->
 
 | Case | Singular | Plural |
 | --- | --- | --- |
-| Nominative | palmtwīg | palmtwīg |
-| Genitive | palmtwīges | palmtwīga |
-| Dative | palmtwīge | palmtwīgum |
-| Accusative | palmtwīg | palmtwīg |
+| Nominative | palmtwig | palmtwigu |
+| Genitive | palmtwiges | palmtwiga |
+| Dative | palmtwige | palmtwigum |
+| Accusative | palmtwig | palmtwigu |
 
 ### cnēo
 
@@ -1616,7 +1620,7 @@ Strong verbs change their stem vowels in the preterite; the second singular pret
 
 <!-- teaching: u17-herian-indicative12-imperative2-present-subjunctive6 -->
 
-This weak verb follows the nęrian type. The present has hęrie, hęrest and hęreð, with -i- in plural hęriað. The preterite stem is hęred-. The command is singular hęre, plural hęriað; the present subjunctive is singular hęrie, plural hęrien. Thus hęriað can be a statement or a command, whereas hęrien expresses a plural wish in the praise exercise.
+Like nęrian. Compare the present hęrie, hęrest, hęreð with the plural hęriað. The preterite stem is hęred-. After studying the table, do F04 in §5.
 
 **Indicative.**
 
@@ -1693,7 +1697,7 @@ The present stem has doubled bb, but the second and third singular are ūpāhęf
 
 <!-- table: u17-up-ahebban-indicative12-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | ūpāhębbende |
 | past | ūpāhafen |
@@ -1784,7 +1788,7 @@ This display assigns the complete present/past formation pair. It does not add o
 
 <!-- table: u17-maersian-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | mǣrsiende |
 | past | mǣrsod |
@@ -1890,7 +1894,7 @@ Double ll before a vowel, but use single l in āfylst, āfylð and āfylde. The 
 
 <!-- table: u17-afyllan-indicative12-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | āfyllende |
 | past | āfylled |
@@ -2080,7 +2084,7 @@ This display assigns the complete present/past formation pair. It does not add o
 
 <!-- table: u17-bletsian-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | blētsiende |
 | past | blētsod |
@@ -2099,7 +2103,7 @@ This display assigns the complete present/past formation pair. It does not add o
 
 <!-- table: u17-ofwundrian-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | ofwundriende |
 | past | ofwundrod |
@@ -2114,7 +2118,7 @@ This display assigns the complete present/past formation pair. It does not add o
 
 <!-- table: u17-wyrcean-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | wyrcende |
 | past | worht |
@@ -2133,7 +2137,7 @@ This display assigns the complete present/past formation pair. It does not add o
 
 <!-- table: u17-gesweotolian-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | gesweotoliende |
 | past | gesweotolod |
@@ -2152,7 +2156,7 @@ This display assigns the complete present/past formation pair. It does not add o
 
 <!-- table: u17-acennan-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | ācęnnende |
 | past | ācęnned |
@@ -2167,7 +2171,7 @@ This display assigns the complete present/past formation pair. It does not add o
 
 <!-- table: u17-geopenian-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | geopeniende |
 | past | geopenod |
@@ -2304,7 +2308,7 @@ All three singular persons use -e and all three plural persons -en on the presen
 
 <!-- teaching: u17-ondraedan-present-participle-agreement48 -->
 
-Remove final -e from the participle before adding an overt adjective ending. The strong table follows the grēne type: selected feminine nominative singular and neuter nominative/accusative plural -u, and feminine plural -a; the corresponding -e variants are also recorded. The weak forms follow the ordinary weak adjective pattern. The new independent use is describing or naming the specified human groups; no complete personal finite hyngran system is assigned.
+Remove final -e from the participle before adding an overt adjective ending. The strong table follows the grēne type: selected feminine nominative singular and neuter nominative/accusative plural -u, and feminine plural -a; the corresponding -e variants are also recorded. The weak forms follow the ordinary weak adjective pattern. The new independent use is describing or naming the specified human groups.
 
 **Strong.**
 
@@ -2462,10 +2466,10 @@ The pair distinguishes the plain infinitive from the inflected infinitive. The s
 
 <!-- table: u17-geseon-infinitive-pair2-BOUNDED-NONFINITE-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
-| verb form plain infinitive | gesēon |
-| verb form inflected infinitive | gesēonne |
+| Plain infinitive | gesēon |
+| Inflected infinitive | gesēonne |
 
 ### gelīefan: plain and inflected infinitives
 
@@ -2475,10 +2479,10 @@ The pair distinguishes the plain infinitive from the inflected infinitive. The s
 
 <!-- table: u17-geliefan-infinitive-pair2-BOUNDED-NONFINITE-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
-| verb form plain infinitive | gelīefan |
-| verb form inflected infinitive | gelīefanne |
+| Plain infinitive | gelīefan |
+| Inflected infinitive | gelīefanne |
 
 ### leornian: plain and inflected infinitives
 
@@ -2488,10 +2492,10 @@ The pair distinguishes the plain infinitive from the inflected infinitive. The s
 
 <!-- table: u17-leornian-infinitive-pair2-BOUNDED-NONFINITE-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
-| verb form plain infinitive | leornian |
-| verb form inflected infinitive | leornianne |
+| Plain infinitive | leornian |
+| Inflected infinitive | leornianne |
 
 ### gescieppan: present and past participles
 
@@ -2503,7 +2507,7 @@ This display assigns the complete present/past formation pair. It does not add o
 
 <!-- table: u17-gescieppan-participle-pair2-PARTICIPLES-DISPLAY -->
 
-| Form | Literal surface |
+| Form | Old English |
 | --- | --- |
 | present | gescieppende |
 | past | gesceapen |
@@ -2516,7 +2520,7 @@ The base is selected for singular predicates and the -e form for the plural pred
 
 <!-- table: u17-wyrcean-past-predicate2-DISPLAY -->
 
-| Predicate form | Literal surface |
+| Predicate form | Old English |
 | --- | --- |
 | Uninflected predicate base (singular or plural) | worht |
 | Agreeing plural predicate | worhte |
@@ -2529,7 +2533,7 @@ The base is selected for singular predicates and the -e form for the plural pred
 
 <!-- table: u17-gescieppan-past-predicate2-DISPLAY -->
 
-| Predicate form | Literal surface |
+| Predicate form | Old English |
 | --- | --- |
 | Uninflected predicate base (singular or plural) | gesceapen |
 | Agreeing plural predicate | gesceapene |
@@ -2594,7 +2598,7 @@ A past participle with a form of be can remain uninflected or take the strong ma
 
 <!-- teaching: NEW-U17-GRAM-U17-HERIAN-OBJECT -->
 
-Hęrian takes the praised person or thing in the accusative. A plural command addresses the beings named in the catalogue; a third-person wish has hīe as subject and hęrien as verb. The identical indicative and imperative form hęriað does not make their functions identical.
+Hęrian takes the accusative of the person or thing praised. In Cook 37 distinguish an address to others from a wish about them. In the long list the command is often understood.
 
 ### Requesting and seeking in marriage
 
@@ -2672,13 +2676,13 @@ For sǣd in the promise to Abraham, the descendants are expressed collectively. 
 
 ## 5. Form contrasts and composition
 
-Complete each requested response. The form contrasts test case, number and clause function in meaningful expressions. Keep supplied dictionary forms available, but choose the required endings from the tables and explanations. In the compositions, preserve every participant and the stated clause relationship.
+Translate F01–F03. In F04 supply the verb alone. In F05 give just the two expressions and explain their forms.
 
 ### F01
 
 <!-- item: NEW-U17-F01 -->
 
-Use cniht in its explicitly taught servant sense and bōc book. Translate the four expressions. In each, choose the noun's case from its role rather than from an English word ending.
+Translate. Use cniht “servant” and bōc “book.”
 
 cniht
 
@@ -2704,7 +2708,7 @@ bōc
 
 <!-- item: NEW-U17-F02 -->
 
-Use the selected endingless accusative of cwēn queen, while retaining its genitive/dative ending. Translate the three expressions, then explain the contrast.
+Translate, using the forms of cwēn “queen” given above.
 
 cwēn
 
@@ -2730,7 +2734,7 @@ bōc
 
 <!-- item: NEW-U17-F03 -->
 
-Use fox fox, hol hole and nest nest. Translate each sentence. Keep ordinary locative on with the dative and distinguish the two neuter plural patterns.
+Translate, using on for “in.” Compare the plurals of hol and nest.
 
 fox
 
@@ -2762,21 +2766,21 @@ nest
 
 <!-- item: NEW-U17-F04 -->
 
-Use hęrian praise. Supply only the finite form required in each stated setting, then explain the contrast. The dictionary form is visible reference help.
+Supply the form of hęrian in each sentence. Then account for the endings.
 
 hęrian
 
 <!-- output: NEW-U17-F04-O001 -->
 
-1. A narrator states: they praise. Give present indicative third plural.
+1. The servants praise the queen.
 
 <!-- output: NEW-U17-F04-O002 -->
 
-2. A speaker commands several listeners: praise! Give second-plural imperative.
+2. Servants, praise the queen!
 
 <!-- output: NEW-U17-F04-O003 -->
 
-3. A speaker wishes: may they praise. Give present subjunctive third plural.
+3. May the servants praise the queen!
 
 <!-- output: NEW-U17-F04-O004 -->
 
@@ -2786,7 +2790,7 @@ hęrian
 
 <!-- item: NEW-U17-F05 -->
 
-Use the explicitly taught present participles of ondrǣdan fear and hyngran be hungry. Translate the two nominal phrases, then distinguish each phrase's outer case from any object governed inside it.
+You are giving books away. Name the recipients in Old English, using the present participles of ondrǣdan “fear” and hyngran “be hungry.”
 
 ondrǣdan
 
@@ -2794,15 +2798,15 @@ hyngran
 
 <!-- output: NEW-U17-F05-O001 -->
 
-1. to those fearing him: use a dative plural participle without an expressed people noun; him is the one feared
+1. to those fearing the king (omit the article before the participle)
 
 <!-- output: NEW-U17-F05-O002 -->
 
-2. the hungry: give the weak accusative plural phrase used as a direct object
+2. to the hungry (use the article)
 
 <!-- output: NEW-U17-F05-O003 -->
 
-3. State the two grammatical relations in the fear phrase.
+3. Account for the cases of the king and of the participle in the first phrase.
 
 <!-- output: NEW-U17-F05-O004 -->
 
@@ -2854,13 +2858,13 @@ Translate: The man says that the king is good. Present the content as a report, 
 
 <!-- teaching: NEW-U17-VERBAL-CONTEXT-HELP -->
 
-Translate the complete English prompts. Parenthetic Old English is visible lexical or phrase help; a headword may require inflection, while an exact supplied expression is used as given. Parenthetic numbers refer to Cook’s grammar: the relevant constructions are explained here, so the locator is not a substitute for instruction. An omission control removes the specified English word from the Old English wording, while preserving its intended relation. Brackets supply the requested paraphrase. Distinguish a grammatical alternative from compliance with an explicit word, order, number or omission target.
+Translate each item into Old English. Observe Cook’s directions for wording, order and number. Omit a word marked “om.” and express its meaning by the construction required. Use the paraphrase in brackets. The figures in parentheses refer to Cook’s grammar.
 
-All supplied expressions and meanings remain available during these exercises. Copying an exact given form is a reference response. When the hint gives a headword but the task requires a different inflection, its lexical meaning is still given; the new ending is the part you must choose.
+Where a whole sentence is supplied, read it with the English, then make the change indicated. Elsewhere compose the sentence, using the help as needed.
 
 ## Cook 37. Praise and enumeration
 
-The catalogue alternates addressed beings with statements and wishes about them. Track who is addressed, who acts, and who receives praise. A list can leave a governing verb understood from its setting; keep the listed items complete.
+Who is addressed? Who is spoken of? Carry the command forward through the lists in 37.8–12.
 
 [In this exercise, omit the article and the second personal pronoun throughout.]
 
@@ -2874,8 +2878,6 @@ Praise ye the Lord from (of) the heavens; praise him in the heights.
 
 <!-- output: EX-XII-XIII-37-01-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 37.2
 
 <!-- item: EX-XII-XIII-37-02 -->
@@ -2883,8 +2885,6 @@ Write one complete Old English translation, keeping the printed controls and the
 Praise ye him, all his angels; praise him, all his powers (mægen).
 
 <!-- output: EX-XII-XIII-37-02-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 37.3
 
@@ -2894,8 +2894,6 @@ Praise ye him, sun and moon; praise him, all ye stars and light (lēoht).
 
 <!-- output: EX-XII-XIII-37-03-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 37.4
 
 <!-- item: EX-XII-XIII-37-04 -->
@@ -2903,8 +2901,6 @@ Write one complete Old English translation, keeping the printed controls and the
 Praise him, ye heavens of heavens, and ye waters that are above (ofer, 172) the heavens.
 
 <!-- output: EX-XII-XIII-37-04-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 37.5
 
@@ -2915,8 +2911,6 @@ Let them praise [praise they] the name of the Lord; because he spake (gecweðan)
 **Construction.** “Praise they” calls for a third-person wish with an expressed subject. Cook’s page 190, line 19 begins the said/made example; commanded/created follows on line 20. Use the passive auxiliary with the appropriate predicate participles.
 
 <!-- output: EX-XII-XIII-37-05-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 37.6
 
@@ -2932,17 +2926,11 @@ He hath appointed them for ever and ever; he (om. hath) made (sęttan) a decree 
 
 **Supplied:** hē sętte bebod and ne gewīt. — He established a decree, and it will not pass away. The second predicate has the understood decree as subject. Keep the omitted it unexpressed and preserve the future reference of present gewīt.
 
-**Supplied:** ā — ever; always.
-
-**Supplied:** ā — ever; always.
-
-**Supplied:** ā — ever; always.
+**Supplied.** ā ā ā — for ever and ever.
 
 **Supplied:** gewīt — pass away; cease to hold; indicative, present, third person, singular.
 
 <!-- output: EX-XII-XIII-37-06-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 37.7
 
@@ -2953,8 +2941,6 @@ Praise the Lord from the earth, ye dragons (draca, 53), and all deeps (nēowolne
 **Supplied:** nēowolnessa — abyss; the deep; nominative, plural.
 
 <!-- output: EX-XII-XIII-37-07-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 37.8
 
@@ -2978,8 +2964,6 @@ Fire and hail (hægel, 43); snow (snāw, 43) and ice (īs, 47); spirits of the s
 
 <!-- output: EX-XII-XIII-37-08-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 37.9
 
 <!-- item: EX-XII-XIII-37-09 -->
@@ -2989,8 +2973,6 @@ Mountains, and all hills (hyll, 43); fruitful (wæstmbǣre, 59) trees, and all c
 **Construction.** The described trees are addressed directly; use the weak plural adjective form. The quantifier all keeps its own agreement.
 
 <!-- output: EX-XII-XIII-37-09-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 37.10
 
@@ -3006,8 +2988,6 @@ Write one complete Old English translation, keeping the printed controls and the
 
 <!-- output: EX-XII-XIII-37-10-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 37.11
 
 <!-- item: EX-XII-XIII-37-11 -->
@@ -3017,8 +2997,6 @@ Kings of the earth, and all peoples; princes, and all judges of the earth;
 **Supplied:** folc — peoples; distinct peoples or national groups; nominative, plural.
 
 <!-- output: EX-XII-XIII-37-11-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 37.12
 
@@ -3030,8 +3008,6 @@ Young (om. men), and maidens (fǣmne); old (om. men), with children;
 
 <!-- output: EX-XII-XIII-37-12-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 37.13
 
 <!-- item: EX-XII-XIII-37-13 -->
@@ -3042,13 +3018,11 @@ Let them praise the name of the Lord; for the name of him alone is exalted (ūp�
 
 <!-- output: EX-XII-XIII-37-13-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 37.14
 
 <!-- item: EX-XII-XIII-37-14 -->
 
-He exalteth the horn (horn, 43) of his people, the praise of all his saints (hālga, 53), of the children (bearn) of Israel (Israel), of the people drawing nigh (om. unto) him.
+He exalteth the horn (horn, 43) of his people, the praise of all his saints (hālga, 53), of the children (bearn) of Israel (Isræl), of the people drawing nigh (om. unto) him.
 
 <!-- teaching: NEW-U17-GRAM-U17-H-37-14 -->
 
@@ -3063,8 +3037,6 @@ He exalteth the horn (horn, 43) of his people, the praise of all his saints (hā
 **Supplied:** nēalǣcendes — approach; draw near; present participle, genitive, neuter, singular, strong.
 
 <!-- output: EX-XII-XIII-37-14-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ## Cook 38. The queen’s visit
 
@@ -3081,8 +3053,6 @@ The king made a great ivory (elpenbǣnen, 57. 3) throne, and overlaid (oferwyrce
 **Supplied:** elpenbǣnen — ivory; made of ivory; accusative, neuter, singular, strong.
 
 <!-- output: EX-XII-XIII-38-01-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 38.2
 
@@ -3118,8 +3088,6 @@ There (om.) was a certain queen in those days in the south, called (hātan) Sheb
 
 <!-- output: EX-XII-XIII-38-02-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 38.3
 
 <!-- item: EX-XII-XIII-38-03 -->
@@ -3130,7 +3098,7 @@ Then she heard the fame (hlīsa) of Solomon (Salomones), and came from the south
 
 <!-- teaching: NEW-U17-GRAM-U17-SUPPLIED-UNRIM-GOLD -->
 
-**Construction.** Use the bracketed herbs meaning. Cook §154.a concerns the partitive genitive after a quantity: goldes depends on unrīm. The feminine accusative plural adjective for southern follows its taught inflection; its dictionary form in the hint is not automatically the answer form.
+**Construction.** Use the bracketed meaning “herbs.” Goldes is a partitive genitive after unrīm (§154a). Both forms of “southern” are given below. Note the case of the noun with each.
 
 <!-- teaching: U17-SUP-SALOMON-GEN-SG -->
 
@@ -3150,7 +3118,7 @@ Then she heard the fame (hlīsa) of Solomon (Salomones), and came from the south
 
 <!-- teaching: U17-SUP-SUTHERNE-DAT-PL -->
 
-**Supplied:** sūðernum — southern; dative, neuter, plural, strong.
+**Supplied.** sūðernum — southern. The dative neuter plural after ðǣm is weak. Both declensions have -um.
 
 <!-- teaching: U17-SUP-SALOMON-DAT-SG -->
 
@@ -3165,8 +3133,6 @@ Then she heard the fame (hlīsa) of Solomon (Salomones), and came from the south
 **Supplied:** unrīm — an uncounted quantity; abundance; accusative, neuter, singular.
 
 <!-- output: EX-XII-XIII-38-03-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 38.4
 
@@ -3190,8 +3156,6 @@ The queen then (ðā) had speech with (wið) Solomon, and said (om. to) him what
 
 <!-- output: EX-XII-XIII-38-04-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 38.5
 
 <!-- item: EX-XII-XIII-38-05 -->
@@ -3206,8 +3170,6 @@ Solomon then taught her, and told (sęcgean) her the meaning of all the words th
 
 <!-- output: EX-XII-XIII-38-05-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 38.6
 
 <!-- item: EX-XII-XIII-38-06 -->
@@ -3219,8 +3181,6 @@ Then the queen saw the wisdom of Solomon, and the great (mǣre) temple that (87.
 **Supplied:** Salomones — Solomon; genitive, singular.
 
 <!-- output: EX-XII-XIII-38-06-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 38.7
 
@@ -3246,8 +3206,6 @@ She was so (tō ðan) greatly astonished (ofwundrian, 118), that she had no spir
 
 <!-- output: EX-XII-XIII-38-07-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 38.8
 
 <!-- item: EX-XII-XIII-38-08 -->
@@ -3264,8 +3222,6 @@ She said then to (tō) the king, True is the word that (87. d) I heard in my cou
 
 <!-- output: EX-XII-XIII-38-08-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 38.9
 
 <!-- item: EX-XII-XIII-38-09 -->
@@ -3276,11 +3232,13 @@ Greater (micel, 66) is thy wisdom and thy work than the report (hlīsa) was (wǣ
 
 **Construction.** The printed wǣre is supplied exactly. It belongs to the report in the comparison; it does not agree with wisdom and works. The whole expression below construes wisdom and its work together.
 
-**Supplied:** Māra is ðīn wīsdōm and ðīn weorc ðonne se hlīsa wǣre ðe ic hīerde. — Your wisdom and your work are greater than the report I heard. In this supplied arrangement, singular Māra is construes wisdom and its work together. The exact wǣre is third singular past subjunctive in the comparison, referring to the report. Keep that given form available; a defensible plural arrangement of the main clause can also be grammatical.
+**Supplied:** Māra is ðīn wīsdōm and ðīn weorc ðonne se hlīsa wǣre ðe ic hīerde. — Your wisdom and your work are greater than the report I heard. The singular **Māra is** treats wisdom and its work as a single whole. The exact wǣre is third singular past subjunctive in the comparison, referring to the report. Keep that given form available; a defensible plural arrangement of the main clause can also be grammatical.
 
 <!-- output: EX-XII-XIII-38-09-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
+<!-- output: EX-XII-XIII-38-09-O002 -->
+
+**Change.** Let the queen and several companions speak to Solomon. Rewrite the clause beginning with ðe.
 
 ### Cook 38.10
 
@@ -3294,8 +3252,6 @@ Blessed (ēadig) are thy vassals and thy servants (ðēowa, 53), that always (si
 
 <!-- output: EX-XII-XIII-38-10-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ## Cook 39. Praise, gifts and a change of subject
 
 The first four items continue praise and reciprocal gifts. Items 5–7 turn to building and to what eye, ear and heart can apprehend; they are a change of material, not a continuation of the queen’s visit.
@@ -3304,9 +3260,9 @@ The first four items continue praise and reciprocal gifts. Items 5–7 turn to b
 
 <!-- item: EX-XII-XIII-39-01 -->
 
-Blessed (blētsian) be the almighty God, who (87. d) selected thee, and placed (gesęttan) thee over (ofer, 172) the kingdom of the Israelites (Israela), that thou (om. mightest) establish (sęttan) judgments and righteousness.
+Blessed (blētsian) be the almighty God, who (87. d) selected thee, and placed (gesęttan) thee over (ofer, 172) the kingdom of the Israelites (Isræla), that thou (om. mightest) establish (sęttan) judgments and righteousness.
 
-**Construction.** Use the relative particle for “which”. In the that-clause, omit a separate mightest and express the intended purpose with the subjunctive.
+**Construction.** Use the relative particle for “who”. In the that-clause, omit a separate mightest and express the intended purpose with the subjunctive.
 
 <!-- teaching: U17-SUP-ISRAEL-GEN-PL -->
 
@@ -3319,8 +3275,6 @@ Blessed (blētsian) be the almighty God, who (87. d) selected thee, and placed (
 **Supplied:** dōmas — judgment; a judgment made in judging; accusative, plural.
 
 <!-- output: EX-XII-XIII-39-01-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 39.2
 
@@ -3348,8 +3302,6 @@ She gave (forgiefan) the king (om. a) hundred and twenty pounds (154. c) of gold
 
 <!-- output: EX-XII-XIII-39-02-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 39.3
 
 <!-- item: EX-XII-XIII-39-03 -->
@@ -3365,8 +3317,6 @@ Solomon also gave the queen whatsoever she desired (giernan) of (æt) him; and s
 **Supplied:** ongēan — back; again.
 
 <!-- output: EX-XII-XIII-39-03-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 39.4
 
@@ -3388,8 +3338,6 @@ Solomon then was magnified (mǣrsian, 118) above (ofer, 166) all earthly kings; 
 
 <!-- output: EX-XII-XIII-39-04-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 39.5
 
 <!-- item: EX-XII-XIII-39-05 -->
@@ -3406,8 +3354,6 @@ Whosoever buildeth upon (ofer, 166) this foundation (grundweall, 43) gold, or si
 
 <!-- output: EX-XII-XIII-39-05-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 39.6
 
 <!-- item: EX-XII-XIII-39-06 -->
@@ -3417,8 +3363,6 @@ If the building (getimbrung, 51. 3) continues (ðurhwunian, 118), and withstands
 **Construction.** Cook §164.m calls for the dative thing resisted. The received reward is also dative in the selected onfōn frame. Under §153.e the work is a genitive dependent on reward, expressing its grounds.
 
 <!-- output: EX-XII-XIII-39-06-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 39.7
 
@@ -3432,15 +3376,13 @@ No (183) eye can in this life see, nor any (183) ear (53. 2) hear, nor any (183)
 
 <!-- teaching: NEW-U17-VOC-ASMEAN-U17-SOURCE-SENSE -->
 
-**Supplied:** ne nānes mannes heorte āsmēan — Nor can any man’s heart conceive: the earlier mæg also governs this last infinitive. The heart is the final subject, and the things mentioned are its shared object. The exact printed āsmēan and this frame are supplied.
+**Supplied.** Use nē “nor” twice. In nē nānes mannes heorte āsmēan, “nor can any man’s heart conceive,” heorte is the third subject and āsmēan the third infinitive. Compare ne mæg “cannot.”
 
 **Supplied:** on — in worldly life, temporal/situational expression.
 
 **Supplied:** āsmēan — conceive; plain infinitive under the shared mæg, with the heart as subject.
 
 <!-- output: EX-XII-XIII-39-07-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ## Cook 40. Blessing and reversal
 
@@ -3468,8 +3410,6 @@ The angel saluted Mary, and said that she was (194. b) filled (āfyllan, 113) wi
 
 <!-- output: EX-XII-XIII-40-01-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 40.2
 
 <!-- item: EX-XII-XIII-40-02 -->
@@ -3488,8 +3428,6 @@ My soul (om. doth) magnify (mǣrsian) the Lord, and my spirit (om. hath) rejoice
 
 <!-- output: EX-XII-XIII-40-02-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 40.3
 
 <!-- item: EX-XII-XIII-40-03 -->
@@ -3504,8 +3442,6 @@ For he regarded (gesēon) the humility of his handmaiden (ðīnen, 51. 5); veril
 
 <!-- output: EX-XII-XIII-40-03-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 40.4
 
 <!-- item: EX-XII-XIII-40-04 -->
@@ -3513,8 +3449,6 @@ Write one complete Old English translation, keeping the printed controls and the
 For he that (sē ðe) is mighty hath done (om. to) me great things; and holy is his name.
 
 <!-- output: EX-XII-XIII-40-04-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 40.5
 
@@ -3538,19 +3472,15 @@ And his mercy is (om. on those) fearing (161) him from (of) generation to (on) g
 
 <!-- output: EX-XII-XIII-40-05-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 40.6
 
 <!-- item: EX-XII-XIII-40-06 -->
 
-He hath put down (āweorpan) the powerful from (of) (om. their) seat, and lifted up (ūpāhębban) the lowly.
+He hath put down (āweorpan) the powerful from (of) (om. their) seat, and lifted up (ūpāhebban) the lowly.
 
 **Construction.** The mighty and the humble are weak masculine plural adjectives naming people. Omit the marked their without deleting the seat.
 
 <!-- output: EX-XII-XIII-40-06-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 40.7
 
@@ -3562,8 +3492,6 @@ He hath filled the hungering (om. ones) with good (om. things), and the rich (r�
 
 <!-- output: EX-XII-XIII-40-07-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 40.8
 
 <!-- item: EX-XII-XIII-40-08 -->
@@ -3573,8 +3501,6 @@ He hath accepted his servant (cniht) Israel, and remembered his mercy.
 **Supplied:** Israel — Israel; dative, singular.
 
 <!-- output: EX-XII-XIII-40-08-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 40.9
 
@@ -3588,15 +3514,9 @@ As he spake (sprecan) to (tō) our fathers, Abraham and his seed, for ever and e
 
 **Supplied:** Abrahame — Abraham; dative, singular.
 
-**Supplied:** ā — ever; always.
-
-**Supplied:** ā — ever; always.
-
-**Supplied:** ā — ever; always.
+**Supplied.** ā ā ā — for ever and ever.
 
 <!-- output: EX-XII-XIII-40-09-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 40.10
 
@@ -3624,8 +3544,6 @@ Mary dwelt with her about (swilce) three months, and returned (gewęndan) then t
 
 <!-- output: EX-XII-XIII-40-10-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ## Cook 41. Petitions and explanation
 
 Identify each addressee, the requested act and its recipients. The asking and receiving constructions have their own case patterns.
@@ -3644,15 +3562,11 @@ God was ever, and ever was his wisdom begotten of (of) him, and the wisdom is hi
 
 <!-- teaching: U17-SUP-AEFRE-INVARIANT -->
 
-**Supplied:** ǣfre — ever; always.
-
-**Supplied:** ǣfre — ever; always.
+**Supplied.** ǣfre — ever, always, in both clauses.
 
 **Supplied:** of — of, the origin of wisdom in the supplied begetting statement.
 
 <!-- output: EX-XII-XIII-41-01-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 41.2
 
@@ -3662,8 +3576,6 @@ The Spirit of God filleth all the circuit of the world, and he maintaineth all t
 
 <!-- output: EX-XII-XIII-41-02-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 41.3
 
 <!-- item: EX-XII-XIII-41-03 -->
@@ -3671,8 +3583,6 @@ Write one complete Old English translation, keeping the printed controls and the
 He that doeth (wyrcean) my Father’s will, he is my brother, and my mother, and my sister.
 
 <!-- output: EX-XII-XIII-41-03-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 41.4
 
@@ -3687,8 +3597,6 @@ We brought (bringan) no thing to this world, nor can we take (lǣdan) any (183) 
 **Supplied:** heonon — hence; from here.
 
 <!-- output: EX-XII-XIII-41-04-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 41.5
 
@@ -3706,8 +3614,6 @@ Ask (biddan), and (om. it shall) be given you; seek, and ye shall find; knock (c
 
 <!-- output: EX-XII-XIII-41-05-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 41.6
 
 <!-- item: EX-XII-XIII-41-06 -->
@@ -3717,8 +3623,6 @@ Our Father, thou which (87. d) art in heaven(s), be thy name hallowed.
 **Construction.** Use the indicated plural heavens. In “thou who art”, invariant ðe leaves the verb second singular with the addressed thou.
 
 <!-- output: EX-XII-XIII-41-06-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 41.7
 
@@ -3732,13 +3636,11 @@ Thy kingdom (rīce) come (tōcuman; verb first); thy will befall (geweorðan) on
 
 <!-- output: EX-XII-XIII-41-07-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 41.8
 
 <!-- item: EX-XII-XIII-41-08 -->
 
-Give (sęllan) us to-day our daily (dæghwāmlīc, 55) bread; and forgive (forgiefan) us our debts (gylt, 43), as we forgive (164) our debtors (gyltend, 43. 6).
+Give (sęllan) us to-day our daily (dæghwāmlic, 55) bread; and forgive (forgiefan) us our debts (gylt, 43), as we forgive (164) our debtors (gyltend, 43. 6).
 
 **Construction.** Use a singular command to the addressee. Debts are the thing forgiven; the debtors are dative people forgiven (§164). Preserve the requested forgiveness relation.
 
@@ -3752,8 +3654,6 @@ Give (sęllan) us to-day our daily (dæghwāmlīc, 55) bread; and forgive (forgi
 
 <!-- output: EX-XII-XIII-41-08-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 41.9
 
 <!-- item: EX-XII-XIII-41-09 -->
@@ -3766,8 +3666,6 @@ And lead thou us not into (on, 172) temptation (costnung), but deliver us from e
 
 <!-- output: EX-XII-XIII-41-09-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 41.10
 
 <!-- item: EX-XII-XIII-41-10 -->
@@ -3775,8 +3673,6 @@ Write one complete Old English translation, keeping the printed controls and the
 Be it so.
 
 <!-- output: EX-XII-XIII-41-10-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 41.11
 
@@ -3791,8 +3687,6 @@ What (hwilc) father will give to his child (164. a) a stone, if it asks (156. b;
 **Supplied:** hlāfes — bread; genitive, masculine, singular.
 
 <!-- output: EX-XII-XIII-41-11-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 41.12
 
@@ -3809,8 +3703,6 @@ God wrote (āwrītan) the old law (ǣ) with his finger (finger, 43) on the stone
 **Supplied:** stānenum — made of stone; dative, feminine, plural, weak.
 
 <!-- output: EX-XII-XIII-41-12-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ## Cook 42. Vision and figurative description
 
@@ -3844,7 +3736,9 @@ The young man fell in love with the girl (p. 175, l. 20; cf. mīn lufu befielð 
 
 <!-- output: EX-XII-XIII-42-01-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
+<!-- output: EX-XII-XIII-42-01-O002 -->
+
+**Change.** Now say that the maiden fell in love with the young man. Retain lufu befēoll on.
 
 ### Cook 42.2
 
@@ -3888,13 +3782,11 @@ I heard the voice of harpers harping with their harps; and they sung a new song 
 
 <!-- output: EX-XII-XIII-42-02-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 42.3
 
 <!-- item: EX-XII-XIII-42-03 -->
 
-I saw so great (om. a) company (męnigu), as no man can number (gerīman), of all nations and of every tribe (mǣgð), standing before the throne (ðrymsetl) of God, all clothed (gescrȳdan) with white garments (gegierela), and holding palm-twigs (palmtwīg, 47) in their hands.
+I saw so great (om. a) company (męnigu), as no man can number (gerīman), of all nations and of every tribe (mǣgð), standing before the throne (ðrymsetl) of God, all clothed (gescrȳdan) with white garments (gegierela), and holding palm-twigs (palmtwig, 47) in their hands.
 
 <!-- teaching: NEW-U17-GRAM-U17-H-42-03 -->
 
@@ -3904,7 +3796,7 @@ I saw so great (om. a) company (męnigu), as no man can number (gerīman), of al
 
 <!-- teaching: NEW-U17-VOC-GERIMAN-U17-SOURCE-SENSE -->
 
-**Supplied:** swā micle męnigu swā nān mann gerīman ne mæg, of eallum ðēodum and of ǣlcre mǣgðe, standende beforan Godes ðrymsetle, ealle mid hwītum gegierelum gescrȳdde and palmtwīg on hiera handum healdende. — So great a company as no man can number, from all nations and every tribe, standing before God’s throne, all clothed in white garments and holding palm branches in their hands. Męnigu is grammatically feminine singular, while the later plural expressions describe its members. Standende and healdende are nonfinite descriptions, and gescrȳdde is a plural predicate past participle. Keep the whole supplied expression; this particular shift from collective to members is not a general agreement rule.
+**Supplied:** swā micle męnigu swā nān mann gerīman ne mæg, of eallum ðēodum and of ǣlcre mǣgðe, standende beforan Godes ðrymsetle, ealle mid hwītum gegierelum gescrȳdde and palmtwigu on hiera handum healdende. — So great a company as no man can number, from all nations and every tribe, standing before God’s throne, all clothed in white garments and holding palm branches in their hands. Męnigu is grammatically feminine singular, while the later plural expressions describe its members. Standende and healdende are nonfinite descriptions, and gescrȳdde is a plural predicate past participle. Keep the whole supplied expression; this particular shift from collective to members is not a general agreement rule.
 
 **Supplied:** męnigu — company; crowd; large quantity; accusative, feminine, singular.
 
@@ -3916,8 +3808,6 @@ I saw so great (om. a) company (męnigu), as no man can number (gerīman), of al
 
 <!-- output: EX-XII-XIII-42-03-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 42.4
 
 <!-- item: EX-XII-XIII-42-04 -->
@@ -3925,8 +3815,6 @@ Write one complete Old English translation, keeping the printed controls and the
 And they sang with (om. a) loud (hlūd) voice, Be salvation (om. to) our God which sitteth upon (ofer, 166) his throne.
 
 <!-- output: EX-XII-XIII-42-04-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 42.5
 
@@ -3942,8 +3830,6 @@ And all (om. the) angels stood round about [in circuit of] his throne, and bowed
 
 <!-- output: EX-XII-XIII-42-05-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 42.6
 
 <!-- item: EX-XII-XIII-42-06 -->
@@ -3954,21 +3840,19 @@ Be (om. to) our God blessing and brightness, wisdom and thanksgiving (ðancung),
 
 **Construction.** The entire singular attribution of blessing and praise is supplied. It is a local formula, not a rule that every coordinated subject takes a singular verb.
 
-**Supplied:** Ūrum Gode sīe blētsung and beorhtnes, wīsdōm and ðancung, weorðscipe and stręngðu, ā ā ā. — To our God be blessing and brightness, wisdom and thanksgiving, honour and strength, for ever. The recipient is dative and sīe is the singular optative. The whole coordinated formula, including ā ā ā, is supplied.
+**Supplied:** Ūrum Gode sīe blētsung and beorhtnes, wīsdōm and ðancung, weorðscipe and stręngðu, ā ā ā. — To our God be blessing and brightness, wisdom and thanksgiving, honour and strength, for ever and ever. The recipient is dative and sīe is the singular optative. The whole coordinated formula, including ā ā ā, is supplied.
 
 <!-- teaching: U17-SUP-STRENGTHU-NOM-SG -->
 
 **Supplied:** stręngðu — strength; nominative, feminine, singular.
 
-**Supplied:** ā — ever; always.
-
-**Supplied:** ā — ever; always.
-
-**Supplied:** ā — ever; always.
+**Supplied.** ā ā ā — for ever and ever.
 
 <!-- output: EX-XII-XIII-42-06-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
+<!-- output: EX-XII-XIII-42-06-O002 -->
+
+**Change.** Using sīe, wish wisdom alone to our kings.
 
 ### Cook 42.7
 
@@ -3983,8 +3867,6 @@ Foxes (fox, 43) have holes (hol, 47), and the birds of heaven nests (nest, 47); 
 **Supplied:** hwǣr — where.
 
 <!-- output: EX-XII-XIII-42-07-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 42.8
 
@@ -4006,8 +3888,6 @@ The soldiers platted (windan, 104) (om. a) crown of (of) thorns (ðorn, 43), and
 
 <!-- output: EX-XII-XIII-42-08-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 42.9
 
 <!-- item: EX-XII-XIII-42-09 -->
@@ -4017,8 +3897,6 @@ And they spit (spǣtan, 113) on (on, 172) him, and took (om. a) reed and smote (
 **Construction.** Keep the actions coordinated and identify their subject before choosing each past form.
 
 <!-- output: EX-XII-XIII-42-09-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ## Cook 43. Mixed composition
 
@@ -4042,7 +3920,9 @@ All [each] flesh is grass, and the glory (wuldor) of the flesh is like [as if] t
 
 <!-- output: EX-XII-XIII-43-01-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
+<!-- output: EX-XII-XIII-43-01-O002 -->
+
+**Change.** Say in Old English that the flowers of the plants are beautiful. Use blōstma.
 
 ### Cook 43.2
 
@@ -4053,8 +3933,6 @@ No man heard (183) his voice in (om. the) streets.
 **Construction.** Use negative concord (§183) and omit the marked article.
 
 <!-- output: EX-XII-XIII-43-02-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 43.3
 
@@ -4072,8 +3950,6 @@ Cry (cleopian), and cease thou not, lift up (āhębban) thy voice like (swā-sw�
 
 <!-- output: EX-XII-XIII-43-03-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.4
 
 <!-- item: EX-XII-XIII-43-04 -->
@@ -4081,8 +3957,6 @@ Write one complete Old English translation, keeping the printed controls and the
 Lady, whither goest thou?
 
 <!-- output: EX-XII-XIII-43-04-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 43.5
 
@@ -4096,8 +3970,6 @@ Thou doest ill (yfele).
 
 <!-- output: EX-XII-XIII-43-05-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.6
 
 <!-- item: EX-XII-XIII-43-06 -->
@@ -4108,8 +3980,6 @@ He did ill, because he censured the princess, the king’s daughter.
 
 <!-- output: EX-XII-XIII-43-06-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.7
 
 <!-- item: EX-XII-XIII-43-07 -->
@@ -4117,8 +3987,6 @@ Write one complete Old English translation, keeping the printed controls and the
 They never learned arithmetic well.
 
 <!-- output: EX-XII-XIII-43-07-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 43.8
 
@@ -4130,8 +3998,6 @@ You (plur.) will soon know what you do not yet know.
 
 <!-- output: EX-XII-XIII-43-08-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.9
 
 <!-- item: EX-XII-XIII-43-09 -->
@@ -4141,8 +4007,6 @@ Play (with) ball!
 **Construction.** The parenthetic with calls for mid with the dative instrument. Use the familiar ball paradigm.
 
 <!-- output: EX-XII-XIII-43-09-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 43.10
 
@@ -4164,8 +4028,6 @@ I eat nothing, although other men eat and are merry.
 
 <!-- output: EX-XII-XIII-43-10-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.11
 
 <!-- item: EX-XII-XIII-43-11 -->
@@ -4176,8 +4038,6 @@ I desire to learn [that I may learn] from you the knowledge that you have.
 
 <!-- output: EX-XII-XIII-43-11-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.12
 
 <!-- item: EX-XII-XIII-43-12 -->
@@ -4187,8 +4047,6 @@ Choose which of them you (sing.) will.
 **Construction.** Address one person. The relative clause is indefinite: the one you wish to choose. Use the appropriate subjunctive.
 
 <!-- output: EX-XII-XIII-43-12-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 43.13
 
@@ -4212,8 +4070,6 @@ Within a few hours, two educated and high-born men came toward him.
 
 <!-- output: EX-XII-XIII-43-13-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.14
 
 <!-- item: EX-XII-XIII-43-14 -->
@@ -4221,8 +4077,6 @@ Write one complete Old English translation, keeping the printed controls and the
 I woo the illustrious maiden.
 
 <!-- output: EX-XII-XIII-43-14-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 43.15
 
@@ -4238,8 +4092,6 @@ We all say that no one here is (194. b) so acceptable to God as he.
 
 <!-- output: EX-XII-XIII-43-15-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.16
 
 <!-- item: EX-XII-XIII-43-16 -->
@@ -4254,8 +4106,6 @@ At first he thought that he should be slain [that one should slay him].
 
 <!-- output: EX-XII-XIII-43-16-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.17
 
 <!-- item: EX-XII-XIII-43-17 -->
@@ -4265,8 +4115,6 @@ We all fall at (tō) your (sing.) feet.
 **Construction.** The possessor addressed by your is singular. We is the subject of fall and requires a plural indicative verb; the sentence is a statement, not a command.
 
 <!-- output: EX-XII-XIII-43-17-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 43.18
 
@@ -4278,8 +4126,6 @@ I (om. do) not believe that you are (194. b) my wife.
 
 <!-- output: EX-XII-XIII-43-18-O001 -->
 
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
-
 ### Cook 43.19
 
 <!-- item: EX-XII-XIII-43-19 -->
@@ -4289,8 +4135,6 @@ Where is my husband?
 **Supplied:** Hwǣr — where.
 
 <!-- output: EX-XII-XIII-43-19-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ### Cook 43.20
 
@@ -4307,8 +4151,6 @@ I lived eleven years in the land of the Egyptians.
 **Supplied:** Ægypta — the Egyptians; genitive, plural.
 
 <!-- output: EX-XII-XIII-43-20-O001 -->
-
-Write one complete Old English translation, keeping the printed controls and the supplied expressions available.
 
 ## 7. Interpreting the images
 
@@ -4358,7 +4200,7 @@ The reading is from Cook’s First Book, Reader XII, printed pages 174–175, li
 
 <!-- source: FB-XII-APOLLONIUS-MUSIC-PERFORMANCE -->
 
-Ðā ēode hēo ūt,[^P174N9] and hēt fęccean hiere hearpan. And sōna swā hēo hearpian ongan, hēo mid wynsumum sange gemęngde ðǣre hearpan swēg. Ðā ongunnon ealle ðā męnn hīe hęrian on hiere swēgcræfte; and Apollonius āna[^P174N10] swīgode. Ðā cwæð se cyning: “Apolloni, nū ðū dēst[^P174N11] yfele, for-ðǣm-ðe ealle męnn hęriað mīne dohtor on hiere swēgcræfte,[^P174N12] and ðū āna hīe, swīgende,[^P174N12a] tǣlst.[^P174N13]” Apollonius cwæð: “Ēalā, ðū gōda cyning, gif ðū mē gelīefst,[^P174N14] ic sęcge ðæt ic ongiete ðæt sōðlice ðīn dohtor gefēoll[^P174N15] on swēgcræft, ac hēo næfð hine nā wel geleornod; ac hāt mē[^P174N16] nū sęllan ðā hearpan, ðonne wāst[^P174N17] ðū nū ðæt ðū gīet nāst.[^P174N17]” Arcestrates se cyning cwæð: “Apolloni, ic oncnāwe sōðlice ðæt ðū eart[^P175N1] on eallum ðingum wel gelǣred.” Ðā hēt se cyning sęllan Apollonie ðā hearpan. Apollonius ðā ūtēode, and hine scrȳdde, and sętte ænne cynehelm upon his hēafod, and nōm ðā hearpan on his hand, and inēode, and swā stōd ðæt se cyning and ealle ðā ymbsittendan wēndon ðæt hē nǣre Apollonius, ac ðæt hē wǣre Apollines,[^P175N2] ðāra hǣðenra god. Ðā wearð stilnes and swīge[^P175N3] geworden innan ðǣre healle. And Apollonius his hearpenægl genōm, and hē ðā hearpestręngas mid cræfte āstyrian ongan, and ðǣre hearpan swēg mid wynsumum sange gemęngde.[^P175N4] And se cyning self, and ealle ðe ðǣr andwearde wǣron, micelre stefne cleopedon and hine hęredon. Æfter ðisum forlēt[^P175N5] Apollonius ðā hearpan, and[^P175N6] plegode, and fela fægerra ðinga[^P175N7] ðǣr forðtēah,[^P175N8] ðe ðǣm folce ungecnāwen wæs and ungewunelic. And him[^P175N9] eallum ðearle līcode ǣlc ðāra ðinga ðe hē forðtēah.
+Ðā ēode hēo ūt,[^P174N9] and hēt fęccean hiere hearpan. And sōna swā hēo hearpian ongan, hēo mid wynsumum sange gemęngde ðǣre hearpan swēg. Ðā ongunnon ealle ðā męnn hīe hęrian on hiere swēgcræfte; and Apollonius āna[^P174N10] swīgode. Ðā cwæð se cyning: “Apolloni, nū ðū dēst[^P174N11] yfele, for-ðām-ðe ealle męnn hęriað mīne dohtor on hiere swēgcræfte,[^P174N12] and ðū āna hīe, swīgende,[^P174N12a] tǣlst.[^P174N13]” Apollonius cwæð: “Ēalā, ðū gōda cyning, gif ðū mē gelīefst,[^P174N14] ic sęcge ðæt ic ongiete ðæt sōðlice ðīn dohtor gefēoll[^P174N15] on swēgcræft, ac hēo næfð hine nā wel geleornod; ac hāt mē[^P174N16] nū sęllan ðā hearpan, ðonne wāst[^P174N17] ðū nū ðæt ðū gīet nāst.[^P174N17]” Arcestrates se cyning cwæð: “Apolloni, ic oncnāwe sōðlice ðæt ðū eart[^P175N1] on eallum ðingum wel gelǣred.” Ðā hēt se cyning sęllan Apollonie ðā hearpan. Apollonius ðā ūtēode, and hine scrȳdde, and sętte ænne cynehelm upon his hēafod, and nōm ðā hearpan on his hand, and inēode, and swā stōd ðæt se cyning and ealle ðā ymbsittendan wēndon ðæt hē nǣre Apollonius, ac ðæt hē wǣre Apollines,[^P175N2] ðāra hǣðenra god. Ðā wearð stilnes and swīge[^P175N3] geworden innan ðǣre healle. And Apollonius his hearpenægl genōm, and hē ðā hearpestręngas mid cræfte āstyrian ongan, and ðǣre hearpan swēg mid wynsumum sange gemęngde.[^P175N4] And se cyning self, and ealle ðe ðǣr andwearde wǣron, micelre stefne cleopedon and hine hęredon. Æfter ðisum forlēt[^P175N5] Apollonius ðā hearpan, and[^P175N6] plegode, and fela fægerra ðinga[^P175N7] ðǣr forðtēah,[^P175N8] ðe ðǣm folce ungecnāwen wæs and ungewunelic. And him[^P175N9] eallum ðearle līcode ǣlc ðāra ðinga[^P175N7] ðe hē forðtēah.
 
 ### Finding the cited lines
 
@@ -4369,7 +4211,7 @@ The passage is set continuously above. These short openings locate the physical 
 - 174.9 — gemęngde ðǣre hearpan swēg.
 - 174.10 — męnn hīe hęrian on
 - 174.11 — āna swīgode. Ðā cwæð
-- 174.12 — dēst yfele, for-ðǣm-ðe ealle
+- 174.12 — dēst yfele, for-ðām-ðe ealle
 - 174.13 — on hiere swēgcræfte, and
 - 174.14 — Apollonius cwæð: “Ēalā, ðū
 - 174.15 — gelīefst, ic sęcge ðæt
@@ -4442,7 +4284,7 @@ Sōna swā means as soon as and introduces the complete time clause. Hearpian is
 
 <!-- teaching: U17-SUP-FOR-THAM-THE-SOURCE-INVARIANT -->
 
-Āna means alone. Swīgode means remained silent; the source participle swīgende is explained by Cook’s note 12a as swīgiende, being silent. It accompanies the addressed you in the accusation. Dēst yfele means you do wrong: dēst is second singular present indicative of dōn, and yfele is an adverb. Tǣlst means you blame or censure. Keep the source spelling of the participle.
+Āna means alone. Swīgode means remained silent; Cook gives swigiende “being silent” in note 12a for the printed participle swīgende. It accompanies the addressed you in the accusation. Dēst yfele means you do wrong: dēst is second singular present indicative of dōn, and yfele is an adverb. Tǣlst means you blame or censure. Keep the source spelling of the participle.
 
 ### 174.14–16: permission and competence
 
@@ -4614,7 +4456,7 @@ These exact source forms can be consulted. The noun and verb endings below ident
 
 **yfele** — badly; wrongly.
 
-**for-ðǣm-ðe** — because.
+**for-ðām-ðe** — because.
 
 **swīgende** — being silent; the supplied present participle.
 
@@ -4712,7 +4554,7 @@ These exact source forms can be consulted. The noun and verb endings below ident
 
 **Names:** Apollonius is the visitor; Apolloni addresses him, and Apollonie is the dative form for the recipient. Arcestrates is the king. Apollines is Apollo, the god. These exact name-forms are supplied.
 
-**Source distinctions:** for-ðǣm-ðe means because, with the source’s internal hyphens and ǣ. Āna means alone, rather than cardinal one. The lowercase common noun god names a deity here. Hǣðenra names the heathens in the genitive plural after ðāra. Mid cræfte describes manner, whereas mid wynsumum sange supplies the accompanying song. Æfter ðisum means after this, with the source’s single s.
+**Source distinctions:** for-ðām-ðe means because, with the source’s internal hyphens and ā. Āna means alone, rather than cardinal one. The lowercase common noun god names a deity here. Hǣðenra names the heathens in the genitive plural after ðāra. Mid cræfte describes manner, whereas mid wynsumum sange supplies the accompanying song. Æfter ðisum means after this, with the source’s single s.
 
 ### Reading tasks
 
@@ -4836,11 +4678,11 @@ Explain the argument of the episode from the actual Old English.
 
 <!-- output: NEW-U17-R06-O003 -->
 
-3. Explain how the final sentence combines novelty with approval.
+3. What was new to the audience, and how did they receive it? Cite the last two sentences.
 
 ## Source and editorial notes
 
-The English exercises are Cook, Exercises in Old English, joint Group XII, XIII, Exercises 37–43, printed pages 22–28 (scan pages 30–36). All original prompts and controls are retained. The Old English reading is Cook, A First Book in Old English, second edition, Reader XII, printed pages 174–175. Original reading note numbers restart on page 175; P174 and P175 below identify their page. The modern explanations and the lettered exercises are separate teaching material.
+The English exercises are Cook, Exercises in Old English, joint Group XII, XIII, Exercises 37–43, printed pages 22–28 (scan pages 30–36). All original prompts and controls are retained. The Old English reading is Cook, A First Book in Old English, second edition, Reader XII, printed pages 174–175. Original reading note numbers restart on page 175; P174 and P175 below identify their page. The modern explanations and the lettered exercises are separate teaching material. Cook prints Isræl (37.14), Isræla (39.1), ūpāhebban (40.6) and dæghwāmlic (41.8). The forms used here for inflection are Israel, Israela, ūpāhębban and dæghwāmlīc. For palmtwig (42.3) compare Sweet, *Student’s Dictionary*, under palm and twig, and Wright §344.
 
 The supplied exclusion phrase for the 144,000 follows the parallel recorded by Bosworth–Toller under þūsend, printed page 1082. Acute length marks are presented as macrons and a divided word is joined; final-o ðūsendo is retained. The supplied nīwne follows the long nīwe adjective’s wilde pattern described by Wright, pages 49, 213–214. In the although-expression, the dictionary’s ðēah-ðe is spaced as ðēah ðe. These limited presentation choices do not change the original English prompts or the reading text.
 
@@ -4852,7 +4694,7 @@ The supplied exclusion phrase for the 144,000 follows the parallel recorded by B
 
 [^P174N12]: Lat. arte musica.
 
-[^P174N12a]: For swīgiende.
+[^P174N12a]: For swigiende.
 
 [^P174N13]: Lat. vituperas.
 
