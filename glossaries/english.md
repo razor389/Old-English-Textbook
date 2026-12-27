@@ -578,7 +578,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-378ce56a9d14 -->
 
-**away** — **onwęg** (adv.).
+**away** — **onweg** (adv.).
 
 <!-- entry: EN-ccf9d42ad675 -->
 
@@ -848,7 +848,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-36e110819a31 -->
 
-**bend** — **bīegan** (v.). Supplied past bent; retain the source's unmarked ie in its actual form. **būgan** (v.).
+**bend** — **bīegan** (v.). In Unit 11 bīegde means “bent.” **būgan** (v.).
 
 <!-- entry: EN-e97469619c0d -->
 
@@ -1884,7 +1884,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-e7684586cdf7 -->
 
-**despair** — **ōrmōdnes** (n.). despair; hopelessness.
+**despair** — **ormōdnes** (n.). despair; hopelessness.
 
 <!-- entry: EN-9272459bf480 -->
 
@@ -2648,7 +2648,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-10c22bcf4c76 -->
 
-**for** — **for** (prep.). for; on behalf of. Dative beneficiary. for; for the sake of. Case follows each complete supplied accusative/dative expression. in exchange for. With dative. for; to the benefit of. **tō** (prep.). for; to serve as. tō + dative function; a separate dative beneficiary may accompany it. for; to the benefit of. Care of a body part in the supplied expression. **wið** (prep.). in return for. With dative; distinct from opponent/hostility.
+**for** — **for** (prep.). for; on behalf of. Dative beneficiary. for; for the sake of. With the dative in Unit 11. in exchange for. With dative. for; to the benefit of. **tō** (prep.). for; to serve as. tō + dative function; a separate dative beneficiary may accompany it. for; to the benefit of. Care of a body part in the supplied expression. **wið** (prep.). in return for. With dative; distinct from opponent/hostility.
 
 <!-- entry: EN-7b6af377f39e -->
 
@@ -2740,7 +2740,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-bf37cda97a3b -->
 
-**for the sake of** — **for** (prep.). for; for the sake of. Case follows each complete supplied accusative/dative expression. by; for the sake of. Grounds of entreaty in the prayer; keep the supplied phrase. Intinga means cause/sake. The supplied for intingan expression renders for the sake of; retain its full supplied dependent phrase.
+**for the sake of** — **for** (prep.). for; for the sake of. With the dative in Unit 11. by; for the sake of. Grounds of entreaty in the prayer; keep the supplied phrase. Intinga means cause/sake. The supplied for intingan expression renders for the sake of; retain its full supplied dependent phrase.
 
 <!-- entry: EN-b160b7c91ed5 -->
 
@@ -3512,7 +3512,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-45bab5fdbb7f -->
 
-**hopelessness** — **ōrmōdnes** (n.). despair; hopelessness.
+**hopelessness** — **ormōdnes** (n.). despair; hopelessness.
 
 <!-- entry: EN-9543098f1704 -->
 
@@ -5198,7 +5198,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-a6556e4852e2 -->
 
-**our** — **ic** (personal pron.). Personal genitive plural used attributively in the exact ūre hǣle expression. **uncer** (possessive adjective). our; ours. Two possessors; agreeing possessive. **ūre** (possessive adjective). our; ours. Plural possessors; agreeing possessive. **uncer** (possessive adjective), **ūre** (possessive adjective). Uncer means belonging to us two; ūre belonging to us in the plural. The possessive agrees with the possessed noun.
+**our** — **uncer** (possessive adjective). our; ours. Two possessors; agreeing possessive. **ūre** (possessive adjective). our; ours. Plural possessors; agreeing possessive. **uncer** (possessive adjective), **ūre** (possessive adjective). Uncer means belonging to us two; ūre belonging to us in the plural. The possessive agrees with the possessed noun.
 
 <!-- entry: EN-ae0bec9e9d33 -->
 

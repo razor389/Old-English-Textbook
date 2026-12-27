@@ -60,6 +60,15 @@ def cook_sources():
             field = next(x for x in ("source_prompt", "original_english_prompt",
                                      "prompt_original", "prompt") if x in item)
             sources[tid].append(item[field])
+    # Cook, Exercises p. 9 (PDF 17). The original Unit 11 inventory
+    # missed the hook in the parenthetical hint. Check both witnesses.
+    correction = data("docs/revisions/clauses-2026-12/source-amendments.json")["exercise"]
+    tid = "EX-V-18-07"
+    original, = sources[tid]
+    if (correction["original_id"] != tid or original.count("(ācenned)") != 1
+            or correction["exact_prompt"] != original.replace("(ācenned)", "(ācęnned)")):
+        raise ValueError(f"{tid}: check the original transcript and scan correction")
+    sources[tid] = [correction["exact_prompt"]]
     return sources
 
 

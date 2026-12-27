@@ -48,7 +48,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-acennan -->
 
-**ācęnnan** (v.); past ptcp. ācenned, ācęnned. produce; bring forth. beget; bring forth.
+**ācęnnan** (v.); past ptcp. ācęnned. produce; bring forth. beget; bring forth.
 
 <!-- entry: OE-aceorfan -->
 
@@ -324,7 +324,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: XREF-aa0f669e482b -->
 
-**āwęg** — citation/spelling variant: see **onwęg**.
+**āweg** — citation/spelling variant: see **onweg**.
 
 <!-- entry: OE-awendednes -->
 
@@ -740,7 +740,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-biegan -->
 
-**bīegan** (v. weak); pret. 1 sg. bīegde; past ptcp. bīeged. bend. Supplied past bent; retain the source's unmarked ie in its actual form. bend.
+**bīegan** (v. weak); pret. 1 sg. bīegde; past ptcp. bīeged. bend. In Unit 11 bīegde means “bent.”
 
 <!-- entry: OE-biema -->
 
@@ -1856,7 +1856,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-for -->
 
-**for** (prep.). for; for the sake of. Case follows each complete supplied accusative/dative expression. for; on behalf of. Dative beneficiary. why; for what reason. In for hwȳ or for hwon. because of. Dative hindering circumstance. by; for the sake of. Grounds of entreaty in the prayer; keep the supplied phrase. in exchange for. With dative. instead of; in place of. Accusative in the supplied substitution frame. because of; on account of. for; to the benefit of.
+**for** (prep.). for; for the sake of. With the dative in Unit 11. for; on behalf of. Dative beneficiary. why; for what reason. In for hwȳ or for hwon. because of. Dative hindering circumstance. by; for the sake of. Grounds of entreaty in the prayer; keep the supplied phrase. in exchange for. With dative. instead of; in place of. Accusative in the supplied substitution frame. because of; on account of. for; to the benefit of.
 
 <!-- entry: OE-forbaernan -->
 
@@ -3454,7 +3454,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-ic -->
 
-**ic** (personal pron.). I; me; we; us. Singular, dual and plural personal forms; select governed case. of me; of us. Personal genitive citation forms identifying person/number; this record alone does not teach an attributive possessive use. our. Personal genitive plural used attributively in the exact ūre hǣle expression. of us two. Personal genitive dual after a selection word.
+**ic** (personal pron.). I; me; we; us. Singular, dual and plural personal forms; select governed case. of me; of us. Personal genitive citation forms identifying person/number; this record alone does not teach an attributive possessive use. of us two. Personal genitive dual after a selection word.
 
 <!-- entry: OE-idel -->
 
@@ -4384,7 +4384,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-onweg -->
 
-**onwęg** (adv.). away.
+**onweg** (adv.). away.
 
 <!-- entry: OE-onwinnan -->
 
@@ -4400,7 +4400,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-ormodnes -->
 
-**ōrmōdnes** (n. f.). despair; hopelessness.
+**ormōdnes** (n. f.). despair; hopelessness.
 
 <!-- entry: OE-osburg -->
 

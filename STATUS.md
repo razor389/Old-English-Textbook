@@ -1,6 +1,12 @@
 # Status
 
-## Unit 10 · 26 December 2026
+## Unit 11 · 26 December 2026
+
+The [revised Unit 11](docs/revisions/clauses-2026-12/README.md) occupies printed pp. 315–356 of the [Learner’s Book](typesetting/full-book/book.pdf#page=327) and pp. 233–262 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=237). Students change the speaker, audience or time in short sentences before tackling the fisherman story. The key now explains the parallel nominatives after **ðonne**, allows feminine **blace** alongside **blaca**, and gives the reason for the plural verb in V.18.4.
+
+All 92 tasks and 61 paradigms remain. The [source record](docs/revisions/clauses-2026-12/source-amendments.json) corrects the V.18.7 hint to **ācęnned** and restores the spellings and notes of the two readings. The first **ūrre hǣle** in the sea passage is dative and the second genitive. See the [source review](docs/revisions/clauses-2026-12/source-review.md), [curriculum review](docs/revisions/clauses-2026-12/curriculum-review.md), [independent solutions](docs/revisions/clauses-2026-12/ch11-review.md) and [dictionary review](docs/revisions/clauses-2026-12/glossary-review.md). The [glossary check](docs/revisions/clauses-2026-12/glossary-check.json) covers 5,590 spellings and 1,417 tasks. The [preservation record](book/preservation.json) lists 21 changes since **72f2db8**. Both volumes and 501 index references passed the [export review](typesetting/full-book/clauses-2026-12-export-review.json).
+
+## Unit 10 at 72f2db8 · 26 December 2026
 
 The [revised Unit 10](docs/revisions/case-government-2026-12/README.md) occupies printed pp. 275–314 of the [Learner’s Book](typesetting/full-book/book.pdf#page=287) and pp. 203–231 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=207). Short contrasts follow the treatment of each construction. A12 asks whether **ðā nacodan** would change if it referred to one woman. The key explains why the answer depends on the article, adjective and context. A fresh model of refusal leaves III.15.4 for the student to translate.
 

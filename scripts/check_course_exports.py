@@ -164,6 +164,35 @@ def check_table_cells(doc,groups,error):
 
 def practice_tables(doc):
     """Apply declared editorial changes after checking the original table map."""
+    if doc['path'] == 'chapters/ch11/answer-key.md':
+        # A6, A9 and R2 now precede F1–8. Keep the F4 cell origins
+        # paired with their rows in masculine, neuter, feminine order.
+        table = doc['tables'][4]
+        block, = table['output_blocks']
+        lines = block['raw'].splitlines(keepends=True)
+        for start, name in ((5, 'Fægerra'), (8, 'Dēorwierðra')):
+            pair = block['rows'][start:start + 2]
+            if [r[0].split()[:2] for r in pair] != [
+                    [name + ':', 'feminine'], [name + ':', 'neuter']]:
+                raise ValueError('Unexpected Unit 11 F4 adjective order')
+            for field in ('rows', 'cell_origins'):
+                rows = block[field]
+                rows[start:start + 2] = reversed(rows[start:start + 2])
+            lines[start + 2:start + 4] = reversed(lines[start + 2:start + 4])
+        block['raw'] = table['revised'] = ''.join(lines)
+        table = doc['tables'][12]
+        block, = table['output_blocks']
+        original = 'Age is admitted despite which the help occurs; wǣre'
+        replacement = 'He helps in spite of his age. Wǣre'
+        if not block['rows'][2][2].startswith(original):
+            raise ValueError('Unexpected original Unit 11 R2 concession')
+        block['rows'][2][2] = block['rows'][2][2].replace(original, replacement)
+        block['raw'] = table['revised'] = block['raw'].replace(original, replacement)
+        for sequence in (doc['tables'], doc['rendering']['tables']):
+            sequence[:] = sequence[10:] + sequence[:10]
+        for number, table in enumerate(doc['tables']):
+            table['original_index_zero_based'] = number
+        return
     if doc['path'] == 'chapters/ch07/answer-key.md':
         # The key follows the lesson. M3 now precedes P1 through P8.
         if (doc['tables'][13]['output_blocks'][0]['headers'] !=
@@ -229,7 +258,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))
