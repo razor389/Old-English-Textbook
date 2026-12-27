@@ -164,6 +164,30 @@ def check_table_cells(doc,groups,error):
 
 def practice_tables(doc):
     """Apply declared editorial changes after checking the original table map."""
+    if doc['path'] in ('chapters/ch13/student.md', 'chapters/ch13/answer-key.md'):
+        # Cook VII.23.8 and First Book 152, lines 9, 13, 19.
+        # Change only the checked rows. The indices are zero-based.
+        edits = [(5, 2, 'wyrttrum', 'wyrtrum', 5)] if 'answer-key' in doc['path'] else [
+            (0, 16, 'wyrttrum', 'wyrtrum', 1),
+            (16, 16, 'wyrttrum', 'wyrtrum', 5),
+            (17, 7, 'wyrttrum', 'wyrtrum', 2),
+            (30, 22, 'pursue; practise study', 'pursue, as in “pursue one’s studies”', 1),
+            (52, 2, 'practise', 'practice', 1),
+            (52, 4, 'Sell an accusative possession.', 'The thing sold is accusative. The buyer is dative.', 1),
+            (54, 4, 'oð', 'ōð', 1),
+            (55, 19, 'unasęcgendre', 'unāsęcgendre', 1),
+        ]
+        for number, index, old, new, occurrences in edits:
+            table = doc['tables'][number]
+            block, = table['output_blocks']
+            row = block['rows'][index]
+            if sum(cell.count(old) for cell in row) != occurrences:
+                raise ValueError('Unexpected Unit 13 source row')
+            original = ' | '.join(row)
+            row[:] = [cell.replace(old, new) for cell in row]
+            block['raw'] = block['raw'].replace(original, ' | '.join(row))
+            table['revised'] = block['raw']
+        return
     if doc['path'] == 'chapters/ch12/answer-key.md':
         # A5 precedes the form tables. Its three sentences now show
         # masculine case overtly on the article with mann.
@@ -282,7 +306,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

@@ -1,10 +1,116 @@
 # Unit 13. Answer key
 
-This key covers all 90 tasks: the four complete Cook sets and 38 original exercises. The models, translations and explanations are new teaching material. The twelve translated examples are teaching examples, not additional exercises. Equivalent English wording and defensible Old English alternatives are acceptable. A grammatical answer can nevertheless miss an explicit target, such as object-first order, a particular mood or the selected paradigm. [1]
+The models give the requested order or construction. Other word orders and equivalent translations may also be good answers. Check the directions for each exercise. [1]
 
-In a form task, give every labelled cell, including cells whose spellings coincide. In sentence work, preserve the participants, case relations, agreement, clause boundaries and intended reference. Do not identify subjects by first position alone, count a multiword constituent as several constituents, or choose a pronoun’s antecedent merely because it is the nearest noun. A masculine Old English pronoun can refer to a masculine noun meaning ‘song’.
+In F give each form in its proper place, even when several forms coincide. In A and C keep the participants distinct as the order changes.
 
-The local Cook and reading helps remain available. Their supplied forms and phrases are not tests of unaided recall. A complete indicative table does not assign its verb’s infinitive, commands or participial constructions; use the separately taught or supplied systems. In translation, ordinary preterites may express a prior event when the context establishes it. Do not insert an auxiliary merely because the English prompt has ‘shall’, ‘was going’ or ‘had come’.
+Use the supplied help. A preterite can refer to an earlier event if the sequence is clear. English “shall,” “was going” and “had come” need no separate auxiliary on that account.
+
+## A. Clause analysis and reference
+
+**A01. Case under fronting.**
+
+<!-- item: NEW-U13-A01 -->
+<!-- key: KEY-NEW-U13-A01 -->
+
+Both sentences mean “The bishop greeted the monk.” In both, **se bisceop** is nominative subject, **grētte** finite preterite and **ðone munuc** accusative object. The articles show the cases. Both nouns have the same form for nominative and accusative.
+
+**Ðone bisceop grētte se munuc.** Keep the object first. The two nouns exchange places. The articles and the verb stay where they were.
+
+**A02. Three functions of ðā.**
+
+<!-- item: NEW-U13-A02 -->
+<!-- key: KEY-NEW-U13-A02 -->
+
+“When the monk came, the bishop greeted the brothers.” In **Ðā se munuc cōm**, ðā introduces the time clause. **Se munuc** is subject of **cōm**. The next **ðā** resumes the narrative, “then.” **Se bisceop** is subject of **grētte**. The last **ðā** goes with the plural object **brōðor**.
+
+**A03. A relative inside a main subject.**
+
+<!-- item: NEW-U13-A03 -->
+<!-- key: KEY-NEW-U13-A03 -->
+
+“The bishop whom the monk greeted sat in the house.” **Se bisceop** is subject of **sæt** and antecedent of **ðe**. The bishop is the object of the greeting. In the relative clause **se munuc** is subject of **grētte**. Invariant ðe has no accusative ending.
+
+**Se bisceop, ðe ðā munucas grētton, sæt on ðǣm hūse.** The plural subject requires **grētton**. The main subject is still the bishop, so **sæt** remains singular.
+
+**A04. One continued subject.**
+
+<!-- item: NEW-U13-A04 -->
+<!-- key: KEY-NEW-U13-A04 -->
+
+“The monk greeted the bishop and gave him the food.” The monk is subject of both verbs. **Ðone bisceop** is the accusative object of **grētte**. The same man is the recipient, dative **him**, with **sealde**. **Ðone męte** is the accusative object, the thing given.
+
+**A05. A song and a woman.**
+
+<!-- item: NEW-U13-A05 -->
+<!-- key: KEY-NEW-U13-A05 -->
+
+“The song was sweet. The monk heard it.” **Hine** refers to **sang**, masculine singular. As object of **hīerde** it is accusative. English calls the song “it.”
+
+“The woman came. She sat in the house.” **Wīf** is neuter, as **ðæt** shows. **Hēo** refers to the woman by natural gender. **Hit sæt on ðǣm hūse** is also possible, with grammatical agreement. Both pronouns are nominative as subject of **sæt**. In either case English normally has “she.” [4]
+
+**A06. Real ambiguity.**
+
+<!-- item: NEW-U13-A06 -->
+<!-- key: KEY-NEW-U13-A06 -->
+
+Either man could be the subject. Both are masculine singular. **Se bisceop sæt on ðǣm hūse.** Or **Se munuc sæt on ðǣm hūse.** Proximity alone cannot settle the question.
+
+**Se bisceop geseah ðā munucas. Hīe sǣton on ðǣm hūse.** Now the number of the pronoun and verb identifies the monks. **Hē sæt** would point to the bishop.
+
+**A07. The quotation’s persons.**
+
+<!-- item: NEW-U13-A07 -->
+<!-- key: KEY-NEW-U13-A07 -->
+
+“The monk said, ‘I heard the song. Did you hear it?’” **Ic** is the monk, **ðū** the bishop. **Hine** refers to the song, masculine accusative singular.
+
+**Hīerdon gē hine?** Both the subject and the verb change. There is still only one song.
+
+**A08. A report of the speaker’s own presence.**
+
+<!-- item: NEW-U13-A08 -->
+<!-- key: KEY-NEW-U13-A08 -->
+
+“The monk said that he was in the house.” The content clause extends from **ðæt** through **wǣre**. The context identifies **hē**, subject of the preterite subjunctive **wǣre**, as the monk.
+
+**Ðā munucas sægdon ðæt hīe on ðǣm hūse wǣren.** Change both subjects and both verbs. The monks report where they were at the time of speaking.
+
+**A09. Restoring agreement.**
+
+<!-- item: NEW-U13-A09 -->
+<!-- key: KEY-NEW-U13-A09 -->
+
+“The bishop was in the church, and the brothers were in the house.” **Ðā brōðor wǣron on ðǣm hūse.** Supply the past of “be.” The plural **brōðor** requires **wǣron** in place of **wæs**.
+
+**A10. Initial phrases and clause boundaries.**
+
+<!-- item: NEW-U13-A10 -->
+<!-- key: KEY-NEW-U13-A10 -->
+
+“The monk sat in the house.” **On ðǣm hūse** opens the main clause. **Se munuc** is subject of **sæt**.
+
+“When the monk sat in the house, the bishop came.” The whole time clause through **sæt** comes first. The house is where the monk sat. **Ðā cōm se bisceop** is the main clause. The bishop came. Initial position alone tells us little about the subject.
+
+**A11. A relative inside a temporal clause.**
+
+<!-- item: NEW-U13-A11 -->
+<!-- key: KEY-NEW-U13-A11 -->
+
+“When the monk whom the bishop greeted came, the brothers sang.” **[Ðā se munuc [ðe se bisceop grētte] cōm], [ðā sungon ðā brōðor].** The bishop greeted the monk, object **ðe**. The monk came. The brothers sang. The three occurrences of **ðā** are conjunction “when,” adverb “then” and nominative plural article.
+
+**A12. Word and constituent.**
+
+<!-- item: NEW-U13-A12 -->
+<!-- key: KEY-NEW-U13-A12 -->
+
+“In the house he said that the monk was with the king.” Both positions are possible. **On ðǣm hūse** is one constituent of three words. The pronoun **hē** comes next, as in **Æfter ðon hē underðīedde**. Four words precede **sægde**. Moving it to the second word would split the phrase.
+
+In the report **ðæt se munuc** precedes **wǣre**, three words counting the conjunction. **Mid ðǣm cyninge** follows the verb, as the phrase beginning with **fram** follows **gehīerde** in §2. Final **wǣre** would also be possible.
+
+**On ðǣm hūse sægde se fæder ðæt ðā munucas mid ðǣm cyninge wǣren.** Now **sægde** stands second in constituents but fourth in words. The second word is **ðǣm**. The plural monks require **wǣren**.
+
+In 25.7 take Cook’s direction with **bebēode**, the verb of the relative. The condition has its own indicative **dōð**. The instruction applies to this exercise. [4]
 
 ## F. Complete forms
 
@@ -40,7 +146,9 @@ The local Cook and reading helps remain available. Their supplied forms and phra
 | Dative | brēðer | brōðrum |
 | Accusative | brōðor | brōðor |
 
-**Explanation:** The selected genitive singular equals the nominative in all three nouns. The dative singular changes the vowel: **mēder, dehter, brēðer**. Before plural **-a, -um**, use the syncopated stems **mōdr-, dohtr-, brōðr-**. The selected nominative/accusative plurals are **mōdru, dohtor, brōðor**. Preserve short **o** in **dohtor**; the long vowels of the other nouns do not establish its quantity. Documented nominative/accusative plural alternatives **mōdra, dohtru/dohtra, brōðru** are valid in those cells. The later genitives **mēder, dehter** are documented variants, but the displayed table gives the requested selection. Extending a mutated dative stem through every plural cell misses the pattern. [2]
+In all three nouns the selected genitive singular is like the nominative. Compare dative **mēder, dehter, brēðer** with **mōdr-, dohtr-, brōðr-** before plural **-a, -um**. Keep short **o** in **dohtor**. Other N/A plurals include **mōdra, dohtru, dohtra, brōðru**. Later genitives singular include **mēder, dehter**. [2]
+
+**Tō ðǣre mēder. Tō ðǣm mōdrum.** Both are dative. The singular has the changed vowel, the plural the stem mōdr-.
 
 **F02. Æx and ēagðȳrel.**
 
@@ -65,7 +173,9 @@ The local Cook and reading helps remain available. Their supplied forms and phra
 | Dative | ēagðȳrle | ēagðȳrlum |
 | Accusative | ēagðȳrel | ēagðȳrlu |
 
-**Explanation:** Feminine **æx** keeps **æx-** before its endings; the singular oblique cases take **-e**. Do not import the masculine short-stem **æ/a** alternation. Neuter **ēagðȳrel** keeps the full endingless nominative/accusative singular, but drops the unstressed vowel before an inflectional ending: **ēagðȳrl-es, -e, -u, -a, -um**. The plural **ēagðȳrlu** is not obtained by adding **-u** to the entire singular. Preserve the long **ȳ**. [2]
+Feminine **æx** keeps **æ** throughout. Add **-e** in the singular oblique cases. Neuter **ēagðȳrel** keeps long **ȳ** but loses the following **e** before **-es, -e, -u, -a, -um**. [2]
+
+**Ic geseah ðæt ēagðȳrel. Ic geseah ðā ēagðȳrlu.** Both objects are accusative. The added plural ending requires the shorter stem.
 
 **F03. Three diagnostic patterns.**
 
@@ -76,9 +186,11 @@ The local Cook and reading helps remain available. Their supplied forms and phra
 | --- | --- | --- | --- | --- |
 | cirice | cirican | cirican | cirican | ciricena |
 | mynster | mynstres | mynstre | mynstru | mynstra |
-| wyrttruma | wyrttruman | wyrttruman | wyrttruman | wyrttrumena |
+| wyrtruma | wyrtruman | wyrtruman | wyrtruman | wyrtrumena |
 
-**Explanation:** **Cirice** follows the weak feminine model, using **ciric-** before **-an** and **-ena**. Its selected ordinary forms remain distinct from the reading’s supplied **ciricean** spellings. **Mynster** is the selected syncopating neuter: **mynstr-** before **-es, -e, -u, -a**. **Wyrttruma** follows the weak masculine model: **wyrttrum-** before **-an** and genitive plural **-ena**. A masculine **-as** plural or an unsyncopated selected **mynsteru** would miss the requested models. [2]
+Use **cirice** (Table 6), **ēagðȳrel** (8) for **mynster** and **līchama** (7) for **wyrtruma**. The two weak nouns have **ciric-, wyrtrum-** before **-an, -ena**. The reading has **ciricean**. The neuter uses **mynstr-** before a vowel, hence **mynstru**. [2]
+
+**On ðǣre cirican. On ðǣm mynstre.** Both places take the dative. The articles show the difference in gender.
 
 **F04. Swēte and its comparison forms.**
 
@@ -105,7 +217,9 @@ The local Cook and reading helps remain available. Their supplied forms and phra
 | Superlative, strong masculine nominative singular | swētest |
 | Superlative, weak masculine nominative singular | swētesta |
 
-**Explanation:** Positive **swēte** preserves **-e** in its selected endingless strong cells; the other forms use **swēt-** and the displayed strong endings. Compare neuter singular **swēte** with neuter plural **swētu**. The comparative uses weak inflection only: its masculine nominative singular is **swētra**. The superlative stem is **swētest-**: strong masculine nominative singular **swētest**, weak **swētesta**. Comparison changes the stem; strong or weak selection supplies the appropriate ending. Do not invent a strong comparative paradigm or use weak accusative **swētestan** as a nominative. The full comparative’s genitive plural is **swētra**, with the checked consonant simplification, not a mechanically doubled **rr**. [2]
+Compare strong neuter singular **swēte** with plural **swēt-u**. The comparative is weak only. Masculine nominative singular **swētr-a** and genitive plural **swētra** both have one **r**. In the masculine nominative singular the strong superlative **swētest** adds no ending, the weak **swētest-a** adds **-a**. [2]
+
+**Se swēta sang. Se sang is swēte.** Use the weak adjective after the article in the noun phrase and the strong adjective as predicate.
 
 **F05. Forceorfan: complete indicative.**
 
@@ -119,7 +233,9 @@ The local Cook and reading helps remain available. Their supplied forms and phra
 | 3 sg. | forcierfð | forcearf |
 | 1–3 pl. | forceorfað | forcurfon |
 
-**Explanation:** The printed principal parts are **forceorfan — forcearf — forcurfon — forcorfen**. The selected present has **ceorf-** except for the second and third singular **cierf-** forms. The preterite first and third singular use **forcearf**; second singular **forcurfe** and all three plural persons use **curf-**, with **-e** and **-on** respectively. The past participle’s **corf-** is not the finite plural past stem. The selected **cierf** spelling is a declared rule-based normalization; attested **cirf/cyrf** variants do not justify arbitrary vowel substitutions. The principal parts are supplied diagnostics here, not a new test of independent nonfinite syntax. Cook 23.7’s printed reference **134** concerns **munan** in the selected grammar and is inapplicable to this strong III verb; the prompt remains unchanged. [3]
+**Forceorfan — forcearf — forcurfon — forcorfen.** In the present use **cierf-** in the second and third singular. This is a regularized spelling. **Cirf-, cyrf-** also occur. In the preterite compare first and third singular **forcearf** with **forcurfe, forcurfon**. Reserve **corf-** for the participle. Cook’s §134 in 23.7 treats **munan**. For this Class III verb see §104. [3]
+
+**Ðū forcierfst ðæt trēo. Gē forceorfað ðæt trēo.** The plural has the same stem vowel as the infinitive. The one tree remains accusative singular.
 
 **F06. Commands and participle bases.**
 
@@ -136,93 +252,9 @@ The local Cook and reading helps remain available. Their supplied forms and phra
 | fordilgian | fordilgiende | fordilgod |
 | onlīesan | onlīesende | onlīesed |
 
-**Explanation:** The singular commands address one person; **-að** or the contracted **-ð** pair supplies the plural. **Win** has a single final **n**, whereas **winnað** retains **nn** before the ending. **Beheald** keeps the unmutated present stem. Weak II **fordilgian** has **fordilgiende / fordilgod**; weak I **onlīesan** has **onlīesende / onlīesed**. These are participle bases, not full agreeing adjective tables. Do not substitute an indicative merely because its English translation could sound like a direction. [3]
+Use **-að** or contracted **-ð** for a plural command. Compare **win** and **winnað**. **Beheald** retains the stem vowel. Compare weak II **fordilgiende, fordilgod** with weak I **onlīesende, onlīesed**. These are participle bases. [3]
 
-## A. Clause analysis and reference
-
-**A01. Case under fronting.**
-
-<!-- item: NEW-U13-A01 -->
-<!-- key: KEY-NEW-U13-A01 -->
-
-Both clauses mean “The bishop greeted the monk.” In each, **se bisceop** is nominative subject, **ðone munuc** accusative direct object and **grētte** the finite preterite. The second clause fronts the complete object phrase without exchanging the participants. **Se/ðone** settle the distinct case roles even though both noun endings here are identical. Translating the second as “The monk greeted the bishop” confuses position with case.
-
-**A02. Three functions of ðā.**
-
-<!-- item: NEW-U13-A02 -->
-<!-- key: KEY-NEW-U13-A02 -->
-
-“When the monk came, the bishop greeted the brothers.” The temporal clause is **[Ðā se munuc cōm]**: finite **cōm**, subject **se munuc**. The main clause is **[ðā grētte se bisceop ðā brōðor]**: finite **grētte**, subject **se bisceop**, object **ðā brōðor**. The first **ðā** is a temporal conjunction, the second its correlative adverb “then”, and the third the plural accusative article in the object phrase. Translating all three as “then” loses both the clause relation and the noun phrase.
-
-**A03. A relative inside a main subject.**
-
-<!-- item: NEW-U13-A03 -->
-<!-- key: KEY-NEW-U13-A03 -->
-
-“The bishop whom the monk greeted sat in the house.” Main **sæt** has subject **se bisceop**. Relative **grētte** has subject **se munuc**. The antecedent **bisceop** is nominative as the main-clause subject but the person represented by **ðe** is the relative’s direct object. Invariant **ðe** does not display that accusative role by an ending. Do not turn the bishop into the greeter simply because his phrase comes first.
-
-**A04. One continued subject.**
-
-<!-- item: NEW-U13-A04 -->
-<!-- key: KEY-NEW-U13-A04 -->
-
-“The monk greeted the bishop and gave him the food.” The monk performs both **grētte** and **sealde**; the second coordinated verb continues the first subject. **Ðone bisceop** is the accusative person greeted; **him** is the dative recipient, naturally the bishop; **ðone męte** is the accusative thing given. The sentence does not introduce the bishop as a new giver. As elsewhere, a larger context could clarify an unusual pronoun reference; the ordinary reading here follows the continued action.
-
-**A05. A song and a person.**
-
-<!-- item: NEW-U13-A05 -->
-<!-- key: KEY-NEW-U13-A05 -->
-
-After **Se sang wæs swēte**, the second sentence means “It was pleasant”: **hē** refers to the song. After **Se bisceop cōm**, it means “He was in the house”: **hē** refers to the bishop. Masculine singular morphology permits either masculine noun in its respective context; lexical meaning and the actual preceding sentence identify the referent. English uses “it” for the song. Neither grammatical gender alone nor the spelling **hē** requires a human referent.
-
-**A06. Real ambiguity.**
-
-<!-- item: NEW-U13-A06 -->
-<!-- key: KEY-NEW-U13-A06 -->
-
-Either the bishop or the monk may be the subject of **Hē sæt on ðǣm hūse**, “He sat in the house.” Both are masculine singular, so gender and number do not decide. Explicit alternatives are **Se bisceop sæt on ðǣm hūse.** and **Se munuc sæt on ðǣm hūse.** The task requires both rewrites. Choosing only the nearest noun, or calling one reading impossible without further context, overstates the evidence.
-
-**A07. The quotation’s persons.**
-
-<!-- item: NEW-U13-A07 -->
-<!-- key: KEY-NEW-U13-A07 -->
-
-“The monk said, ‘I heard the song. Did you hear it?’” **Ic** is the monk, the quoted speaker. **Ðū** is the bishop, the singular addressee; **hīerdest** agrees with him. **Hine** is masculine accusative singular referring to **sang**, not to either man. First-singular **hīerde** agrees with **ic**. Changing the question to a plural address or translating **hine** as the monk changes the stated situation.
-
-**A08. A report of the speaker’s own presence.**
-
-<!-- item: NEW-U13-A08 -->
-<!-- key: KEY-NEW-U13-A08 -->
-
-“The monk said that he was in the house.” The content clause begins at **ðæt** and continues through **wǣre**. Its finite verb is preterite subjunctive **wǣre**, with subject **hē**; the given context identifies that pronoun as the monk himself. The main verb is **sægde**, subject **se munuc**. The report does not assert that someone else was there, and the subjunctive does not by itself imply that the statement was false. “Had been” requires an appropriately prior reading of the context; no automatic English backshift rule decides it.
-
-**A09. Restoring agreement.**
-
-<!-- item: NEW-U13-A09 -->
-<!-- key: KEY-NEW-U13-A09 -->
-
-“The bishop was in the church, and the brothers were in the house.” The full second clause is **Ðā brōðor wǣron on ðǣm hūse.** The omitted predicate is the corresponding past of “be”, restored with plural agreement for **ðā brōðor**. Copying singular **wæs** from the first clause would fail that agreement. A singular earlier predicate can support the understood meaning without supplying the literal plural form unchanged.
-
-**A10. Initial phrases and clause boundaries.**
-
-<!-- item: NEW-U13-A10 -->
-<!-- key: KEY-NEW-U13-A10 -->
-
-First: “The monk sat in the house.” **On ðǣm hūse** is a fronted location phrase in the main clause; finite **sæt** has subject **se munuc**. Second: “When the monk sat in the house, the bishop came.” The initial temporal clause runs through **sæt**, with **se munuc** as subject; the main clause begins with correlative **ðā**, finite **cōm**, subject **se bisceop**. Its internal **on ðǣm hūse** belongs to the monk’s sitting, not the bishop’s coming. An initial phrase can be an adjunct or an entire dependent clause, so first position does not identify the actor.
-
-**A11. A relative inside a temporal clause.**
-
-<!-- item: NEW-U13-A11 -->
-<!-- key: KEY-NEW-U13-A11 -->
-
-“When the monk whom the bishop greeted came, the brothers sang.” The structure is **[Temporal Ðā se munuc [Relative ðe se bisceop grētte] cōm], [Main ðā sungon ðā brōðor].** The subject of **grētte** is **se bisceop**; that of **cōm** is **se munuc**; that of **sungon** is **ðā brōðor**. Relative **ðe** refers to the monk and is the object of greeting. The first **ðā** is a conjunction, the second a correlative adverb, and the last a nominative plural article. The relative remains inside the temporal clause; it does not turn the bishop into the person who came.
-
-**A12. Tendencies and explicit targets.**
-
-<!-- item: NEW-U13-A12 -->
-<!-- key: KEY-NEW-U13-A12 -->
-
-First, words and constituents differ. In **Ðone sang hīerde se munuc**, the two-word object phrase is one constituent, and the finite verb is the third written word. Moreover, the checked **Æfter ðon hē underðēodde** has a temporal phrase followed by a pronoun subject before the finite verb; even a second-constituent generalization is not compulsory. Second, dependent clauses commonly place their finite verb late, but the supplied exact **ðæt hē ǣrest gehīerde fram ēastsūðdǣle heofones** puts **gehīerde** before its source phrase. It means “that he first heard [the sound and song] from the south-eastern part of the sky”; the objects were fronted earlier in the full source sentence. This is a concrete dependent clause with a nonfinal finite verb. The rule describes a tendency, not a universal last-position law. Judge the complete clause and its dependencies, not a mechanical English-to-Old-English rearrangement. Cook 25.7 can still specify an exercise target: the final **bebēode** belongs to the immediately preceding relative. Other grammatical arrangements can be valid language while missing a specified target. The surrounding conditional’s **dōð** may precede the following relative or occupy a defensible final position; the nearest-relative interpretation is stated editorially. [4]
+**Beheald ðā ēagðȳrlu. Behealdað ðæt ēagðȳrel.** The number of the persons addressed determines the command. The number of windows determines the object phrase.
 
 ## C. Controlled composition
 
@@ -235,16 +267,16 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 2. **Ðone sang hīerdon ðā brōðor.**
 
-**Explanation:** Both models keep **ðā brōðor** nominative plural and **ðone sang** accusative singular. **Hīerdon** remains plural. The first begins with the subject, the second with the complete object phrase. Other valid orders do not replace the two requested arrangements; exchanging the article cases reverses the meaning.
+Both sentences have **ðā brōðor** as subject and **ðone sang** as object. In the second sentence move the whole object phrase to the front. Keep **ðone** with **sang** and **hīerdon** plural in both. The plural article **ðā** alone does not distinguish nominative from accusative.
 
 **C02. A fronted temporal adverb.**
 
 <!-- item: NEW-U13-C02 -->
 <!-- key: KEY-NEW-U13-C02 -->
 
-**Ðā grētte se bisceop ðā brōðor.**
+**Ðā grētton ðā munucas ðone cyning.**
 
-**Explanation:** Initial **ðā** means “then”. The target places **grētte** before the nominal subject **se bisceop**; **ðā brōðor** is the accusative object. A subject-first sentence could be grammatical but would miss the expressly requested arrangement.
+The first **ðā** means “then.” The second goes with **munucas**, the plural subject of **grētton**. **Ðone** marks the king as the object. Putting the subject before the verb would miss the requested order.
 
 **C03. Temporal correlation.**
 
@@ -273,14 +305,14 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 **Explanation:** The bishop performs the greeting; the monk performs the later movement. Repeating **se munuc** makes the second subject explicit as requested. A bare **hē** might be grammatical in a fuller context but would fail this clarity target. **Ðā** here means “then”, not “when”.
 
-**C06. A singular speaker and plural addressees.**
+**C06. Several speakers and one addressee.**
 
 <!-- item: NEW-U13-C06 -->
 <!-- key: KEY-NEW-U13-C06 -->
 
-**Se munuc cwæð: “Ic wille mid ēow sprecan.”**
+**Ðā brōðor cwǣdon, “Wē willað mid ðē sprecan.”**
 
-**Explanation:** **Ic** refers to the monk and takes **wille**; **ēow** is plural because he addresses several brothers. **Mid ēow sprecan** uses the taught conversation frame and plain infinitive after **willan**. Singular **ðē** would change the specified audience. Keep the words inside the quotation in the speaker’s own person.
+The brothers are subject of **cwǣdon**. Speaking for themselves, they use **wē willað** with the infinitive **sprecan**. They address one monk, hence dative singular **ðē** after **mid**. **Ēow** would address several people.
 
 **C07. Coordination with a continued subject.**
 
@@ -333,7 +365,7 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 **Model:** Ðæt fægere mynster ðæs bisceopes wæs fordilgod.
 
-**Explanation:** The monastery is the patient of **wæs fordilgod**, a preterite passive, not the agent of destruction. **Mynster** is neuter singular; the overt article **ðæt** licenses weak **fægere**. The following genitive **ðæs bisceopes** identifies the possessor. This uses the already taught article-and-adjective pattern without assuming a general rule after limiting noun genitives. **Fordilgod** is the separately taught past-participle base. Do not translate with an active “destroyed” unless the monastery is wrongly made the destroyer.
+**Explanation:** The monastery is the patient of **wæs fordilgod**, a preterite passive, not the agent of destruction. **Mynster** is neuter singular; the overt article **ðæt** licenses weak **fægere**. The following genitive **ðæs bisceopes** identifies the possessor. This uses the already taught article-and-adjective pattern without assuming a general rule after limiting noun genitives. **Fordilgod** is the separately taught past-participle base.
 
 **22.4.**
 
@@ -551,11 +583,11 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 <!-- item: EX-VII-23-08 -->
 <!-- key: KEY-EX-VII-23-08 -->
 
-**Prompt:** The ax is placed (āsęttan) into (tō) the root (wyrttruma, 53) of the trees.
+**Prompt:** The ax is placed (āsęttan) into (tō) the root (wyrtruma, 53) of the trees.
 
-**Model:** Sēo æx is tō ðǣra trēowa wyrttruman āsętt.
+**Model:** Sēo æx is tō ðǣra trēowa wyrtruman āsętt.
 
-**Explanation:** Feminine **sēo æx** is the patient of present passive **is … āsętt**. The locally supplied placement phrase uses **tō** with dative **wyrttruman**, modified by genitive plural **ðǣra trēowa**. Ordinary **ðāra** is a valid genitive plural variant. Keep this bounded at/to-root expression; it does not establish that **tō** generally marks static location.
+**Explanation:** Feminine **sēo æx** is the patient of present passive **is … āsętt**. The locally supplied placement phrase uses **tō** with dative **wyrtruman**, modified by genitive plural **ðǣra trēowa**. Ordinary **ðāra** is a valid genitive plural variant. Keep this bounded at/to-root expression; it does not establish that **tō** generally marks static location. The spelling **wyrttruman** is also acceptable. Compare Sweet (1897), p. 215 and, for the spelling with one t, Matthew III.10, variant A, in Kemble and Hardwick, p. 32.
 
 **23.9.**
 
@@ -566,7 +598,7 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 **Model:** Hē nōm æxe on his hand.
 
-**Explanation:** **Nōm** is singular preterite; accusative **æxe** is the axe taken. The supplied **on his hand** construes the result as taking it “into his hand”, with accusative **hand**. A static dative **on his handa**, “in his hand”, is defensible where that is the intended construal. This model is declared teaching composition, jointly supported by the qualified directional rule and the lexical sense of **niman**; it is not a verbatim source quotation. [5]
+**Explanation:** **Nōm** is singular preterite; accusative **æxe** is the ax taken. The supplied **on his hand** construes the result as taking it “into his hand”, with accusative **hand**. A static dative **on his handa**, “in his hand”, is defensible where that is the intended construal. This model is declared teaching composition, jointly supported by the qualified directional rule and the lexical sense of **niman**; it is not a verbatim source quotation. [5]
 
 **23.10.**
 
@@ -610,7 +642,7 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 **Model:** Is hit ǣnig wundor ðēah Godes gelēafa wēoxe?
 
-**Explanation:** The supplied wonder construction has anticipatory **hit**, predicate **ǣnig wundor**, and a **ðēah** clause giving the conceded circumstance. **Godes gelēafa** is the subject of preterite subjunctive **wēoxe**. An admitted event may occur in this concessive subjunctive; translating it as necessarily unreal is unwarranted. The literal “though” control prevents replacing the structure merely with an unexamined English “that”.
+Use **ǣnig** for “any” in a direct question (Unit 8). **Hit** anticipates the clause introduced by **ðēah**. **Ǣnig wundor** is the predicate. **Godes gelēafa** is subject of the preterite subjunctive **wēoxe**. This concessive subjunctive can refer to an admitted fact. Keep the construction with “though” specified by Cook.
 
 ## Cook Group VII. Exercise 24
 
@@ -623,7 +655,7 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 **Model:** Sē ðe on ðǣm setle sitt, hē wunað tōmiddes him.
 
-**Explanation:** The initial **sē ðe** clause identifies the sitter; **on ðǣm setle** is static dative. Resumptive **hē** begins the main predication, with present **wunað** understood prospectively here. **Tōmiddes him** means “in their midst”; the pronoun’s dative plural role follows its antecedent “them”. The future English does not compel an extra auxiliary. Ordinary short **se** is a taught spelling alternative to the supplied **sē**.
+**Sē ðe** identifies the sitter. **On ðǣm setle** gives his location. Resumptive **hē** takes up the same person, and present **wunað** refers to the future. In **tōmiddes him**, “in their midst,” tōmiddes governs the dative. “Them” calls for the plural. Short **se** is also possible.
 
 **24.2.**
 
@@ -634,7 +666,7 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 **Model:** Ęnglas sindon gāstas būtan līchaman.
 
-**Explanation:** Both **ęnglas** and predicate **gāstas** are nominative plural, linked by plural **sindon**. **Būtan līchaman** uses the taught dative “without body” frame. A singular copula would fail agreement; making “spirits” accusative would misanalyse the predicate. Another taught plural form of “be” can be valid if its ordinary use fits the statement.
+**Explanation:** Both **ęnglas** and predicate **gāstas** are nominative plural, linked by plural **sindon**. **Būtan līchaman** uses the taught dative “without body” frame. A singular copula would fail agreement; making “spirits” accusative would misanalyze the predicate. Another taught plural form of “be” can be valid if its ordinary use fits the statement.
 
 **24.3.**
 
@@ -643,9 +675,9 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 **Prompt:** I saw a star (169) fall from heaven unto [until] the earth.
 
-**Model:** Ic geseah steorran of heofone oð eorðan feallan.
+**Model:** Ic geseah steorran of heofone ōð eorðan feallan.
 
-**Explanation:** **Geseah** is first-singular past, subject **ic**. Accusative **steorran** is both the object perceived and the actor of the supplied plain infinitive **feallan**. **Of heofone** gives origin; **oð eorðan** gives the endpoint, “as far as/until the earth”. The perception construction is already taught; supplying this infinitive does not assign a whole new productive verb system. A finite **fēoll** attached without a suitable clause construction misses the target.
+**Explanation:** **Geseah** is first-singular past, subject **ic**. Accusative **steorran** is both the object perceived and the actor of the supplied plain infinitive **feallan**. **Of heofone** gives origin; **ōð eorðan** gives the endpoint, “as far as/until the earth”. The perception construction is already taught; supplying this infinitive does not assign a whole new productive verb system. A finite **fēoll** attached without a suitable clause construction misses the target.
 
 **24.4.**
 
@@ -678,7 +710,7 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 **Model:** Ondrǣdað ðone ðe mæg fordōn ge sāwle ge līchaman on hęlle.
 
-**Explanation:** The model gives a plural command **ondrǣdað**; the prompt permits singular **ondrǣd** for one addressee. Accusative **ðone** is the person feared, represented as subject within **ðe mæg fordōn**. The modal takes plain **fordōn**; **ge sāwle ge līchaman** pairs its two accusative objects. **On hęlle** is the supplied locative phrase. Do not insert an independent “may” verb merely because the relative has modal ability.
+Plural **ondrǣdað** addresses several people, singular **ondrǣd** one. **Ðone** is the object of the command. The same person is subject in **ðe mæg fordōn**. The modal takes a plain infinitive. **Ge sāwle ge līchaman** pairs its two accusative objects. In **on hęlle**, “in hell,” the dative marks location.
 
 **24.7.**
 
@@ -711,7 +743,7 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 **Model:** Gif God swā gescrȳt æceres gærs ðæt ðe tō-dæg is and tō-morgen bið on ofen āsęnd, micle mā hē gescrȳt ēow, gē lȳtles gelēafan.
 
-**Explanation:** The **gif** clause contains the relative **ðæt ðe tō-dæg is and tō-morgen bið … āsęnd**, referring to neuter **gærs**. Cook’s **87.b** requests the inflected demonstrative plus **ðe**: **ðæt** is neuter nominative singular as subject within that relative, although its antecedent **gærs** is accusative in the conditional clause. Bare **ðe** is grammatical but misses this stated strategy target. The finite **bið** and bare participle make a prospective passive; accusative **on ofen** marks its destination. The main clause is **micle mā hē gescrȳt ēow**, preserving Cook’s omission of an added “shall”. Instrumental adverb **micle**, **tō-morgen**, and address **gē lȳtles gelēafan** remain locally supplied. Trace the relative before returning to the main subject; a single unanalysed string of clauses loses that relation.
+**Explanation:** The **gif** clause contains the relative **ðæt ðe tō-dæg is and tō-morgen bið … āsęnd**, referring to neuter **gærs**. Cook’s **87.b** requests the inflected demonstrative plus **ðe**: **ðæt** is neuter nominative singular as subject within that relative, although its antecedent **gærs** is accusative in the conditional clause. Bare **ðe** is grammatical but misses this stated strategy target. The finite **bið** and bare participle make a prospective passive; accusative **on ofen** marks its destination. The main clause is **micle mā hē gescrȳt ēow**, preserving Cook’s omission of an added “shall”. Instrumental adverb **micle**, **tō-morgen**, and address **gē lȳtles gelēafan** remain locally supplied. Trace the relative before returning to the main subject; a single unanalyzed string of clauses loses that relation.
 
 **24.10.**
 
@@ -889,7 +921,7 @@ First, words and constituents differ. In **Ðone sang hīerde se munuc**, the tw
 
 The bishop sat in the house, and the monk was there. When the monk heard the song, he went to the bishop. The monk said, “I heard the song, which was very pleasant. Did you hear it?” The bishop said, “Go now, and bring the brothers here.” Then the monk went to the church and came back with the brothers. The bishop saw them and said, “You are my friends. I want to speak with you.” The monk sat with the brothers, and they heard the bishop’s words.
 
-**Target and alternatives:** Preserve the complete sequence, both speeches, the question and the command. “Lead the brothers here” is a valid literal rendering of **lǣd**; “words/speech” can render the final collective sense of **word**. The account does not give an explicit answer to the monk’s question, so “Yes, I heard it” must not be added. It is new teaching material, not an extra historical episode in Chad’s life.
+**Target and alternatives:** Keep the three speeches in order. The monk asks a question. The bishop gives a command and later speaks to the group. “Lead the brothers here” is a valid literal rendering of **lǣd**; “words/speech” can render the final collective sense of **word**. The account does not give an explicit answer to the monk’s question, so “Yes, I heard it” must not be added. It is new teaching material, not an extra historical episode in Chad’s life.
 
 **R02. Reference across the account.**
 
@@ -912,7 +944,9 @@ One suitable coordination is **Ðā ēode se munuc tō ðǣre cirican, and cōm 
 <!-- item: NEW-U13-R04 -->
 <!-- key: KEY-NEW-U13-R04 -->
 
-The sequence is: the monk hears the song; he asks whether the bishop heard it; the bishop commands him to fetch the brothers; the monk returns with them; the bishop addresses the assembled group. The bishop, monk and brothers are present at the end. **Cōm ęft mid ðǣm brōðrum** brings the group back; **Se bisceop geseah hīe and cwæð** places the bishop with them; **Se munuc sæt mid ðǣm brōðrum** explicitly seats the monk among the brothers. The final **hīe hīerdon ðæs bisceopes word** presents the group listening. The text does not supply a number for these brothers or identify them as Chad’s seven.
+The monk hears the song and asks the bishop whether he heard it. The bishop gives a command instead of answering yes or no. **Gā nū, and lǣd ðā brōðor hider.** The account leaves his hearing uncertain.
+
+The monk **cōm ęft mid ðǣm brōðrum**, “came back with the brothers.” The bishop sees them and speaks. **Se munuc sæt mid ðǣm brōðrum** places the monk with the brothers as they listen to the bishop.
 
 ## S. The Passing of Chad
 
@@ -921,9 +955,9 @@ The sequence is: the monk hears the song; he asks whether the bishop heard it; t
 <!-- item: NEW-U13-S01 -->
 <!-- key: KEY-NEW-U13-S01 -->
 
-When, one day, he was doing something of this sort outside, and his companions were going to the town, to church, as they often did, and the bishop was alone in the oratory, occupied either in reading or in prayer, he suddenly heard—as he said afterwards—the sweetest and most beautiful sound of people singing and rejoicing descending from heaven to earth. He said that he first heard that sound and that song from the south-eastern part of the sky, that is, from the height of the winter sunrise; and from there they approached him little by little, until it reached the roof of the oratory in which the bishop was, and, entering, filled the whole place and surrounded it on all sides. He then directed his attention earnestly to what he heard. Then, after about half an hour, he heard the same song of joy rise from the roof of that same oratory and return upwards to heaven with indescribable sweetness, by the same way by which it had come before.
+When, one day, he was doing something of this sort outside, and his companions were going to the town, to church, as they often did, and the bishop was alone in the oratory, occupied either in reading or in prayer, Owini suddenly heard—as he said afterwards—the sweetest and most beautiful sound of people singing and rejoicing descending from heaven to earth. He said that he first heard that sound and that song from the southeastern part of the sky, that is, from the height of the winter sunrise. From there the sound and song approached him little by little, until the song reached the roof of the oratory in which the bishop was, and, entering, filled the whole place and surrounded it on all sides. He then directed his attention earnestly to what he heard. Then, after about half an hour, he heard the same song of joy rise from the roof of that same oratory and return upwards to heaven with indescribable sweetness, by the same way by which it had come before.
 
-He remained there for some time, wondering and marvelling; with an attentive mind he thought and considered what those things might mean. Then the bishop opened the window of the oratory and made a sign with his hand, as was his custom if anyone was outside, that he should come in to him. He immediately went in to him. He—the bishop—said to him: “Go quickly to the church and tell our seven brothers to come here to me; and you too be present with us.”
+Owini remained there for some time, wondering and marveling. He pondered carefully what these things might mean. Then the bishop opened the window of the oratory and made a sign with his hand, as he used to do if anyone was outside, for him to come in. Owini at once went in to him. The bishop said to him, “Go quickly to the church and tell our seven brothers to come here to me. And come with them yourself.”
 
 **Target and alternatives:** Preserve all actions, the sound’s full route, the interval, the signal and the final summons. “His companions went/had gone” is a defensible contextual rendering of **ēodon**; the Old English preterite does not alone distinguish those English aspects. “Voice” can render **stefne**. The plural sound-and-song description gives way to singular masculine **sang**, naturally English “it”. “The whole place” makes the supplied singular **eall** explicit; “filled everything there” is also defensible. The interpretive **hwæt … bēon sceolden** may be rendered “what these things could signify/were to mean”, without an obligatory assertion of future obligation. **Mid wes** permits “you too be there/be present”; “with us” makes its implied company explicit. The scene’s first listener is Owini, not the bishop. The communal church differs from the bishop’s local oratory. Do not add the brothers’ arrival, the exhortation or Chad’s death: they lie beyond the assigned endpoint. [6]
 
@@ -941,14 +975,14 @@ The subjects are: **dyde — hē**, Owini; **ēodon — his gefēran**, the comp
 <!-- item: NEW-U13-S03 -->
 <!-- key: KEY-NEW-U13-S03 -->
 
-Both **hē becōm** and **ðe hē ǣr cōm** refer to the masculine song; Cook’s note 152.9a explicitly says **Se sang**. It descends from heaven to earth, is first heard from the south-eastern sky at the height of the winter sunrise, approaches little by little, reaches the oratory’s roof, enters, fills and surrounds the place, and later rises from that same roof and returns upwards to heaven by the same route. The opening plural **nēalǣcton** treats the sound and song together; the later singular pronoun picks up **sang**. English “it” is appropriate. Saying that Owini flies to the roof or heaven confuses grammatical gender with human reference.
+Both **hē becōm** and **ðe hē ǣr cōm** refer to the masculine song; Cook’s note 152.9a explicitly says **Se sang**. It descends from heaven to earth, is first heard from the southeastern sky at the height of the winter sunrise, approaches little by little, reaches the oratory’s roof, enters, fills and surrounds the place, and later rises from that same roof and returns upwards to heaven by the same route. The opening plural **nēalǣcton** treats the sound and song together; the later singular pronoun picks up **sang**. English “it” is appropriate. Saying that Owini flies to the roof or heaven confuses grammatical gender with human reference.
 
 **S04. Owini and Chad.**
 
 <!-- item: NEW-U13-S04 -->
 <!-- key: KEY-NEW-U13-S04 -->
 
-Owini hears and reports the sound, directs his attention to it, hears its ascent and return, remains wondering and marvelling, thinks about its meaning, and enters when signalled. Chad is alone in the oratory, opens its window, makes the customary hand signal, and tells Owini to fetch the brothers. The exact **Cwæð hē, se bisceop, him tō** makes the quoted speaker explicit: appositive **se bisceop** identifies **hē** as Chad. Here **him** is Owini, the addressee; the earlier **hē** of hearing is Owini, while the intervening motion pronouns can refer to the song. Grouping every masculine pronoun under one actor would destroy these distinctions.
+Owini hears and reports the sound, directs his attention to it, hears its ascent and return, remains wondering and marveling, thinks about its meaning, and enters when signaled. Chad is alone in the oratory, opens its window, makes the customary hand signal, and tells Owini to fetch the brothers. The exact **Cwæð hē, se bisceop, him tō** makes the quoted speaker explicit: appositive **se bisceop** identifies **hē** as Chad. Here **him** is Owini, the addressee; the earlier **hē** of hearing is Owini, while the intervening motion pronouns can refer to the song. Grouping every masculine pronoun under one actor would destroy these distinctions.
 
 **S05. The stranded preposition.**
 
@@ -962,7 +996,9 @@ The whole phrase is “to the roof of the oratory in which the bishop was”: **
 <!-- item: NEW-U13-S06 -->
 <!-- key: KEY-NEW-U13-S06 -->
 
-The two fronted accusatives are **ðā stefne** and **ðone sang**. Their governing verb is embedded **gehīerde**, as Cook note 152.8 states. **Hē cwæð** is the reporting clause; **ðæt hē ǣrest gehīerde …** is its content. A useful map is **[Fronted objects: ðā stefne and ðone sang] [Report: hē cwæð [Content: ðæt hē ǣrest gehīerde ___ fram ēastsūðdǣle heofones …]].** The gap notation is explanatory, not an addition to the source.
+**Ðā stefne and ðone sang** are the two accusative objects of **gehīerde** (Cook, p. 152, note 8). The report is **[hē cwæð]** and its content **[ðæt hē ǣrest gehīerde fram ēastsūðdǣle heofones …]**. The two objects stand before both clauses.
+
+**Ðā** before **stefne** agrees with the feminine accusative singular. Before **ontȳnde** it is the adverb “then.” There the subject follows the verb.
 
 The meaning is “He said that he first heard that sound and song …”, not “He spoke that sound and song”. In the dependent clause, finite **gehīerde** precedes the source phrase **fram ēastsūðdǣle heofones**; the actual source therefore also supplies a concrete example of a dependent verb that is not last. Do not erase this order to fit a universal rule.
 
@@ -971,7 +1007,7 @@ The meaning is “He said that he first heard that sound and song …”, not �
 <!-- item: NEW-U13-S07 -->
 <!-- key: KEY-NEW-U13-S07 -->
 
-Chad is the speaker and Owini the singular addressee. **Ūre** is the inclusive communal “our”, referring to their brotherhood; **mē** points to Chad, the speaking bishop; **ðū** singles out Owini. The command is to have **ūre seofon brōðor**, “our seven brothers”, come **hider tō mē**, here to the bishop. **And ðū ēac swilce mid wes** explicitly includes Owini as well; it does not send him away from the gathering.
+Chad speaks to Owini. **Ūre** is “our,” referring to their community. **Mē** is Chad and **ðū** Owini. Chad calls for the seven brothers and adds **and ðū ēac swilce mid wes**, “and be there with them yourself.” Owini is to come in addition to the seven.
 
 The fetch command **Gang hraðe tō ciricean** directs Owini to the communal church. Cook note 152.5 distinguishes that church, where the companions have gone, from the oratory in which Chad is waiting. The exact source’s church spellings are supported forms, not a request to reconstruct an unassigned proper-name or dialect paradigm.
 
@@ -980,9 +1016,9 @@ The fetch command **Gang hraðe tō ciricean** directs Owini to the communal chu
 <!-- item: NEW-U13-S08 -->
 <!-- key: KEY-NEW-U13-S08 -->
 
-One suitable main clause is **Ðā ontȳnde se bisceop ðæt ēagðȳrel ðǣre ciricean**. Its first constituent is adverb **ðā**; finite **ontȳnde** follows, then subject **se bisceop** and the complete window object phrase. This illustrates the common fronted-constituent plus finite-verb pattern.
+In **Ðā ontȳnde se bisceop ðæt ēagðȳrel ðǣre ciricean** the adverb **ðā** comes first. The finite verb **ontȳnde** stands between this adverb and the subject **se bisceop**. The object follows.
 
-One suitable dependent clause is **gif hwilc mann ūte wǣre**. Its introductory conjunction is **gif**, its first following constituent the subject phrase **hwilc mann**, its finite verb **wǣre**; that verb is late, after adverb **ūte**. Other correctly identified clauses are acceptable. For example, **ðæt hē ǣrest gehīerde fram ēastsūðdǣle heofones** has introductory **ðæt**, subject **hē**, adverb **ǣrest**, finite **gehīerde**, then the source phrase; it demonstrates a permitted nonfinal dependent verb. Distinguish a clause introducer from the constituents following it. Preserve the source wording and justify the actual relation to a tendency; do not manufacture a compulsory pattern.
+In **gif hwilc mann ūte wǣre** the first constituent after **gif** is the subject **hwilc mann**. The finite verb **wǣre** comes last, after **ūte**. Other pairs are possible. Leave the two passages in §2 out of your choice.
 
 ## Source and editorial notes
 
@@ -992,11 +1028,10 @@ One suitable dependent clause is **gif hwilc mann ūte wǣre**. Its introductory
 
 **[3]** Cook’s selected strong and weak verb rules, lexical entries and the chapter’s separately assigned command, infinitive and participle systems. For **forceorfan**, consult the strong III framework and checked lexical evidence; original reference **134** points to **munan** in this edition. Its cause is unproved. Preserve the prompt and the documented correction rather than silently changing its numeral.
 
-**[4]** Fulk, *An Introductory Grammar of Old English*, §78, qualifies main- and dependent-clause ordering descriptions. Cook’s exact **Æfter ðon hē underðēodde** is on printed p. 153, editorial line 16 after the printed line-15 marker. It is a separately supplied fragment, outside the assigned continuous reading.
+**[4]** Fulk, *An Introductory Grammar of Old English* (2020), §26, p. 16, on natural gender and §78, p. 50, on word order (PDF 28 and 62). Cook, *First Book*, p. 153, editorial line 16, note 13, and p. 319 (PDF 169 and 335) give **underðīedde** and **underðīedan**. The fragment follows the assigned passage.
 
 **[5]** The dictionary evidence for **beforan** positioning, **under** roof entry, static **wið** plus accusative, and **gescrȳdan** with **mid** plus dative is distinct from the morphology of those nouns and verbs. Cook §172.1 and the **niman** entry, printed p. 307, jointly support the bounded declared composition in 23.9; they do not attest that whole sentence as a quotation. **Tō-morgen** is supplied from Wright, printed p. 294, one-based PDF p. 314.
 
 **[6]** Cook, *A First Book in Old English*, second edition (1895), printed 152.3–153.9 partial, one-based PDF pp. 168–169. Only multiples of five are printed marginal line numbers; intervening line positions are editorial counts. The reading ends at **and ðū ēac swilce mid wes.** Notes 152.5, 152.8, 152.9a, 152.11 and 152.12 establish respectively the church/oratory distinction, the embedded accusatives, the song reference, the stranded preposition and singular **eall**. All 24 original notes remain in the learner chapter. The preceding context is supplied in English; the following exhortation and death are unassigned.
 
 Original apparatus questions are retained as source notes, not added graded tasks. The key answers every assigned learner task, including the two complete readings; supplied etymological questions do not create additional recall requirements.
-

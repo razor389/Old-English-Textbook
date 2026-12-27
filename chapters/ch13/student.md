@@ -1,19 +1,21 @@
 # Unit 13. Clause order and reference
 
-A sentence may begin with its subject, an object, an adverbial, or a dependent clause. Its opening words do not by themselves identify the participants. This unit brings clause structure, agreement and reference together, then applies them to a connected narrative.
+Where is the subject in each of the first three examples? Which words show that the same person hears the same song throughout?
 
-Sections 6–8 supply the vocabulary, forms and constructions required by the practice. The four Cook sets are retained in full: 15, 13, 12 and 12 items.
+<!-- teaching: NEW-U13-OPENING-WORDS -->
 
-Examples 1–12, Exercises F, A, C, R and S, and The bishop and the monk are new teaching material. The final reading preserves the selected Old English of Cook’s The Passing of Chad; its English orientation and local helps are separate additions. The original notes remain at the end, with their exact attachment points.
+**Words for §§1–5.** Se sang, the song. Se bisceop, the bishop. Both follow stān. Compare ðone sang, ðone bisceop. Ðā brōðor means “the brothers,” on ðǣre cirican “in the church.” Swēte means “sweet,” wynsum “pleasant.” For the full forms see §6.
 
-**Scope.** “Production” means use in the senses and constructions taught here or earlier. “Reference” forms are for recognition; their display does not add a new meaning or construction. “Supplied help” stays visible while a task is done and is not a test of unaided recall. In tables, 1, 2 and 3 mean first, second and third person; sg and pl mean singular and plural. Nominative, genitive, dative and accusative are abbreviated N, G, D and A only in diagnostic headings. Preserve the printed distinction between e and ę and the marked vowel lengths.
+Examples 1–12, the exercises marked A, F, C, R and S, and the first reading are new. Cook supplies VII.22–25 and the passage from The Passing of Chad.
+
+The forms marked **reference** are for recognition. Use the **supplied help** where given. In the tables N, G, D and A stand for the four cases in their usual order. Distinguish e and ę and observe vowel length.
 
 ## 1. Clause roles and the first constituent
 
 <!-- teaching: NEW-U13-GRAM-U13-CLAUSE-ROLE-PARSING -->
 <!-- teaching: NEW-U13-GRAM-U13-MAIN-FRONTING-ORDER -->
 
-Find the finite verb and its subject before deciding how to translate the order. The nominative marks the subject; an accusative may be a direct object, but its role must also fit the verb. Agreement and the verb’s construction help when endings coincide. A constituent is a whole phrase functioning as a unit: se munuc and ðone sang each contain two words but each is one constituent.
+A group of words which acts as a unit is a **constituent**. In the first sentence se munuc and ðone sang are each one constituent.
 
 <!-- example: NEW-U13-EXAMPLE01 -->
 
@@ -23,7 +25,7 @@ Find the finite verb and its subject before deciding how to translate the order.
 
 The monk heard the song.
 
-Se munuc is nominative; ðone sang is accusative. The finite verb hīerde agrees with the singular subject.
+Se munuc is nominative, ðone sang accusative. Hīerde agrees with the subject se munuc.
 
 <!-- example: NEW-U13-EXAMPLE02 -->
 
@@ -33,7 +35,7 @@ Se munuc is nominative; ðone sang is accusative. The finite verb hīerde agrees
 
 The monk heard the song.
 
-The object phrase comes first. Its accusative ending still makes it the object. The finite verb follows that complete phrase, not the first written word.
+The object now comes first. Ðone still marks it as accusative. Hīerde follows the entire object phrase.
 
 <!-- example: NEW-U13-EXAMPLE03 -->
 
@@ -43,9 +45,21 @@ The object phrase comes first. Its accusative ending still makes it the object. 
 
 Then the monk heard the song.
 
-The initial adverb ðā means “then.” Here the finite verb precedes the noun subject. This is a common main-clause order after an initial constituent.
+Ðā means “then.” Here the verb precedes the subject.
 
-Finite-second order is a tendency, not a requirement. It concerns constituents, not word counts. A coordinating and, ac or oððe does not itself count as the first constituent of the following clause. Fronting gives a constituent a prominent position, but the exact effect depends on context; no change of case follows merely from a change of order.
+In all three sentences the finite verb stands second if we count constituents. This order is common in main clauses. In counting, leave out a coordinating and, ac or oððe.
+
+### Clause analysis
+
+### A01
+
+<!-- item: NEW-U13-A01 -->
+
+Translate both clauses. Identify the subject, direct object and finite verb in each. Explain which forms settle the participants. Keep the second order. Make the monk greet the bishop instead. What changes?
+
+**Se bisceop grētte ðone munuc.**
+
+**Ðone munuc grētte se bisceop.**
 
 ## 2. Dependent clauses and limits on order rules
 
@@ -54,7 +68,7 @@ Finite-second order is a tendency, not a requirement. It concerns constituents, 
 <!-- teaching: NEW-U13-GRAM-U13-CORRELATIVE-CLAUSE-REFERENCE -->
 <!-- teaching: NEW-U13-GRAM-U13-PRONOUN-POSITION-LIMITS -->
 
-A dependent clause has its own finite verb and subject. Its finite verb often comes late, frequently last. The conjunction or relative marker begins the clause; it is not its subject unless the construction makes it so. Identify the boundary of each clause before comparing orders.
+In a dependent clause the finite verb often comes late. First find the limits of the clause.
 
 <!-- example: NEW-U13-EXAMPLE04 -->
 
@@ -64,33 +78,33 @@ A dependent clause has its own finite verb and subject. Its finite verb often co
 
 When he heard the song, he went to the bishop.
 
-The first ðā means “when” and introduces the dependent clause ending in hīerde. The second means “then” and belongs to the main clause. Both occurrences of hē refer to the person already in view; the order alone does not supply his identity.
+The first ðā means “when.” The second, “then,” resumes the narrative. Hīerde ends the temporal clause. Who hē is we can tell only from the context.
 
 <!-- example: NEW-U13-EXAMPLE09 -->
 
-**Example 9.**
+**Example 5.**
 
 **Se munuc, ðe se bisceop grētte, ēode tō ðǣre cirican.**
 
 The monk whom the bishop greeted went to the church.
 
-Invariant ðe introduces the relative clause and refers back to se munuc. The monk is the subject of ēode, but is the person greeted inside the relative; se bisceop is the relative clause’s subject. Keep the two roles separate.
+Se munuc is the subject of ēode. In the relative clause the bishop does the greeting and the monk receives it. Invariant ðe takes the place of the object here.
 
 <!-- example: NEW-U13-EXAMPLE10 -->
 
-**Example 10.**
+**Example 6.**
 
 **Ðā se bisceop cōm, ðā sungon ðā brōðor.**
 
 When the bishop came, the brothers sang.
 
-The first ðā introduces “when the bishop came”; the second is the main-clause adverb “then.” The last ðā is the plural demonstrative with brōðor. The plural subject agrees with sungon.
+Distinguish ðā “when,” ðā “then” and ðā “the.” The last belongs to brōðor, subject of sungon.
 
-After an initial adverbial a subject pronoun may precede the finite verb. The following short source fragment gives an actual instance. It belongs to the continuation of the Chad passage, outside the continuous extract assigned below.
+After an opening phrase a subject pronoun may precede the finite verb. Compare two fragments from Cook.
 
 <!-- source-example: NEW-U13-SOURCE-ORDER-FRAGMENT -->
 
-**Æfter ðon hē underðēodde**
+**Æfter ðon hē underðīedde**
 
 After that he added
 
@@ -98,7 +112,7 @@ After that he added
 
 <!-- support: NEW-U13-SOURCE-ORDER-HELP -->
 
-**Order help.** This complete fragment is supplied as corroborative evidence outside the assigned continuous reading. Æfter ðon means after that; hē is Chad; underðēodde means added to his speech (Cook note13: Latin subjunxit). Identify its order only; no independent translation or lexical recall is required. The fronted temporal phrase is followed by subject pronoun, then finite verb.
+**Order help.** Æfter ðon means “after that.” Hē is Chad. Underðīedde means “added” (Cook, p. 153, note 13, Latin subjunxit). This fragment comes later in the account.
 
 <!-- teaching: NEW-U13-VOC-SE -->
 <!-- teaching: NEW-U13-VOC-AEFTER -->
@@ -111,11 +125,11 @@ After that he added
 
 <!-- teaching: NEW-U13-GRAM-u13-source-after-that -->
 
-The initial phrase Æfter ðon is followed by hē and then underðēodde. Thus even counting constituents does not turn main-clause finite-second order into a universal rule.
+Here the time phrase comes first, hē second, the verb third.
 
 <!-- teaching: NEW-U13-SOURCE-DEPENDENT-ORDER -->
 
-The assigned reading also contains a dependent clause whose finite verb is followed by another constituent:
+A dependent verb, too, may be followed by another phrase.
 
 <!-- source-example: NEW-U13-SOURCE-DEPENDENT-ORDER -->
 
@@ -123,70 +137,114 @@ The assigned reading also contains a dependent clause whose finite verb is follo
 
 <!-- support: NEW-U13-DEPENDENT-ORDER-HELP -->
 
-**Order help.** This is a fragment of the assigned Chad reading: “that he first heard [the sound and song] from the south-eastern part of the sky.” Hē is Owini; gehīerde is the finite preterite “heard”; fram ēastsūðdǣle heofones names the origin of the sound and follows that verb inside the content clause. The objects have been fronted earlier in the full sentence, as Cook note 152.8 explains; they are supplied in brackets only in the English help. Identify the order with this help; no independent recall of the supplied forms is required.
+**Order help.** “That he first heard [the voice and the song] from the southeastern part of the sky.” Hē is Owini. Gehīerde means “heard.” Fram ēastsūðdǣle heofones gives the direction from which the sound came. The words in brackets occur earlier in the sentence (p. 152, note 8).
 
 <!-- teaching: NEW-U13-VOC-EASTSUTHDAEL -->
 <!-- teaching: NEW-U13-VOC-AEREST -->
 <!-- teaching: NEW-U13-SOURCE-HELPS -->
 <!-- teaching: NEW-U13-PAR-AEREST -->
 
-The phrase beginning fram follows gehīerde inside the ðæt clause. “Often late” therefore does not mean “always last.” Cook 25.7 nevertheless asks for a final verb in its specified relative clause. A stated exercise target can select one order without declaring every other order ungrammatical.
+The phrase beginning with fram belongs inside the ðæt clause. Compare the position of hīerde in Example 4.
+
+### A02
+
+<!-- item: NEW-U13-A02 -->
+
+Divide this sentence into clauses. Identify each finite verb and its subject. Label every ðā, and translate the whole sentence.
+
+**Ðā se munuc cōm, ðā grētte se bisceop ðā brōðor.**
+
+### A03
+
+<!-- item: NEW-U13-A03 -->
+
+Translate. Identify the main finite verb and the relative-clause finite verb. Give the relative antecedent and its role in each clause. Let several monks give the greeting. Which verb must change? Write the whole sentence.
+
+**Se bisceop, ðe se munuc grētte, sæt on ðǣm hūse.**
 
 ## 3. Pronouns and sustained reference
 
 <!-- teaching: NEW-U13-GRAM-U13-REFERENCE-RESOLUTION-AMBIGUITY -->
 
-A pronoun agrees with the grammatical gender and number of its antecedent. Its case expresses its role in its own clause. Masculine hē or hine can therefore refer to a masculine thing; English may require “it.” Agreement restricts the possible antecedents but need not select one uniquely.
+A third-person pronoun usually agrees with its antecedent in gender and number. In referring to a person it may follow natural gender (Unit 2). The pronoun takes the case required in its own clause.
 
 <!-- example: NEW-U13-EXAMPLE05 -->
 
-**Example 5.**
+**Example 7.**
 
 **Se sang wæs swēte. Hē wæs ēac wynsum.**
 
 The song was sweet. It was also pleasant.
 
-Sang is masculine. Hē refers to the song, so English uses “it.” The pronoun’s nominative case belongs to its own clause.
+Se sang is masculine, hence hē. English uses “it.”
+
+<!-- teaching: NEW-U13-SHARED-SUBJECT -->
 
 <!-- example: NEW-U13-EXAMPLE06 -->
 
-**Example 6.**
+**Example 8.**
 
 **Se bisceop geseah ðone munuc and grētte hine.**
 
 The bishop saw the monk and greeted him.
 
-The second finite verb shares the bishop as its subject. Hine is accusative and refers to the monk, who receives the greeting. The preceding direct object does not become the next subject automatically.
+The bishop is the subject of both verbs. Hine, the object of grētte, refers to the monk.
 
 <!-- example: NEW-U13-EXAMPLE07 -->
 
-**Example 7.**
+**Example 9.**
 
 **Se bisceop geseah ðone munuc. Hē wæs on ðǣm hūse.**
 
 The bishop saw the monk. He was in the house.
 
-Both men are masculine singular. Hē can refer to either without a fuller context. Neither the nearest noun nor the previous subject is an infallible rule. Repeating the intended noun phrase removes the ambiguity.
+Both men are masculine singular. Either may be meant. To make the reference clear, repeat the noun.
 
-In a longer passage, keep a separate record for each participant and for any thing later named by a pronoun. Recheck the reference when a new subject, apposition or quotation appears. A statement such as hē, se bisceop makes the reference explicit at that point; it need not give every earlier hē the same referent.
+In the second reading the writer sometimes adds a noun to the pronoun. Thus hē, se bisceop tells us precisely who speaks.
+
+### A04
+
+<!-- item: NEW-U13-A04 -->
+
+Translate. Who greeted whom? Who gave the food? Give the case and function of him and of ðone męte.
+
+**Se munuc grētte ðone bisceop and sealde him ðone męte.**
+
+### A05
+
+<!-- item: NEW-U13-A05 -->
+
+Translate both pairs. To what does each pronoun in the second sentence refer? Account for its gender and case. Could hit take the place of hēo? What would change in English?
+
+**Se sang wæs swēte. Se munuc hīerde hine.**
+
+**Ðæt wīf cōm. Hēo sæt on ðǣm hūse.**
+
+### A06
+
+<!-- item: NEW-U13-A06 -->
+
+Give both possible referents of hē in the second sentence. Is either one selected by gender and number alone? Rewrite that sentence twice, naming each possible subject explicitly. Now let the bishop see several monks. Give the two sentences again with a pronoun for the monks as subject of the second.
+
+**Se bisceop geseah ðone munuc. Hē sæt on ðǣm hūse.**
 
 ## 4. Coordination and omitted material
 
 <!-- teaching: NEW-U13-GRAM-U13-COORDINATION-PREDICATE-RECOVERY -->
 
-Two coordinated predicates can share an expressed subject, as in Example 6. Two coordinated clauses may instead have different subjects and omit a repeated predicate. Recover only what the syntax and context support.
+In Example 8 two verbs have one subject. In the next example each clause has a subject of its own. What word must be understood in the second?
 
 <!-- example: NEW-U13-EXAMPLE11 -->
 
-**Example 11.**
+**Example 10.**
 
 **Se bisceop wæs on ðǣm hūse, and se munuc on ðǣre cirican.**
 
 The bishop was in the house, and the monk in the church.
 
-The second clause has its own subject, se munuc, and omits the repeated copula. Both subjects here are singular. If a restored verb belongs to a plural subject, it must have plural agreement; recovering the lexical predicate does not license copying a singular ending.
+Supply wæs after se munuc. If the second subject changes in number the verb supplied must agree with it.
 
-Coordinate clauses remain separate for agreement and reference. The same caution applies when one clause contains several verbs: a shared subject is recovered from the construction, not from proximity to the last noun.
+Compare the two kinds of omission in A04 and A09.
 
 ## 5. Speech and long sentences
 
@@ -197,13 +255,13 @@ Coordinate clauses remain separate for agreement and reference. The same caution
 
 <!-- example: NEW-U13-EXAMPLE08 -->
 
-**Example 8.**
+**Example 11.**
 
 **Se bisceop cwæð: “Ic wille mid ēow sprecan.”**
 
 The bishop said, “I want to speak with you.”
 
-Within the quotation, Ic is the bishop and ēow addresses several people. Sprecan with mid and the dative means “speak with”; the plain infinitive follows wille.
+Ic is the bishop. Ēow addresses several people. With mid and the dative, sprecan means “speak with.”
 
 <!-- example: NEW-U13-EXAMPLE12 -->
 
@@ -213,13 +271,65 @@ Within the quotation, Ic is the bishop and ēow addresses several people. Spreca
 
 He said that the song was sweet.
 
-Ðæt introduces reported content. Se sang is its subject and wǣre its finite verb. The report subjunctive does not decide who an otherwise ambiguous pronoun refers to.
+Ðæt introduces the report. Se sang is the subject of wǣre. The subjunctive marks the report here. For the identity of the speaker we must look elsewhere.
 
-Direct speech has its own first and second persons. In an indirect report, a third-person pronoun must be resolved from the reporting context. Questions and negatives keep their previously taught constructions: a yes/no question may begin with the finite verb; an interrogative word has a role within its question; ne belongs with the finite verb, and negative concord remains possible. No new negative-copula contraction is required here.
+In a quotation identify the speaker and the person addressed. In a report ask to whom each third-person pronoun refers. Remember that a question may begin with a finite verb and that ne precedes the finite verb.
 
-For a long sentence, first mark each finite verb. Then bracket conjunction and relative clauses, identify each subject, and attach the remaining complements to the verb that governs them. Resolve pronouns only after these relations are clear. Finally restore the temporal sequence and translate in connected English. Coordination, parenthesis and direct speech each need their own boundaries.
+In a long sentence mark the finite verbs and bracket the clauses. Find a subject for each verb. To which verb does each object belong?
 
-One supported construction in the Chad reading has objects placed before a reporting clause even though their verb is inside the following content clause. Cook’s note identifies that dependence. Use the printed help to analyse it; the unit does not ask you to create new sentences by freely moving material out of embedded clauses.
+In the second reading two objects precede the verb of saying. The verb which governs them occurs in the following ðæt clause. See Cook’s note 8 on p. 152.
+
+### A07
+
+<!-- item: NEW-U13-A07 -->
+
+The monk addresses the bishop. Translate, and identify each speaker/addressee reference in the quotation. Put the question to several people. Change only what is necessary.
+
+**Se munuc cwæð: “Ic hīerde ðone sang. Hīerdest ðū hine?”**
+
+### A08
+
+<!-- item: NEW-U13-A08 -->
+
+Translate. Identify the content-clause boundary, its finite verb, and the antecedent of hē. The monk is reporting his own presence. Let several monks report their own presence. Keep the reporting subjunctive.
+
+**Se munuc sægde ðæt hē on ðǣm hūse wǣre.**
+
+### A09
+
+<!-- item: NEW-U13-A09 -->
+
+Translate, restoring the omitted repeated predicate in English. Then write the second clause in Old English with that predicate expressed and agreeing with its own subject.
+
+**Se bisceop wæs on ðǣre cirican, and ðā brōðor on ðǣm hūse.**
+
+### A10
+
+<!-- item: NEW-U13-A10 -->
+
+Translate both sentences. Explain which clause each initial phrase belongs to and identify the finite verbs. Are initial words themselves a reliable way to decide who performs an action?
+
+**On ðǣm hūse sæt se munuc.**
+
+**Ðā se munuc on ðǣm hūse sæt, ðā cōm se bisceop.**
+
+### A11
+
+<!-- item: NEW-U13-A11 -->
+
+Translate and draw the clause structure, using brackets or indentation. Identify the subject of every finite verb and the referent/function of ðe and ðā.
+
+**Ðā se munuc, ðe se bisceop grētte, cōm, ðā sungon ðā brōðor.**
+
+### A12
+
+<!-- item: NEW-U13-A12 -->
+
+The father is speaking. Translate. Someone would move sægde to the second word and wǣre to the end. Does either position need correction? Mark the first constituent and count the words before each verb within its clause. Compare the two fragments in §2.
+
+**On ðǣm hūse hē sægde ðæt se munuc wǣre mid ðǣm cyninge.**
+
+Keep the opening phrase. Name the father and let him report that several monks were with the king. Put the main verb second in constituents and the subjunctive last in its clause. Which word now stands second? Which verb does Cook require last in 25.7?
 
 ## 6. Nouns and adjectives
 
@@ -371,7 +481,7 @@ The following vocabulary gives the ordinary meanings needed in this unit. The ge
 | rōd | feminine | cross |
 | æx | feminine | ax |
 | adesa | masculine | hatchet |
-| wyrttruma | masculine | root |
+| wyrtruma | masculine | root |
 | untrymnes | feminine | infirmity |
 | gefērscipe | masculine | companionship |
 | gelēafa | masculine | faith |
@@ -405,7 +515,7 @@ The plural forms of īdelnes, leornung, unrihtwīsnes, untrymnes, gefērscipe, g
 
 Strong masculines of the bisceop type have singular N/A with no ending, G -es and D -e; plural N/A -as, G -a and D -um. Retain the vowels in bisceop, æcer and ofen. In gefērscipe, remove citation -e before adding another ending; N/A and D singular retain -e.
 
-Strong neuters have G singular -es, D singular -e, G plural -a and D plural -um. Their N/A plural is lexical: word and wundor have no added ending; ēagðȳrel and mynster select -u with the shortened stem. Before vowel endings, mynster loses its second e, ēagðȳrel its second e, and wundor its o: mynstr-, ēagðȳrl-, wundr-. Keep the full citation form wherever the tables show it.
+Strong neuters have G singular -es, D singular -e, G plural -a and D plural -um. Learn the N/A plural with each noun. Word and wundor add no ending. Ēagðȳrel and mynster take -u. Before vowel endings mynster and ēagðȳrel lose the e of the last syllable, and wundor loses its o. The shorter stems are mynstr-, ēagðȳrl- and wundr-.
 
 Long feminine nouns have singular N with no added ending and G/D/A -e; selected plural N/A/G -a and D -um. Plural N/A -e is also found. Æx retains æ throughout: no masculine æ/a alternation applies. Nouns in -nes double s before an ending. In leornung, the selected oblique singular ending is -e; -a is a documented alternative.
 
@@ -606,7 +716,7 @@ The following rows give every noun’s full diagnostic stem and its G singular, 
 | rōd | rōd | rōde | rōde | rōda | Table 9 |
 | æx | æx | æxe | æxe | æxa | Table 9 |
 | adesa | ades | adesan | adesan | adesan | Table 7 |
-| wyrttruma | wyrttrum | wyrttruman | wyrttruman | wyrttruman | Table 7 |
+| wyrtruma | wyrtrum | wyrtruman | wyrtruman | wyrtruman | Table 7 |
 | untrymnes | untrymness | untrymnesse | untrymnesse | untrymnessa | Table 1 |
 | gefērscipe | gefērscip | gefērscipes | gefērscipe | gefērscipas | Table 10 |
 | gelēafa | gelēaf | gelēafan | gelēafan | gelēafan | Table 7 |
@@ -632,7 +742,7 @@ The following rows give every noun’s full diagnostic stem and its G singular, 
 | dǣl | Table 4 | Replace bisceop- by dǣl-; retain the ending. |
 | rōd | Table 9 | Replace æx- by rōd-; retain the ending. |
 | adesa | Table 7 | Replace līcham- by ades-; retain the ending. |
-| wyrttruma | Table 7 | Replace līcham- by wyrttrum-; retain the ending. |
+| wyrtruma | Table 7 | Replace līcham- by wyrtrum-; retain the ending. |
 | untrymnes | Table 1 | In N singular, use the full citation untrymnes. Replace īdelness- by untrymness-; retain the ending. |
 | gelēafa | Table 7 | Replace līcham- by gelēaf-; retain the ending. |
 | hęll | Table 9 | Replace æx- by hęll-; retain the ending. |
@@ -1028,7 +1138,7 @@ The finite tables give all three persons in both numbers. Present and preterite 
 | ęfthweorfan | return; turn back |
 | lǣdan | lead; bring; take a person |
 | sprecan | speak with someone |
-| begān | pursue; practise study |
+| begān | pursue, as in “pursue one’s studies” |
 | āstīgan | descend |
 | sęllan | sell |
 | wyrcean | make; work; perform |
@@ -1516,9 +1626,9 @@ Learn a verb with the case or clause it governs. English prepositions are not a 
 | --- | --- |
 | lǣdan | Lead, bring or take an accusative person. Mid with the dative can name a companion, and hider can give the direction “here.” |
 | sprecan; mid | Speak with someone: mid with the dative names the interlocutor. |
-| begān | Pursue or practise an accusative activity, including leornung “study.” Use the finite and command forms already taught. |
+| begān | Pursue or practice an accusative activity, including leornung “study.” Use the finite and command forms already taught. |
 | āstīgan; of | Descend; of with the dative marks the source. This is an additional meaning of the previously encountered verb. |
-| sęllan | Sell an accusative possession. This sense is distinct from the earlier meaning “give.” |
+| sęllan | The thing sold is accusative. The buyer is dative. This sense is distinct from the earlier meaning “give.” |
 | wyrcean | Make an accusative thing. Its earlier “work; perform” sense also permits an accusative deed, including abstract wrongdoing. |
 
 ### 8.3. Other required constructions
@@ -1600,7 +1710,7 @@ In familiar verbs, the earlier inflection remains available, but the meanings ju
 | ęft | again; back |
 | of | out of; from, governing dative |
 | būtan | without, governing dative |
-| oð | up to; until, governing accusative |
+| ōð | up to; until, governing accusative |
 | ðider | thither; to that place |
 | ǣr | before; earlier |
 | ǣrest | first; at first |
@@ -1609,11 +1719,11 @@ In familiar verbs, the earlier inflection remains available, but the meanings ju
 | oððe | or |
 | ge | both ... and (paired ge ... ge) |
 
-Distinguish ðǣr “there,” a location, from ðider “to that place,” a direction. Here ęft has the explicitly taught sense “again; back”; the reading also supplies its contextual translation “afterwards.” Nēah in the ordinary expression “be near” or “be at hand” is an adverb. Oð with the accusative marks a limit; the reading separately supplies the conjunction oð-ðæt “until.”
+Ðǣr means “there,” ðider “thither.” Ęft means “again” or “back,” also “afterwards” in the reading. Nēah in “be near, be at hand” is an adverb. Ōð takes an accusative of limit. Compare the conjunction ōð-ðæt “until” in the reading.
 
-## 9. New practice
+## 9. Forms and composition
 
-For analysis tasks, preserve all possible references when the context does not decide between them. For composition, meet the stated target while keeping the intended participants, agreement and meaning. A valid alternative order and compliance with a particular requested order are separate questions.
+Give the forms called for in F, then use them in the phrases or sentences that follow.
 
 ### Forms
 
@@ -1621,31 +1731,31 @@ For analysis tasks, preserve all possible references when the context does not d
 
 <!-- item: NEW-U13-F01 -->
 
-Give the complete nominative, genitive, dative and accusative singular and plural of mōdor, dohtor and brōðor. Explain the selected oblique and plural stems.
+Give the complete nominative, genitive, dative and accusative singular and plural of mōdor, dohtor and brōðor. Explain the selected oblique and plural stems. Give “to the mother” and “to the mothers.” Use tō in both phrases.
 
 ### F02
 
 <!-- item: NEW-U13-F02 -->
 
-Give the complete nominative, genitive, dative and accusative singular and plural of æx and ēagðȳrel. Explain the retained stem in æx and the syncopated stem before endings in ēagðȳrel.
+Give the complete nominative, genitive, dative and accusative singular and plural of æx and ēagðȳrel. Explain the retained stem in æx and the syncopated stem before endings in ēagðȳrel. Give “I saw the window.” Change the object to “the windows.”
 
 ### F03
 
 <!-- item: NEW-U13-F03 -->
 
-Give the genitive and dative singular and the nominative and genitive plural of cirice, mynster and wyrttruma. State the model used for each.
+Give the genitive and dative singular and the nominative and genitive plural of cirice, mynster and wyrtruma. State the model used for each. Give “in the church” and “in the monastery” as places of rest.
 
 ### F04
 
 <!-- item: NEW-U13-F04 -->
 
-For swēte, give all strong nominative, genitive, dative and accusative singular and plural forms in all three genders. Then give the weak masculine nominative singular of its comparative and both strong and weak masculine nominative singular of its superlative. Explain the stems and endings.
+For swēte, give all strong nominative, genitive, dative and accusative singular and plural forms in all three genders. Then give the weak masculine nominative singular of its comparative and both strong and weak masculine nominative singular of its superlative. Explain the stems and endings. Compare “the sweet song” with “the song is sweet.” Give both in Old English.
 
 ### F05
 
 <!-- item: NEW-U13-F05 -->
 
-Give the complete present and preterite indicative of forceorfan: all three persons in singular and plural. Using the printed principal parts, explain the present singular changes and the distribution of preterite stems.
+Give the complete present and preterite indicative of forceorfan: all three persons in singular and plural. Using the printed principal parts, explain the present singular changes and the distribution of preterite stems. Give “You cut down the tree” as a present statement to one man. Address several men instead.
 
 <!-- support: NEW-U13-PRINCIPAL-PARTS-FORCEORFAN -->
 
@@ -1655,113 +1765,11 @@ Give the complete present and preterite indicative of forceorfan: all three pers
 
 <!-- item: NEW-U13-F06 -->
 
-Give the singular and plural commands of winnan, begān and behealdan. For fordilgian and onlīesan, give the base present and past participles.
-
-### Clause analysis and reference
-
-### A01
-
-<!-- item: NEW-U13-A01 -->
-
-Translate both clauses. Identify the subject, direct object and finite verb in each; explain which forms settle the participants.
-
-**Se bisceop grētte ðone munuc.**
-
-**Ðone munuc grētte se bisceop.**
-
-### A02
-
-<!-- item: NEW-U13-A02 -->
-
-Divide this sentence into clauses; identify each finite verb and its subject. Label every ðā, and translate the whole sentence.
-
-**Ðā se munuc cōm, ðā grētte se bisceop ðā brōðor.**
-
-### A03
-
-<!-- item: NEW-U13-A03 -->
-
-Translate. Identify the main finite verb and the relative-clause finite verb; give the relative antecedent and its role in each clause.
-
-**Se bisceop, ðe se munuc grētte, sæt on ðǣm hūse.**
-
-### A04
-
-<!-- item: NEW-U13-A04 -->
-
-Translate. Identify the person greeted, the person who gave the food, and the recipient. Explain the understood subject and the pronoun cases.
-
-**Se munuc grētte ðone bisceop and sealde him ðone męte.**
-
-### A05
-
-<!-- item: NEW-U13-A05 -->
-
-Translate the second sentence after each context. State the referent of hē in each; explain what morphology establishes and what the context establishes.
-
-**Se sang wæs swēte. Hē wæs wynsum.**
-
-**Se bisceop cōm. Hē wæs on ðǣm hūse.**
-
-### A06
-
-<!-- item: NEW-U13-A06 -->
-
-Give both possible referents of hē in the second sentence. Is either one selected by gender and number alone? Rewrite that sentence twice, naming each possible subject explicitly.
-
-**Se bisceop geseah ðone munuc. Hē sæt on ðǣm hūse.**
-
-### A07
-
-<!-- item: NEW-U13-A07 -->
-
-The monk addresses the bishop. Translate, and identify each speaker/addressee reference in the quotation.
-
-**Se munuc cwæð: “Ic hīerde ðone sang. Hīerdest ðū hine?”**
-
-### A08
-
-<!-- item: NEW-U13-A08 -->
-
-Translate. Identify the content-clause boundary, its finite verb, and the antecedent of hē. The monk is reporting his own presence.
-
-**Se munuc sægde ðæt hē on ðǣm hūse wǣre.**
-
-### A09
-
-<!-- item: NEW-U13-A09 -->
-
-Translate, restoring the omitted repeated predicate in English. Then write the second clause in Old English with that predicate expressed and agreeing with its own subject.
-
-**Se bisceop wæs on ðǣre cirican, and ðā brōðor on ðǣm hūse.**
-
-### A10
-
-<!-- item: NEW-U13-A10 -->
-
-Translate both sentences. Explain which clause each initial phrase belongs to and identify the finite verbs. Are initial words themselves a reliable way to decide who performs an action?
-
-**On ðǣm hūse sæt se munuc.**
-
-**Ðā se munuc on ðǣm hūse sæt, ðā cōm se bisceop.**
-
-### A11
-
-<!-- item: NEW-U13-A11 -->
-
-Translate and draw the clause structure, using brackets or indentation. Identify the subject of every finite verb and the referent/function of ðe and ðā.
-
-**Ðā se munuc, ðe se bisceop grētte, cōm, ðā sungon ðā brōðor.**
-
-### A12
-
-<!-- item: NEW-U13-A12 -->
-
-A learner says: “Every main clause has the finite verb as its second word, and every dependent clause puts it last.” Explain two problems with this statement, referring to the chapter’s checked examples. Then explain why Cook 25.7 can nevertheless require a final verb as a particular exercise target.
-
-The two source fragments and their complete supplied order help are in §2. Keep that help visible for this analysis.
+Give the singular and plural commands of winnan, begān and behealdan. For fordilgian and onlīesan, give the base present and past participles. Tell one man to look at the windows. Then tell several men to look at one window. Use the definite article in both commands.
 
 ### Composition
+
+Translate into Old English. Observe the directions for order and agreement.
 
 ### C01
 
@@ -1773,19 +1781,19 @@ Translate “The brothers heard the song” twice: first with the subject phrase
 
 <!-- item: NEW-U13-C02 -->
 
-Translate: Then the bishop greeted the brothers. Begin with ðā and place the finite verb before the nominal subject.
+Then the monks greeted the king. Begin with ðā. Put the verb before the subject.
 
 ### C03
 
 <!-- item: NEW-U13-C03 -->
 
-Translate: When the brothers came, the bishop sang. Use a ðā temporal clause and a main-clause correlative ðā; use a late verb in the dependent clause.
+When the brothers came, the bishop sang. Use a ðā temporal clause and a main-clause correlative ðā; use a late verb in the dependent clause.
 
 ### C04
 
 <!-- item: NEW-U13-C04 -->
 
-Translate: The brothers whom the bishop greeted went to the church. Use invariant ðe and keep the relative beside its antecedent.
+The brothers whom the bishop greeted went to the church. Use invariant ðe and keep the relative beside its antecedent.
 
 ### C05
 
@@ -1797,27 +1805,27 @@ Translate as two sentences: The bishop greeted the monk. The monk then went to t
 
 <!-- item: NEW-U13-C06 -->
 
-The monk addresses several brothers. Translate: The monk said, “I want to speak with you.” Preserve the person and number appropriate to direct speech.
+Several brothers address one monk. The brothers said, “We want to speak with you.”
 
 ### C07
 
 <!-- item: NEW-U13-C07 -->
 
-Translate: The monk saw the bishop and greeted him. Express the subject once; both actions have that subject.
+The monk saw the bishop and greeted him. Express the subject once; both actions have that subject.
 
 ### C08
 
 <!-- item: NEW-U13-C08 -->
 
-Translate: When the bishop whom the monk greeted came, the brothers sang. Use ðe, temporal ðā and a correlative main-clause ðā. Mark the three clauses after writing the sentence.
+When the bishop whom the monk greeted came, the brothers sang. Use ðe, temporal ðā and a correlative main-clause ðā. Mark the three clauses after writing the sentence.
 
 ## 10. Cook VII.22–25
 
-Translate each English sentence into Old English. The wording, item numbers and original grammatical controls are retained. Parenthesized English and Old English belong to Cook’s prompt. Keep the local helps visible; supplied forms and constructions are not independent recall targets. Original section references are explained in the editorial notes.
+Translate into Old English. The parentheses, brackets and section numbers are Cook’s. Use the supplied help where it is given.
 
 <!-- teaching: NEW-U13-COOK-RELATIVE-CONTROLS -->
 
-Cook’s 87.b requests an inflected demonstrative followed by ðe. Its gender and number follow the antecedent, while its case follows its role inside the relative clause; use this strategy in 24.9, 25.1 and 25.6. Cook’s 87.d requests invariant ðe alone; use it in 25.7. These are the relative strategies taught in Unit 8. A different grammatical strategy can preserve the meaning while missing the stated exercise target.
+Cook’s §87b calls for an inflected demonstrative followed by ðe. In these exercises give the demonstrative the gender and number of its antecedent and the case required in the relative clause. For §87d use ðe alone. Compare Unit 8.
 
 ### Cook VII.22
 
@@ -1975,7 +1983,7 @@ With his little hatchet he cut down (forceorfan, 134) the tree.
 
 <!-- item: EX-VII-23-08 -->
 
-The ax is placed (āsęttan) into (tō) the root (wyrttruma, 53) of the trees.
+The ax is placed (āsęttan) into (tō) the root (wyrtruma, 53) of the trees.
 
 <!-- teaching: U13-COOK-HELP-GENITIVE-VARIANT -->
 
@@ -1989,7 +1997,7 @@ The ax is placed (āsęttan) into (tō) the root (wyrttruma, 53) of the trees.
 
 <!-- support: U13-COOK-HELP-ROOT -->
 
-**Supplied help.** For the local placement phrase, use tō with dative wyrttruman and a genitive plural trees phrase. The phrase denotes placement at/to the root; it does not create a general static tō rule.
+**Supplied help.** For the local placement phrase, use tō with dative wyrtruman and a genitive plural trees phrase. The phrase denotes placement at/to the root; it does not create a general static tō rule.
 
 <!-- teaching: NEW-U13-VOC-TO -->
 <!-- teaching: NEW-U13-PAR-TO -->
@@ -2180,7 +2188,7 @@ What shall (sculon) we eat, or what drink?
 
 ### Cook VII.25
 
-Items 1–12. In 25.7, “verb last” applies to the relative translating “that which I command you”: place its verb bebēode last in that relative. The surrounding conditional clause need not be forced into a universal dependent-clause pattern.
+Items 1–12. In 25.7 we take “verb last” to refer to the relative clause in “the things which I command you.” Keep the conditional verb indicative.
 
 ### Cook VII.25.1
 
@@ -2306,7 +2314,7 @@ He returned (ęfthweorfan) (om. by) the same way that he had come (see ǣr, adv.
 
 ## 11. The bishop and the monk
 
-This connected account is new teaching material. It prepares the clause patterns and references of the source reading without claiming to retell the historical episode.
+In the following account distinguish what the monk hears from what he asks the bishop.
 
 <!-- passage: NEW-U13-READING -->
 
@@ -2334,7 +2342,7 @@ Find the temporal clause and its main clause, the relative clause, and a coordin
 
 <!-- item: NEW-U13-R04 -->
 
-Give the narrative order of hearing the song, the monk’s inquiry, the bishop’s command, the monk’s return and the bishop’s final speech. Who is present at the end, and which words establish this?
+Give the narrative order of hearing the song, the monk’s inquiry, the bishop’s command, the monk’s return and the bishop’s final speech. Who is present at the end, and which words establish this? Does the bishop tell the monk whether he heard the song? Give the words he speaks in reply.
 
 ## 12. The Passing of Chad: the music and summons
 
@@ -2352,7 +2360,7 @@ Cook, printed pages 152–153, editorial lines 152.3–153.9, ending partway thr
 
 <!-- passage: FB-VII-CHAD-MUSIC-SUMMONS -->
 
-Ðā hē ðā sume dæge hwæthwugu swilces ūte dyde, and his gefēran tō byrig tō ciricean ēodon, swā hīe gelōmlice dydon, and se bisceop, āna in ðǣre ciricean, oððe in bēcrǣdinge oððe in gebedum geornfull wæs, ðā gehīerde hē sęmninga, swā-swā hē ęft æfter ðon sægde, ðā swētestan stefne and ðā fægerestan, singendra and blissiendra, of heofonum oð eorðan āstīgan. Ðā stefne and ðone sang hē cwæð ðæt hē ǣrest gehīerde fram ēastsūðdǣle heofones, ðæt is fram hēanesse ðǣre winterlican sunnan ūpganges; and ðanan tō him styccemǣlum nēalǣcton, oð-ðæt hē becōm tō ðæcean ðǣre ciricean ðe se bisceop in wæs; and, ingangende, eall gefylde, and in ymbhwyrfte ymbsealde. And hē ðā geornlice his mōd āðęnede in ðā ðing ðe hē gehīerde. Ðā gehīerde hē ęft swā-swā healfre tīde fæce, of hrōfe ðǣre ilcan ciricean ūpāstīgan ðone ilcan blissesang, and, ðȳ ilcan wege ðe hē ǣr cōm, ūp oð heofonas mid unasęcgendre swētnesse ęfthweorfan. Ðā wunode hē ðǣr sum fæc tīde, wundriende and wafiende; and mid behygdigum mōde ðōhte and smēade hwæt ðā ðing bēon sceolden. Ðā ontȳnde se bisceop ðæt ēagðȳrel ðǣre ciricean, and mid his handa slōg tācen, swā-swā his gewuna wæs gif hwilc mann ūte wǣre, ðæt hē in tō him ēode. Ðā ēode hē sōna in tō him. Cwæð hē, se bisceop, him tō: “Gang hraðe tō ciricean, and hāt ūre seofon brōðor hider tō mē cuman; and ðū ēac swilce mid wes.”
+Ðā hē ðā sume dæge hwæthwugu swilces ūte dyde, and his gefēran tō byrig tō ciricean ēodon, swā hīe gelōmlice dydon, and se bisceop, āna in ðǣre ciricean, oððe in bēcrǣdinge oððe in gebedum geornfull wæs, ðā gehīerde hē sęmninga, swā-swā hē ęft æfter ðon sægde, ðā swētestan stefne and ðā fægerestan, singendra and blissiendra, of heofonum ōð eorðan āstīgan. Ðā stefne and ðone sang hē cwæð ðæt hē ǣrest gehīerde fram ēastsūðdǣle heofones, ðæt is fram hēanesse ðǣre winterlican sunnan ūpganges; and ðanan tō him styccemǣlum nēalǣcton, ōð-ðæt hē becōm tō ðæcean ðǣre ciricean ðe se bisceop in wæs; and, ingangende, eall gefylde, and in ymbhwyrfte ymbsealde. And hē ðā geornlice his mōd āðęnede in ðā ðing ðe hē gehīerde. Ðā gehīerde hē ęft swā-swā healfre tīde fæce, of hrōfe ðǣre ilcan ciricean ūpāstīgan ðone ilcan blissesang, and, ðȳ ilcan wege ðe hē ǣr cōm, ūp ōð heofonas mid unāsęcgendre swētnesse ęfthweorfan. Ðā wunode hē ðǣr sum fæc tīde, wundriende and wafiende; and mid behygdigum mōde ðōhte and smēade hwæt ðā ðing bēon sceolden. Ðā ontȳnde se bisceop ðæt ēagðȳrel ðǣre ciricean, and mid his handa slōg tācen, swā-swā his gewuna wæs gif hwilc mann ūte wǣre, ðæt hē in tō him ēode. Ðā ēode hē sōna in tō him. Cwæð hē, se bisceop, him tō: “Gang hraðe tō ciricean, and hāt ūre seofon brōðor hider tō mē cuman; and ðū ēac swilce mid wes.”
 
 ### Local reading help
 
@@ -2406,7 +2414,7 @@ All eighteen helps remain available for translation and analysis. They supply ex
 
 <!-- support: U13-SRC-HELP-05 -->
 
-**Reading help 5 — swētestan / fægerestan stefne; singendra and blissiendra; oð; āstīgan.** Stefne is accusative feminine singular, “voice.” Fægerestan means “most beautiful,” agreeing with stefne. Singendra and blissiendra are genitive plural participles used substantivally, “of people singing and rejoicing.” Oð means “as far as.” Āstīgan here means “descend.”
+**Reading help 5 — swētestan / fægerestan stefne; singendra and blissiendra; ōð; āstīgan.** Stefne is accusative feminine singular, “voice.” Fægerestan means “most beautiful,” agreeing with stefne. Singendra and blissiendra are genitive plural participles used substantivally, “of people singing and rejoicing.” Ōð means “as far as.” Āstīgan here means “descend.”
 
 <!-- teaching: NEW-U13-VOC-STEFN -->
 <!-- teaching: NEW-U13-VOC-FAEGER-SUPERL -->
@@ -2436,7 +2444,7 @@ All eighteen helps remain available for translation and analysis. They supply ex
 
 <!-- support: U13-SRC-HELP-08 -->
 
-**Reading help 8 — styccemǣlum; nēalǣcton; oð-ðæt hē becōm.** Styccemǣlum means “little by little.” Nēalǣcton is third plural: the voice and song approached. Oð-ðæt means “until.” Becōm means “arrived”; the following singular reference is explained by Cook’s note 9a.
+**Reading help 8 — styccemǣlum; nēalǣcton; ōð-ðæt hē becōm.** Styccemǣlum means “little by little.” Nēalǣcton is plural. Both the voice and the song approached. Ōð-ðæt means “until” (compare Unit 11). Becōm is singular, “arrived.” See Cook’s note 9a.
 
 <!-- teaching: U13-SRC-HELP-09 -->
 
@@ -2484,7 +2492,7 @@ All eighteen helps remain available for translation and analysis. They supply ex
 
 <!-- support: U13-SRC-HELP-13 -->
 
-**Reading help 13 — ūpāstīgan; blissesang; ðȳ ilcan wege; unasęcgendre swētnesse; ęfthweorfan.** Ūpāstīgan means “rise up”; blissesang, “song of joy.” Ðȳ ilcan wege is the supported route expression, “by the same way”; ǣr means “previously.” Unasęcgendre swētnesse means “with indescribable sweetness” after mid. Ęfthweorfan means “return.” The two infinitives depend on heard.
+**Reading help 13 — ūpāstīgan; blissesang; ðȳ ilcan wege; unāsęcgendre swētnesse; ęfthweorfan.** Ūpāstīgan means “rise up”; blissesang, “song of joy.” Ðȳ ilcan wege is the supported route expression, “by the same way”; ǣr means “previously.” Unāsęcgendre swētnesse means “with indescribable sweetness” after mid. Ęfthweorfan means “return.” The two infinitives depend on heard.
 
 <!-- teaching: NEW-U13-VOC-BLISSESANG -->
 <!-- teaching: NEW-U13-VOC-UNASECGENDE -->
@@ -2542,7 +2550,7 @@ All eighteen helps remain available for translation and analysis. They supply ex
 
 <!-- support: U13-SRC-HELP-18 -->
 
-**Reading help 18 — Cwæð … him tō; Gang; hāt; ēac swilce mid wes.** The separated him … tō identifies the person addressed. Gang means “go” (singular imperative); hraðe, “quickly.” Hāt is singular “command/tell,” with an accusative subject and infinitive. Hider means “hither/here.” Ēac swilce means “also”; mid is adverbial “with them”; wes is singular “be.”
+**Reading help 18 — Cwæð … him tō; Gang; hāt; ēac swilce mid wes.** In him tō, “to him,” the preposition follows its dative. Gang is the singular command “go.” Hraðe means “quickly.” Hāt, “tell,” takes an accusative and infinitive. Hider means “hither,” ēac swilce “also.” Mid is adverbial, “with them,” and wes the singular command “be.”
 
 <!-- teaching: NEW-U13-VOC-GAN -->
 <!-- teaching: NEW-U13-VOC-HRATHE -->
@@ -2561,13 +2569,13 @@ Translate the complete music-and-summons extract from The Passing of Chad. Use a
 
 <!-- item: NEW-U13-S02 -->
 
-Divide the opening sentence through of heofonum oð eorðan āstīgan into its major clauses. Identify the subjects of dyde, ēodon, dydon, wæs, gehīerde and the parenthetical sægde; distinguish the first two occurrences of ðā and the main-clause ðā before gehīerde.
+Divide the opening sentence through of heofonum ōð eorðan āstīgan into its major clauses. Identify the subjects of dyde, ēodon, dydon, wæs, gehīerde and the parenthetical sægde; distinguish the first two occurrences of ðā and the main-clause ðā before gehīerde.
 
 ### S03
 
 <!-- item: NEW-U13-S03 -->
 
-Follow the sound through the account. Identify what hē refers to in hē becōm and in ðe hē ǣr cōm; describe its path using the printed vocabulary help.
+Follow the sound through the account. Identify what hē refers to in hē becōm and in ðe hē ǣr cōm; describe its path using the printed vocabulary help. Why can singular hē follow plural nēalǣcton? Cite Cook’s note.
 
 ### S04
 
@@ -2585,7 +2593,7 @@ In ðe se bisceop in wæs, give the antecedent and explain the role of in using 
 
 <!-- item: NEW-U13-S06 -->
 
-In Ðā stefne and ðone sang hē cwæð ðæt hē ǣrest gehīerde, identify the two fronted objects and the verb that governs them. Use Cook’s note 8 and the local help. Show the reporting clause and its content clause without assuming that the fronted objects belong to cwæð.
+In Ðā stefne and ðone sang hē cwæð ðæt hē ǣrest gehīerde, which verb governs the two initial nouns? Bracket the report and its content. Use Cook’s note 8. Compare ðā here with ðā before ontȳnde. Give the function of each.
 
 ### S07
 
@@ -2597,7 +2605,7 @@ In Chad’s final speech, identify the speaker, the addressee, and the referents
 
 <!-- item: NEW-U13-S08 -->
 
-Choose one main clause and one dependent clause in the extract. Identify their finite verbs, subjects and first constituents. Explain how their actual order relates to the chapter’s tendencies; do not rewrite the source into a compulsory pattern.
+Choose a main clause and a dependent clause outside the two fragments in §2. Identify each subject, first constituent and finite verb. Which familiar orders do you find?
 
 ## 13. Cook’s original notes and attachments
 
@@ -2624,7 +2632,7 @@ The following notes preserve Cook’s wording and original numbering. References
 | 152.15 | fæce | 152.17 |
 | 152.16 | blissesang | 152.18 |
 | 152.17 | wege | 152.19 |
-| 152.18 | unasęcgendre | 152.19 |
+| 152.18 | unāsęcgendre | 152.19 |
 | 152.19 | ęfthweorfan | 152.20 |
 | 153.1 | sum | 153.1 |
 | 153.1 | fæc | 153.1 |
@@ -2777,18 +2785,18 @@ See hātan.
 
 <!-- source-note: FB153-N6 -->
 
-Imper. sing. When followed by the adj. hāl, what Mod. Eng. word does it give rise to?
+Imper. sing. When followed by the adj. hǣl, what Mod. Eng. word does it give rise to?
 
 ## 14. Editorial and source notes
 
 **Editions and locators.** The source grammar and reading are Albert S. Cook, A First Book in Old English, second edition (1895). The exercise prompts are Cook’s Exercises in Old English, Group VII, Exercises 22–25, printed pages 11–13 (PDF pages 19–21). The Chad extract is on printed pages 152–153 of the First Book (PDF pages 168–169). Editorial line counts start at the first text line on each printed page; Cook’s marginal five-line numerals remain distinct from this counting convention.
 
-**The two order fragments.** Æfter ðon hē underðēodde is exact source wording from printed page 153, editorial line 16, outside the continuous extract; Cook’s note 13 glosses the last verb with Latin subjunxit. The dependent-clause fragment is already part of the assigned extract on page 152. Its English brackets supply the objects identified by Cook’s original note 8. The general treatment of order follows the qualified tendencies described by R. D. Fulk, An Introductory Grammar of Old English, §78. Neither source supports an exceptionless finite-second or dependent-final rule.
+**The two order fragments.** Æfter ðon hē underðīedde occurs on p. 153, editorial line 16, beyond the assigned passage. For underðīedan see p. 319 and note 13 on p. 153. The second fragment occurs on p. 152, lines 10–11. On gender and word order see Fulk, An Introductory Grammar of Old English (2020), §§26 and 78, pp. 16 and 50 (PDF 28 and 62).
 
 **Forms and derivation.** The noun and adjective models follow Cook §§43–63; verbal systems follow the strong, weak and anomalous paradigms on printed pages 54–80 and the lexical entries for the individual verbs. The full kinship systems are also checked against Joseph Wright, Old English Grammar, §415. Wright §259.3 supplies the consonant simplification in swētra; the selected rule-derived genitive plural is not presented as an independently attested quotation. Forceorfan’s selected present forcierf- is a declared Cook-style normalization of dictionary cirf/cyrf variants. The movement, proximity and clothing constructions are checked against the corresponding Bosworth–Toller entries, including beforan, wið, under and gescrȳdan.
 
-**Source typography.** The continuous reading joins source line and page breaks, removes purely typographic word breaks, and represents original note cues through the attachment table. No word has been added to complete its sense. Original quantities, e/ę, ð and source variants such as ciricean, hwæthwugu and Gang are retained. Dictionary separators in joined learner headwords, including the compound nouns and adjectives, do not change their letters or vowel quantities. Wright’s thorn is represented by Cook-style eth in the derived kinship paradigms. These are declared presentation choices, not silent changes to the source reading.
+**Source typography.** Printed line breaks are joined and the note cues recorded separately. Cook prints ōð, ōð-ðæt and unāsęcgendre on p. 152 and hǣl in note 6 on p. 153. The hint in VII.23.8 joins wyrt- and ruma across lines (Exercises, p. 12). Sweet, The Student’s Dictionary (1897), p. 215, records both spellings of the noun. Wright’s thorn appears as ð in the kinship tables.
 
-**C03: Cook 23.7.** The original prompt’s reference “forceorfan, 134” is retained. Section 134 of the selected First Book does not supply the forceorfan paradigm required here. Use the complete indicative table and the printed principal-part support in this unit; the original reference is not a prerequisite. No cause is assigned to the discrepancy.
+**C03. Cook 23.7.** Cook gives “forceorfan, 134.” Section 134 treats munan. For forceorfan see §7 above and compare Cook §104 on strong verbs of Class III.
 
 **Exercise controls and variants.** Cook’s directions choose targets within the language. The long sē and genitive plural ðǣra are supplied where needed; ordinary se and ðāra remain the familiar forms. The English “in white raiment” is rendered through the taught mid-with-dative clothing construction. Static dative interpretations of “before” or “in his hand” can be defensible even where a task selects a different construction. Such alternatives must be judged separately from compliance with the selected target.

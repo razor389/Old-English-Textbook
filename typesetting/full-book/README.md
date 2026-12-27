@@ -9,7 +9,7 @@ The learner volume has twelve Roman-numbered front-matter pages, 942 Arabic-numb
 
 The index has **450 entries under 112 substantive headings**, 75 see headings and 32 see-also groups. Its **501 printed page references** derive from 369 actual explanation/paradigm targets. Contents links, nested PDF bookmarks and continuous page labels are verified. The learner volume contains no answer keys.
 
-The [manifest](../../book/contents.json) and [current inventory](../../book/proposals/reports-components.json) bind 41 components and 123 source identities. The [preservation record](../../book/preservation.json) gives the 19 changes from checkpoint `5015acc` for Unit 12, its key, registers and both dictionaries. The earlier [opening integration](../../docs/revisions/opening/book-integration.json) identifies the preceding changes. Each fragment preserves the accepted component body and adds reversible navigation and local setup.
+The [manifest](../../book/contents.json) and [current inventory](../../book/proposals/word-order-components.json) bind 41 components and 123 source identities. The [preservation record](../../book/preservation.json) gives the 20 changes from checkpoint `4b452c2` for Unit 13, its key, registers and both dictionaries. The earlier [opening integration](../../docs/revisions/opening/book-integration.json) identifies the preceding changes. Each fragment preserves the accepted component body and adds reversible navigation and local setup.
 
 ## Reproduction
 
@@ -33,8 +33,8 @@ The checker compares all **1,415 component pages** in complete text, verifies ev
 
 ## Current acceptance
 
-The [Unit 12 export receipt](reports-2026-12-export-review.json) identifies both PDFs and records [text parity](text-parity.json), [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [checks](checks.json) and [pixel comparison](raster-comparison.json). All 1,415 component pages match their standalone editions. Of the 1,459 full page images, 1,374 match the [previous edition](clauses-2026-12-export-review.json).
+The [Unit 13 export receipt](word-order-2026-12-export-review.json) identifies both PDFs and records [text parity](text-parity.json), [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [checks](checks.json) and [pixel comparison](raster-comparison.json). All 1,415 component pages match their standalone editions. Of the 1,459 full page images, 1,367 match the [previous edition](reports-2026-12-export-review.json).
 
-The [page review](../../docs/revisions/reports-2026-12/volume-review.md) covers all 76 pages of Unit 12 and the two revised dictionary pages. The [navigation review](../../docs/revisions/reports-2026-12/navigation-review.md) covers the contents and all 17 index pages. The [sheet review](../../docs/revisions/reports-2026-12/sheets-review.md) covers the 11 changed contact sheets and 7 changed navigation images. All 62 folio sheets match the [previous proofs](clauses-2026-12-proofs.json). See the [new proof manifest](reports-2026-12-proofs.json).
+The [page review](../../docs/revisions/word-order-2026-12/volume-review.md) covers all 81 pages of Unit 13 and the seven revised dictionary pages. The [navigation review](../../docs/revisions/word-order-2026-12/navigation-review.md) covers the contents and all 17 index pages. The [sheet review](../../docs/revisions/word-order-2026-12/sheets-review.md) covers the 15 changed contact sheets and 4 changed navigation images. All 62 folio sheets match the [previous proofs](reports-2026-12-proofs.json). See the [new proof manifest](word-order-2026-12-proofs.json).
 
 After copying accepted PDFs, run `python -B -X utf8 scripts/check_full_book.py --retained` to verify both retained copies.

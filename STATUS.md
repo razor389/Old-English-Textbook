@@ -1,6 +1,12 @@
 # Status
 
-## Unit 12 · 26 December 2026
+## Unit 13 · 27 December 2026
+
+[Unit 13](docs/revisions/word-order-2026-12/README.md) occupies printed pp. 403–453 of the [Learner’s Book](typesetting/full-book/book.pdf#page=415) and pp. 293–322 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=297). In A05 students compare **hine** for a song with **hēo** for a woman. A12 asks why a verb can stand fourth in words and second in constituents. The [curriculum review](docs/revisions/word-order-2026-12/curriculum-review.md) compares the short exercises with Lambdin’s Gothic lessons.
+
+The [independent review](docs/revisions/word-order-2026-12/ch13-review.md) covers 90 tasks. All 76 paradigms and 52 Cook prompts remain. The [source check](docs/revisions/word-order-2026-12/source-review.md) identifies **wyrtruma** in VII.23.8, **ōð**, **ōð-ðæt** and **unāsęcgendre** on Cook p. 152, and the active **underðīedde** on p. 153. The [dictionaries](docs/revisions/word-order-2026-12/glossary-review.md) and [lookups](docs/revisions/word-order-2026-12/glossary-check.json) cover 5,592 spellings and 1,417 tasks. The [preservation record](book/preservation.json) lists 20 changes since **4b452c2**. Both volumes and 501 index references passed the [export review](typesetting/full-book/word-order-2026-12-export-review.json).
+
+## Unit 12 at 4b452c2 · 26 December 2026
 
 The [revised Unit 12](docs/revisions/reports-2026-12/README.md) occupies printed pp. 357–402 of the [Learner’s Book](typesetting/full-book/book.pdf#page=369) and pp. 263–292 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=267). In A9 the men become one man. Students explain what the change from **hæfden** to **hæfde** conceals. S4 asks who benefits from the request for help and who receives the promise. See [Fulk’s parallel and the source evidence](docs/revisions/reports-2026-12/source-review.md).
 

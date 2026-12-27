@@ -114,7 +114,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-7e9e5ac30f22 -->
 
-**add** — **tōgēiecan** (v.).  **underðēodan** (v.). add; subjoin. Supplied passive/participial addition to speech.
+**add** — **tōgēiecan** (v.). **underðīedan** (v.). add, subjoin. Underðīedde means “he added.”
 
 <!-- entry: EN-b7a2d0f9ccf0 -->
 
@@ -6048,7 +6048,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-4813494d137e -->
 
-**root** — **wyrttruma** (n.).
+**root** — **wyrtruma** (n.).
 
 <!-- entry: EN-2cdc5e01816c -->
 
@@ -6822,7 +6822,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-b315e2559732 -->
 
-**subjoin** — **underðēodan** (v.). add; subjoin. Supplied passive/participial addition to speech.
+**subjoin** — **underðīedan** (v.). add, subjoin. Underðīedde means “he added.”
 
 <!-- entry: EN-293f1d2ee206 -->
 
@@ -7630,7 +7630,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-2e3200de84b9 -->
 
-**until** — **oð-ðæt** (conj.). Oð-ðæt introduces until; an anticipated endpoint takes the taught subjunctive construction. **oð** (prep.). up to; until. With accusative.
+**until** — **oð-ðæt** (conj.). Also ōð-ðæt. Oð-ðæt introduces until; an anticipated endpoint takes the taught subjunctive construction. **ōð** (prep.). up to; until. With accusative.
 
 <!-- entry: EN-dd6934703813 -->
 
@@ -7646,7 +7646,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-9c8dade5f4eb -->
 
-**up to** — **oð** (prep.). up to; until. With accusative. **ōð** (prep.). as far as; up to.
+**up to** — **ōð** (prep.). as far as, until. With accusative.
 
 <!-- entry: EN-79adb2a2fce5 -->
 

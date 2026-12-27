@@ -4408,11 +4408,11 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-oth -->
 
-**ōð** (prep.). as far as; up to.
+**ōð** (prep.). as far as; up to. Of distance.
 
 <!-- entry: OE-oth-preposition -->
 
-**oð** (prep.). up to; until. With accusative.
+**ōð** (prep.). up to; until. With accusative. Of place or time.
 
 <!-- entry: OE-other -->
 
@@ -4420,7 +4420,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-oth-thaet -->
 
-**oð-ðæt** (conj.). until.
+**oð-ðæt** (conj.). until. Also ōð-ðæt.
 
 <!-- entry: OE-othothe -->
 
@@ -5826,13 +5826,13 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 **underfōn** (v.); past ptcp. underfangen. receive; take charge of.
 
-<!-- entry: OE-undertheodan -->
-
-**underðēodan** (v.). add; subjoin. Supplied passive/participial addition to speech.
-
 <!-- entry: OE-undertheodnes -->
 
 **underðēodnes** (n. f.). subjection; submission.
+
+<!-- entry: OE-undertheodan -->
+
+**underðīedan** (v.). add, subjoin. Underðīedde means “he added.”
 
 <!-- entry: XREF-843b352398d1 -->
 
@@ -6398,7 +6398,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-wyrttruma -->
 
-**wyrttruma** (n. m.); gen. sg. wyrttruman; nom. pl. wyrttruman. root.
+**wyrtruma** (n. m.); gen. sg. wyrtruman; nom. pl. wyrtruman. root.
 
 ### Y
 

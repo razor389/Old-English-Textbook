@@ -79,6 +79,14 @@ def cook_sources():
             or correction["after"] != original.replace("people whose", "people, whose")):
         raise ValueError(f"{tid}: check the transcript against both printed pages")
     sources[tid] = [correction["after"]]
+    # Cook 12 / PDF 20 joins wyrt- at line end to ruma.
+    tid = "EX-VII-23-08"
+    original, = sources[tid]
+    changes = data("docs/revisions/word-order-2026-12/source-amendments.json")["changes"]
+    correction, = (row for row in changes if row["id"] == tid)
+    if (correction["before"], correction["after"]) != ("wyrttruma", "wyrtruma") or original.count("wyrttruma") != 1:
+        raise ValueError(f"{tid}: check the divided word in the scan")
+    sources[tid] = [original.replace(correction["before"], correction["after"])]
     return sources
 
 
