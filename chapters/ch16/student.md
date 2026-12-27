@@ -1,18 +1,114 @@
 # Unit 16. Extended narrative and speech
 
-A longer narrative combines events, perceptions, reports and quoted speech. The form of each clause establishes its own participants; context connects those participants across the passage. A change of speaker can change the reference of I, you, here and now without changing the people or events described.
+Who speaks? To whom? In a story the same man may be called **ic**, **ðū** and **hē** within a few lines.
 
-The vocabulary and complete systems below prepare the original exercises and Cook’s complete joint Group XII, XIII, Exercises 32–36. The final reading follows Apollonius through a game at the public baths and the invitation that results from it. The four translated examples and the lettered exercises are new material.
+In the reading Apollonius joins the king in a game of ball. Follow first the ball and then the two players.
 
-**Scope.** Learn the productive forms for the meanings and constructions stated. A **reference** form may be consulted; it does not require unaided recall. **Recognition** forms are identified where they occur. **Supplied help** remains available during the corresponding task. In verb tables, 1, 2 and 3 denote person; singular you and plural you remain distinct. Preserve vowel length and the distinction between e and ę.
+Consult the **reference** forms as needed. Learn **recognition** forms for reading. Use the **supplied** words freely. In the verb tables 1, 2 and 3 indicate person. Distinguish long vowels from short and e from ę.
 
 <!-- teaching: NEW-U16-PRIOR-RECALL -->
 
-The previously learned case functions, strong and weak adjective choice, personal and dual pronouns, direct quotation, finite content clauses, perception with an infinitive, relative clauses, passives and perfect constructions remain in use. A familiar form does not make every meaning or complement of its verb familiar. The new extensions are stated explicitly below.
+Begin with the following sentences. They contain only familiar forms.
+
+## Speakers and subjects
+
+Suppose that a man reports elsewhere what the father said here. Compare the quotation with the report.
+
+<!-- teaching: NEW-U16-EXAMPLE-01 -->
+
+<!-- example: NEW-U16-EXAMPLE-01 -->
+
+Se fæder sægde: ‘Ic eom hēr.’ Se fæder sægde ðæt hē ðǣr wǣre.
+
+The father said, “I am here.” The father said that he was there.
+
+The father’s **ic** becomes **hē** in the report. The change of place accounts for **ðǣr**. The verb of the reported statement is subjunctive.
+
+<!-- teaching: NEW-U16-EXAMPLE-02 -->
+
+<!-- example: NEW-U16-EXAMPLE-02 -->
+
+Hē geseah ðone mann cuman. Hē wiste ðæt se mann cōme.
+
+He saw the man come. He knew that the man came.
+
+Who came? With **geseah** the person seen is accusative and **cuman** is an infinitive. The clause with **ðæt** has a subject of its own in the nominative.
+
+**A01**
+
+<!-- item: NEW-U16-A01 -->
+
+The son is the king’s. Who went? Give both readings. Then write the second sentence twice, replacing only hē with a noun phrase that settles the question.
+
+(1) Se cyning geseah his sunu. Hē ēode.
+
+<!-- output: NEW-U16-A01-O001 -->
+
+(1) First reading: ____________________
+
+<!-- output: NEW-U16-A01-O002 -->
+
+(2) Second reading: ____________________
+
+<!-- output: NEW-U16-A01-O003 -->
+
+(3) First explicit version: ____________________
+
+<!-- output: NEW-U16-A01-O004 -->
+
+(4) Second explicit version: ____________________
+
+**A02**
+
+<!-- item: NEW-U16-A02 -->
+
+Translate. In each sentence identify the person who went and account for his case. Compare the two verbs of going. Which is finite? Does its spelling settle the mood?
+
+(1) Se cyning geseah ðone sunu gān.
+
+(2) Se cyning wiste ðæt se sunu ēode.
+
+<!-- output: NEW-U16-A02-O001 -->
+
+(1) Sentence 1 translation: ____________________
+
+<!-- output: NEW-U16-A02-O002 -->
+
+(2) Sentence 2 translation: ____________________
+
+<!-- output: NEW-U16-A02-O003 -->
+
+(3) Sentence 1 actor: ____________________
+
+<!-- output: NEW-U16-A02-O004 -->
+
+(4) Sentence 2 actor: ____________________
+
+<!-- output: NEW-U16-A02-O005 -->
+
+(5) Verb-form comparison: ____________________
+
+**C01**
+
+<!-- item: NEW-U16-C01 -->
+
+Translate, using sęcgan and sęllan. The king said to his son, “Give me the book.” The son gave him the book. To whom do “me” and “him” refer?
+
+<!-- output: NEW-U16-C01-O001 -->
+
+(1) Speech and command: ____________________
+
+<!-- output: NEW-U16-C01-O002 -->
+
+(2) Executed action: ____________________
+
+<!-- output: NEW-U16-C01-O003 -->
+
+(3) Recipient reference: ____________________
 
 ## 1. Nouns, adjectives and both
 
-Use the nominative for a subject and the accusative for a direct object when the verb takes one. An adnominal genitive expresses possession or another noun-dependent relation. A recipient or a preposition takes its own licensed case. These ordinary uses apply to the nouns below; a special government pattern must be learned separately. Identical endings do not remove the distinction between grammatical positions.[^nominal]
+The subject is nominative. The direct object is usually accusative, the possessor genitive and the recipient dative. Learn with each verb and preposition the case it takes.[^nominal]
 
 ### Strong masculine nouns
 
@@ -515,7 +611,7 @@ Learn the alternating stems together: nearu in the strong nominative singular, n
 
 <!-- teaching: NEW-U16-VOC-BEGEN -->
 
-**bēgen** — both. Its case and gender follow the noun or pronoun to which it refers. It has a plural declension, although it denotes two: it is not a dual inflection. It can accompany a noun or stand in apposition to a pronoun; **unc bǣm** means “to us both” and **inc bǣm**, “to you both”. The dative **bām** is also valid; neuter **bū** is an alternative to **bā**. The table selects one spelling for each position.
+**Bēgen** “both” agrees in gender and case with its noun. It is always plural, even in apposition to a dual pronoun. Compare **unc bǣm** “to us both” and **inc bǣm** “to you both”. Beside dative **bǣm** and neuter **bā** one also finds **bām** and **bū** respectively.
 
 <!-- teaching: NEW-U16-NOM-BEGEN -->
 
@@ -532,11 +628,71 @@ Learn the alternating stems together: nearu in the strong nominative singular, n
 
 **dōm** — judgment; a judgment made in judging. Use the previously learned singular forms, including accusative **dōm**. This ordinary judgment sense is additional to the earlier religious and fate-related uses; no new abstract plural is required.
 
+<!-- teaching: NEW-U16-DIRECTION-HEADWORDS -->
+
+Use the forms in the tables for the following exercises. The headwords are given for reference. Explain changes of form in English.
+
+**F05**
+
+<!-- item: NEW-U16-F05 -->
+
+Give the strong forms of nearu. In (5)–(7) translate only the words in quotation marks. Use bēgen and sunu without an article. Answer (8) and (9), then translate (10) and (11).
+
+(1) nearu
+
+(2) bēgen
+
+(3) sunu
+
+<!-- output: NEW-U16-F05-O001 -->
+
+(1) nearu: masculine nominative singular: ____________________
+
+<!-- output: NEW-U16-F05-O002 -->
+
+(2) nearu: masculine accusative singular: ____________________
+
+<!-- output: NEW-U16-F05-O003 -->
+
+(3) nearu: masculine genitive singular: ____________________
+
+<!-- output: NEW-U16-F05-O004 -->
+
+(4) nearu: masculine dative plural: ____________________
+
+<!-- output: NEW-U16-F05-O005 -->
+
+(5) I saw “both sons”.
+
+<!-- output: NEW-U16-F05-O006 -->
+
+(6) It was the book “of both sons”.
+
+<!-- output: NEW-U16-F05-O007 -->
+
+(7) I gave the book “to both sons”.
+
+<!-- output: NEW-U16-F05-O008 -->
+
+(8) Explain the nearu stem alternation shown by your answers: ____________________
+
+<!-- output: NEW-U16-F05-O009 -->
+
+(9) Explain the grammatical number of both in the phrases: ____________________
+
+<!-- output: NEW-U16-F05-O010 -->
+
+(10) The way is narrow.
+
+<!-- output: NEW-U16-F05-O011 -->
+
+(11) I saw a narrow way.
+
 ## 2. Verbal systems and their basic uses
 
 <!-- teaching: NEW-U16-GRAMMAR -->
 
-Each indicative table gives all six person-and-number positions in the present and preterite. The basic uses beside it state the objects and complements licensed here. A present can refer to a future event when the context supplies that viewpoint; English will does not by itself require willan. Commands, subjunctives and nonfinite forms are treated separately.[^verbs]
+The tables give the present and preterite indicative. A present may refer to the future when the time is clear from the context.[^verbs]
 
 <!-- teaching: NEW-U16-PRINCIPAL-PARTS -->
 
@@ -739,7 +895,7 @@ Strong III. The selected stems are iern-, arn, urn- and urnen. Retain the positi
 
 **ðwēan** — wash, with an accusative thing or body part. A possessor or recipient may retain the case independently required by the clause.
 
-Contracted strong VI, like slēan. The contracted present alternates ēa and ie. The selected preterite singular has h, while the second singular and plural have g; the past participle is ðwegen.
+Contracted strong VI, like slēan. The present alternates ēa and ie. In the preterite the first and third singular have h, the second singular and plural g. The past participle is ðwegen.
 
 <!-- teaching: NEW-U16-PAR-THWEAN-IND -->
 
@@ -805,9 +961,103 @@ Weak I. Continue the selected ālīesan, ālīesde, ālīesed system. In the sec
 | 3 sg. | ālīest | ālīesde |
 | 1–3 pl. | ālīesað | ālīesdon |
 
+**F01**
+
+<!-- item: NEW-U16-F01 -->
+
+Give the forms indicated. Account for the changes of stem in each set. Then translate (17) and (18).
+
+(1) āceorfan
+
+(2) forlēosan
+
+(3) ðwēan
+
+(4) iernan
+
+**Selected meanings for reference**
+
+| Form | Meaning | Role |
+| --- | --- | --- |
+| āceorfan | cut off | given dictionary form |
+| forlēosan | lose | given dictionary form |
+| ðwēan | wash | given dictionary form |
+
+<!-- output: NEW-U16-F01-O001 -->
+
+(1) āceorfan: present indicative, you singular: ____________________
+
+<!-- output: NEW-U16-F01-O002 -->
+
+(2) āceorfan: preterite indicative, you singular: ____________________
+
+<!-- output: NEW-U16-F01-O003 -->
+
+(3) āceorfan: preterite indicative, they: ____________________
+
+<!-- output: NEW-U16-F01-O004 -->
+
+(4) āceorfan: explain the stem relations: ____________________
+
+<!-- output: NEW-U16-F01-O005 -->
+
+(5) forlēosan: present indicative, he: ____________________
+
+<!-- output: NEW-U16-F01-O006 -->
+
+(6) forlēosan: preterite indicative, you singular: ____________________
+
+<!-- output: NEW-U16-F01-O007 -->
+
+(7) forlēosan: preterite indicative, they: ____________________
+
+<!-- output: NEW-U16-F01-O008 -->
+
+(8) forlēosan: explain the stem relations: ____________________
+
+<!-- output: NEW-U16-F01-O009 -->
+
+(9) ðwēan: present indicative, he: ____________________
+
+<!-- output: NEW-U16-F01-O010 -->
+
+(10) ðwēan: preterite indicative, you singular: ____________________
+
+<!-- output: NEW-U16-F01-O011 -->
+
+(11) ðwēan: preterite indicative, they: ____________________
+
+<!-- output: NEW-U16-F01-O012 -->
+
+(12) ðwēan: explain the stem relations: ____________________
+
+<!-- output: NEW-U16-F01-O013 -->
+
+(13) iernan: present indicative, he: ____________________
+
+<!-- output: NEW-U16-F01-O014 -->
+
+(14) iernan: preterite indicative, he: ____________________
+
+<!-- output: NEW-U16-F01-O015 -->
+
+(15) iernan: preterite indicative, they: ____________________
+
+<!-- output: NEW-U16-F01-O016 -->
+
+(16) iernan: explain the stem relations: ____________________
+
+<!-- output: NEW-U16-F01-O017 -->
+
+(17) The son ran.
+
+<!-- output: NEW-U16-F01-O018 -->
+
+(18) Both sons ran.
+
 ### Commands
 
-The first form addresses one person; the second addresses more than one. Use ne before a negative command. The bare-stem commands preserve their own stem changes; weak-II blissian instead has singular blissa, and smierwan has singular smiere. These are commands, not present indicative forms inferred from a matching spelling.
+Use the first command in addressing one person, the second in addressing several. To forbid an action prefix the separate word **ne**. Observe especially the singulars **blissa** and **smiere**.
 
 <!-- teaching: NEW-U16-PAR-ACEORFAN-IMP -->
 
@@ -891,9 +1141,105 @@ The first form addresses one person; the second addresses more than one. Use ne 
 
 **Immediately before gē**, use the shortened plural command **dēme gē**. Without that following pronoun the ordinary plural remains **dēmað**. This positional exception is required in the first clause of Cook 36.1; it does not replace the ordinary pair or introduce a new general command table.[^commands]
 
+**F03**
+
+<!-- item: NEW-U16-F03 -->
+
+Address one person, then several. Translate the last two commands with ārīsan and ęfthweorfan.
+
+(1) āceorfan
+
+(2) blissian
+
+(3) smierwan
+
+(4) ārīsan
+
+(5) forlǣtan
+
+(6) geswīcan
+
+(7) ęfthweorfan
+
+**Selected meanings for reference**
+
+| Form | Meaning | Role |
+| --- | --- | --- |
+| āceorfan | cut off | given dictionary form |
+| blissian | rejoice | given dictionary form |
+| smierwan | anoint | given dictionary form |
+| ārīsan | arise | given dictionary form |
+| forlǣtan | abandon; forsake | given dictionary form |
+| geswīcan | cease | given dictionary form |
+| ęfthweorfan | return; turn back | given dictionary form |
+
+<!-- output: NEW-U16-F03-O001 -->
+
+(1) āceorfan: one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O002 -->
+
+(2) āceorfan: more than one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O003 -->
+
+(3) blissian: one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O004 -->
+
+(4) blissian: more than one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O005 -->
+
+(5) smierwan: one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O006 -->
+
+(6) smierwan: more than one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O007 -->
+
+(7) ārīsan: one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O008 -->
+
+(8) ārīsan: more than one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O009 -->
+
+(9) forlǣtan: one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O010 -->
+
+(10) forlǣtan: more than one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O011 -->
+
+(11) geswīcan: one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O012 -->
+
+(12) geswīcan: more than one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O013 -->
+
+(13) ęfthweorfan: one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O014 -->
+
+(14) ęfthweorfan: more than one addressee: ____________________
+
+<!-- output: NEW-U16-F03-O015 -->
+
+(15) Tell one son, “Get up and do not return.”
+
+<!-- output: NEW-U16-F03-O016 -->
+
+(16) Give the same orders to both sons.
+
 ### Present subjunctives: expectation and an unspecified provider
 
-Findan “find” and fēdan “feed” retain their previously learned indicative systems. The complete present subjunctive has -e in every singular person and -en in every plural person. The six positions remain distinct even when the forms coincide.
+The present subjunctive ends in **-e** throughout the singular and **-en** throughout the plural. Compare the indicatives of findan and fēdan.
 
 <!-- teaching: NEW-U16-PAR-FINDAN-PRES-SUBJ -->
 
@@ -923,7 +1269,7 @@ Keep the previously selected preterites of findan distinct: first singular **fan
 
 ### Participles and infinitives
 
-The following pairs give the productive participial bases. These present participles add -ende to the present stem and describe ongoing action. Learn each past-participle stem and prefix as shown. The past participle can enter the previously learned passive or perfect constructions; in a passive, the affected participant is the subject. These bases do not themselves supply every possible adjective inflection.
+The present participle in **-ende** denotes an action in progress. Learn the stem and prefix of each past participle for the passive and the perfect. In the passive the person or thing affected is the subject.
 
 Forlēosan retains the r-stem in its past participle. In the strong neuter accusative singular, **forloren** can modify a lost thing; this exact attributive position is also learned here.
 
@@ -995,41 +1341,148 @@ The plain infinitive and the inflected infinitive after tō are separate forms. 
 | infinitive | sęndan |
 | infinitive, dat | sęndanne |
 
-## 3. Clause structure, government and viewpoint
+**F02**
 
-### Reference and finite content
+<!-- item: NEW-U16-F02 -->
 
-A pronoun does not automatically refer to the nearest noun. Establish the speaker, addressee and continuing participant from the whole passage. A pronoun’s ending can establish its role without uniquely establishing its referent. When a new composition requires an unambiguous reference, an explicit noun phrase can resolve it.
+Give the forms indicated. Explain the two contrasts. Translate (12) and (13) with plegian.
 
-<!-- teaching: NEW-U16-EXAMPLE-01 -->
+(1) smierwan
 
-<!-- example: NEW-U16-EXAMPLE-01 -->
+(2) bewęndan
 
-Se fæder sægde: ‘Ic eom hēr.’ Se fæder sægde ðæt hē ðǣr wǣre.
+(3) plegian
 
-The father said, 'I am here.' The father said that he was there.
+(4) behēafdian
 
-The quotation uses the father’s I and here. The report uses third-person hē and, under the stated change of reporting place, ðǣr. The subjunctive wǣre belongs to reported content; it does not mean that every English past verb must be replaced by an Old English subjunctive.
+(5) gefyllan
 
-<!-- teaching: NEW-U16-EXAMPLE-02 -->
+(6) forgiefan
 
-<!-- example: NEW-U16-EXAMPLE-02 -->
+**Selected meanings for reference**
 
-Hē geseah ðone mann cuman. Hē wiste ðæt se mann cōme.
+| Form | Meaning | Role |
+| --- | --- | --- |
+| smierwan | anoint | given dictionary form |
+| bewęndan | turn | given dictionary form |
+| plegian | play | given dictionary form |
+| behēafdian | behead | given dictionary form |
+| forgiefan | forgive | given dictionary form |
 
-He saw the man come. He knew that the man came.
+<!-- output: NEW-U16-F02-O001 -->
 
-With perception and a plain infinitive, the actor of the perceived action is accusative. A finite ðæt-clause has its own nominative subject and finite verb. Some finite spellings can represent more than one mood; identify only what the ending and context together warrant.
+(1) smierwan: present indicative, I: ____________________
 
-An earlier speech event does not make every situation in its content earlier still. A reported state can be simultaneous with the saying; habban with a past participle can mark an already completed event; willan with an infinitive can express an intention whose action is still ahead. Interpret the whole verb group and the stated context. Directly quoted now or today retains the quoted speaker’s viewpoint.
+<!-- output: NEW-U16-F02-O002 -->
 
-### Knowing, action comparison and causation
+(2) smierwan: present indicative, you singular: ____________________
+
+<!-- output: NEW-U16-F02-O003 -->
+
+(3) smierwan: preterite indicative, she: ____________________
+
+<!-- output: NEW-U16-F02-O004 -->
+
+(4) bewęndan: present indicative, I: ____________________
+
+<!-- output: NEW-U16-F02-O005 -->
+
+(5) bewęndan: preterite indicative, he: ____________________
+
+<!-- output: NEW-U16-F02-O006 -->
+
+(6) plegian: preterite indicative, they: ____________________
+
+<!-- output: NEW-U16-F02-O007 -->
+
+(7) behēafdian: preterite indicative, they: ____________________
+
+<!-- output: NEW-U16-F02-O008 -->
+
+(8) gefyllan: uninflected past participle: ____________________
+
+<!-- output: NEW-U16-F02-O009 -->
+
+(9) forgiefan: uninflected past participle: ____________________
+
+<!-- output: NEW-U16-F02-O010 -->
+
+(10) Explain the smierwan stem distribution shown by your answers: ____________________
+
+<!-- output: NEW-U16-F02-O011 -->
+
+(11) Explain what the two bewęndan answers establish about identifying tense from spelling alone: ____________________
+
+<!-- output: NEW-U16-F02-O012 -->
+
+(12) I play well.
+
+<!-- output: NEW-U16-F02-O013 -->
+
+(13) I played better.
+
+**F04**
+
+<!-- item: NEW-U16-F04 -->
+
+Give the four subjunctives and the two infinitives. Translate (7) and (8).
+
+(1) findan
+
+(2) fēdan
+
+(3) iernan
+
+**Selected meanings for reference**
+
+| Form | Meaning | Role |
+| --- | --- | --- |
+| findan | find | given dictionary form |
+| fēdan | feed; nourish | given dictionary form |
+
+<!-- output: NEW-U16-F04-O001 -->
+
+(1) findan: present subjunctive, third singular: ____________________
+
+<!-- output: NEW-U16-F04-O002 -->
+
+(2) findan: present subjunctive, third plural: ____________________
+
+<!-- output: NEW-U16-F04-O003 -->
+
+(3) fēdan: present subjunctive, third singular: ____________________
+
+<!-- output: NEW-U16-F04-O004 -->
+
+(4) fēdan: present subjunctive, third plural: ____________________
+
+<!-- output: NEW-U16-F04-O005 -->
+
+(5) iernan: plain infinitive: ____________________
+
+<!-- output: NEW-U16-F04-O006 -->
+
+(6) iernan: inflected infinitive after tō (give the infinitive only): ____________________
+
+<!-- output: NEW-U16-F04-O007 -->
+
+(7) They find the book.
+
+<!-- output: NEW-U16-F04-O008 -->
+
+(8) Perhaps they will find the book. Use wēn is.
+
+## 3. Time and construction
+
+Return to the father’s words. He was there at the time of speaking. To report an earlier act we can use **habban** with a past participle. To report an intention we can use **willan** with an infinitive. In direct speech “now” and “today” refer to the speaker’s own time.
+
+### Knowing and comparing
 
 <!-- teaching: u16-cunnan-person -->
 
 <!-- teaching: u16-witan-person -->
 
-**Cunnan** can mean “know; be acquainted with” a person and take that person in the accusative. Its earlier use with a plain infinitive expresses knowing how to do something. **Witan** can introduce factual content or a question, but can also take a personal accusative object. Thus the contrast is useful without making persons and facts an exclusive division between the two verbs.[^knowing]
+With an accusative of the person **cunnan** means “be acquainted with”. With an infinitive it means “know how”. **Witan** often introduces a statement or a question. It too can take a personal object.[^knowing]
 
 <!-- teaching: NEW-U16-EXAMPLE-03 -->
 
@@ -1043,7 +1496,7 @@ You know the king; you know how to sing.
 
 <!-- teaching: u16-don-finite-result -->
 
-**Dōn** can repeat an action already expressed. In an action comparison, **bęt** “better” modifies the action and **ðonne** introduces the comparison clause. Dōn then carries the tense, person and number of its own subject. It is not an auxiliary inserted to imitate modern English questions or negatives.
+Use **dōn** to stand for a verb just used. In a comparison **bęt** “better” qualifies the action and **ðonne** introduces the second clause. Give dōn the person, number and tense required in its own clause.
 
 <!-- teaching: NEW-U16-EXAMPLE-04 -->
 
@@ -1053,13 +1506,13 @@ Hē plegode wel, and hīe dydon swā.
 
 He played well, and they did so.
 
-A separate causative pattern is **dōn + ðæt + finite clause**, “cause that; make it be that”. The subject inside that clause remains nominative. With dual **git**, use a plural finite verb, such as **bēoð**; a noun describing both participants is plural. Do not turn the dual subject into an accusative object of dōn in this pattern.
+With a **ðæt** clause **dōn** may mean “cause”. The subject of the clause is nominative. With **git** “you two” the verb is plural, e.g. **bēoð**, and a noun referring to both persons is plural.
 
 ### Government and lexical meaning
 
-A case after a verb belongs to that verb’s construction. It is not determined by the nearest English preposition.
+With **biddan** the person asked is accusative and the thing requested genitive. Compare **hwone** “whom?” with **hwæs** “what … for?” Either may occur without the other.
 
-**Biddan** takes the requested thing in the genitive; the person asked can simultaneously be accusative. Interrogative **hwæs** asks for that requested thing. **Gīeman** “take care of” and **geswīcan** “cease from” retain their learned genitive government. **Wēnan** “expect” now also takes a genitive thing expected, including a genitive negative or a coordinated exception. Its earlier finite content-clause use does not replace this pattern.
+The genitive also follows **gīeman** “care for, rule over” and **geswīcan** “cease from”. **Wēnan** “expect” takes a genitive of the thing expected, even in a negative expression with an exception. It may also take a clause.
 
 <!-- teaching: u16-halsian-oath -->
 
@@ -1069,7 +1522,7 @@ A case after a verb belongs to that verb’s construction. It is not determined 
 
 <!-- teaching: u16-weorthan-arise -->
 
-**Healdan** now includes “keep; observe” a saying, with accusative sprǣc. **Weorðan** can mean “arise; come about” with an event as its subject. If a calm comes about and no participle is present, this is an intransitive lexical use, not the passive auxiliary.
+**Healdan** “keep, observe” takes a saying as its object. Compare nominative **sprǣc** with accusative **sprǣce**. In “a calm arose” **weorðan** means “arise, come about”. Here it stands alone. With a past participle it can form a passive.
 
 With **bewęndan**, the dative reflexive can identify the person who turns toward someone. With **gān**, the genitive route pattern **ðæs weges ðe …** means “by the way by which …”. Neither construction should be generalized to every motion verb. In Cook 36.10, **āsęndan** has no expressed patient: understand “sent someone”, followed by the coordinated action.
 
@@ -1127,410 +1580,15 @@ With **blissian**, **ofer + accusative** names the object of rejoicing. **Swīð
 | ðurh | through; by way of a person | Accusative for the mediating person. Oath use is separately identified; source-local means or evidence receives help. |
 | for-ðon | therefore; for that reason | Adverbial consequence here. Do not expand it into a because-clause merely from the related longer expression. |
 
-The following exercises reuse the previously learned masculine **sǣ**. Preserve the appropriate masculine article or demonstrative with it. **Bōc** retains its learned feminine plural **bēc**. Source variants in the reading are supplied locally and do not replace the forms learned for new composition.
+Remember that **sǣ** is masculine here. The nominative and accusative plural of **bōc** are **bēc**.
 
-## 4. Form and clause practice
-
-<!-- teaching: NEW-U16-DIRECTION-HEADWORDS -->
-
-The dictionary forms printed with the form exercises are given references. Produce the requested inflections from the learned systems. If a requested position has the same form as its given headword, identify that position; it is not a test of recalling an unseen word. Explain the requested contrasts in English.
-
-**F01**
-
-<!-- item: NEW-U16-F01 -->
-
-Give the selected forms requested below. For each verb, explain the stem changes linking your three answers. Retain the prefixes and the selected spelling.
-
-(1) āceorfan
-
-(2) forlēosan
-
-(3) ðwēan
-
-(4) iernan
-
-**Supplied words.** These forms and meanings remain available for this task.
-
-| Form | Meaning | Role |
-| --- | --- | --- |
-| āceorfan | cut off | given dictionary form |
-| forlēosan | lose | given dictionary form |
-| ðwēan | wash | given dictionary form |
-
-<!-- output: NEW-U16-F01-O001 -->
-
-(1) āceorfan: present indicative, you singular: ____________________
-
-<!-- output: NEW-U16-F01-O002 -->
-
-(2) āceorfan: preterite indicative, you singular: ____________________
-
-<!-- output: NEW-U16-F01-O003 -->
-
-(3) āceorfan: preterite indicative, they: ____________________
-
-<!-- output: NEW-U16-F01-O004 -->
-
-(4) āceorfan: explain the stem relations: ____________________
-
-<!-- output: NEW-U16-F01-O005 -->
-
-(5) forlēosan: present indicative, he: ____________________
-
-<!-- output: NEW-U16-F01-O006 -->
-
-(6) forlēosan: preterite indicative, you singular: ____________________
-
-<!-- output: NEW-U16-F01-O007 -->
-
-(7) forlēosan: preterite indicative, they: ____________________
-
-<!-- output: NEW-U16-F01-O008 -->
-
-(8) forlēosan: explain the stem relations: ____________________
-
-<!-- output: NEW-U16-F01-O009 -->
-
-(9) ðwēan: present indicative, he: ____________________
-
-<!-- output: NEW-U16-F01-O010 -->
-
-(10) ðwēan: preterite indicative, you singular: ____________________
-
-<!-- output: NEW-U16-F01-O011 -->
-
-(11) ðwēan: preterite indicative, they: ____________________
-
-<!-- output: NEW-U16-F01-O012 -->
-
-(12) ðwēan: explain the stem relations: ____________________
-
-<!-- output: NEW-U16-F01-O013 -->
-
-(13) iernan: present indicative, he: ____________________
-
-<!-- output: NEW-U16-F01-O014 -->
-
-(14) iernan: preterite indicative, he: ____________________
-
-<!-- output: NEW-U16-F01-O015 -->
-
-(15) iernan: preterite indicative, they: ____________________
-
-<!-- output: NEW-U16-F01-O016 -->
-
-(16) iernan: explain the stem relations: ____________________
-
-**F02**
-
-<!-- item: NEW-U16-F02 -->
-
-Give the selected forms requested below. Then explain the two stated contrasts. These are separate positions even when their spelling coincides.
-
-(1) smierwan
-
-(2) bewęndan
-
-(3) plegian
-
-(4) behēafdian
-
-(5) gefyllan
-
-(6) forgiefan
-
-**Supplied words.** These forms and meanings remain available for this task.
-
-| Form | Meaning | Role |
-| --- | --- | --- |
-| smierwan | anoint | given dictionary form |
-| bewęndan | turn | given dictionary form |
-| plegian | play | given dictionary form |
-| behēafdian | behead | given dictionary form |
-| forgiefan | forgive | given dictionary form |
-
-<!-- output: NEW-U16-F02-O001 -->
-
-(1) smierwan: present indicative, I: ____________________
-
-<!-- output: NEW-U16-F02-O002 -->
-
-(2) smierwan: present indicative, you singular: ____________________
-
-<!-- output: NEW-U16-F02-O003 -->
-
-(3) smierwan: preterite indicative, she: ____________________
-
-<!-- output: NEW-U16-F02-O004 -->
-
-(4) bewęndan: present indicative, I: ____________________
-
-<!-- output: NEW-U16-F02-O005 -->
-
-(5) bewęndan: preterite indicative, he: ____________________
-
-<!-- output: NEW-U16-F02-O006 -->
-
-(6) plegian: preterite indicative, they: ____________________
-
-<!-- output: NEW-U16-F02-O007 -->
-
-(7) behēafdian: preterite indicative, they: ____________________
-
-<!-- output: NEW-U16-F02-O008 -->
-
-(8) gefyllan: uninflected past participle: ____________________
-
-<!-- output: NEW-U16-F02-O009 -->
-
-(9) forgiefan: uninflected past participle: ____________________
-
-<!-- output: NEW-U16-F02-O010 -->
-
-(10) Explain the smierwan stem distribution shown by your answers: ____________________
-
-<!-- output: NEW-U16-F02-O011 -->
-
-(11) Explain what the two bewęndan answers establish about identifying tense from spelling alone: ____________________
-
-**F03**
-
-<!-- item: NEW-U16-F03 -->
-
-For each listed verb, give a command to one person and then to more than one. Use the selected command pair taught in this unit.
-
-(1) āceorfan
-
-(2) blissian
-
-(3) smierwan
-
-(4) ārīsan
-
-(5) forlǣtan
-
-(6) geswīcan
-
-(7) ęfthweorfan
-
-**Supplied words.** These forms and meanings remain available for this task.
-
-| Form | Meaning | Role |
-| --- | --- | --- |
-| āceorfan | cut off | given dictionary form |
-| blissian | rejoice | given dictionary form |
-| smierwan | anoint | given dictionary form |
-| ārīsan | arise | given dictionary form |
-| forlǣtan | abandon; forsake | given dictionary form |
-| geswīcan | cease | given dictionary form |
-| ęfthweorfan | return; turn back | given dictionary form |
-
-<!-- output: NEW-U16-F03-O001 -->
-
-(1) āceorfan: one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O002 -->
-
-(2) āceorfan: more than one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O003 -->
-
-(3) blissian: one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O004 -->
-
-(4) blissian: more than one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O005 -->
-
-(5) smierwan: one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O006 -->
-
-(6) smierwan: more than one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O007 -->
-
-(7) ārīsan: one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O008 -->
-
-(8) ārīsan: more than one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O009 -->
-
-(9) forlǣtan: one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O010 -->
-
-(10) forlǣtan: more than one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O011 -->
-
-(11) geswīcan: one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O012 -->
-
-(12) geswīcan: more than one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O013 -->
-
-(13) ęfthweorfan: one addressee: ____________________
-
-<!-- output: NEW-U16-F03-O014 -->
-
-(14) ęfthweorfan: more than one addressee: ____________________
-
-**F04**
-
-<!-- item: NEW-U16-F04 -->
-
-Give the requested present-subjunctive forms and the two infinitive forms. The labels specify the form, not an English tense-conversion rule.
-
-(1) findan
-
-(2) fēdan
-
-(3) iernan
-
-**Supplied words.** These forms and meanings remain available for this task.
-
-| Form | Meaning | Role |
-| --- | --- | --- |
-| findan | find | given dictionary form |
-| fēdan | feed; nourish | given dictionary form |
-
-<!-- output: NEW-U16-F04-O001 -->
-
-(1) findan: present subjunctive, third singular: ____________________
-
-<!-- output: NEW-U16-F04-O002 -->
-
-(2) findan: present subjunctive, third plural: ____________________
-
-<!-- output: NEW-U16-F04-O003 -->
-
-(3) fēdan: present subjunctive, third singular: ____________________
-
-<!-- output: NEW-U16-F04-O004 -->
-
-(4) fēdan: present subjunctive, third plural: ____________________
-
-<!-- output: NEW-U16-F04-O005 -->
-
-(5) iernan: plain infinitive: ____________________
-
-<!-- output: NEW-U16-F04-O006 -->
-
-(6) iernan: inflected infinitive after tō (give the infinitive only): ____________________
-
-**F05**
-
-<!-- item: NEW-U16-F05 -->
-
-Give the four requested strong forms of nearu. Then translate the three phrases using bēgen and sunu, without adding an article. Finally explain the stem alternation and the number of both.
-
-(1) nearu
-
-(2) bēgen
-
-(3) sunu
-
-<!-- output: NEW-U16-F05-O001 -->
-
-(1) nearu: masculine nominative singular: ____________________
-
-<!-- output: NEW-U16-F05-O002 -->
-
-(2) nearu: masculine accusative singular: ____________________
-
-<!-- output: NEW-U16-F05-O003 -->
-
-(3) nearu: masculine genitive singular: ____________________
-
-<!-- output: NEW-U16-F05-O004 -->
-
-(4) nearu: masculine dative plural: ____________________
-
-<!-- output: NEW-U16-F05-O005 -->
-
-(5) both sons, accusative: ____________________
-
-<!-- output: NEW-U16-F05-O006 -->
-
-(6) of both sons, genitive: ____________________
-
-<!-- output: NEW-U16-F05-O007 -->
-
-(7) to both sons, dative: ____________________
-
-<!-- output: NEW-U16-F05-O008 -->
-
-(8) Explain the nearu stem alternation shown by your answers: ____________________
-
-<!-- output: NEW-U16-F05-O009 -->
-
-(9) Explain the grammatical number of both in the phrases: ____________________
-
-**A01**
-
-<!-- item: NEW-U16-A01 -->
-
-Give the two defensible readings of the final hē. Then rewrite the second sentence twice, replacing only hē with an explicit noun phrase so that each reading is unambiguous. The first sentence identifies the king's son.
-
-(1) Se cyning geseah his sunu. Hē ēode.
-
-<!-- output: NEW-U16-A01-O001 -->
-
-(1) First reading: ____________________
-
-<!-- output: NEW-U16-A01-O002 -->
-
-(2) Second reading: ____________________
-
-<!-- output: NEW-U16-A01-O003 -->
-
-(3) First explicit version: ____________________
-
-<!-- output: NEW-U16-A01-O004 -->
-
-(4) Second explicit version: ____________________
-
-**A02**
-
-<!-- item: NEW-U16-A02 -->
-
-Translate both sentences. For each, identify the expression denoting the person who went, its case and its relation to the verb of going. Then compare the two forms of go: which is nonfinite, which is finite, and does the spelling of the finite form distinguish its mood here?
-
-(1) Se cyning geseah ðone sunu gān.
-
-(2) Se cyning wiste ðæt se sunu ēode.
-
-<!-- output: NEW-U16-A02-O001 -->
-
-(1) Sentence 1 translation: ____________________
-
-<!-- output: NEW-U16-A02-O002 -->
-
-(2) Sentence 2 translation: ____________________
-
-<!-- output: NEW-U16-A02-O003 -->
-
-(3) Sentence 1 actor: ____________________
-
-<!-- output: NEW-U16-A02-O004 -->
-
-(4) Sentence 2 actor: ____________________
-
-<!-- output: NEW-U16-A02-O005 -->
-
-(5) Verb-form comparison: ____________________
+## 4. Time in reports
 
 **A03**
 
 <!-- item: NEW-U16-A03 -->
 
-Translate each report. For each, identify and parse every finite verb, identify any participle or infinitive (or state that there is none), and explain what the construction and context show about the time of the reported situation. In sentence 1 the king is there at the time of saying; in sentence 2 the ship-making is complete; in sentence 3 the singing is intended but has not yet occurred. Your explanation must connect these contexts with the actual verb groups and explain why automatic English backshift is insufficient; merely repeating the time hint is not an answer.
+Translate each report. Parse the finite verbs and identify any participle or infinitive. Is the event or state earlier than the saying, simultaneous with it or still to come? Give your reasons.
 
 (1) Hē sægde ðæt se cyning ðǣr wǣre.
 
@@ -1586,33 +1644,15 @@ Translate each report. For each, identify and parse every finite verb, identify 
 
 (12) Sentence 3 construction and time: ____________________
 
-## 5. New compositions
+## 5. Knowing and comparing
 
-Translate every clause and identify the requested relations. Keep a grammatical alternative distinct from compliance with an explicitly requested verb or construction.
-
-**C01**
-
-<!-- item: NEW-U16-C01 -->
-
-Translate the complete exchange. Use sęcgan for the reporting verb and sęllan for give: The king said to his son, 'Give me the book.' The son gave him the book. Then identify the referents of the first-person and third-person recipient pronouns in your translation.
-
-<!-- output: NEW-U16-C01-O001 -->
-
-(1) Speech and command: ____________________
-
-<!-- output: NEW-U16-C01-O002 -->
-
-(2) Executed action: ____________________
-
-<!-- output: NEW-U16-C01-O003 -->
-
-(3) Recipient reference: ____________________
+Translate into Old English. Then answer the questions in English.
 
 **C02**
 
 <!-- item: NEW-U16-C02 -->
 
-Translate these three statements separately. Use cunnan in the first two and witan in the third; then explain the complement selected in each: I know that man. I know how to sing. I know that he is here.
+Translate. Use cunnan twice and witan once. Explain the construction in each sentence. I know that man. I know how to sing. I know that he is here.
 
 <!-- output: NEW-U16-C02-O001 -->
 
@@ -1634,7 +1674,7 @@ Translate these three statements separately. Use cunnan in the first two and wit
 
 <!-- item: NEW-U16-C03 -->
 
-Translate both clauses, using plegian for the first two expressed actions and dōn for the final repeated action: The men played well; the king played better than they did. Explain what the last verb replaces and why it is plural.
+Translate. The men played well. The king played better than they did. Use plegian twice and dōn once. What does the last verb replace? Why is it plural?
 
 <!-- output: NEW-U16-C03-O001 -->
 
@@ -1644,11 +1684,11 @@ Translate both clauses, using plegian for the first two expressed actions and d�
 
 (2) Recovered action and agreement: ____________________
 
-## 6. Cook: Group XII, XIII, Exercises 32–36
+## 6. Cook, Group XII, XIII, Exercises 32–36
 
 <!-- teaching: NEW-U16-COOK-SUPPORT -->
 
-Translate the complete original prompts. Parenthesized words, omissions, number instructions and order directions belong to Cook’s exercises. The modern helps below are additional and remain available; a supplied expression does not require independent recall. Cook’s paragraph numbers refer to his grammar, but the material needed here is stated in this unit.[^cook]
+Translate each item, observing Cook’s directions in parentheses. His numbers refer to sections of his grammar. At a **Guided model**, read the whole answer. Write only the change requested below it. These changes are additional exercises.[^cook]
 
 **Source correction for 34.9.** Cook prints “reward (āgyltan, 113)”. The verb meaning “repay; reward” is strong **āgyldan**, belonging with §104; **āgylt** is a valid contracted third singular. The complete reward clause is supplied with the item. No additional full conjugation is required. The original prompt is retained.[^reward]
 
@@ -1690,7 +1730,7 @@ About twenty furlongs or thirty; upon the sea. The supplied numerical phrase tak
 
 <!-- teaching: NEW-U16-VOC-UPPAN -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -1722,6 +1762,10 @@ The wind ceased (geswīcan), and there was (weorðan) (om. a) great calm.
 <!-- item: EX-XII-XIII-32-05 -->
 
 Thou hearest his voice, and thou knowest not whence he cometh, nor whither he goeth.
+
+<!-- teaching: NEW-U16-SUP-NOR -->
+
+**Supplied.** Use **nē** “nor” to join the two questions. Distinguish **ne** “not” before a verb.
 
 <!-- output: EX-XII-XIII-32-05-O001 -->
 
@@ -1775,7 +1819,7 @@ A hundred sheep; ninety-nine; one of those. These numerical and partitive expres
 
 <!-- teaching: NEW-U16-VOC-OF -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -1801,7 +1845,7 @@ The first hit is impersonal; the second hit is the sheep. Gelimpð is supplied; 
 
 A hundred sheep; ninety-nine; one of those. These numerical and partitive expressions remain supplied.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -1842,7 +1886,7 @@ With Mary his mother. Marian is the supplied weak-feminine form after mid here; 
 
 <!-- teaching: NEW-U16-VOC-MARIA-NAME -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -1867,7 +1911,7 @@ Land of the Egyptians; to their land; from the Egyptians. These foreign-name for
 
 <!-- teaching: NEW-U16-VOC-ON -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -1887,7 +1931,7 @@ He arose then, and took the child and his mother by night, and journeyed into (o
 
 Land of the Egyptians; to their land; from the Egyptians. These foreign-name forms and their place-reference uses remain supplied.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -1927,7 +1971,7 @@ nothing except death itself: the whole exception phrase is supplied with the gen
 
 <!-- teaching: NEW-U16-VOC-NAHT -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -1966,7 +2010,7 @@ a-fishing; engaged in fishing. Keep the source spelling fiscnoð, not unmarked r
 
 <!-- teaching: NEW-U16-VOC-FISCNOTH -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -1981,7 +2025,7 @@ a-fishing; engaged in fishing. Keep the source spelling fiscnoð, not unmarked r
 
 They went out (ūt), and went into (om. a) ship, and caught nothing (183) in (on) that night.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2013,19 +2057,23 @@ If you find nobody (196. d) that will feed you, return hither.
 
 Let my books be sufficient for both of us (see p. 167, l. 13).
 
-**Supplied help:** Genyhtsumien mīna bēc unc bǣm.
+**Guided model.** Genyhtsumien mīna bēc unc bǣm.
 
 Let my books suffice for us both.
 
-The verb is plural optative, agreeing with bēc. Unc is dual dative; bǣm is dative plural because both has no separate dual form. This whole sentence remains supplied.
+The plural wish agrees with **bēc**. Compare the dual dative **unc** with its plural appositive **bǣm**.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
 | genyhtsumien | suffice; be sufficient for | third person, present, subjunctive, plural |
 
 <!-- output: EX-XII-XIII-34-03-O001 -->
+
+<!-- output: EX-XII-XIII-34-03-O002 -->
+
+**Change.** Replace “both of us” by “both kings”. Give only the new phrase.
 
 **Cook XII, XIII.34.4**
 
@@ -2055,7 +2103,7 @@ by the living God
 
 Libbendan is the supplied weak masculine accusative singular participle agreeing with God after ðone. The finite forms of libban do not supply this adjective position.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2075,7 +2123,7 @@ at the right hand of God’s majesty
 
 On has an accusative in this fixed position expression; it does not express motion by the seated person. The perceived ongoing actions use plain infinitives sittan and cuman. English -ing does not automatically require an Old English participle.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2113,7 +2161,7 @@ then he rewards everyone according to his own work
 
 <!-- teaching: NEW-U16-VOC-AGEN -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2145,12 +2193,12 @@ True: supplied nominative masculine singular in predicate use. No complete new a
 
 <!-- teaching: NEW-U16-VOC-SOTH-CITATION -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
 | sōð | true | nominative, singular, masculine |
-| sē | that; those | nominative, singular, masculine |
+| sē | he | nominative, singular, masculine |
 
 <!-- output: EX-XII-XIII-34-11-O001 -->
 
@@ -2176,12 +2224,12 @@ Nothing; naught. Here nāwiht is nominative in the predicate after nis, unlike i
 
 <!-- teaching: NEW-U16-VOC-NAWIHT -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
 | nāwiht | nothing; naught | nominative, singular, neuter |
-| sē | that; those | nominative, singular, masculine |
+| sē | the one | nominative, singular, masculine |
 
 <!-- output: EX-XII-XIII-34-13-O001 -->
 
@@ -2249,12 +2297,11 @@ as far as the third heaven; exact preposition plus accusative goal supplied.
 
 <!-- teaching: NEW-U16-VOC-OTH -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
 | ōð | as far as; up to | invariable |
-| sē | who; the one who, referring to the man | nominative, singular, masculine |
 
 <!-- output: EX-XII-XIII-35-07-O001 -->
 
@@ -2278,7 +2325,7 @@ few people; masculine nominative plural substantive supplied, with no general ne
 
 <!-- teaching: NEW-U16-VOC-FEAWE -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2296,7 +2343,7 @@ They come to (tō, 166) you in sheep’s garments (gegierela), but within (innan
 
 in sheep’s clothing; the local clothing use of on is supplied.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2336,9 +2383,9 @@ Give (sęllan) us of (of, 166) your oil.
 
 **Supplied help:** of ēowrum ęle
 
-of your oil; source partition/substance use of of is supplied.
+“Of your oil.” Use the supplied phrase for a portion of the oil.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2360,7 +2407,7 @@ free, nominative plural; Cook’s glossary explicitly gives this irregular plura
 
 <!-- teaching: NEW-U16-VOC-FREO -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2394,7 +2441,7 @@ water for my feet: the purpose of washing/caring for the body part is supplied; 
 
 <!-- teaching: NEW-U16-VOC-TO -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2438,7 +2485,7 @@ With oils. The plural dative ęlum remains supplied.
 
 <!-- teaching: NEW-U16-VOC-ELE -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2460,21 +2507,21 @@ Therefore I say (sęcgean) to thee (164. b), Many sins are forgiven (forgiefan) 
 
 Less (neut. acc. sing.) loveth (om. to) whom (87. b) less forgiven is.
 
-**Supplied help:** Lǣs lufað ðǣm ðe lǣs forgiefen is.
+**Guided model.** Lǣs lufað ðǣm ðe lǣs forgiefen is.
 
 The one to whom less is forgiven loves less.
 
-The matrix subject is understood from the attracted dative relative. The relative dative belongs to forgiveness; it must not be generalized into a dative subject of ordinary lufian. The prompt attaches neuter accusative singular specifically to its first Less: this is the adverbial degree accusative. The second lǣs is nominative neuter singular, the smaller amount that is forgiven, and is the passive subject. The entire compressed sentence is supplied.
+The subject of **lufað** is understood. The dative **ðǣm** belongs to the relative clause and denotes the person forgiven.
 
 **Supplied help:** lǣs ... lǣs
 
-First lǣs is the specified adverbial accusative neuter singular; second lǣs is the nominative neuter singular amount forgiven. Both exact cells belong to the supplied clause.
+The first **lǣs** is the adverbial accusative of degree specified by Cook. The second is the amount forgiven, the nominative subject of the passive. Both are neuter singular.
 
 <!-- teaching: NEW-U16-SUP-LAES -->
 
 <!-- teaching: NEW-U16-VOC-LAES -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2483,23 +2530,27 @@ First lǣs is the specified adverbial accusative neuter singular; second lǣs is
 
 <!-- output: EX-XII-XIII-36-06-O001 -->
 
+<!-- output: EX-XII-XIII-36-06-O002 -->
+
+**Change.** Say to one person, “Less is forgiven you. You love less.” Use lǣs twice.
+
 **Cook XII, XIII.36.7**
 
 <!-- item: EX-XII-XIII-36-07 -->
 
 It (om. is) not permitted (ālīefan) thee to have her to wife.
 
-**Supplied help:** Hit ne ālīefð ðē hīe tō wīfe habban.
+**Guided model.** Hit ne ālīefð ðē hīe tō wīfe habban.
 
 It is not permitted for you to have her as wife.
 
-Impersonal hit with finite ālīefð, dative permitted person ðē, accusative hīe as object of habban, and tō wīfe as the wife-role phrase. Omit the English is; do not add wesan or turn hīe into a dative object.
+**Hit ne ālīefð** is impersonal. Omit “is”. The person permitted is dative. The object of **habban** is **hīe**.
 
 **Supplied help:** tō wīfe
 
 as wife; in the role of wife. This is part of the supplied permission construction, not a destination.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2508,27 +2559,35 @@ as wife; in the role of wife. This is part of the supplied permission constructi
 
 <!-- output: EX-XII-XIII-36-07-O001 -->
 
+<!-- output: EX-XII-XIII-36-07-O002 -->
+
+**Change.** Replace “thee” by “the king”. Give only the new phrase.
+
 **Cook XII, XIII.36.8**
 
 <!-- item: EX-XII-XIII-36-08 -->
 
 Then he promised with (mid) oath (āð, 43) to give (sęllan) her whatsoever she (om. should) ask (biddan) him.
 
-**Supplied help:** Ðā gehēt hē mid āðe hiere ðæt tō sęllanne, swā hwæs swā hēo hine bǣde.
+**Guided model.** Ðā gehēt hē mid āðe hiere ðæt tō sęllanne, swā hwæs swā hēo hine bǣde.
 
 Then he promised with an oath to give her whatever she asked him for.
 
-Gehēt introduces the promise and the intended-action infinitive. Hiere is the recipient of giving, ðæt the accusative thing given. Within the free-choice request, biddan takes genitive hwæs and accusative hine; bǣde is preterite subjunctive in the open request. The resumptive ðæt lets each clause retain its own case requirement.
+**Hiere** is the recipient of the gift, **ðæt** its accusative object. The infinitive expresses what he promised to do. In the second clause **hwæs** is genitive and **hine** accusative. The open request has the preterite subjunctive **bǣde**.
 
 <!-- teaching: NEW-U16-VOC-MID -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
 | mid | with; in the manner of the accompanying quality or mental disposition | as used here |
 
 <!-- output: EX-XII-XIII-36-08-O001 -->
+
+<!-- output: EX-XII-XIII-36-08-O002 -->
+
+**Change.** Let the woman ask him directly, “What can I ask you for?” Use biddan. Give the cases of “what” and “you”.
 
 **Cook XII, XIII.36.9**
 
@@ -2550,7 +2609,7 @@ John: Johannes is genitive and Johannem accusative. The endings are retained fro
 
 <!-- teaching: NEW-U16-VOC-JOHANNES-NAME -->
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2570,7 +2629,7 @@ Then he sent (āsęndan), and beheaded (behēafdian, 118) John in the prison.
 
 John: Johannes is genitive and Johannem accusative. The endings are retained from the attested forms; initial J follows Cook’s headword. See the note on names above.
 
-**Supplied words.** These forms and meanings remain available for this task.
+**Supplied words**
 
 | Form | Meaning | Role |
 | --- | --- | --- |
@@ -2811,7 +2870,7 @@ The following help is local to this reading. Retain the learned productive syste
 | meahte | might; could | third singular preterite; indicative or subjunctive in form |
 | fultumes | help; support | genitive, singular, masculine |
 | ǣnne | one | accusative, singular, masculine |
-| sē | that; those | nominative, singular, masculine |
+| sē | he, the boy | nominative, singular, masculine |
 | gesmierwed | anointed | past, participle |
 | mid | with a cloth or cloak, accompanying girded or wrapped | as used here |
 | scīetan | linen cloth | dative, singular, feminine |
@@ -2864,7 +2923,7 @@ The following help is local to this reading. Retain the learned productive syste
 | gesęnde | sent back | third person, preterite, indicative, singular |
 | plegiendan | play | present, participle, dative, singular, masculine, weak |
 | āgēan | back; again | invariable |
-| hrædlīce | quickly | invariable |
+| hrædlice | quickly | invariable |
 | slōh | struck | third person, preterite, indicative, singular |
 | feallan | fall | infinitive |
 | oncnēow | recognized; perceived | third person, preterite, indicative, singular |
@@ -2890,8 +2949,8 @@ The following help is local to this reading. Retain the learned productive syste
 | tō | to, a resulting state of youth | invariable |
 | geoguðe | youth | dative, singular, feminine |
 | gewęnd | turned; changed back | past, participle |
-| cynesętle | royal seat; throne | dative, singular, neuter |
-| gecwēmlīce | pleasantly; agreeably | invariable |
+| cynesetle | royal seat; throne | dative, singular, neuter |
+| gecwēmlice | pleasantly; agreeably | invariable |
 | ðēnode | served; attended | third person, preterite, indicative, singular |
 | ūtēode | went out | third person, preterite, indicative, singular |
 | be | by, the body part by which a person is led | as used here |
@@ -3002,7 +3061,7 @@ The following help is local to this reading. Retain the learned productive syste
 
 **170.09. bewǣfed — wrapped; clothed.** Mid + dative garment in the passive/predicative description.
 
-**170.09. węnde — turned; returned.** Ongēan + tō destination; distinct from wēnan expected despite the similar modern gloss.
+**170.09. węnde — turned.** He turned back to the king. Distinguish **węnde** from **wēnde** “expected” (wēnan).
 
 **170.11. āscodest — asked about.** Æfter links to the relative antecedent; exact source spelling preserves -odest.
 
@@ -3016,7 +3075,7 @@ The following help is local to this reading. Retain the learned productive syste
 
 **168.02: ōð-ðæt hē becōm.** Until he arrived: an endpoint clause; retain the source macron.
 
-**168.03, 168.04: hwone hē biddan meahte līfes fultumes.** hwone is the person asked, while līfes fultumes names the requested support of life. meahte can be indicative or subjunctive in form; context is a question within his thought, not proof of a uniquely recognizable ending.
+**168.3–4. Hwone hē biddan meahte līfes fultumes.** Compare 33.4. Here the person asked is **hwone** and the thing requested **fultumes**. **Līfes** depends on **fultumes**. The spelling **meahte** alone leaves the mood of the indirect question open.
 
 **168.04, 168.05: geseah hē ǣnne nacodne cnapan ... iernan.** Accusative participant with a perception infinitive. Cook’s glossary allows nacod to mean wearing only a tunic here; do not require a claim of total nudity.
 
@@ -3064,13 +3123,13 @@ The following help is local to this reading. Retain the learned productive syste
 
 Æfter ðisum wordum hē ēode on ðone weg ðe him getǣht[^P168N1] wæs, ōð-ðæt hē becōm tō ðǣre ceastre geate, and ðǣr inēode. Mid-ðȳ-ðe hē ðōhte hwone hē biddan meahte līfes fultumes,[^P168N2] ðā geseah hē ǣnne nacodne cnapan geond ðā strǣte iernan. Sē wæs mid[^P168N3] ęle gesmierwed, and mid scīetan begyrd, and bær geongra[^P168N4] manna[^P168N4] plegan[^P168N4] on handa, tō ðǣm bæðstęde[^P168N5] belimpende.[^P168N6] And cleopode[^P168N7] micelre stefne,[^P168N8] and cwæð: “Gehīere,[^P168N9] gē ceasterwaran[^P168N10]! Gehīere, gē ęlðēodige,[^P168N11] frige and ðēowe, æðele and unæðele! Se bæðstęde is open.”
 
-Ðā-ðā Apollonius ðæt gehīerde, hē hine unscrȳdde ðǣm[^P168N12] healfan sciccelse ðe hē on hæfde, and ēode intō ðǣm ðwēale.[^P168N13] And mid-ðȳ-ðe hē behēold hiera ānra[^P168N14] gehwilcne on hiera weorce, hē sōhte his gelīcan,[^P168N15] ac hē ne meahte hine ðǣr findan on ðǣm flocce. Ðā fǣringa cōm Arcestrates, ealre ðǣre ðēode[^P168N16] cyning,[^P168N17] mid micelre męnige his manna,[^P168N18] and inēode on ðæt bæð. Ðā āgan se cyning plegian wið[^P168N19] his gefērum mid ðoðore.[^P168N20] And Apollonius hine[^P168N21] gemęngde,[^P168N21] swā-swā God wolde, on ðæs cyninges plegan, and, iernende, ðone ðoðor gelæhte,[^P169N1] and, mid swiftre hrædnesse geslægene,[^P169N2] ongēan gesęnde tō ðǣm plegiendan cyninge. Ęft hē āgēan āsęnde; hē hrædlīce slōh, swā hē hine[^P169N3] nǣfre feallan ne lēt. Se cyning ðā oncnēow ðæs geongan snelnesse,[^P169N4] ðæt hē wiste[^P169N5] ðæt hē næfde his gelīcan on ðǣm plegan.[^P169N6] Ðā cwæð hē tō his gefērum: “Gāð ēow heonan; ðes cniht, ðæs-ðe mē ðyncð,[^P169N7] is mīn gelīca.”
+Ðā-ðā Apollonius ðæt gehīerde, hē hine unscrȳdde ðǣm[^P168N12] healfan sciccelse ðe hē on hæfde, and ēode intō ðǣm ðwēale.[^P168N13] And mid-ðȳ-ðe hē behēold hiera ānra[^P168N14] gehwilcne on hiera weorce, hē sōhte his gelīcan,[^P168N15] ac hē ne meahte hine ðǣr findan on ðǣm flocce. Ðā fǣringa cōm Arcestrates, ealre ðǣre ðēode[^P168N16] cyning,[^P168N17] mid micelre męnige his manna,[^P168N18] and inēode on ðæt bæð. Ðā āgan se cyning plegian wið[^P168N19] his gefērum mid ðoðore.[^P168N20] And Apollonius hine[^P168N21] gemęngde,[^P168N21] swā-swā God wolde, on ðæs cyninges plegan, and, iernende, ðone ðoðor gelæhte,[^P169N1] and, mid swiftre hrædnesse geslægene,[^P169N2] ongēan gesęnde tō ðǣm plegiendan cyninge. Ęft hē āgēan āsęnde; hē hrædlice slōh, swā hē hine[^P169N3] nǣfre feallan ne lēt. Se cyning ðā oncnēow ðæs geongan snelnesse,[^P169N4] ðæt hē wiste[^P169N5] ðæt hē næfde his gelīcan on ðǣm plegan.[^P169N6] Ðā cwæð hē tō his gefērum: “Gāð ēow heonan; ðes cniht, ðæs-ðe mē ðyncð,[^P169N7] is mīn gelīca.”
 
-Ðā-ðā Apollonius gehīerde ðæt se cyning hine hęrede, hē arn hrædlīce, and genēalǣcte tō ðǣm cyninge, and mid gelǣredre[^P169N8] handa[^P169N9] hē swang[^P169N10] ðone top mid swā micelre swiftnesse ðæt ðǣm cyninge wæs geðūht swilce hē of ielde tō geoguðe gewęnd wǣre. And, æfter ðǣm, on his cynesętle hē him[^P169N11] gecwēmlīce[^P169N12] ðēnode[^P169N13]; and, ðā-ðā hē ūtēode of ðǣm bæðe, hē[^P169N14] hine[^P169N15] lǣdde be ðǣre handa, and him[^P169N16] ðā siððan ðanan gewęnde, ðæs weges[^P169N17] ðe hē ǣr cōm.
+Ðā-ðā Apollonius gehīerde ðæt se cyning hine hęrede, hē arn hrædlice, and genēalǣcte tō ðǣm cyninge, and mid gelǣredre[^P169N8] handa[^P169N9] hē swang[^P169N10] ðone top mid swā micelre swiftnesse ðæt ðǣm cyninge wæs geðūht swilce hē of ielde tō geoguðe gewęnd wǣre. And, æfter ðǣm, on his cynesetle hē him[^P169N11] gecwēmlice[^P169N12] ðēnode[^P169N13]; and, ðā-ðā hē ūtēode of ðǣm bæðe, hē[^P169N14] hine[^P169N15] lǣdde be ðǣre handa, and him[^P169N16] ðā siððan ðanan gewęnde, ðæs weges[^P169N17] ðe hē ǣr cōm.
 
 Ðā cwæð se cyning tō his mannum,[^P170N1] siððan Apollonius āgān[^P170N2] wæs: “Ic swęrie ðurh ðā gemǣnan hǣle[^P170N3] ðæt ic mē nǣfre bęt ne baðode ðonne ic dyde[^P170N4] tō-dæg, nāt ic ðurh[^P170N5] hwilces geonges mannes ðēnunge.[^P170N6] Ðā beseah hē hine tō ānum his manna, and cwæð: “Gā, and gewite hwæt[^P170N7] se geonga mann sīe, ðe mē tō-dæg swā wel gehīersumode.”
 
-Se mann ðā ēode æfter Apollonio. Mid-ðȳ-ðe hē geseah ðæt hē[^P170N8] wæs mid horgum[^P170N9] sciccelse bewǣfed, ðā węnde hē ongēan tō ðǣm cyninge, and cwæð: “Se geonga mann ðe[^P170N10] ðū æfter āscodest is forliden[^P170N11] mann.[^P170N11]” Ðā cwæð se cyning: “Ðurh[^P170N12] hwæt[^P170N12] wāst[^P170N13] ðū ðæt?” Se mann him andswarode, and cwæð: “Ðēah hē hit self forswīge,[^P170N14] his gegierela hine gesweotolað.” Ðā cwæð se cyning: “Gā hrædlīce, and sęge him ðæt[^P170N15] ‘se cyning bitt ðē ðæt ðū cume[^P170N16] tō his gereorde.’”
+Se mann ðā ēode æfter Apollonio. Mid-ðȳ-ðe hē geseah ðæt hē[^P170N8] wæs mid horgum[^P170N9] sciccelse bewǣfed, ðā węnde hē ongēan tō ðǣm cyninge, and cwæð: “Se geonga mann ðe[^P170N10] ðū æfter āscodest is forliden[^P170N11] mann.[^P170N11]” Ðā cwæð se cyning: “Ðurh[^P170N12] hwæt[^P170N12] wāst[^P170N13] ðū ðæt?” Se mann him andswarode, and cwæð: “Ðēah hē hit self forswīge,[^P170N14] his gegierela hine gesweotolað.” Ðā cwæð se cyning: “Gā hrædlice, and sęge him ðæt[^P170N15] ‘se cyning bitt ðē ðæt ðū cume[^P170N16] tō his gereorde.’”
 
 ### Original notes
 
@@ -3200,7 +3259,7 @@ Translate the whole gymnasium scene, from Æfter ðisum wordum through tō his g
 
 <!-- item: NEW-U16-R02 -->
 
-Explain the sequence and grounds of the encounter in five brief answers, citing the relevant words or source lines: what brings Apollonius into the bath; what attracts the king's notice during the game; what the king says about the young man; what the messenger infers and from what evidence; and what the king finally orders.
+Give five short answers. What brought Apollonius to the bath? What caught the king’s attention? What did he say about the young man? What did the messenger infer, and from what evidence? What was the king’s final order? Cite words or lines for each answer.
 
 <!-- output: NEW-U16-R02-O001 -->
 
@@ -3212,11 +3271,11 @@ Explain the sequence and grounds of the encounter in five brief answers, citing 
 
 <!-- output: NEW-U16-R02-O003 -->
 
-(3) The king's statement: ____________________
+(3) The king’s statement: ____________________
 
 <!-- output: NEW-U16-R02-O004 -->
 
-(4) The messenger's conclusion: ____________________
+(4) The messenger’s conclusion: ____________________
 
 <!-- output: NEW-U16-R02-O005 -->
 
@@ -3232,9 +3291,9 @@ Selected passages: 169.4 hine after slōh; 169.14 him after hē; 169.15 hē imme
 
 Source wording for the cited locations:
 
-169.04: Ęft hē āgēan āsęnde; hē hrædlīce slōh, swā hē hine
+169.04: Ęft hē āgēan āsęnde; hē hrædlice slōh, swā hē hine
 
-169.14: on his cynesętle hē him gecwēmlīce ðēnode; and,
+169.14: on his cynesetle hē him gecwēmlice ðēnode; and,
 
 169.15: ðā-ðā hē ūtēode of ðǣm bæðe, hē hine lǣdde be ðǣre
 
@@ -3266,11 +3325,15 @@ Source wording for the cited locations:
 
 (6) 170.9 hē: ____________________
 
+<!-- output: NEW-U16-R03-O007 -->
+
+(7) At 169.4 who throws the ball back and who strikes it? Compare the first two occurrences of hē with A01. What decides between the two men?
+
 **R04**
 
 <!-- item: NEW-U16-R04 -->
 
-For each passage give its relation to the surrounding clause, identify its finite verb or finite verb group, and state the form's mood with the help provided. Treat the source-specific constructions within their stated limits.
+How does each passage depend on the rest of its sentence? Identify the finite verb or verb group and give its mood. Consult the notes on the passage.
 
 Selected passages: 168.1–2 ðe him getǣht wæs; 168.2 ōð-ðæt hē becōm; 168.3 hwone hē biddan meahte; 169.9 ðæt se cyning hine hęrede; 170.6 hwæt se geonga mann sīe; 170.13 Ðēah hē hit self forswīge.
 
@@ -3326,7 +3389,7 @@ Selected passages: 168.1–2 ðe him getǣht wæs; 168.2 ōð-ðæt hē becōm; 
 
 <!-- item: NEW-U16-R05 -->
 
-Analyse the final invitation at 170.14–16. Identify the outer speaker, his immediate addressee, the person denoted by him, the person denoted by se cyning, and the person denoted by ðē and ðū. Then explain why the original note describes a mixture of direct and indirect construction. Preserve the actual wording while explaining it.
+Read the invitation at 170.14–16. Identify the speakers and the people indicated below. At what point does the message become direct speech? Explain Cook’s note 15.
 
 Selected passages: 170.14–16.
 
@@ -3334,7 +3397,7 @@ Source wording for the cited locations:
 
 170.14: gegierela hine gesweotolað.” Ðā cwæð se cyning: “Gā
 
-170.15: hrædlīce, and sęge him ðæt ‘se cyning bitt ðē ðæt ðū
+170.15: hrædlice, and sęge him ðæt ‘se cyning bitt ðē ðæt ðū
 
 170.16: cume tō his gereorde.’”
 
@@ -3361,6 +3424,10 @@ Source wording for the cited locations:
 <!-- output: NEW-U16-R05-O006 -->
 
 (6) Construction: ____________________
+
+<!-- output: NEW-U16-R05-O007 -->
+
+(7) Let the king invite Apollonius himself. Recast the words from se cyning bitt. Retain ðē, the clause beginning ðæt ðū and the dative gereorde.
 
 **R06**
 
@@ -3412,10 +3479,10 @@ Source wording for the cited locations:
 
 [^knowing]: Bosworth–Toller, s.v. cunnan, distinguishes acquaintance with a person from the infinitival ability construction; personal-object witan is also attested and is expressly requested by Cook 35.7.
 
-[^cook]: Cook, *Exercises in Old English* (1895), joint Group XII, XIII, pp. 18–22, Exercises 32–36. All 59 numbered prompts and their controls are retained.
+[^cook]: Cook, *Exercises in Old English* (1895), joint Group XII, XIII, pp. 18–22, Exercises 32–36. All 59 numbered prompts and their controls are retained. For nē see p. 55 and Cook’s *First Book*, p. 306.
 
 [^reward]: The printed hint in 34.9 confuses weak āgyltan with strong āgyldan “repay; reward”. Cook’s strong-verb treatment, Bosworth–Toller s.v. ā-gildan, and the West Saxon Matthew 16.27 support the correction and contracted āgylt. The English prompt itself is unchanged.
 
 [^john]: The West Saxon Gospels, Matthew 14.8 and 14.10, printed p. 114, have genitive Iohannes and accusative Iohannem. Initial I → J is the only declared normalization in the supplied name forms.
 
-[^reading]: Cook, *A First Book in Old English*, second edition (1895), pp. 168–170, “The Incidents in the Gymnasium”; one-based PDF pp. 184–186. All 54 original notes and 59 anchors are retained. Modern help interprets the exact reading without replacing it by its Latin parallels. For ceroma, the Latin lexicon meaning is wrestlers’ ointment.
+[^reading]: Cook, *A First Book in Old English*, second edition (1895), pp. 168–170, “The Incidents in the Gymnasium”; one-based PDF pp. 184–186. All 54 original notes and 59 anchors are retained. Modern help interprets the exact reading without replacing it by its Latin parallels. For ceroma, the Latin lexicon meaning is wrestlers’ ointment. For the two players compare Fulk, pp. 74–75.

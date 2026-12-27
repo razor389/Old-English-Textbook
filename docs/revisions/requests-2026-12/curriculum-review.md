@@ -1,0 +1,33 @@
+# Unit 16 · Curriculum and linguistic review
+
+**Baseline `012c8e0` · oec-x627.** I reviewed the active contracts for Units 1–15 and the cumulative form, sense and grammar records. I read the 59 Cook prompts, 17 original tasks, local helps and gymnasium passage before comparing the teaching and key. All 367 distinct forms, 209 senses and 81 features marked as tested have production dates by Unit 16. A date alone cannot show that an item asks for the feature. Line references below refer to the baseline. Page pairs give printed page / one-based PDF page.
+
+## What can be assessed
+
+* **33.4.** Cook, *Exercises* 20/28, asks only what they can request. My answer is *Hwæs magon hīe biddan?* Cook, *First Book* (FB) §156b, 91/107, gives a genitive of request. §159b, 93/109, shows the additional accusative person. Compare the two roles in *hwone hē biddan meahte līfes fultumes*, FB 168.3–4/184 and n. 2. In 33.4 *hīe* is the subject. Keep `u16-biddan-requested-thing`, remove `u11-biddan-person` from the task, O001 and the corresponding register attribution. The older milestone covers the parenthetic personal entreaty. The Unit 16 feature itself licenses the combined construction. Correct its exercise evidence from `U16-EX-P19` to `U16-EX-P20`.
+* **33.2.** Of the 59 model sentences, the one unmatched spelling against the corresponding output forms is *oð* in the key at 573. The task maps it to the preposition *ōð* governing an accusative, then counts *ðæt* separately. Use Unit 11's anticipated endpoint *oð-ðæt ic ðē sęcge* (learner 93, 139, 355), `oth-thaet-invariant`, `oth-thaet-until`, `u11-until-anticipated`. The final first singular is compatible with either mood by spelling. Keep Cook’s distinct *ōð-ðæt hē becōm* at FB 168.2/184.
+* **34.8.** The prompt specifies dual *you two*. *Sīe inc æfter incrum gelēafan* meets that requirement. The model’s appositional *bǣm* makes “both” explicit. Accept either, or ask separately for the expanded phrase. Unit 16 learner 518 already gives the combination.
+* **32.5 and 32.10.** The 32.5 prompt does not prohibit contraction. Keep *ne wāst* as the productive model and allow attested *nāst* (FB 174.17–18 n. 17/190, Fulk 88/100, gloss *wāst, nāst*). In key 541 compare *hē … finde* with indicative *hē … fint* from Unit 4. *Findað* also changes the number. The whole if-clause is supplied.
+* **33.5 and 36.5.** At learner 1062 recall *gīeman* “rule over” as in Unit 7 learner 385 and the actual sun/day prompt. FB §156f, 91/107, illustrates that genitive. In key 1065 remove “supplied” from *For-ðon*. The adverb is taught at 1128 and tested in the task. Preserve the distinction from causal *for-ðon-ðe*.
+
+## Four supplied sentences
+
+The original prompts and their full local helps should remain visible as guided work. Their single responses have respectively 5, 7, 8 and 15 scaffolded words and no tested form or sense. The feature tests still attached to 36.6 and 36.8 overstate what copying establishes. Attach any fresh application to its own response and key. The following suggestions are new teaching material.
+
+| Cook item | Change for the learner | What remains given and what the learner decides |
+| --- | --- | --- |
+| 34.3 | Make the books suffice for both kings. | Retain *Genyhtsumien mīna bēc*. Replace *unc bǣm* with *bǣm cyningum* (Units 9, 16). F05.7 already asks for the sons. FB 167.13/183 supplies the pattern with possessions. Cook's exercise 20/28 specifies books. |
+| 36.6 | Say directly to one person “Less is forgiven you. You love less.” | Supply both uses of *lǣs*. A model is *Ðē is lǣs forgiefen. Ðū lufast lǣs.* The dative recipient becomes the nominative subject of a separate active clause (Units 2, 7, 16). No independent construction of the compressed relative is needed. |
+| 36.7 | Replace “thee” with “the king”. | Preserve the impersonal frame, object and *tō wīfe*. Require *ðǣm cyninge*, including article and case (Units 1, 9). Do not score recall of *ālīefð*. |
+| 36.8 | Have the woman ask the man directly “What can I ask you for?” | *Hwæs mæg ic ðē biddan?* changes speaker, number and construction. Verify *hwæs* as genitive thing and *ðē* as accusative person since its spelling also permits dative. Units 1–2, 5–6 and 8 supply the forms, Unit 16 the combined government. Leave the promise and free-choice construction supplied. |
+
+## Order and transfer
+
+Lambdin’s *Gothic*, Lesson 7, 27/23, B–E, carries phrases from one exercise into the next, changing number or replacing nouns with pronouns before longer translation. Lesson 15, 78–79/49, A, changes the subject and requires corresponding changes elsewhere. The useful parallel here is a short change in a meaningful phrase after each set of forms.
+
+1. Place F05 after §1. Give contexts for the existing three phrases with *sunu*. Have the learner use the same pair as the object seen, the possessors of a book and the recipients of a gift. This elicits *bēgen suna*, *bēgra suna*, *bǣm sunum* without printing the case in the cue. Keep the stem explanation for *nearu*.
+2. F01 can follow the indicatives. Pair “he runs” with “yesterday they ran” to elicit *iernð* and *urnon* in one change. Put F03 after the commands. Change audience from one to several while retaining the object, as in *Smiere mē* → *Smierwað mē*. F02.8–9 must wait for the participles. Keep those and F04 after the end of §2. F04.5 already gives *iernan* as its input, so a useful application is to select the infinitive after perception and contrast *tō iernanne* for purpose.
+3. Retain the real ambiguity in A01 and the singular *ēode* in A02. A short plural recast would make the contrast audible. In *Se cyning geseah ðā męnn gān* the infinitive stays fixed. A factual report has *ðæt ðā męnn ēodon*, with *ēoden* available under a requested subjunctive reading (Units 6–7, 9). State the change of reporting place before the example at 1008. For A03 let the three verb groups do more of the work by giving the time choices once, without assigning them to sentence numbers. Keep C03 before 35.4–5.
+4. Preserve the reading and Cook's notes. R03 is supported identification and R06 is translation under genuine uncertainty. R05 at 3329 repeats much of the help at 3055. After identifying the speaker levels at FB 170.14–16/186 n. 15, ask how the king would invite Apollonius himself, in English. “I ask you to come to my meal” shows what changes in *se cyning … his* and what stays fixed in *ðē … ðū*. This avoids testing the reading-only meal vocabulary. Keep the source’s mixed speech intact.
+
+This is a pre-draft review. The proposed transformations do not add Cook assignments or promote any source-only paradigm.

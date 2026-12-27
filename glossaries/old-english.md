@@ -1162,7 +1162,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-cynesetl -->
 
-**cynesętl** (n. n.). royal seat; throne.
+**cynesetl** (n. n.). royal seat; throne.
 
 <!-- entry: OE-cyning -->
 
@@ -2202,7 +2202,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-gecwemlice -->
 
-**gecwēmlīce** (adv.). pleasantly; agreeably.
+**gecwēmlice** (adv.). pleasantly; agreeably.
 
 <!-- entry: OE-gecwethan -->
 
@@ -3260,7 +3260,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-hraedlice -->
 
-**hrædlīce** (adv.). quickly.
+**hrædlice** (adv.). quickly.
 
 <!-- entry: OE-hraednes -->
 
@@ -4167,6 +4167,10 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 <!-- entry: OE-ne -->
 
 **ne** (particle). not; simple clause negation.
+
+<!-- entry: OE-ne-conjunction -->
+
+**nē** (conj.). nor. Supplied in 32.5.
 
 <!-- entry: OE-neah-adverb -->
 

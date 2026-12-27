@@ -1,12 +1,130 @@
 # Unit 16. Answer key
 
-The Old English composition models are new teaching material. The reading translation renders Cook’s actual Old English. A model is one defensible answer: preserve the meaning, case relations, agreement, viewpoint and clause connections, while also observing each task’s stated lexical, number and word-order targets. An otherwise valid alternative can miss a requested target.
+The composition models are new. The reading translation follows Cook’s Old English. Preserve the meaning and the relations between the clauses. Observe any directions about wording, order or number.
 
-The exact local helps remain available. A supplied phrase is not a test of unaided recall, even when some of its words have been taught. The form tasks use the selected tables; dictionary-given **iernan** and **nearu** are reference inputs, not extra vocabulary-recall tests. Accurate English explanations may differ in wording. N = nominative, G = genitive, D = dative, A = accusative.
+Use the supplied words freely. In the four guided items compare your change with the second answer. N, G, D and A stand for nominative, genitive, dative and accusative.
 
-Except where the exercise fixes an order, grammatical rearrangements that preserve the relationships are acceptable. Cook also attests such variants as dative **ðām** beside the selected **ðǣm**. A spelling variant must be evidenced; it does not excuse a wrong case, person or tense. Distinguish ordinary negative concord from the specially supplied cessation clause in 36.3.
+Where the order is free, accept any natural arrangement. Cook also has **ðām** for **ðǣm**. A variant spelling must still give the required case, person or tense.
+
+## Speakers and subjects
+
+### A01
+
+<!-- key: KEY-NEW-U16-A01 -->
+
+<!-- output: NEW-U16-A01-O001 -->
+
+**1. First reading.** **The king went.** Hē can refer back to the king, the subject of the first sentence.
+
+<!-- output: NEW-U16-A01-O002 -->
+
+**2. Second reading.** **The son went.** Hē can instead refer to the king’s son. Both candidates are masculine singular; proximity to the pronoun alone does not settle the reference.
+
+<!-- output: NEW-U16-A01-O003 -->
+
+**3. First explicit version.** **Se cyning ēode.** Only the pronoun has been replaced; the action and tense remain unchanged.
+
+<!-- output: NEW-U16-A01-O004 -->
+
+**4. Second explicit version.** **Se sunu ēode.** The explicit nominative subject selects the son. The two readings and their corresponding rewrites may be presented in the opposite order.
+
+Either man may be the subject of **ēode**. Proximity alone cannot decide.
+
+### A02
+
+<!-- key: KEY-NEW-U16-A02 -->
+
+<!-- output: NEW-U16-A02-O001 -->
+
+**1. Sentence 1 translation.** “The king saw the son go.” “Saw the son walking” also conveys the perceived action; it need not introduce an Old English progressive construction.
+
+<!-- output: NEW-U16-A02-O002 -->
+
+**2. Sentence 2 translation.** “The king knew that the son went.” “Had gone” is defensible if an anterior context is stated, but it is not forced by the spelling ēode alone.
+
+<!-- output: NEW-U16-A02-O003 -->
+
+**3. Sentence 1 actor.** **Ðone sunu** is accusative masculine singular. It denotes the actor of the plain infinitive **gān** in the perception construction: the son, not the king, does the going.
+
+<!-- output: NEW-U16-A02-O004 -->
+
+**4. Sentence 2 actor.** **Se sunu** is nominative masculine singular, the subject of finite **ēode** inside the **ðæt** content clause. The subject’s case is determined within that clause.
+
+<!-- output: NEW-U16-A02-O005 -->
+
+**5. Verb-form comparison.** **Gān** is a nonfinite plain infinitive. **Ēode** is a finite third-singular preterite of gān here; indicative and subjunctive share that spelling. A factual indicative or contextual report-subjunctive analysis is possible, provided the answer acknowledges that the surface alone does not distinguish them.
+
+### C01
+
+<!-- key: KEY-NEW-U16-C01 -->
+
+<!-- output: NEW-U16-C01-O001 -->
+
+**1. Speech and command.** **Se cyning sægde his suna: ‘Sęle mē ðā bōc.’**
+
+The king said to his son, “Give me the book.” **His suna** is the dative speech recipient; **sęle** is a singular command. **Mē** is the recipient of giving and **ðā bōc** its accusative object.
+
+<!-- output: NEW-U16-C01-O002 -->
+
+**2. Executed action.** **Se sunu sealde him ðā bōc.**
+
+The son gave the book to the king. **Sealde** narrates the completed action; **him** remains dative. An explicit **ðǣm cyninge** would remove reference ambiguity, but would replace the recipient pronoun that the next part asks you to explain.
+
+<!-- output: NEW-U16-C01-O003 -->
+
+**3. Recipient reference.** Quoted **mē** and narrative **him** both denote the king. The first is first person because the king is speaking; the second is third person because the narrator is describing him. Changing the pronoun’s person need not change its referent.
 
 ## F. Forms and phrases
+
+### F05
+
+<!-- key: KEY-NEW-U16-F05 -->
+
+<!-- output: NEW-U16-F05-O001 -->
+
+**1. nearu: masculine nominative singular.** **nearu** — narrow, N masculine singular.
+
+<!-- output: NEW-U16-F05-O002 -->
+
+**2. nearu: masculine accusative singular.** **nearone** — narrow, A masculine singular.
+
+<!-- output: NEW-U16-F05-O003 -->
+
+**3. nearu: masculine genitive singular.** **nearwes** — narrow, G masculine singular.
+
+<!-- output: NEW-U16-F05-O004 -->
+
+**4. nearu: masculine dative plural.** **nearwum** — narrow, D masculine plural.
+
+<!-- output: NEW-U16-F05-O005 -->
+
+**5. both sons, accusative.** **bēgen suna** — both sons, A plural.
+
+<!-- output: NEW-U16-F05-O006 -->
+
+**6. of both sons, genitive.** **bēgra suna** — of both sons, G plural.
+
+<!-- output: NEW-U16-F05-O007 -->
+
+**7. to both sons, dative.** **bǣm sunum** — to both sons, D plural.
+
+<!-- output: NEW-U16-F05-O008 -->
+
+**8. Explain the nearu stem alternation shown by your answers.** The masculine nominative singular ends in **-u**. The selected accusative has **-o-** before **-ne**: **nearone**. Before **-es** and **-um** the stem appears as **nearw-**: **nearwes**, **nearwum**. Do not build all four forms from an unchanged nearu-.
+
+<!-- output: NEW-U16-F05-O009 -->
+
+**9. Explain the grammatical number of both in the phrases.** **Bēgen** has plural forms, although its meaning refers to two. **Bēgen**, **bēgra**, **bǣm** agree with the plural forms of **sunu**. It has no separate dual declension; with a dual personal pronoun such as **unc**, the appropriate form of both is still plural.
+
+Compare **bēgen suna** with **bēgra suna**. The noun has the same form in the accusative and genitive plural. The form of “both” distinguishes the cases. In **bǣm sunum** both words show the dative.
+
+<!-- output: NEW-U16-F05-O010 -->
+
+**10.** Se weg is nearu. Select strong nominative singular after is.
+
+<!-- output: NEW-U16-F05-O011 -->
+
+**11.** Ic geseah nearone weg. Select the accusative form of the adjective in an indefinite object.
 
 ### F01
 
@@ -74,59 +192,17 @@ Except where the exercise fixes an order, grammatical rearrangements that preser
 
 <!-- output: NEW-U16-F01-O016 -->
 
-**16. iernan: explain the stem relations.** The selected stems are present **iern-**, singular preterite **arn**, and plural preterite **urn-**. Thus the requested third singular is **iernð**, the past third singular **arn**, and the past plural **urnon**. Neither past stem is formed by merely adding an ending to **iernan**.
+**16.** Compare present **iernð** with preterite **arn** and **urnon**. The first and third singular have **arn**. The second singular **urne** shares its stem with the plural.
 
-These are the requested indicative positions, not a list of interchangeable principal parts. In particular, **ācurfe**, **forlure** and **ðwōge** are second singular; the corresponding **-on** forms answer they. The English present/past ambiguity of cut does not make the Old English forms interchangeable.
+**Ācurfe**, **forlure** and **ðwōge** are second singular. The corresponding forms in **-on** answer “they”.
 
-### F02
+<!-- output: NEW-U16-F01-O017 -->
 
-<!-- key: KEY-NEW-U16-F02 -->
+**17.** Se sunu arn. Use the third singular of the preterite.
 
-<!-- output: NEW-U16-F02-O001 -->
+<!-- output: NEW-U16-F01-O018 -->
 
-**1. smierwan: present indicative, I.** **smierwe** — I anoint.
-
-<!-- output: NEW-U16-F02-O002 -->
-
-**2. smierwan: present indicative, you singular.** **smierest** — you anoint (singular).
-
-<!-- output: NEW-U16-F02-O003 -->
-
-**3. smierwan: preterite indicative, she.** **smierede** — she anointed.
-
-<!-- output: NEW-U16-F02-O004 -->
-
-**4. bewęndan: present indicative, I.** **bewęnde** — I turn.
-
-<!-- output: NEW-U16-F02-O005 -->
-
-**5. bewęndan: preterite indicative, he.** **bewęnde** — he turned.
-
-<!-- output: NEW-U16-F02-O006 -->
-
-**6. plegian: preterite indicative, they.** **plegodon** — they played.
-
-<!-- output: NEW-U16-F02-O007 -->
-
-**7. behēafdian: preterite indicative, they.** **behēafdodon** — they beheaded.
-
-<!-- output: NEW-U16-F02-O008 -->
-
-**8. gefyllan: uninflected past participle.** **gefylled** — fulfilled.
-
-<!-- output: NEW-U16-F02-O009 -->
-
-**9. forgiefan: uninflected past participle.** **forgiefen** — forgiven.
-
-<!-- output: NEW-U16-F02-O010 -->
-
-**10. Explain the smierwan stem distribution shown by your answers.** The selected present first singular retains **w**: **smierwe**. The present second singular and preterite omit it: **smierest**, **smierede**. All three retain the selected **ie** spelling. The distribution is part of this checked paradigm, not a reason to remove every w from every form.
-
-<!-- output: NEW-U16-F02-O011 -->
-
-**11. Explain what the two bewęndan answers establish about identifying tense from spelling alone.** **Bewęnde** represents both present first singular and preterite first/third singular. The two requested answers therefore coincide in spelling while differing in tense and person. A subject and context can distinguish them; the ending alone cannot.
-
-**Gefylled** and **forgiefen** are past participles, not finite past verbs. Their uninflected use is requested here. In a finite anointing clause, a second-singular past would require **smieredest**, whereas the requested she form is **smierede**. Documented i/y variants of smierwan are valid spellings but differ from the selected ie series.
+**18.** Bēgen suna urnon. Change the subject to a pair and use the plural stem.
 
 ### F03
 
@@ -190,6 +266,72 @@ These are the requested indicative positions, not a list of interchangeable prin
 
 The singular commands do not all have the same ending: compare **blissa**, **smiere** and **ārīs**. The plural follows the selected present stem, including **smierwað** with w. These are ordinary command pairs; the separately taught shortened plural before following gē is not requested here.
 
+<!-- output: NEW-U16-F03-O015 -->
+
+**15.** Ārīs and ne ęfthweorf. Use two singular commands. Negate the second.
+
+<!-- output: NEW-U16-F03-O016 -->
+
+**16.** Ārīsað and ne ęfthweorfað. Both verbs now have the plural ending. Keep ne before the second.
+
+### F02
+
+<!-- key: KEY-NEW-U16-F02 -->
+
+<!-- output: NEW-U16-F02-O001 -->
+
+**1. smierwan: present indicative, I.** **smierwe** — I anoint.
+
+<!-- output: NEW-U16-F02-O002 -->
+
+**2. smierwan: present indicative, you singular.** **smierest** — you anoint (singular).
+
+<!-- output: NEW-U16-F02-O003 -->
+
+**3. smierwan: preterite indicative, she.** **smierede** — she anointed.
+
+<!-- output: NEW-U16-F02-O004 -->
+
+**4. bewęndan: present indicative, I.** **bewęnde** — I turn.
+
+<!-- output: NEW-U16-F02-O005 -->
+
+**5. bewęndan: preterite indicative, he.** **bewęnde** — he turned.
+
+<!-- output: NEW-U16-F02-O006 -->
+
+**6. plegian: preterite indicative, they.** **plegodon** — they played.
+
+<!-- output: NEW-U16-F02-O007 -->
+
+**7. behēafdian: preterite indicative, they.** **behēafdodon** — they beheaded.
+
+<!-- output: NEW-U16-F02-O008 -->
+
+**8. gefyllan: uninflected past participle.** **gefylled** — fulfilled.
+
+<!-- output: NEW-U16-F02-O009 -->
+
+**9. forgiefan: uninflected past participle.** **forgiefen** — forgiven.
+
+<!-- output: NEW-U16-F02-O010 -->
+
+**10. Explain the smierwan stem distribution shown by your answers.** The selected present first singular retains **w**: **smierwe**. The present second singular and preterite omit it: **smierest**, **smierede**. All three retain the selected **ie** spelling. The distribution is part of this checked paradigm, not a reason to remove every w from every form.
+
+<!-- output: NEW-U16-F02-O011 -->
+
+**11. Explain what the two bewęndan answers establish about identifying tense from spelling alone.** **Bewęnde** represents both present first singular and preterite first/third singular. The two requested answers therefore coincide in spelling while differing in tense and person. A subject and context can distinguish them; the ending alone cannot.
+
+**Gefylled** and **forgiefen** are uninflected participles. Compare **smierede** “she anointed” with **smieredest** “you anointed”. The tables use ie in smierwan. Attested i and y variants are also possible.
+
+<!-- output: NEW-U16-F02-O012 -->
+
+**12.** Ic plegie wel. Supply the present singular.
+
+<!-- output: NEW-U16-F02-O013 -->
+
+**13.** Ic plegode bęt. Change both time and degree.
+
 ### F04
 
 <!-- key: KEY-NEW-U16-F04 -->
@@ -218,97 +360,17 @@ The singular commands do not all have the same ending: compare **blissa**, **smi
 
 **6. iernan: inflected infinitive after tō (give the infinitive only).** **iernanne** — to run, inflected form; give no separate tō here.
 
-Present subjunctive singular **-e** contrasts with plural **-en**. Do not substitute indicative third-singular or plural endings. The infinitives have **-an** and **-anne**; neither is a present participle. In the last answer tō is already specified by the question, so the requested form is **iernanne** alone.
+Present subjunctive singular **-e** contrasts with plural **-en**. Do not substitute indicative third-singular or plural endings. The infinitives have **-an** and **-anne**; neither is a present participle. In (6) tō is already specified by the question, so the requested form is **iernanne** alone.
 
-### F05
+<!-- output: NEW-U16-F04-O007 -->
 
-<!-- key: KEY-NEW-U16-F05 -->
+**7.** Hīe findað ðā bōc. Assert the event with an indicative.
 
-<!-- output: NEW-U16-F05-O001 -->
+<!-- output: NEW-U16-F04-O008 -->
 
-**1. nearu: masculine nominative singular.** **nearu** — narrow, N masculine singular.
+**8.** Wēn is ðæt hīe ðā bōc finden. Put the same plural subject in the clause of expectation and select the subjunctive.
 
-<!-- output: NEW-U16-F05-O002 -->
-
-**2. nearu: masculine accusative singular.** **nearone** — narrow, A masculine singular.
-
-<!-- output: NEW-U16-F05-O003 -->
-
-**3. nearu: masculine genitive singular.** **nearwes** — narrow, G masculine singular.
-
-<!-- output: NEW-U16-F05-O004 -->
-
-**4. nearu: masculine dative plural.** **nearwum** — narrow, D masculine plural.
-
-<!-- output: NEW-U16-F05-O005 -->
-
-**5. both sons, accusative.** **bēgen suna** — both sons, A plural.
-
-<!-- output: NEW-U16-F05-O006 -->
-
-**6. of both sons, genitive.** **bēgra suna** — of both sons, G plural.
-
-<!-- output: NEW-U16-F05-O007 -->
-
-**7. to both sons, dative.** **bǣm sunum** — to both sons, D plural.
-
-<!-- output: NEW-U16-F05-O008 -->
-
-**8. Explain the nearu stem alternation shown by your answers.** The masculine nominative singular ends in **-u**. The selected accusative has **-o-** before **-ne**: **nearone**. Before **-es** and **-um** the stem appears as **nearw-**: **nearwes**, **nearwum**. Do not build all four forms from an unchanged nearu-.
-
-<!-- output: NEW-U16-F05-O009 -->
-
-**9. Explain the grammatical number of both in the phrases.** **Bēgen** has plural forms, although its meaning refers to two. **Bēgen**, **bēgra**, **bǣm** agree with the plural forms of **sunu**. It has no separate dual declension; with a dual personal pronoun such as **unc**, the appropriate form of both is still plural.
-
-The three phrases require no article. **Suna** is syncretic: in the first phrase it is accusative plural, in the second genitive plural. **Bēgen** versus **bēgra** makes that case contrast visible. **Bǣm sunum** has dative plural agreement in both words.
-
-## A. Reference, clause structure and time
-
-### A01
-
-<!-- key: KEY-NEW-U16-A01 -->
-
-<!-- output: NEW-U16-A01-O001 -->
-
-**1. First reading.** **The king went.** Hē can refer back to the king, the subject of the first sentence.
-
-<!-- output: NEW-U16-A01-O002 -->
-
-**2. Second reading.** **The son went.** Hē can instead refer to the king’s son. Both candidates are masculine singular; proximity to the pronoun alone does not settle the reference.
-
-<!-- output: NEW-U16-A01-O003 -->
-
-**3. First explicit version.** **Se cyning ēode.** Only the pronoun has been replaced; the action and tense remain unchanged.
-
-<!-- output: NEW-U16-A01-O004 -->
-
-**4. Second explicit version.** **Se sunu ēode.** The explicit nominative subject selects the son. The two readings and their corresponding rewrites may be presented in the opposite order.
-
-The explicit noun phrases must be nominative subjects. A nearest-noun rule would erase the real ambiguity; replacing more than hē would also miss the restricted rewriting task.
-
-### A02
-
-<!-- key: KEY-NEW-U16-A02 -->
-
-<!-- output: NEW-U16-A02-O001 -->
-
-**1. Sentence 1 translation.** “The king saw the son go.” “Saw the son walking” also conveys the perceived action; it need not introduce an Old English progressive construction.
-
-<!-- output: NEW-U16-A02-O002 -->
-
-**2. Sentence 2 translation.** “The king knew that the son went.” “Had gone” is defensible if an anterior context is stated, but it is not forced by the spelling ēode alone.
-
-<!-- output: NEW-U16-A02-O003 -->
-
-**3. Sentence 1 actor.** **Ðone sunu** is accusative masculine singular. It denotes the actor of the plain infinitive **gān** in the perception construction: the son, not the king, does the going.
-
-<!-- output: NEW-U16-A02-O004 -->
-
-**4. Sentence 2 actor.** **Se sunu** is nominative masculine singular, the subject of finite **ēode** inside the **ðæt** content clause. The subject’s case is determined within that clause.
-
-<!-- output: NEW-U16-A02-O005 -->
-
-**5. Verb-form comparison.** **Gān** is a nonfinite plain infinitive. **Ēode** is a finite third-singular preterite of gān here; indicative and subjunctive share that spelling. A factual indicative or contextual report-subjunctive analysis is possible, provided the answer acknowledges that the surface alone does not distinguish them.
+## Time in reports
 
 ### A03
 
@@ -316,7 +378,7 @@ The explicit noun phrases must be nominative subjects. A nearest-noun rule would
 
 <!-- output: NEW-U16-A03-O001 -->
 
-**1. Sentence 1 translation.** “He said that the king was there.” The king’s presence is simultaneous with the saying, as the specified context requires.
+**1.** “He said that the king was there.”
 
 <!-- output: NEW-U16-A03-O002 -->
 
@@ -328,7 +390,7 @@ The explicit noun phrases must be nominative subjects. A nearest-noun rule would
 
 <!-- output: NEW-U16-A03-O004 -->
 
-**4. Sentence 1 construction and time.** The content is a finite **ðæt** clause with reported **wǣre**. Its past form is interpreted from the past saying viewpoint; the context places the presence at that same time. It does not mean that the king had already ceased to be there. English backshift alone cannot determine the relative time.
+**4.** The finite clause with **ðæt** gives the content of the report. In isolation the natural reading is that the king was there at the time of speaking. **Wǣre** alone does not fix the time.
 
 <!-- output: NEW-U16-A03-O005 -->
 
@@ -344,7 +406,7 @@ The explicit noun phrases must be nominative subjects. A nearest-noun rule would
 
 <!-- output: NEW-U16-A03-O008 -->
 
-**8. Sentence 2 construction and time.** The transitive **habban + past participle** group presents the making as complete at the past viewpoint. That complete group, together with the stated context, supports anterior “had made.” Calling both verbs simply past would miss the relation between them; this is not a passive with the ship as subject.
+**8.** The king had already made the ship when the report was given. **Geworht hæfde** is a perfect construction with the ship as its object.
 
 <!-- output: NEW-U16-A03-O009 -->
 
@@ -360,29 +422,9 @@ The explicit noun phrases must be nominative subjects. A nearest-noun rule would
 
 <!-- output: NEW-U16-A03-O012 -->
 
-**12. Sentence 3 construction and time.** **Willan + plain infinitive** expresses volition or intention. In the stated context, singing is still intended and lies after the saying. Neither wolde nor the English word would proves that the singing happened. This contrasts with simultaneous wǣre in sentence 1 and completed geworht hæfde in sentence 2.
+**12.** **Wolde** with the infinitive **singan** expresses an intention. The singing was still to come. We do not learn whether it took place.
 
-## C. Short compositions
-
-### C01
-
-<!-- key: KEY-NEW-U16-C01 -->
-
-<!-- output: NEW-U16-C01-O001 -->
-
-**1. Speech and command.** **Se cyning sægde his suna: ‘Sęle mē ðā bōc.’**
-
-The king said to his son, “Give me the book.” **His suna** is the dative speech recipient; **sęle** is a singular command. **Mē** is the recipient of giving and **ðā bōc** its accusative object.
-
-<!-- output: NEW-U16-C01-O002 -->
-
-**2. Executed action.** **Se sunu sealde him ðā bōc.**
-
-The son gave the book to the king. **Sealde** narrates the completed action; **him** remains dative. An explicit **ðǣm cyninge** would remove reference ambiguity, but would replace the recipient pronoun that the next part asks you to explain.
-
-<!-- output: NEW-U16-C01-O003 -->
-
-**3. Recipient reference.** Quoted **mē** and narrative **him** both denote the king. The first is first person because the king is speaking; the second is third person because the narrator is describing him. Changing the pronoun’s person need not change its referent.
+## Knowing and comparing
 
 ### C02
 
@@ -402,7 +444,7 @@ The son gave the book to the king. **Sealde** narrates the completed action; **h
 
 <!-- output: NEW-U16-C02-O004 -->
 
-**4. Complement comparison.** The first complement is an **accusative person**, the second a **plain infinitive**, and the third a **finite ðæt clause**. These examples contrast particular senses and constructions. They do not establish a universal persons-versus-facts division: witan can also take a personal object, as in Cook 35.7.
+**4.** Compare the accusative of a person, the infinitive of an action and the finite clause stating a fact. **Witan** with a personal object is good Old English (35.7). Here the direction to use cunnan twice determines the choice.
 
 ### C03
 
@@ -472,13 +514,13 @@ Se wind geswāc, and wearð miclu smyltnes.
 
 <!-- key: KEY-EX-XII-XIII-32-05 -->
 
-Ðū hīerst his stefne, and ðū ne wāst hwanon hē cymð, ne hwider hē gǣð.
+Ðū hīerst his stefne, and ðū ne wāst hwanon hē cymð, nē hwider hē gǣð.
 
 <!-- output: EX-XII-XIII-32-05-O001 -->
 
 **Meaning:** You hear his voice and do not know where he comes from or where he goes.
 
-**Wāst** is the selected second-singular present of witan; separate **ne** negates it. The two dependent questions retain **hwanon … cymð** and **hwider … gǣð**. Use the uncontracted form supplied by the taught system; an invented negative contraction does not improve compliance. The voice **stefne** is accusative object of hear.
+**Stefne** is accusative. **Ne wāst** and contracted **nāst** both mean “you do not know” (Cook, p. 174 n. 17, Fulk, p. 88). **Hwanon** asks about origin, **hwider** about destination. Long **nē** “nor” joins the two questions. The model treats the information as fact. Accept subjunctives **cume**, **gā** if the questions are left open (Cook §194b, Fulk §45a).
 
 ### Cook XII, XIII.32.6
 
@@ -526,7 +568,7 @@ Gif hwilc mann hæfð hund scēapa and forlīest ān of ðǣm, ne forlǣtt hē �
 
 **Meaning:** If a man has a hundred sheep and loses one, does he not leave the ninety-nine in the mountains and go to seek the one that was perishing?
 
-Keep the five present actions distinct: **hæfð**, **forlīest**, **forlǣtt**, **gǣð**, **sēcð**. The final **forwearð** is a preterite in the identifying relative; the English was perishing does not require a progressive auxiliary. **Hund scēapa** has the supplied quantity construction, and **ān of ðǣm** selects one from the set. The question keeps **ne** but has no equivalent of auxiliary does.
+The question with **ne** needs no auxiliary “does”. Keep the five present verbs and the preterite **forwearð**. **Hund scēapa** gives the number, **ān of ðǣm** one of the set. In **ðæt ðe** read **ðæt** as “the one” and **ðe** as Cook’s relative (§87d).
 
 ### Cook XII, XIII.32.10
 
@@ -538,7 +580,7 @@ And gif hit gelimpð ðæt hē hit finde, sōðlice ic ēow sęcge ðæt hē sw�
 
 **Meaning:** If he happens to find it, truly I tell you that he rejoices more over that sheep than over the ninety-nine.
 
-The first **hit** in the supplied **gif hit gelimpð** is impersonal; the second is the sheep. **Finde** is present subjunctive, not indicative findað. **Swīðor** compares the degree of rejoicing; both objects retain **ofer** with accusative. Replacing the comparison with a statement of preference would lose this use of more.
+The first **hit** in **gif hit gelimpð** is impersonal. The second denotes the sheep. Compare subjunctive **finde** with indicative **fint**. **Swīðor** gives the degree of rejoicing. Both objects take **ofer** with the accusative.
 
 ### Cook XII, XIII.32.11
 
@@ -570,13 +612,13 @@ The whole **intō ðǣm hūse gangende** phrase is supplied; gangende accompanie
 
 <!-- key: KEY-EX-XII-XIII-33-02 -->
 
-Ārīs, and nim ðæt bearn and his mōdor on niht, and flēoh tō Egypta lande, and bēo ðǣr oð ðæt ic ðē sęcge.
+Ārīs, and nim ðæt bearn and his mōdor on niht, and flēoh tō Egypta lande, and bēo ðǣr oð-ðæt ic ðē sęcge.
 
 <!-- output: EX-XII-XIII-33-02-O001 -->
 
 **Meaning:** Arise, take the child and his mother by night, flee to the land of the Egyptians, and remain there until I tell you.
 
-Preserve all the commands and both people taken. **Ārīs**, **nim**, **flēoh**, **bēo** address one person. The supplied **on niht** gives the time, while **tō Egypta lande** gives the destination. **Sęcge** is the finite subjunctive in the until clause and must stand last there; it is not another command to the hearer.
+**Ārīs**, **nim**, **flēoh** and **bēo** address one person. **On niht** gives the time and **tō Egypta lande** the destination. **Oð-ðæt** introduces an anticipated event. Put **sęcge** last. The subjunctive here has the same spelling as the indicative.
 
 ### Cook XII, XIII.33.3
 
@@ -588,7 +630,7 @@ Hē ðā ārās and nōm ðæt bearn and his mōdor on niht and fōr on Egypta l
 
 **Meaning:** He arose, took the child and his mother by night, and journeyed into the land of the Egyptians, so that what the Lord spoke through the prophet might be fulfilled: “From the Egyptians I called my son.”
 
-The selected narrative forms are **ārās**, **nōm**, **fōr**. **On Egypta land** is a goal, unlike the time expression on niht. The purpose has **gefylled wǣre**, with no separate might word; the thing fulfilled is the spoken utterance. **Fram dryhtne** and **ðurh ðone wītgan** retain their distinct cases. The quoted **cleopode** is first singular without have. A separately evidenced travel verb could express journeyed, but no new fēran system is required by this unqualified action.
+**Ārās**, **nōm** and **fōr** give the successive actions. **On Egypta land** indicates a goal. The first **ðæt** introduces purpose with **gefylled wǣre**. The second is a nominative relative (§87a), “what was spoken”. Compare the cases after **fram** and **ðurh**. **Cleopode** in the quotation is first singular.
 
 ### Cook XII, XIII.33.4
 
@@ -600,7 +642,7 @@ Hwæs magon hīe biddan?
 
 **Meaning:** What can they ask for?
 
-**Hwæs** is genitive: the thing requested is governed by **biddan**. **Magon** is plural and governs the plain infinitive. Do not substitute accusative **hwæt** for the genitive thing requested merely because English what has no visible case ending. The same request frame can also take an accusative person, as in 36.8.
+What is requested? **Hwæs** is genitive with **biddan**. **Hīe** is the subject of plural **magon**, followed by a plain infinitive. No person is asked by name here. Compare 36.8 and the two cases together in the reading, 168.3–4.
 
 ### Cook XII, XIII.33.5
 
@@ -612,7 +654,7 @@ Sēo sunne gīemð ðæs dæges.
 
 **Meaning:** The sun rules over the day.
 
-**Gīemð** is singular, and its rule/govern sense takes genitive **ðæs dæges**. This is lexical government, not a general rule that everything following an English over must be genitive. The already taught gīeman frame meets Cook’s §156f target.
+**Gīemð** is singular. **Gīeman** “rule over” takes the genitive **ðæs dæges** (§156f).
 
 ### Cook XII, XIII.33.6
 
@@ -660,7 +702,7 @@ Hē sægde him, Ic wille gān on fiscnoð; hīe sægdon, And wē willað gān mi
 
 **Meaning:** He said to them, “I will go fishing.” They replied, “And we will go with you.”
 
-The quotation changes from **ic wille** to **wē willað**, retaining each speaker’s own viewpoint. The supplied activity phrase is **on fiscnoð**; the companions follow **mid** in **mid ðē**. Do not leave the second willan singular merely because the first quotation was singular.
+The first speaker says **ic wille**, his companions **wē willað**. Use the supplied phrase **on fiscnoð**. In the reply **mid** takes dative **ðē**, referring to the first speaker.
 
 ### Cook XII, XIII.33.10
 
@@ -710,7 +752,11 @@ Genyhtsumien mīna bēc unc bǣm.
 
 **Meaning:** Let my books suffice for both of us.
 
-The complete **Genyhtsumien … unc bǣm** construction is supplied. **Mīna bēc** is nominative plural, so the optative/subjunctive is plural **genyhtsumien**. **Unc** is dual dative; **bǣm** is dative plural because both has no separate dual table. Cook’s verified noun is books; the cited reading has possessions and provides the construction, not a replacement for the exercise noun.
+Cook’s example has possessions. His exercise asks for books. The plural wish **genyhtsumien** agrees with **mīna bēc**. **Unc** is dual, **bǣm** plural.
+
+<!-- output: EX-XII-XIII-34-03-O002 -->
+
+**2.** bǣm cyningum. Keep the dative and use the plural of the noun. **Bām** is also possible.
 
 ### Cook XII, XIII.34.4
 
@@ -734,7 +780,7 @@ Hīe wǣron bēgen rihtwīse beforan Gode.
 
 **Meaning:** They were both righteous before God.
 
-**Bēgen** and **rihtwīse** are plural predicates referring to hīe; **wǣron** supplies the past tense. **Beforan Gode** has a dative complement. Translating both by a dual personal pronoun would change they into we two or you two rather than supplying the required agreeing word.
+The model takes **hīe** to refer to two men. For two women use **bā rihtwīsa**. Either meets the prompt. The pronoun is third person plural. **Beforan** takes dative **Gode**.
 
 ### Cook XII, XIII.34.6
 
@@ -770,7 +816,7 @@ Sīe inc bǣm æfter incrum gelēafan.
 
 **Meaning:** May it be for you two according to your faith.
 
-**Sīe** expresses the wish without inserting the omitted it. **Inc** is dative dual, while **bǣm** agrees in its available dative plural form. **Incrum** preserves the dual possessive reference. The supplied **æfter … gelēafan** means according to, rather than following someone in space.
+**Sīe** expresses the wish. **Inc** alone means “to you two”. Accept **inc** or **inc bǣm**. **Incrum** refers to the same two persons and agrees with **gelēafan** in the dative singular after **æfter** “according to”.
 
 ### Cook XII, XIII.34.9
 
@@ -782,7 +828,7 @@ Sōðlice Mannes Sunu is tō cumanne on his Fæder wuldre, and ðonne āgylt hē
 
 **Meaning:** Truly the Son of Man is to come in his Father’s glory and will then reward everyone according to his own work.
 
-Both **is tō cumanne** and the complete reward clause are visibly supplied. The former is this bounded be-to construction, not merely the previously taught purpose after a coming verb. **Cumanne** is the selected form; manuscript evidence also has cumenne. **C06:** Cook’s printed hint **āgyltan,113** is corrected to **āgyldan**, strong III, for reward/repay. Its contracted third singular **āgylt** is supported, and **ǣlcum** is the dative recipient. Keep the original hint identifiable, but do not manufacture a weak reward form from it. No shall word is added.
+Both **is tō cumanne** and the reward clause are supplied. The infinitive here expresses what is to happen. Beside **cumanne** the manuscripts have **cumenne**. For “reward” read strong **āgyldan** (§104) in place of Cook’s “āgyltan, 113”. Its contracted third singular is **āgylt**. **Ǣlcum** is the dative recipient. Add no word for “shall”.
 
 ### Cook XII, XIII.34.10
 
@@ -824,13 +870,13 @@ The first clause uses the requested preterite **cūðon** without have. Reported
 
 <!-- key: KEY-EX-XII-XIII-34-13 -->
 
-Gif ic mē selfne wuldrie, nis mīn wuldor nāwiht; mīn Fæder is sē ðe mē wuldrað, be ðǣm gē cweðað ðæt hē ēower God sīe.
+Gif ic mē selfne wuldrie, nis mīn wuldor nāwiht; mīn Fæder is sē, ðe mē wuldrað, be ðǣm gē cweðað ðæt hē ēower God sīe.
 
 <!-- output: EX-XII-XIII-34-13-O001 -->
 
 **Meaning:** If I glorify myself, my glory is nothing; my Father is the one who glorifies me, and you say concerning him that he is your God.
 
-**Mē selfne** is accusative reflexive. The following negative clause begins with **nis**, satisfying the verb-first control, and **nāwiht** is its supplied predicate. **Be ðǣm** means concerning whom. The final reported **sīe** is subjunctive. Cook allows a g-containing weak-II spelling series, but the selected first singular is **wuldrie**, not an unnoticed mixture of spellings.
+**Mē selfne** is reflexive. Put **nis** first with predicate **nāwiht**. Read **sē** as “the one”, followed by **ðe** alone (§87d). One may also omit **sē**. **Be ðǣm** means “concerning whom” (§87a). The final reported **sīe** is subjunctive.
 
 ## Cook XII, XIII.35
 
@@ -910,13 +956,13 @@ Hēo ne sang nǣfre bęt ðonne hēo nū dyde.
 
 <!-- key: KEY-EX-XII-XIII-35-07 -->
 
-Ic wiste sumne mann sē ðe wæs ōð ðone ðriddan heofon lǣded and ðǣr hīerde ðā word ðe nān eorðlic mann ne mōt sprecan.
+Ic wiste sumne mann ðe wæs ōð ðone ðriddan heofon lǣded and ðǣr hīerde ðā word ðe nān eorðlic mann ne mōt sprecan.
 
 <!-- output: EX-XII-XIII-35-07-O001 -->
 
 **Meaning:** I knew a certain man who was carried to the third heaven and heard there words that no earthly man may speak.
 
-**Wiste** takes the accusative person **sumne mann**; knowing people is not restricted to cunnan. **Wæs … lǣded** is a passive carrying event, with the supplied **ōð** endpoint. The relative hearer is the same man. In the final clause **nān … ne mōt** expresses prohibition, and **sprecan** is its plain infinitive. Translating it as a positive permission would reverse the meaning.
+**Wiste** takes a personal object, **sumne mann**. Use **ðe** alone (§87d). **Sē ðe** is grammatical under §87b. The man who was carried (**wæs … lǣded**) also heard the words. **Nān … ne mōt** forbids speaking them.
 
 ### Cook XII, XIII.35.8
 
@@ -1014,7 +1060,7 @@ Ne dēme gē be ansīene, ac dēmað rihtne dōm.
 
 **Meaning:** Do not judge according to appearance; judge rightly.
 
-Before the following subject **gē**, the selected plural command is shortened **dēme**. In the second clause, without a following subject pronoun, the ordinary plural is **dēmað**. Both remain commands to several people. **Be ansīene** is the supplied according-to expression; **rihtne dōm** is the accusative cognate object, “right judgment.” Cook’s positional target is specific; do not claim that a different historical variant could never occur.
+Before **gē** the plural command is shortened to **dēme**. Without a following subject pronoun it is **dēmað**. Cook gives **be**, which takes dative **ansīene**. **Rihtne dōm** is a cognate object in the accusative.
 
 ### Cook XII, XIII.36.2
 
@@ -1062,7 +1108,7 @@ For-ðon ic ðē sęcge, Maniga synna hiere sindon forgiefen, for-ðon-ðe hēo 
 
 **Meaning:** Therefore I tell you that many sins are forgiven her, because she loved me greatly.
 
-**Synna** is the plural passive subject, **hiere** the dative person forgiven, and **forgiefen** an uninflected predicative participle. It is not a finite plural verb. The opening supplied **For-ðon** means therefore; **for-ðon-ðe** introduces the reason. Keep **lufode** last in that clause and retain swīðe. Merely knowing forgiefan as give/grant would not establish this forgiveness sense.
+**Synna** is the plural subject and **hiere** the dative person forgiven. **Forgiefen** is an uninflected participle. Compare **for-ðon** “therefore” with **for-ðon-ðe** “because”. Keep **swīðe** and put **lufode** last.
 
 ### Cook XII, XIII.36.6
 
@@ -1074,7 +1120,11 @@ Lǣs lufað ðǣm ðe lǣs forgiefen is.
 
 **Meaning:** The person to whom less is forgiven loves less.
 
-The complete compressed relative sentence is supplied. The first **lǣs** is the prompt’s neuter accusative degree expression, “less” with loves. The second **lǣs** is nominative neuter singular: the smaller amount that is forgiven. **Ðǣm ðe** is dative within the forgiveness relation, with the matrix subject understood. This is not evidence that lufian normally takes a dative subject. An expanded relative could express the meaning, but would replace the supplied compact target.
+The first **lǣs** measures how much the person loves. The second is the amount forgiven. The dative **ðǣm** belongs to the relative clause. The subject of **lufað** is understood.
+
+<!-- output: EX-XII-XIII-36-06-O002 -->
+
+**2.** Ðē is lǣs forgiefen. Ðū lufast lǣs. Change the dative recipient to the nominative subject of the second sentence. Keep both supplied forms of lǣs.
 
 ### Cook XII, XIII.36.7
 
@@ -1086,7 +1136,11 @@ Hit ne ālīefð ðē hīe tō wīfe habban.
 
 **Meaning:** You are not permitted to have her as your wife.
 
-The whole permission frame is supplied: impersonal **hit ne ālīefð**, dative permitted person **ðē**, and **hīe** as accusative object of **habban**. **Tō wīfe** expresses her role as wife, not a destination. The English is is omitted because the finite permitting verb already supplies the predicate; do not add wesan.
+**Hit ne ālīefð** is impersonal. **Ðē** denotes the person refused permission, **hīe** the object of **habban**. **Tō wīfe** means “as wife”.
+
+<!-- output: EX-XII-XIII-36-07-O002 -->
+
+**2.** ðǣm cyninge. Preserve the dative of the person to whom permission is denied. Also **ðām cyninge**.
 
 ### Cook XII, XIII.36.8
 
@@ -1098,7 +1152,11 @@ The whole permission frame is supplied: impersonal **hit ne ālīefð**, dative 
 
 **Meaning:** He then promised with an oath to give her whatever she asked him for.
 
-Use the supplied promise/free-choice bridge. **Hiere** is the dative giving recipient and resumptive **ðæt** the accusative thing given. Inside **swā hwæs swā**, biddan requires genitive **hwæs** for the thing requested and accusative **hine** for the person asked. **Bǣde** is preterite subjunctive; the omitted English should does not become another verb. One English whatever cannot force the same case into two different constructions.
+**Hiere** is the recipient. The gift is accusative **ðæt**, the request genitive **hwæs**. **Hine** is the person asked. **Bǣde** is preterite subjunctive. The West Saxon Matthew 14.7 also has **swa hwæt swa** without a preceding demonstrative. Accept that construction for sense.
+
+<!-- output: EX-XII-XIII-36-08-O002 -->
+
+**2.** Hwæs mæg ic ðē biddan? Genitive of the thing requested and accusative of the person asked. Use a plain infinitive with mæg. **Ðē** by itself could also be dative. The construction decides.
 
 ### Cook XII, XIII.36.9
 
@@ -1174,11 +1232,11 @@ The final invitation is intentionally awkward in English because the source comb
 
 <!-- output: NEW-U16-R02-O003 -->
 
-**3. The king's statement.** The king tells his companions to go away and says **ðes cniht … is mīn gelīca**, “this young man … is my equal” (169.7–8). Distinguish this clear direct statement from the preceding clause whose pronoun reference Cook calls unclear.
+**3. The king’s statement.** The king tells his companions to go away and says **ðes cniht … is mīn gelīca**, “this young man … is my equal” (169.7–8). Distinguish this clear direct statement from the preceding clause whose pronoun reference Cook calls unclear.
 
 <!-- output: NEW-U16-R02-O004 -->
 
-**4. The messenger's conclusion.** The messenger concludes that Apollonius is **forliden mann**, a shipwrecked man (170.10–11). He has seen him wrapped in a dirty cloak; he says **his gegierela hine gesweotolað**, “his clothing reveals him” (170.13–14). He infers the condition from clothing, rather than reporting a confession or learning the man’s name.
+**4. The messenger’s conclusion.** The messenger concludes that Apollonius is **forliden mann**, a shipwrecked man (170.10–11). He has seen him wrapped in a dirty cloak; he says **his gegierela hine gesweotolað**, “his clothing reveals him” (170.13–14). He infers the condition from clothing, rather than reporting a confession or learning the man’s name.
 
 <!-- output: NEW-U16-R02-O005 -->
 
@@ -1211,6 +1269,10 @@ The final invitation is intentionally awkward in English because the source comb
 <!-- output: NEW-U16-R03-O006 -->
 
 **6. 170.9 hē.** The **hē** after ðæt is nominative masculine singular, **Apollonius**, subject of **wæs … bewǣfed**. The preceding observer is the messenger. Cook’s note 8 and the clothing report distinguish the two referents; the masculine ending alone would not.
+
+<!-- output: NEW-U16-R03-O007 -->
+
+**7.** The king throws it back. Apollonius strikes it. Allow a reasoned reservation. Both subjects are masculine singular. The direction of play makes the change of subject likely. Apollonius has just sent the ball to the king (169.3). Compare Fulk, pp. 74–75.
 
 ### R04
 
@@ -1290,7 +1352,11 @@ The final invitation is intentionally awkward in English because the source comb
 
 <!-- output: NEW-U16-R05-O006 -->
 
-**6. Construction.** The outer **sęge him ðæt** begins a report, but what follows is quoted wording with second-person address: **se cyning bitt ðē ðæt ðū cume tō his gereorde**. Cook’s note 15 calls this a mixture of direct and indirect construction. Preserve that mixture when explaining the source; a smooth indirect paraphrase can explain its meaning but cannot replace the wording being analysed. **Cume** is present subjunctive in the request; English can render the request with “asks you to come.”
+**6.** The report begins with **sęge him ðæt**. From **se cyning bitt** the king gives the messenger the words to say to Apollonius. Hence the third person for the king and the second person for Apollonius (Cook, note 15). **Cume** is present subjunctive.
+
+<!-- output: NEW-U16-R05-O007 -->
+
+**7.** Ic bidde ðē ðæt ðū cume tō mīnum gereorde. The king says “I” and “my”. Keep Apollonius in the second person. The dative **mīnum** agrees with neuter **gereorde** after **tō**.
 
 ### R06
 
@@ -1310,4 +1376,4 @@ The final invitation is intentionally awkward in English because the source comb
 
 <!-- output: NEW-U16-R06-O004 -->
 
-**4. 169.11–13 limit.** Original note 10 says that the Old English departs from the Latin. The English help for the Latin describes rubbing/anointing the king with ointment so rapidly that he seemed young again. Cook only tentatively identifies **top** with **ðoðor**. Translate **swang ðone top**, mark the uncertain object, and do not substitute the ointment action for the Old English event.
+**4. 169.11–13.** Cook’s note 10 says that the Old English departs from the Latin. In the Latin he rubbed the king with ointment so skillfully that he seemed young again. In the Old English the speed belongs to **swang ðone top**. Cook only tentatively identifies **top** with **ðoðor**. Keep the action of the Old English and allow for uncertainty about the object.

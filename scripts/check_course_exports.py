@@ -164,6 +164,42 @@ def check_table_cells(doc,groups,error):
 
 def practice_tables(doc):
     """Apply declared editorial changes after checking the original table map."""
+    if doc['path'] == 'chapters/ch16/student.md':
+        # Place each set of supplied headwords with its exercise. The
+        # participles must precede F02, while F03 follows the commands.
+        order = [*range(41), 58, *range(41, 49), 60, *range(49, 57),
+                 59, 61, 57, *range(62, 90)]
+        for sequence in (doc['tables'], doc['rendering']['tables']):
+            if len(sequence) != len(order):
+                raise ValueError('Unexpected Unit 16 table count')
+            sequence[:] = [sequence[i] for i in order]
+        for number, table in enumerate(doc['tables']):
+            table['original_index_zero_based'] = number
+        # Keep the independent demonstrative in 34.13. In 35.7 Cook
+        # specifies the relative particle alone (§87d).
+        for number, row, column, old, new in (
+            (75, 1, 1, 'that; those', 'he'),
+            (76, 1, 1, 'that; those', 'the one'),
+            (77, 1, 1, 'who; the one who, referring to the man', None),
+            (89, 10, 1, 'that; those', 'he, the boy'),
+            (89, 63, 0, 'hrædlīce', 'hrædlice'),
+            (89, 89, 0, 'cynesętle', 'cynesetle'),
+            (89, 90, 0, 'gecwēmlīce', 'gecwēmlice'),
+        ):
+            table = doc['tables'][number]
+            block, = table['output_blocks']
+            if block['rows'][row][column] != old:
+                raise ValueError('Unexpected Unit 16 source or help entry')
+            lines = block['raw'].splitlines(keepends=True)
+            if new is None:
+                del lines[row + 2]
+                del block['rows'][row]
+                del block['cell_origins'][row]
+            else:
+                lines[row + 2] = lines[row + 2].replace(old, new)
+                block['rows'][row][column] = new
+            block['raw'] = table['revised'] = ''.join(lines)
+        return
     if doc['path'] == 'chapters/ch14/answer-key.md':
         # The two word-family tables now precede the nine form tables.
         if len(doc['tables']) != 12 or [
@@ -334,7 +370,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

@@ -1,6 +1,12 @@
 # Status
 
-## Unit 15 · 27 December 2026
+## Unit 16 · 27 December 2026
+
+[Unit 16](docs/revisions/requests-2026-12/README.md) occupies printed pp. 553–616 of the [Learner’s Book](typesetting/full-book/book.pdf#page=565) and pp. 375–406 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=379). Students begin with a change of speaker. They return to this problem in the game at the baths and in the king’s invitation. The [audit](docs/revisions/requests-2026-12/ch16-audit.json) accounts for 76 tasks, 195 responses, 56 paradigms, 59 Cook prompts and a reading of 444 words. Each of four supplied models now leads to a separate task.
+
+The [source review](docs/revisions/requests-2026-12/source-review.md) and [amendment](docs/revisions/requests-2026-12/ch16-amendment.json) document the five restored spellings, *nē* “nor”, the alternatives *ne wāst* and *nāst* and the cases with *biddan*. The [independent review](docs/revisions/requests-2026-12/ch16-review.md) covers all 96 standalone pages. The [glossary check](docs/revisions/requests-2026-12/glossary-check.json) covers 5,589 spellings and 1,417 tasks. The [preservation record](book/preservation.json) lists 20 changes since **012c8e0**. Both volumes and 501 index references passed the [export review](typesetting/full-book/requests-2026-12-export-review.json).
+
+## Unit 15 at 012c8e0 · 27 December 2026
 
 [Unit 15](docs/revisions/negation-2026-12/README.md) occupies printed pp. 489–551 of the [Learner’s Book](typesetting/full-book/book.pdf#page=501) and pp. 345–374 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=349). Each of the nine form exercises now ends with practice in context. In F04 students identify five possible readings of *nānum*, use three nouns to select among them and put *bōcum* into the singular. Both books use the same five practice groups. The [audit](docs/revisions/negation-2026-12/ch15-audit.json) accounts for 105 tasks, 339 responses, 69 paradigms, 50 Cook prompts and three readings.
 

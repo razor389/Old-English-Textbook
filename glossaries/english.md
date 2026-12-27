@@ -182,7 +182,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-d0ceeb48d23d -->
 
-**agreeably** — **gecwēmlīce** (adv.). pleasantly; agreeably.
+**agreeably** — **gecwēmlice** (adv.). pleasantly; agreeably.
 
 <!-- entry: EN-3f52a423f8eb -->
 
@@ -4886,6 +4886,10 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 **no one** — **nān** (indefinite). no; no one. Substantival nān means no one; retain finite ne or the licensed negative contraction in negative concord.
 
+<!-- entry: EN-fb14067bfdd0 -->
+
+**nor** — **nē** (conj.). Supplied in 32.5.
+
 <!-- entry: EN-833a96cd8d60 -->
 
 **northeasterly** — **ēastnorðerne** (adj.).
@@ -5432,7 +5436,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-08d274500a35 -->
 
-**pleasantly** — **gecwēmlīce** (adv.). pleasantly; agreeably.
+**pleasantly** — **gecwēmlice** (adv.). pleasantly; agreeably.
 
 <!-- entry: EN-56ccc4dcfc96 -->
 
@@ -5730,7 +5734,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-a093d3f5ecff -->
 
-**quickly** — **hrædlīce** (adv.).  **hraðe** (adv.).
+**quickly** — **hrædlice** (adv.).  **hraðe** (adv.).
 
 <!-- entry: EN-e050bd643f7b -->
 
@@ -6060,7 +6064,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-fd314f8d0bed -->
 
-**royal seat** — **cynesętl** (n.). royal seat; throne.
+**royal seat** — **cynesetl** (n.). royal seat; throne.
 
 <!-- entry: EN-4a38d08340cb -->
 
@@ -7304,7 +7308,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-ab8b76517c43 -->
 
-**throne** — **cynesętl** (n.). royal seat; throne. **setl** (n.). seat; throne. **ðrymsetl** (n.). throne; throne of glory.
+**throne** — **cynesetl** (n.). royal seat; throne. **setl** (n.). seat; throne. **ðrymsetl** (n.). throne; throne of glory.
 
 <!-- entry: EN-2569d1895070 -->
 

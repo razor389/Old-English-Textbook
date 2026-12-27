@@ -30727,7 +30727,7 @@
       "image": "sources/audits/unit16-source/fb-p300.png",
       "image_sha256": "1f5d55b56b7810027f8f69fbd239c55fb059a85ac033689c4a76566b5d16b072",
       "personally_viewed": true,
-      "inspection_observation": "hwanan(hwanon)75 whence, hwider75 whither; hrædlīce speed; hrædnes51.5."
+      "inspection_observation": "hwanan(hwanon)75 whence, hwider75 whither; hrædlice speed; hrædnes51.5."
     },
     "U16-FB-P301": {
       "source_id": "cook_fb_1895_2",
@@ -38296,6 +38296,54 @@
       "claim": "The exercise selects the subjunctive. Cook includes an indicative example as well.",
       "origin_category": "exact_source",
       "verification": "See docs/revisions/reports-2026-12/source-review.md and the coordinator’s amendments."
+    },
+    "U16-NOR-EX": {
+      "source_id": "cook_ex_1895",
+      "printed_page": 55,
+      "pdf_page_one_based": 63,
+      "entry_or_section": "Column b, nor and not",
+      "origin_category": "exact source",
+      "review": "docs/revisions/requests-2026-12/source-review.md"
+    },
+    "U16-NOR-FB": {
+      "source_id": "cook_fb_1895_2",
+      "printed_page": 306,
+      "pdf_page_one_based": 322,
+      "entry_or_section": "Column b, ne and nē",
+      "origin_category": "exact source",
+      "review": "docs/revisions/requests-2026-12/source-review.md"
+    },
+    "U16-NOR-FULK": {
+      "source_id": "fulk_2020",
+      "printed_page": 295,
+      "pdf_page_one_based": 307,
+      "entry_or_section": "Column b, nē and negative pairs",
+      "origin_category": "exact source",
+      "review": "docs/revisions/requests-2026-12/source-review.md"
+    },
+    "U16-NAST-FB": {
+      "source_id": "cook_fb_1895_2",
+      "printed_page": 174,
+      "pdf_page_one_based": 190,
+      "entry_or_section": "Lines 17–18, note 17",
+      "origin_category": "exact source",
+      "review": "docs/revisions/requests-2026-12/source-review.md"
+    },
+    "U16-NAST-FULK": {
+      "source_id": "fulk_2020",
+      "printed_page": 88,
+      "pdf_page_one_based": 100,
+      "entry_or_section": "Second person singular wāst, nāst",
+      "origin_category": "exact source",
+      "review": "docs/revisions/requests-2026-12/source-review.md"
+    },
+    "U16-PLAY-FULK": {
+      "source_id": "fulk_2020",
+      "printed_page": 75,
+      "pdf_page_one_based": 87,
+      "entry_or_section": "Note on first and second hē, reading on preceding page",
+      "origin_category": "exact source",
+      "review": "docs/revisions/requests-2026-12/source-review.md"
     }
   },
   "features": [
@@ -41670,7 +41718,11 @@
         "NEW-U15-F07",
         "NEW-U15-F08",
         "NEW-U15-F09",
-        "EX-X-XI-31-08"
+        "EX-X-XI-31-08",
+        "NEW-U16-F01",
+        "NEW-U16-F04",
+        "NEW-U16-F05",
+        "EX-XII-XIII-36-07"
       ],
       "used_in_tasks": [
         "EX-I-01-01",
@@ -42206,7 +42258,11 @@
         "NEW-U15-F07",
         "NEW-U15-F08",
         "NEW-U15-F09",
-        "EX-X-XI-31-08"
+        "EX-X-XI-31-08",
+        "NEW-U16-F01",
+        "NEW-U16-F04",
+        "NEW-U16-F05",
+        "EX-XII-XIII-36-07"
       ],
       "recognition_taught_in": "ch01",
       "production_taught_in": "ch01",
@@ -42750,10 +42806,34 @@
               "review": "docs/revisions/opening/reviews/unit1-integration-review.json"
             }
           ]
+        },
+        "ch16": {
+          "feature_id": "article-agreement",
+          "description": "Produce the selected article forms agreeing with their own noun in gender, number and nominative/genitive/dative/accusative case.",
+          "evidence_refs": [
+            "FB84"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "NEW-U16-F01",
+            "NEW-U16-F04",
+            "NEW-U16-F05",
+            "EX-XII-XIII-36-07"
+          ],
+          "assessed_in": [
+            "NEW-U16-F01",
+            "NEW-U16-F04",
+            "NEW-U16-F05",
+            "EX-XII-XIII-36-07"
+          ]
         }
       },
       "reviewed_chapters": [
-        "ch01"
+        "ch01",
+        "ch16"
       ],
       "opening_revision_history": [
         {
@@ -43728,7 +43808,13 @@
         "NEW-U15-F04",
         "NEW-U15-A08",
         "EX-IX-30-12",
-        "EX-X-XI-31-10"
+        "EX-X-XI-31-10",
+        "NEW-U16-F01",
+        "NEW-U16-F02",
+        "NEW-U16-F04",
+        "NEW-U16-F05",
+        "NEW-U16-R05",
+        "EX-XII-XIII-36-06"
       ],
       "used_in_tasks": [
         "CH01-COP01",
@@ -43887,7 +43973,13 @@
         "NEW-U15-F04",
         "NEW-U15-A08",
         "EX-IX-30-12",
-        "EX-X-XI-31-10"
+        "EX-X-XI-31-10",
+        "NEW-U16-F01",
+        "NEW-U16-F02",
+        "NEW-U16-F04",
+        "NEW-U16-F05",
+        "NEW-U16-R05",
+        "EX-XII-XIII-36-06"
       ],
       "recognition_taught_in": "ch01",
       "production_taught_in": "ch01",
@@ -44106,10 +44198,39 @@
               "review": "docs/revisions/opening/reviews/unit1-integration-review.json"
             }
           ]
+        },
+        "ch16": {
+          "feature_id": "subject-agreement",
+          "description": "Use the copula's appropriate number/person in the taught ordinary clauses.",
+          "evidence_refs": [
+            "FB189",
+            "FB138"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "NEW-U16-F01",
+            "NEW-U16-F02",
+            "NEW-U16-F04",
+            "NEW-U16-F05",
+            "NEW-U16-R05",
+            "EX-XII-XIII-36-06"
+          ],
+          "assessed_in": [
+            "NEW-U16-F01",
+            "NEW-U16-F02",
+            "NEW-U16-F04",
+            "NEW-U16-F05",
+            "NEW-U16-R05",
+            "EX-XII-XIII-36-06"
+          ]
         }
       },
       "reviewed_chapters": [
-        "ch01"
+        "ch01",
+        "ch16"
       ],
       "opening_revision_history": [
         {
@@ -48395,7 +48516,6 @@
         "NEW-U02-TEXT-DIALOGUE-01",
         "NEW-U02-EXAMPLE-02",
         "NEW-U02-EXAMPLE-05",
-        "NEW-U16-A01",
         "NEW-U05-R01",
         "NEW-U06-R02",
         "NEW-U06-R03",
@@ -48782,7 +48902,12 @@
         "NEW-U15-D03",
         "NEW-U15-P02",
         "NEW-U15-EXAMPLE-04",
-        "NEW-U15-EXAMPLE-07"
+        "NEW-U15-EXAMPLE-07",
+        "NEW-U16-F02",
+        "NEW-U16-F04",
+        "NEW-U16-F05",
+        "NEW-U16-A01",
+        "EX-XII-XIII-36-06"
       ],
       "assessed_in": [
         "NEW-U02-P04",
@@ -48803,7 +48928,6 @@
         "NEW-U02-R07",
         "NEW-U02-X02",
         "NEW-U02-X03",
-        "NEW-U16-A01",
         "NEW-U05-R01",
         "NEW-U07-A08",
         "NEW-U07-M01",
@@ -49083,7 +49207,12 @@
         "NEW-U15-C10",
         "NEW-U15-C19",
         "NEW-U15-D03",
-        "NEW-U15-P02"
+        "NEW-U15-P02",
+        "NEW-U16-F02",
+        "NEW-U16-F04",
+        "NEW-U16-F05",
+        "NEW-U16-A01",
+        "EX-XII-XIII-36-06"
       ],
       "recognition_taught_in": "ch02",
       "production_taught_in": "ch02",
@@ -49181,10 +49310,18 @@
             "u02-personal-pronouns"
           ],
           "used_in_tasks": [
-            "NEW-U16-A01"
+            "NEW-U16-F02",
+            "NEW-U16-F04",
+            "NEW-U16-F05",
+            "NEW-U16-A01",
+            "EX-XII-XIII-36-06"
           ],
           "assessed_in": [
-            "NEW-U16-A01"
+            "NEW-U16-F02",
+            "NEW-U16-F04",
+            "NEW-U16-F05",
+            "NEW-U16-A01",
+            "EX-XII-XIII-36-06"
           ],
           "recognition_taught_in": "ch02",
           "production_taught_in": "ch02",
@@ -51263,7 +51400,8 @@
         "NEW-U15-C19",
         "NEW-U15-EXAMPLE-02",
         "NEW-U15-EXAMPLE-03",
-        "NEW-U15-EXAMPLE-05"
+        "NEW-U15-EXAMPLE-05",
+        "NEW-U16-F04"
       ],
       "assessed_in": [
         "NEW-U02-C01",
@@ -51330,7 +51468,8 @@
         "NEW-U15-C04",
         "NEW-U15-C08",
         "NEW-U15-C12",
-        "NEW-U15-C19"
+        "NEW-U15-C19",
+        "NEW-U16-F04"
       ],
       "recognition_taught_in": "ch02",
       "production_taught_in": "ch02",
@@ -51338,7 +51477,8 @@
       "status": "reviewed",
       "reviewed_in": "ch02",
       "reviewed_chapters": [
-        "ch02"
+        "ch02",
+        "ch16"
       ],
       "review_record": "chapters/ch02/review.md",
       "coverage_contract": "chapters/ch02/coverage.json",
@@ -51416,6 +51556,27 @@
             "NEW-U02-X02",
             "NEW-U02-X03",
             "NEW-U02-N04"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u02-direct-object",
+          "description": "Accusative object with audited senses of hīeran, cyssan, sęttan, sęndan, lǣdan, mētan, nęrian, lufian, habban, gefyllan, gewyrcean, gefręmman, geblētsian, gehālgian and the thing given with sęllan. Not every weak verb governs accusative.",
+          "evidence_refs": [
+            "U02-OBJECT",
+            "U02-HIERAN-LEX",
+            "U02-METAN-LEX",
+            "U02-SEND-SET-LEX",
+            "U02-R-SABBATH"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "NEW-U16-F04"
+          ],
+          "assessed_in": [
+            "NEW-U16-F04"
           ]
         }
       }
@@ -51869,7 +52030,8 @@
         "NEW-U14-C04",
         "NEW-U15-C02",
         "NEW-U15-C19",
-        "EX-IX-28-06"
+        "EX-IX-28-06",
+        "NEW-U16-F03"
       ],
       "assessed_in": [
         "NEW-U02-T03",
@@ -51895,7 +52057,8 @@
         "NEW-U14-C04",
         "NEW-U15-C02",
         "NEW-U15-C19",
-        "EX-IX-28-06"
+        "EX-IX-28-06",
+        "NEW-U16-F03"
       ],
       "recognition_taught_in": "ch02",
       "production_taught_in": "ch02",
@@ -51903,7 +52066,8 @@
       "status": "reviewed",
       "reviewed_in": "ch02",
       "reviewed_chapters": [
-        "ch02"
+        "ch02",
+        "ch16"
       ],
       "review_record": "chapters/ch02/review.md",
       "coverage_contract": "chapters/ch02/coverage.json",
@@ -51937,6 +52101,24 @@
             "NEW-U02-N03",
             "NEW-U02-N06"
           ]
+        },
+        "ch16": {
+          "feature_id": "u02-clause-coordination",
+          "description": "Coordinate simple clauses/predicates with and, allowing the same subject to remain understood in the second finite predicate of the stated examples.",
+          "evidence_refs": [
+            "U02-AGREE",
+            "U02-R-SABBATH"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "NEW-U16-F03"
+          ],
+          "assessed_in": [
+            "NEW-U16-F03"
+          ]
         }
       }
     },
@@ -51966,7 +52148,8 @@
         "NEW-U02-C04",
         "NEW-U02-C09",
         "NEW-U02-T05",
-        "EX-III-15-12"
+        "EX-III-15-12",
+        "EX-XII-XIII-32-05"
       ],
       "assessed_in": [
         "NEW-U02-C11",
@@ -51977,7 +52160,8 @@
         "NEW-U02-C04",
         "NEW-U02-C09",
         "NEW-U02-T05",
-        "EX-III-15-12"
+        "EX-III-15-12",
+        "EX-XII-XIII-32-05"
       ],
       "recognition_taught_in": "ch02",
       "production_taught_in": "ch02",
@@ -51985,7 +52169,8 @@
       "status": "reviewed",
       "reviewed_in": "ch02",
       "reviewed_chapters": [
-        "ch02"
+        "ch02",
+        "ch16"
       ],
       "review_record": "chapters/ch02/review.md",
       "coverage_contract": "chapters/ch02/coverage.json",
@@ -52027,6 +52212,25 @@
             "NEW-U02-C09",
             "NEW-U02-T05"
           ]
+        },
+        "ch16": {
+          "feature_id": "u02-simple-negation",
+          "description": "ne before noncontracting finite weak verbs in simple clauses. nabban is recognition-only; uncontracted ne hæbbe is source-permitted and valid contractions remain valid. Negative copula/concord not assigned.",
+          "evidence_refs": [
+            "U02-NE-LEX",
+            "U02-NEG-READER",
+            "U02-NEG-CONTRACT"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "EX-XII-XIII-32-05"
+          ],
+          "assessed_in": [
+            "EX-XII-XIII-32-05"
+          ]
         }
       }
     },
@@ -52049,14 +52253,15 @@
         "NEW-U02-N01",
         "NEW-U02-TEXT-NARRATIVE-01",
         "NEW-U02-EXAMPLE-07",
-        "NEW-U16-C01",
         "EX-I-07-17",
         "EX-III-13-06",
         "EX-III-13-07",
         "NEW-U10-R01",
         "NEW-U10-R04",
         "NEW-U10-READING-01",
-        "EX-IV-17-11"
+        "EX-IV-17-11",
+        "NEW-U16-C01",
+        "NEW-U16-EXAMPLE-01"
       ],
       "assessed_in": [
         "NEW-U02-N01",
@@ -52118,7 +52323,8 @@
             "u02-active-agreement"
           ],
           "used_in_tasks": [
-            "NEW-U16-C01"
+            "NEW-U16-C01",
+            "NEW-U16-EXAMPLE-01"
           ],
           "assessed_in": [
             "NEW-U16-C01"
@@ -53072,7 +53278,8 @@
         "NEW-U15-F04",
         "NEW-U15-A11",
         "NEW-U15-C17",
-        "EX-IX-28-04"
+        "EX-IX-28-04",
+        "NEW-U16-F05"
       ],
       "assessed_in": [
         "NEW-U03-A01",
@@ -53236,7 +53443,8 @@
         "NEW-U15-F04",
         "NEW-U15-A11",
         "NEW-U15-C17",
-        "EX-IX-28-04"
+        "EX-IX-28-04",
+        "NEW-U16-F05"
       ],
       "recognition_taught_in": "ch03",
       "production_taught_in": "ch03",
@@ -53244,7 +53452,8 @@
       "status": "reviewed",
       "reviewed_in": "ch03",
       "reviewed_chapters": [
-        "ch03"
+        "ch03",
+        "ch16"
       ],
       "review_record": "chapters/ch03/review.md",
       "coverage_contract": "chapters/ch03/coverage.json",
@@ -53346,6 +53555,24 @@
             "EX-I-04-17",
             "NEW-U03-TEXT-DWELLINGS-01",
             "NEW-U03-X02"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u03-agreement",
+          "description": "Adjectives agree with their own noun/referent in case, number and gender; attributive and ordinary positive predicate uses are taught.",
+          "evidence_refs": [
+            "U03-ADJ-USE",
+            "U03-WRIGHT-USE"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "NEW-U16-F05"
+          ],
+          "assessed_in": [
+            "NEW-U16-F05"
           ]
         }
       }
@@ -54261,7 +54488,8 @@
         "NEW-U15-C10",
         "NEW-U15-C11",
         "NEW-U15-C18",
-        "NEW-U15-EXAMPLE-07"
+        "NEW-U15-EXAMPLE-07",
+        "NEW-U16-F05"
       ],
       "assessed_in": [
         "NEW-U03-A08",
@@ -54341,7 +54569,8 @@
         "NEW-U15-A07",
         "NEW-U15-C10",
         "NEW-U15-C11",
-        "NEW-U15-C18"
+        "NEW-U15-C18",
+        "NEW-U16-F05"
       ],
       "recognition_taught_in": "ch03",
       "production_taught_in": "ch03",
@@ -54349,7 +54578,8 @@
       "status": "reviewed",
       "reviewed_in": "ch03",
       "reviewed_chapters": [
-        "ch03"
+        "ch03",
+        "ch16"
       ],
       "review_record": "chapters/ch03/review.md",
       "coverage_contract": "chapters/ch03/coverage.json",
@@ -54396,6 +54626,24 @@
             "EX-I-04-02",
             "EX-I-04-03",
             "NEW-U03-TEXT-DWELLINGS-01"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u03-predicate-adjective",
+          "description": "Ordinary positive predicative adjectives are strong and nominative, agreeing with the subject even when its noun phrase contains an article. Comparatives remain weak.",
+          "evidence_refs": [
+            "U03-ADJ-USE",
+            "U03-WRIGHT-USE"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "NEW-U16-F05"
+          ],
+          "assessed_in": [
+            "NEW-U16-F05"
           ]
         }
       }
@@ -54532,7 +54780,8 @@
         "NEW-U13-READING",
         "NEW-U15-A09",
         "EX-IX-30-08",
-        "EX-X-XI-31-05"
+        "EX-X-XI-31-05",
+        "NEW-U16-R05"
       ],
       "assessed_in": [
         "NEW-U03-P01",
@@ -54586,7 +54835,8 @@
         "EX-VII-24-08",
         "NEW-U15-A09",
         "EX-IX-30-08",
-        "EX-X-XI-31-05"
+        "EX-X-XI-31-05",
+        "NEW-U16-R05"
       ],
       "recognition_taught_in": "ch03",
       "production_taught_in": "ch03",
@@ -54594,7 +54844,8 @@
       "status": "reviewed",
       "reviewed_in": "ch03",
       "reviewed_chapters": [
-        "ch03"
+        "ch03",
+        "ch16"
       ],
       "review_record": "chapters/ch03/review.md",
       "coverage_contract": "chapters/ch03/coverage.json",
@@ -54641,6 +54892,24 @@
             "NEW-U03-X02",
             "NEW-U03-X03",
             "NEW-U03-TEXT-DWELLINGS-01"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u03-possessive-agreement",
+          "description": "The six agreeing possessives have complete strong morphology. Their endings agree with the possessed noun, not the possessor; personal-genitive citations retain separate records.",
+          "evidence_refs": [
+            "U03-POSSESSIVE",
+            "U03-WRIGHT-POSSESSIVE"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "NEW-U16-R05"
+          ],
+          "assessed_in": [
+            "NEW-U16-R05"
           ]
         }
       }
@@ -55465,12 +55734,14 @@
       "used_in_tasks": [
         "NEW-U03-V01",
         "NEW-U03-V03",
-        "NEW-U15-R03"
+        "NEW-U15-R03",
+        "NEW-U16-F02"
       ],
       "assessed_in": [
         "NEW-U03-V01",
         "NEW-U03-V03",
-        "NEW-U15-R03"
+        "NEW-U15-R03",
+        "NEW-U16-F02"
       ],
       "recognition_taught_in": "ch03",
       "production_taught_in": "ch03",
@@ -55478,7 +55749,8 @@
       "status": "reviewed",
       "reviewed_in": "ch03",
       "reviewed_chapters": [
-        "ch03"
+        "ch03",
+        "ch16"
       ],
       "review_record": "chapters/ch03/review.md",
       "coverage_contract": "chapters/ch03/coverage.json",
@@ -55502,6 +55774,24 @@
           "assessed_in": [
             "NEW-U03-V01",
             "NEW-U03-V03"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u03-adverb-comparison",
+          "description": "wīde/wīdor/wīdost and wel/bęt/bętst are invariant adverbial degrees; no new comparative-clause syntax.",
+          "evidence_refs": [
+            "U03-ADVERB",
+            "U03-WRIGHT-ADVERB"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "NEW-U16-F02"
+          ],
+          "assessed_in": [
+            "NEW-U16-F02"
           ]
         }
       }
@@ -61342,7 +61632,8 @@
         "NEW-U15-F07",
         "NEW-U15-C09",
         "NEW-U15-C18",
-        "NEW-U15-EXAMPLE-04"
+        "NEW-U15-EXAMPLE-04",
+        "NEW-U16-F05"
       ],
       "assessed_in": [
         "NEW-U05-C05",
@@ -61390,7 +61681,8 @@
         "NEW-U15-F06",
         "NEW-U15-F07",
         "NEW-U15-C09",
-        "NEW-U15-C18"
+        "NEW-U15-C18",
+        "NEW-U16-F05"
       ],
       "evidence_refs": [
         "U05-SRC-BT-SEE",
@@ -61403,7 +61695,8 @@
       "status": "reviewed",
       "reviewed_in": "ch05",
       "reviewed_chapters": [
-        "ch05"
+        "ch05",
+        "ch16"
       ],
       "review_record": "chapters/ch05/review.md",
       "coverage_contract": "chapters/ch05/coverage.json",
@@ -61442,6 +61735,25 @@
             "U05-SRC-BT-SEE",
             "U05-SRC-BT-GESEE",
             "U05-SRC-FB-SEE-CREATE"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u05-see-object",
+          "description": "Sēon and gesēon take an accusative person/thing in the selected ordinary see use.",
+          "evidence_refs": [
+            "U05-SRC-BT-SEE",
+            "U05-SRC-BT-GESEE",
+            "U05-SRC-FB-SEE-CREATE"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "NEW-U16-F05"
+          ],
+          "assessed_in": [
+            "NEW-U16-F05"
           ]
         }
       }
@@ -64160,8 +64472,9 @@
         "NEW-U06-M11",
         "NEW-U06-EXAMPLE-01",
         "NEW-U06-GRAM-MODAL-CUNNAN",
+        "NEW-U06-M13",
         "NEW-U16-C02",
-        "NEW-U06-M13"
+        "NEW-U16-EXAMPLE-03"
       ],
       "assessed_in": [
         "NEW-U06-M01",
@@ -64228,7 +64541,8 @@
             "NEW-U16-PRIOR-RECALL"
           ],
           "used_in_tasks": [
-            "NEW-U16-C02"
+            "NEW-U16-C02",
+            "NEW-U16-EXAMPLE-03"
           ],
           "assessed_in": [
             "NEW-U16-C02"
@@ -64327,7 +64641,9 @@
         "NEW-U07-X03",
         "NEW-U07-EXAMPLE-03",
         "NEW-U07-EXAMPLE-05",
-        "NEW-U15-C07"
+        "NEW-U15-C07",
+        "EX-XII-XIII-33-04",
+        "EX-XII-XIII-36-08"
       ],
       "assessed_in": [
         "NEW-U06-M02",
@@ -64343,7 +64659,9 @@
         "NEW-U07-D01",
         "NEW-U07-D02",
         "NEW-U07-X03",
-        "NEW-U15-C07"
+        "NEW-U15-C07",
+        "EX-XII-XIII-33-04",
+        "EX-XII-XIII-36-08"
       ],
       "evidence_refs": [
         "U06-BT-MAGAN",
@@ -64355,7 +64673,8 @@
       "status": "reviewed",
       "reviewed_in": "ch06",
       "reviewed_chapters": [
-        "ch06"
+        "ch06",
+        "ch16"
       ],
       "review_record": "chapters/ch06/review.md",
       "coverage_contract": "chapters/ch06/coverage.json",
@@ -64398,6 +64717,26 @@
           "evidence_refs": [
             "U06-BT-MAGAN",
             "U06-INFINITIVE-USE"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u06-modal-magan",
+          "description": "Mugan/magan plus a plain infinitive expresses the selected ordinary ability or capability to perform the taught action.",
+          "evidence_refs": [
+            "U06-BT-MAGAN",
+            "U06-INFINITIVE-USE"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "EX-XII-XIII-33-04",
+            "EX-XII-XIII-36-08"
+          ],
+          "assessed_in": [
+            "EX-XII-XIII-33-04",
+            "EX-XII-XIII-36-08"
           ]
         }
       }
@@ -65614,7 +65953,6 @@
         "NEW-U06-EXAMPLE-08",
         "FB-XII-APOLLONIUS-FISHERMAN-GIFT-01",
         "NEW-U06-GRAM-IMPERATIVE-USE",
-        "NEW-U16-F03",
         "NEW-U06-R03",
         "NEW-U07-M02",
         "NEW-U07-P08",
@@ -65691,7 +66029,10 @@
         "NEW-U14-EXAMPLE04",
         "NEW-U15-C13",
         "NEW-U15-R01",
-        "NEW-U15-EXAMPLE-08"
+        "NEW-U15-EXAMPLE-08",
+        "NEW-U16-F03",
+        "EX-XII-XIII-32-08",
+        "EX-XII-XIII-33-02"
       ],
       "assessed_in": [
         "NEW-U06-I01",
@@ -65722,7 +66063,6 @@
         "NEW-U06-X02",
         "NEW-U06-X04",
         "NEW-U06-X05",
-        "NEW-U16-F03",
         "NEW-U07-M02",
         "NEW-U07-P08",
         "NEW-U07-C03",
@@ -65781,7 +66121,10 @@
         "NEW-U14-F06",
         "NEW-U14-C04",
         "NEW-U15-C13",
-        "NEW-U15-R01"
+        "NEW-U15-R01",
+        "NEW-U16-F03",
+        "EX-XII-XIII-32-08",
+        "EX-XII-XIII-33-02"
       ],
       "evidence_refs": [
         "U06-COMMAND-SYNTAX",
@@ -65901,10 +66244,14 @@
             "NEW-U16-PRIOR-RECALL"
           ],
           "used_in_tasks": [
-            "NEW-U16-F03"
+            "NEW-U16-F03",
+            "EX-XII-XIII-32-08",
+            "EX-XII-XIII-33-02"
           ],
           "assessed_in": [
-            "NEW-U16-F03"
+            "NEW-U16-F03",
+            "EX-XII-XIII-32-08",
+            "EX-XII-XIII-33-02"
           ],
           "evidence_refs": [
             "U06-COMMAND-SYNTAX",
@@ -66044,8 +66391,6 @@
         "NEW-U06-I16",
         "NEW-U06-EXAMPLE-06",
         "NEW-U06-GRAM-IMPERATIVE-NEGATIVE",
-        "EX-XII-XIII-34-01",
-        "EX-XII-XIII-36-01",
         "NEW-U06-I15",
         "EX-IV-16-16",
         "NEW-U11-A04",
@@ -66053,18 +66398,22 @@
         "NEW-U11-EXAMPLE05",
         "NEW-U15-C13",
         "EX-IX-30-07",
-        "NEW-U15-EXAMPLE-08"
+        "NEW-U15-EXAMPLE-08",
+        "NEW-U16-F03",
+        "EX-XII-XIII-34-01",
+        "EX-XII-XIII-36-01"
       ],
       "assessed_in": [
         "NEW-U06-I16",
-        "EX-XII-XIII-34-01",
-        "EX-XII-XIII-36-01",
         "NEW-U06-I15",
         "EX-IV-16-16",
         "NEW-U11-A04",
         "NEW-U11-T04",
         "NEW-U15-C13",
-        "EX-IX-30-07"
+        "EX-IX-30-07",
+        "NEW-U16-F03",
+        "EX-XII-XIII-34-01",
+        "EX-XII-XIII-36-01"
       ],
       "evidence_refs": [
         "U06-SRC-NEGATIVE-COMMAND"
@@ -66118,10 +66467,12 @@
             "NEW-U16-PRIOR-RECALL"
           ],
           "used_in_tasks": [
+            "NEW-U16-F03",
             "EX-XII-XIII-34-01",
             "EX-XII-XIII-36-01"
           ],
           "assessed_in": [
+            "NEW-U16-F03",
             "EX-XII-XIII-34-01",
             "EX-XII-XIII-36-01"
           ],
@@ -67988,11 +68339,6 @@
       "used_in_tasks": [
         "NEW-U07-TEXT-A",
         "FB-I-CREATION-FIFTH-DAY-01",
-        "EX-XII-XIII-32-08",
-        "EX-XII-XIII-33-03",
-        "EX-XII-XIII-35-07",
-        "EX-XII-XIII-35-10",
-        "EX-XII-XIII-36-05",
         "NEW-U07-P05",
         "NEW-U07-P06",
         "NEW-U07-P07",
@@ -68058,14 +68404,15 @@
         "EX-VIII-26-10",
         "EX-VIII-27-01",
         "EX-VIII-27-02",
-        "EX-IX-30-07"
-      ],
-      "assessed_in": [
+        "EX-IX-30-07",
         "EX-XII-XIII-32-08",
         "EX-XII-XIII-33-03",
         "EX-XII-XIII-35-07",
         "EX-XII-XIII-35-10",
         "EX-XII-XIII-36-05",
+        "EX-XII-XIII-36-06"
+      ],
+      "assessed_in": [
         "NEW-U07-P05",
         "NEW-U07-P06",
         "NEW-U07-P07",
@@ -68113,7 +68460,12 @@
         "EX-VIII-26-10",
         "EX-VIII-27-01",
         "EX-VIII-27-02",
-        "EX-IX-30-07"
+        "EX-IX-30-07",
+        "EX-XII-XIII-33-03",
+        "EX-XII-XIII-35-07",
+        "EX-XII-XIII-35-10",
+        "EX-XII-XIII-36-05",
+        "EX-XII-XIII-36-06"
       ],
       "recognition_taught_in": "ch07",
       "production_taught_in": "ch07",
@@ -68202,14 +68554,15 @@
             "EX-XII-XIII-33-03",
             "EX-XII-XIII-35-07",
             "EX-XII-XIII-35-10",
-            "EX-XII-XIII-36-05"
+            "EX-XII-XIII-36-05",
+            "EX-XII-XIII-36-06"
           ],
           "assessed_in": [
-            "EX-XII-XIII-32-08",
             "EX-XII-XIII-33-03",
             "EX-XII-XIII-35-07",
             "EX-XII-XIII-35-10",
-            "EX-XII-XIII-36-05"
+            "EX-XII-XIII-36-05",
+            "EX-XII-XIII-36-06"
           ],
           "recognition_taught_in": "ch07",
           "production_taught_in": "ch07",
@@ -70809,7 +71162,9 @@
         "EX-IX-28-08",
         "EX-IX-29-03",
         "EX-IX-30-08",
-        "NEW-U15-EXAMPLE-03"
+        "NEW-U15-EXAMPLE-03",
+        "EX-XII-XIII-33-04",
+        "EX-XII-XIII-36-08"
       ],
       "assessed_in": [
         "NEW-U08-Q01",
@@ -70848,7 +71203,9 @@
         "NEW-U15-C03",
         "EX-IX-28-08",
         "EX-IX-29-03",
-        "EX-IX-30-08"
+        "EX-IX-30-08",
+        "EX-XII-XIII-33-04",
+        "EX-XII-XIII-36-08"
       ],
       "teaching_ids": [
         "NEW-U08-GRAM-u08-direct-questions"
@@ -70859,7 +71216,8 @@
       "status": "reviewed",
       "reviewed_in": "ch08",
       "reviewed_chapters": [
-        "ch08"
+        "ch08",
+        "ch16"
       ],
       "review_record": "chapters/ch08/review.md",
       "coverage_contract": "chapters/ch08/coverage.json",
@@ -70917,6 +71275,27 @@
           ],
           "teaching_ids": [
             "NEW-U08-GRAM-u08-direct-questions"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u08-direct-questions",
+          "description": "Direct yes/no questions commonly begin with the finite verb; wh-words or phrases commonly precede the finite verb, and a wh-subject is itself the subject. No English dummy do is added. These are tendencies, not an exceptionless V2 transformation.",
+          "evidence_refs": [
+            "U08-F-78",
+            "U08-C-READ129-130",
+            "U08-BT-hwilc"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "EX-XII-XIII-33-04",
+            "EX-XII-XIII-36-08"
+          ],
+          "assessed_in": [
+            "EX-XII-XIII-33-04",
+            "EX-XII-XIII-36-08"
           ]
         }
       }
@@ -71534,7 +71913,10 @@
         "NEW-U13-READING",
         "EX-VIII-26-02",
         "EX-VIII-26-07",
-        "EX-IX-30-13"
+        "EX-IX-30-13",
+        "EX-XII-XIII-32-09",
+        "EX-XII-XIII-34-13",
+        "EX-XII-XIII-35-07"
       ],
       "assessed_in": [
         "NEW-U08-L01",
@@ -71568,7 +71950,10 @@
         "EX-VII-25-07",
         "EX-VIII-26-02",
         "EX-VIII-26-07",
-        "EX-IX-30-13"
+        "EX-IX-30-13",
+        "EX-XII-XIII-32-09",
+        "EX-XII-XIII-34-13",
+        "EX-XII-XIII-35-07"
       ],
       "teaching_ids": [
         "NEW-U08-GRAM-u08-relative-the"
@@ -71579,7 +71964,8 @@
       "status": "reviewed",
       "reviewed_in": "ch08",
       "reviewed_chapters": [
-        "ch08"
+        "ch08",
+        "ch16"
       ],
       "review_record": "chapters/ch08/review.md",
       "coverage_contract": "chapters/ch08/coverage.json",
@@ -71620,6 +72006,29 @@
           ],
           "teaching_ids": [
             "NEW-U08-GRAM-u08-relative-the"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u08-relative-the",
+          "description": "Invariant ðe introduces an ordinary relative clause and can represent different internal case functions; it is not an English personal interrogative pronoun.",
+          "evidence_refs": [
+            "U08-C-86-87",
+            "U08-F-35",
+            "U08-W-468"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "EX-XII-XIII-32-09",
+            "EX-XII-XIII-34-13",
+            "EX-XII-XIII-35-07"
+          ],
+          "assessed_in": [
+            "EX-XII-XIII-32-09",
+            "EX-XII-XIII-34-13",
+            "EX-XII-XIII-35-07"
           ]
         }
       }
@@ -73777,9 +74186,6 @@
         "NEW-U09-R04",
         "NEW-U09-READING-01",
         "NEW-U09-X01",
-        "NEW-U16-A02",
-        "NEW-U16-A03",
-        "NEW-U16-C02",
         "NEW-U11-A06",
         "EX-V-18-12",
         "NEW-U11-S01",
@@ -73816,7 +74222,12 @@
         "FB-VI-PICTS-SCOTS-RELIEF-01",
         "NEW-U13-A08",
         "NEW-U13-A12",
-        "NEW-U13-EXAMPLE12"
+        "NEW-U13-EXAMPLE12",
+        "NEW-U16-A02",
+        "NEW-U16-A03",
+        "NEW-U16-C02",
+        "NEW-U16-EXAMPLE-01",
+        "NEW-U16-EXAMPLE-02"
       ],
       "assessed_in": [
         "NEW-U09-A01",
@@ -73913,7 +74324,9 @@
           "used_in_tasks": [
             "NEW-U16-A02",
             "NEW-U16-A03",
-            "NEW-U16-C02"
+            "NEW-U16-C02",
+            "NEW-U16-EXAMPLE-01",
+            "NEW-U16-EXAMPLE-02"
           ],
           "assessed_in": [
             "NEW-U16-A02",
@@ -74008,10 +74421,6 @@
         "NEW-U09-R03",
         "NEW-U09-R04",
         "NEW-U09-READING-01",
-        "NEW-U16-A02",
-        "NEW-U16-A03",
-        "EX-XII-XIII-32-10",
-        "EX-XII-XIII-34-13",
         "NEW-U12-A08",
         "NEW-U12-A09",
         "NEW-U12-A10",
@@ -74026,7 +74435,13 @@
         "NEW-U12-EXAMPLE09",
         "NEW-U12-EXAMPLE10",
         "NEW-U12-EXAMPLE11",
-        "NEW-U12-TEXT-A"
+        "NEW-U12-TEXT-A",
+        "NEW-U16-A02",
+        "NEW-U16-A03",
+        "EX-XII-XIII-32-10",
+        "EX-XII-XIII-34-13",
+        "NEW-U16-EXAMPLE-01",
+        "NEW-U16-EXAMPLE-02"
       ],
       "assessed_in": [
         "NEW-U09-A03",
@@ -74108,7 +74523,9 @@
             "NEW-U16-A02",
             "NEW-U16-A03",
             "EX-XII-XIII-32-10",
-            "EX-XII-XIII-34-13"
+            "EX-XII-XIII-34-13",
+            "NEW-U16-EXAMPLE-01",
+            "NEW-U16-EXAMPLE-02"
           ],
           "assessed_in": [
             "NEW-U16-A02",
@@ -74206,7 +74623,8 @@
         "NEW-U12-R01",
         "NEW-U12-R03",
         "NEW-U13-A08",
-        "NEW-U13-EXAMPLE12"
+        "NEW-U13-EXAMPLE12",
+        "NEW-U16-EXAMPLE-01"
       ],
       "assessed_in": [
         "NEW-U09-A03",
@@ -74286,7 +74704,8 @@
             "NEW-U09-R02",
             "NEW-U09-R03",
             "NEW-U09-R04",
-            "NEW-U09-READING-01"
+            "NEW-U09-READING-01",
+            "NEW-U16-EXAMPLE-01"
           ],
           "assessed_in": [
             "NEW-U09-A03",
@@ -74363,7 +74782,8 @@
         "NEW-U09-R03",
         "NEW-U09-R04",
         "NEW-U09-READING-01",
-        "EX-VII-23-03"
+        "EX-VII-23-03",
+        "EX-XII-XIII-32-05"
       ],
       "assessed_in": [
         "NEW-U09-Q01",
@@ -74373,7 +74793,8 @@
         "NEW-U09-R01",
         "NEW-U09-R02",
         "NEW-U09-R04",
-        "EX-VII-23-03"
+        "EX-VII-23-03",
+        "EX-XII-XIII-32-05"
       ],
       "teaching_ids": [
         "NEW-U09-GRAM-u09-dependent-question"
@@ -74384,7 +74805,8 @@
       "status": "reviewed",
       "reviewed_in": "ch09",
       "reviewed_chapters": [
-        "ch09"
+        "ch09",
+        "ch16"
       ],
       "review_record": "chapters/ch09/review.md",
       "coverage_contract": "chapters/ch09/coverage.json",
@@ -74423,6 +74845,25 @@
           ],
           "teaching_ids": [
             "NEW-U09-GRAM-u09-dependent-question"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u09-dependent-question",
+          "description": "Wh question clauses can be complements of witan or sęcgan, including Saga mē + wh clause. The wh form takes its internal case.",
+          "evidence_refs": [
+            "U09-G-BT-HWA",
+            "U09-G-BT-SECGAN",
+            "U09-G-FB-CONTENT"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "EX-XII-XIII-32-05"
+          ],
+          "assessed_in": [
+            "EX-XII-XIII-32-05"
           ]
         }
       }
@@ -74657,11 +75098,6 @@
         "NEW-U09-READING-01",
         "NEW-U09-X01",
         "NEW-U09-X02",
-        "NEW-U16-A02",
-        "EX-XII-XIII-32-02",
-        "EX-XII-XIII-32-06",
-        "EX-XII-XIII-34-07",
-        "EX-XII-XIII-35-11",
         "NEW-U10-A11",
         "EX-III-15-22",
         "NEW-U11-S01",
@@ -74674,7 +75110,13 @@
         "NEW-U11-S08",
         "FB-V-SEA-RESCUE-01",
         "EX-VII-24-03",
-        "EX-IX-28-04"
+        "EX-IX-28-04",
+        "NEW-U16-A02",
+        "EX-XII-XIII-32-02",
+        "EX-XII-XIII-32-06",
+        "EX-XII-XIII-34-07",
+        "EX-XII-XIII-35-11",
+        "NEW-U16-EXAMPLE-02"
       ],
       "assessed_in": [
         "NEW-U09-I03",
@@ -74754,7 +75196,8 @@
             "EX-XII-XIII-32-02",
             "EX-XII-XIII-32-06",
             "EX-XII-XIII-34-07",
-            "EX-XII-XIII-35-11"
+            "EX-XII-XIII-35-11",
+            "NEW-U16-EXAMPLE-02"
           ],
           "assessed_in": [
             "NEW-U16-A02",
@@ -77116,6 +77559,7 @@
         "EX-II-10-06",
         "EX-II-12-14",
         "NEW-U09-F01",
+        "NEW-U16-F01",
         "NEW-U16-F05"
       ],
       "assessed_in": [
@@ -77123,6 +77567,7 @@
         "EX-II-10-06",
         "EX-II-12-14",
         "NEW-U09-F01",
+        "NEW-U16-F01",
         "NEW-U16-F05"
       ],
       "teaching_ids": [
@@ -77174,9 +77619,11 @@
           ],
           "scope_note": "New complete noun-class assignment, including ordinary previously taught case uses; not the verbal participle system.",
           "used_in_tasks": [
+            "NEW-U16-F01",
             "NEW-U16-F05"
           ],
           "assessed_in": [
+            "NEW-U16-F01",
             "NEW-U16-F05"
           ],
           "teaching_ids": [
@@ -83147,13 +83594,15 @@
         "NEW-U11-R03",
         "NEW-U11-R04",
         "NEW-U11-READING-01",
-        "NEW-U11-T05"
+        "NEW-U11-T05",
+        "EX-XII-XIII-33-02"
       ],
       "assessed_in": [
         "NEW-U11-A04",
         "NEW-U11-R01",
         "NEW-U11-R04",
-        "NEW-U11-T05"
+        "NEW-U11-T05",
+        "EX-XII-XIII-33-02"
       ],
       "recognition_taught_in": "ch11",
       "production_taught_in": "ch11",
@@ -83161,7 +83610,8 @@
       "status": "reviewed",
       "reviewed_in": "ch11",
       "reviewed_chapters": [
-        "ch11"
+        "ch11",
+        "ch16"
       ],
       "review_record": "chapters/ch11/review.md",
       "coverage_contract": "chapters/ch11/coverage.json",
@@ -83194,6 +83644,25 @@
             "NEW-U11-R01",
             "NEW-U11-R04",
             "NEW-U11-T05"
+          ]
+        },
+        "ch16": {
+          "feature_id": "u11-until-anticipated",
+          "description": "Selected anticipated endpoint with subjunctive; no universal tense-sequence doctrine.",
+          "evidence_refs": [
+            "U11-G-FB-CLAUSES",
+            "U11-G-FULK-MOOD",
+            "U11-G-FULK-CORRELATION"
+          ],
+          "knowledge_status": "previously_taught",
+          "teaching_ids": [
+            "NEW-U16-PRIOR-RECALL"
+          ],
+          "used_in_tasks": [
+            "EX-XII-XIII-33-02"
+          ],
+          "assessed_in": [
+            "EX-XII-XIII-33-02"
           ]
         }
       }
@@ -84668,13 +85137,11 @@
       ],
       "used_in_tasks": [
         "EX-IV-17-11",
-        "EX-XII-XIII-33-04",
         "NEW-U12-S01",
         "NEW-U12-S04"
       ],
       "assessed_in": [
-        "EX-IV-17-11",
-        "EX-XII-XIII-33-04"
+        "EX-IV-17-11"
       ],
       "recognition_taught_in": "ch11",
       "production_taught_in": "ch11",
@@ -84717,12 +85184,8 @@
           "teaching_ids": [
             "NEW-U16-PRIOR-RECALL"
           ],
-          "used_in_tasks": [
-            "EX-XII-XIII-33-04"
-          ],
-          "assessed_in": [
-            "EX-XII-XIII-33-04"
-          ],
+          "used_in_tasks": [],
+          "assessed_in": [],
           "recognition_taught_in": "ch11",
           "production_taught_in": "ch11",
           "supplied_in": [],
@@ -94536,10 +94999,11 @@
         "NEW-U13-S06",
         "NEW-U13-S07",
         "NEW-U13-S08",
-        "NEW-U16-A01",
         "NEW-U14-S03",
         "NEW-U14-S04",
-        "NEW-U15-P02"
+        "NEW-U15-P02",
+        "NEW-U16-A01",
+        "NEW-U16-R03"
       ],
       "assessed_in": [
         "NEW-U16-A01",
@@ -94640,7 +95104,8 @@
           ],
           "prior_feature_refs": [],
           "used_in_tasks": [
-            "NEW-U16-A01"
+            "NEW-U16-A01",
+            "NEW-U16-R03"
           ],
           "assessed_in": [
             "NEW-U16-A01"
@@ -94751,7 +95216,6 @@
       ],
       "used_in_tasks": [
         "NEW-U13-GRAM-U13-COORDINATION-PREDICATE-RECOVERY",
-        "NEW-U16-C03",
         "NEW-U13-A04",
         "NEW-U13-A09",
         "NEW-U13-C07",
@@ -94766,7 +95230,9 @@
         "NEW-U13-EXAMPLE11",
         "NEW-U13-READING",
         "NEW-U13-SHARED-SUBJECT",
-        "NEW-U15-P04"
+        "NEW-U15-P04",
+        "NEW-U16-C03",
+        "NEW-U16-EXAMPLE-04"
       ],
       "assessed_in": [
         "NEW-U16-C03",
@@ -94856,7 +95322,8 @@
             "u10-coordinated-predicate-ellipsis"
           ],
           "used_in_tasks": [
-            "NEW-U16-C03"
+            "NEW-U16-C03",
+            "NEW-U16-EXAMPLE-04"
           ],
           "assessed_in": [
             "NEW-U16-C03"
@@ -94949,7 +95416,6 @@
       "prior_feature_refs": [],
       "used_in_tasks": [
         "NEW-U13-GRAM-U13-QUOTED-REFERENCE",
-        "NEW-U16-C01",
         "NEW-U13-A07",
         "NEW-U13-A08",
         "NEW-U13-C06",
@@ -94959,17 +95425,21 @@
         "NEW-U13-R04",
         "NEW-U13-S07",
         "NEW-U13-EXAMPLE08",
-        "NEW-U13-READING"
+        "NEW-U13-READING",
+        "NEW-U16-C01",
+        "NEW-U16-R05",
+        "NEW-U16-EXAMPLE-01"
       ],
       "assessed_in": [
-        "NEW-U16-C01",
         "NEW-U13-A07",
         "NEW-U13-A08",
         "NEW-U13-C06",
         "NEW-U13-R01",
         "NEW-U13-R02",
         "NEW-U13-R04",
-        "NEW-U13-S07"
+        "NEW-U13-S07",
+        "NEW-U16-C01",
+        "NEW-U16-R05"
       ],
       "recognition_taught_in": "ch13",
       "production_taught_in": "ch13",
@@ -95035,10 +95505,13 @@
           ],
           "prior_feature_refs": [],
           "used_in_tasks": [
-            "NEW-U16-C01"
+            "NEW-U16-C01",
+            "NEW-U16-R05",
+            "NEW-U16-EXAMPLE-01"
           ],
           "assessed_in": [
-            "NEW-U16-C01"
+            "NEW-U16-C01",
+            "NEW-U16-R05"
           ],
           "recognition_taught_in": "ch13",
           "production_taught_in": "ch13",
@@ -118368,12 +118841,10 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F03",
         "EX-XII-XIII-32-10",
         "EX-XII-XIII-32-11"
       ],
       "assessed_in": [
-        "NEW-U16-F03",
         "EX-XII-XIII-32-10",
         "EX-XII-XIII-32-11"
       ],
@@ -118404,12 +118875,10 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F03",
             "EX-XII-XIII-32-10",
             "EX-XII-XIII-32-11"
           ],
           "assessed_in": [
-            "NEW-U16-F03",
             "EX-XII-XIII-32-10",
             "EX-XII-XIII-32-11"
           ]
@@ -118671,10 +119140,12 @@
       "origin_category": "new teaching material",
       "used_in_tasks": [
         "NEW-U16-F02",
+        "NEW-U16-C03",
         "EX-XII-XIII-35-04"
       ],
       "assessed_in": [
         "NEW-U16-F02",
+        "NEW-U16-C03",
         "EX-XII-XIII-35-04"
       ],
       "recognition_taught_in": "ch16",
@@ -118707,10 +119178,12 @@
           "origin_category": "new teaching material",
           "used_in_tasks": [
             "NEW-U16-F02",
+            "NEW-U16-C03",
             "EX-XII-XIII-35-04"
           ],
           "assessed_in": [
             "NEW-U16-F02",
+            "NEW-U16-C03",
             "EX-XII-XIII-35-04"
           ]
         }
@@ -118730,11 +119203,9 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F02",
         "EX-XII-XIII-36-10"
       ],
       "assessed_in": [
-        "NEW-U16-F02",
         "EX-XII-XIII-36-10"
       ],
       "recognition_taught_in": "ch16",
@@ -118762,11 +119233,9 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F02",
             "EX-XII-XIII-36-10"
           ],
           "assessed_in": [
-            "NEW-U16-F02",
             "EX-XII-XIII-36-10"
           ]
         }
@@ -119030,13 +119499,9 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F01",
-        "NEW-U16-F03",
         "EX-XII-XIII-32-08"
       ],
       "assessed_in": [
-        "NEW-U16-F01",
-        "NEW-U16-F03",
         "EX-XII-XIII-32-08"
       ],
       "recognition_taught_in": "ch16",
@@ -119066,13 +119531,9 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F01",
-            "NEW-U16-F03",
             "EX-XII-XIII-32-08"
           ],
           "assessed_in": [
-            "NEW-U16-F01",
-            "NEW-U16-F03",
             "EX-XII-XIII-32-08"
           ]
         }
@@ -119096,12 +119557,10 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F01",
-        "EX-XII-XIII-32-08"
+        "NEW-U16-F01"
       ],
       "assessed_in": [
-        "NEW-U16-F01",
-        "EX-XII-XIII-32-08"
+        "NEW-U16-F01"
       ],
       "recognition_taught_in": "ch16",
       "production_taught_in": "ch16",
@@ -119132,12 +119591,10 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F01",
-            "EX-XII-XIII-32-08"
+            "NEW-U16-F01"
           ],
           "assessed_in": [
-            "NEW-U16-F01",
-            "EX-XII-XIII-32-08"
+            "NEW-U16-F01"
           ]
         }
       }
@@ -119158,12 +119615,10 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F01",
         "EX-XII-XIII-32-09",
         "EX-XII-XIII-32-11"
       ],
       "assessed_in": [
-        "NEW-U16-F01",
         "EX-XII-XIII-32-09",
         "EX-XII-XIII-32-11"
       ],
@@ -119194,12 +119649,10 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F01",
             "EX-XII-XIII-32-09",
             "EX-XII-XIII-32-11"
           ],
           "assessed_in": [
-            "NEW-U16-F01",
             "EX-XII-XIII-32-09",
             "EX-XII-XIII-32-11"
           ]
@@ -119286,12 +119739,10 @@
       "origin_category": "new teaching material",
       "used_in_tasks": [
         "NEW-U16-F01",
-        "NEW-U16-F04",
         "EX-XII-XIII-35-11"
       ],
       "assessed_in": [
         "NEW-U16-F01",
-        "NEW-U16-F04",
         "EX-XII-XIII-35-11"
       ],
       "recognition_taught_in": "ch16",
@@ -119323,12 +119774,10 @@
           "origin_category": "new teaching material",
           "used_in_tasks": [
             "NEW-U16-F01",
-            "NEW-U16-F04",
             "EX-XII-XIII-35-11"
           ],
           "assessed_in": [
             "NEW-U16-F01",
-            "NEW-U16-F04",
             "EX-XII-XIII-35-11"
           ]
         }
@@ -119413,11 +119862,9 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F01",
         "EX-XII-XIII-36-02"
       ],
       "assessed_in": [
-        "NEW-U16-F01",
         "EX-XII-XIII-36-02"
       ],
       "recognition_taught_in": "ch16",
@@ -119446,11 +119893,9 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F01",
             "EX-XII-XIII-36-02"
           ],
           "assessed_in": [
-            "NEW-U16-F01",
             "EX-XII-XIII-36-02"
           ]
         }
@@ -119540,11 +119985,9 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F02",
         "EX-XII-XIII-36-02"
       ],
       "assessed_in": [
-        "NEW-U16-F02",
         "EX-XII-XIII-36-02"
       ],
       "recognition_taught_in": "ch16",
@@ -119576,11 +120019,9 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F02",
             "EX-XII-XIII-36-02"
           ],
           "assessed_in": [
-            "NEW-U16-F02",
             "EX-XII-XIII-36-02"
           ]
         }
@@ -119665,14 +120106,10 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F02",
-        "NEW-U16-F03",
         "EX-XII-XIII-35-12",
         "EX-XII-XIII-36-04"
       ],
       "assessed_in": [
-        "NEW-U16-F02",
-        "NEW-U16-F03",
         "EX-XII-XIII-35-12",
         "EX-XII-XIII-36-04"
       ],
@@ -119704,14 +120141,10 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F02",
-            "NEW-U16-F03",
             "EX-XII-XIII-35-12",
             "EX-XII-XIII-36-04"
           ],
           "assessed_in": [
-            "NEW-U16-F02",
-            "NEW-U16-F03",
             "EX-XII-XIII-35-12",
             "EX-XII-XIII-36-04"
           ]
@@ -119861,7 +120294,8 @@
       "used_in_tasks": [
         "NEW-U16-C02",
         "EX-XII-XIII-34-11",
-        "EX-XII-XIII-34-12"
+        "EX-XII-XIII-34-12",
+        "NEW-U16-EXAMPLE-03"
       ],
       "assessed_in": [
         "NEW-U16-C02",
@@ -119896,7 +120330,8 @@
           "used_in_tasks": [
             "NEW-U16-C02",
             "EX-XII-XIII-34-11",
-            "EX-XII-XIII-34-12"
+            "EX-XII-XIII-34-12",
+            "NEW-U16-EXAMPLE-03"
           ],
           "assessed_in": [
             "NEW-U16-C02",
@@ -119977,7 +120412,8 @@
       "used_in_tasks": [
         "NEW-U16-C03",
         "EX-XII-XIII-35-04",
-        "EX-XII-XIII-35-05"
+        "EX-XII-XIII-35-05",
+        "NEW-U16-EXAMPLE-04"
       ],
       "assessed_in": [
         "NEW-U16-C03",
@@ -120012,7 +120448,8 @@
           "used_in_tasks": [
             "NEW-U16-C03",
             "EX-XII-XIII-35-04",
-            "EX-XII-XIII-35-05"
+            "EX-XII-XIII-35-05",
+            "NEW-U16-EXAMPLE-04"
           ],
           "assessed_in": [
             "NEW-U16-C03",
@@ -120091,11 +120528,9 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F02",
         "EX-XII-XIII-33-03"
       ],
       "assessed_in": [
-        "NEW-U16-F02",
         "EX-XII-XIII-33-03"
       ],
       "recognition_taught_in": "ch16",
@@ -120124,11 +120559,9 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F02",
             "EX-XII-XIII-33-03"
           ],
           "assessed_in": [
-            "NEW-U16-F02",
             "EX-XII-XIII-33-03"
           ]
         }
@@ -120149,12 +120582,10 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F02",
         "EX-XII-XIII-36-05",
         "EX-XII-XIII-36-06"
       ],
       "assessed_in": [
-        "NEW-U16-F02",
         "EX-XII-XIII-36-05",
         "EX-XII-XIII-36-06"
       ],
@@ -120184,12 +120615,10 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F02",
             "EX-XII-XIII-36-05",
             "EX-XII-XIII-36-06"
           ],
           "assessed_in": [
-            "NEW-U16-F02",
             "EX-XII-XIII-36-05",
             "EX-XII-XIII-36-06"
           ]
@@ -120392,11 +120821,9 @@
       ],
       "origin_category": "new teaching material",
       "used_in_tasks": [
-        "NEW-U16-F04",
         "EX-XII-XIII-34-02"
       ],
       "assessed_in": [
-        "NEW-U16-F04",
         "EX-XII-XIII-34-02"
       ],
       "recognition_taught_in": "ch16",
@@ -120426,11 +120853,9 @@
           ],
           "origin_category": "new teaching material",
           "used_in_tasks": [
-            "NEW-U16-F04",
             "EX-XII-XIII-34-02"
           ],
           "assessed_in": [
-            "NEW-U16-F04",
             "EX-XII-XIII-34-02"
           ]
         }
@@ -120717,8 +121142,8 @@
     {
       "feature_id": "u16-healdan-keep",
       "label": "healdan: keep; observe a saying",
-      "description": "Accusative sprǣc as what one keeps/observes; distinguish the old physical hold sense.",
-      "scope_note": "Accusative sprǣc as what one keeps/observes; distinguish the old physical hold sense.",
+      "description": "Healdan “keep, observe” takes a saying as its object. Compare nominative sprǣc and accusative sprǣce in 34.12.",
+      "scope_note": "Accusative sprǣce for a saying kept or observed.",
       "knowledge_status": "new_production",
       "teaching_ids": [
         "NEW-U16-GRAMMAR"
@@ -120748,8 +121173,8 @@
         "ch16": {
           "feature_id": "u16-healdan-keep",
           "label": "healdan: keep; observe a saying",
-          "description": "Accusative sprǣc as what one keeps/observes; distinguish the old physical hold sense.",
-          "scope_note": "Accusative sprǣc as what one keeps/observes; distinguish the old physical hold sense.",
+          "description": "Healdan “keep, observe” takes a saying as its object. Compare nominative sprǣc and accusative sprǣce in 34.12.",
+          "scope_note": "Accusative sprǣce for a saying kept or observed.",
           "knowledge_status": "new_production",
           "teaching_ids": [
             "NEW-U16-GRAMMAR"
@@ -121098,7 +121523,7 @@
       "evidence_refs": [
         "U16-G-FB91",
         "U16-G-FB93",
-        "U16-EX-P19",
+        "U16-EX-P20",
         "U16-EX-P22"
       ],
       "origin_category": "new teaching material",
@@ -121133,7 +121558,7 @@
           "evidence_refs": [
             "U16-G-FB91",
             "U16-G-FB93",
-            "U16-EX-P19",
+            "U16-EX-P20",
             "U16-EX-P22"
           ],
           "origin_category": "new teaching material",
@@ -126031,10 +126456,18 @@
       "rules": [],
       "basic_uses": [],
       "used_in_tasks": [
-        "NEW-U16-F05"
+        "NEW-U16-F05",
+        "NEW-U16-F01",
+        "EX-XII-XIII-34-03",
+        "EX-XII-XIII-34-04",
+        "EX-XII-XIII-34-05"
       ],
       "assessed_in": [
-        "NEW-U16-F05"
+        "NEW-U16-F05",
+        "NEW-U16-F01",
+        "EX-XII-XIII-34-03",
+        "EX-XII-XIII-34-04",
+        "EX-XII-XIII-34-05"
       ],
       "recognition_taught_in": "ch16",
       "production_taught_in": "ch16",
@@ -126064,10 +126497,18 @@
           "rules": [],
           "basic_uses": [],
           "used_in_tasks": [
-            "NEW-U16-F05"
+            "NEW-U16-F05",
+            "NEW-U16-F01",
+            "EX-XII-XIII-34-03",
+            "EX-XII-XIII-34-04",
+            "EX-XII-XIII-34-05"
           ],
           "assessed_in": [
-            "NEW-U16-F05"
+            "NEW-U16-F05",
+            "NEW-U16-F01",
+            "EX-XII-XIII-34-03",
+            "EX-XII-XIII-34-04",
+            "EX-XII-XIII-34-05"
           ]
         }
       }

@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "documents": [
+    {
+      "id": "old-english",
+      "pages": 58,
+      "blocks": 1642,
+      "master_sha256": "b02c6ce714f8a158083754d29d51baedeef69c6fd550216600eb408fa1ec8e5d",
+      "tex_sha256": "5ffcd61e7271131c5e2e20aab6f7b27c66aab33627eef2c89d403402ed6cd2d2",
+      "pdf_sha256": "a7fc731987277a433321c72a557d25c8accf9dbe440942df9bc90cc1aea8beb1"
+    },
+    {
+      "id": "english",
+      "pages": 100,
+      "blocks": 2086,
+      "master_sha256": "cb272123cdbeebb8959fa24a9e6b77c76a13b401e2979403ae326a57a6762f52",
+      "tex_sha256": "e738944f9c6e865d3780a6d2b8d094c7b9a363b922636d41a4030ea34c7b7ab1",
+      "pdf_sha256": "2d5d0deac09db5e87e1d2a9799c6e85b7370c0d209e4760124d9c79e43635081"
+    }
+  ],
+  "counts": {
+    "oe_entries": 1306,
+    "english_entries": 2055,
+    "surfaces": 5589,
+    "cross_references": 300,
+    "tasks": 1417,
+    "register_senses": 1690,
+    "protected_files": 137
+  },
+  "errors": [],
+  "limits": "Structural/text checks only; independent linguistic and every-page visual review are required.",
+  "revision": {
+    "id": "requests-2026-12",
+    "bridge": "docs/revisions/requests-2026-12/glossary-supplement.json",
+    "bridge_sha256": "808050655699c9103706f1f3eb4475043b6df1fad7771c16c4ad36404ffa175d",
+    "inventories": {
+      "surface_inventory": "docs/revisions/opening/requests-2026-12/glossary-current-inventory.json",
+      "task_inventory": "docs/revisions/opening/requests-2026-12/glossary-current-exercises.json",
+      "occurrences": "build/opening/glossary/requests-occurrences.jsonl"
+    },
+    "sense_display_aliases": {
+      "ic-subject": {
+        "entry_id": "OE-ic",
+        "target_sense_id": "ic-personal"
+      },
+      "thu-subject": {
+        "entry_id": "OE-thu",
+        "target_sense_id": "thu-personal"
+      },
+      "he-subject": {
+        "entry_id": "OE-he",
+        "target_sense_id": "he-1"
+      }
+    },
+    "protected_files_checked": 137
+  }
+}
