@@ -1025,11 +1025,11 @@ Se leorningcniht nis ofer his lārēow.
 
 <!-- key: KEY-EX-IX-30-01 -->
 
-Ne swęre ðū ðurh heofon, for-ðon-ðe hē is Godes setl; ne ðurh eorðan, for-ðon-ðe hēo is his fōtsceamul; ne ðurh Hierusalem, for-ðon-ðe hēo is mǣres cyninges burg.
+Ne swęre ðū ðurh heofon, for-ðon-ðe hē is Godes setl; nē ðurh eorðan, for-ðon-ðe hēo is his fōtsceamul; nē ðurh Hierusalem, for-ðon-ðe hēo is mǣres cyninges burg.
 
 <!-- output: EX-IX-30-01-O001 -->
 
-**Ne swęre ðū** is a singular prohibition; the following **ne ðurh** phrases continue it. Each **ðurh** names the oath standard in the accusative. Heaven is masculine (**hē**), earth feminine (**hēo**); Hierusalem is supplied. The great king is **mǣres cyninges**, genitive dependent on burg. Cook directs omission of both articles: the bare genitive phrase takes strong **mǣres**, not article-led weak ðæs mǣran. English nor may combine the later prohibitions; it must not remove one of the three standards.
+**Ne** negates the singular command **swęre**. Each **nē** “nor” adds a phrase to that command. You may repeat **ne swęre** in full. In 30.2 **ne** precedes each finite verb, swęre and meaht. Keep all three reasons. Each **ðurh** takes the accusative. **Hē** refers to heofon and **hēo** to eorðe and then to Hierusalem. **Mǣres cyninges** depends on burg. Cook omits both articles, so use the strong genitive **mǣres**. With ðæs the adjective would be weak, mǣran.
 
 ### Cook IX.30.2
 

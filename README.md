@@ -48,7 +48,7 @@ The editable [learner text](chapters/ch01/student.md) and [key](chapters/ch01/an
 
 **Unit 14. Word formation and lexical families.** The [lesson](typesetting/ch14/chapter-14.pdf) has 34 pages and the [key](typesetting/ch14/answer-key.pdf) has 21. The 44 tasks include Cook VIII.26–27 in full. The 38 paradigms cover 324 cells. The reading is the 159-word opening of *The Dangers of Greatness*, with 24 notes. See the [revision and review](docs/revisions/word-families-2026-12/README.md).
 
-**Unit 15. Negation, quantity and comparison.** The [lesson](typesetting/ch15/chapter-15.pdf) has 63 pages and the [key](typesetting/ch15/answer-key.pdf) has 30. The 105 tasks include Cook IX.28–30 and X, XI.31 in full. The three readings comprise 415 words and 27 notes. The [revision](docs/revisions/negation-2026-12/README.md) documents the source readings and practice in context.
+**Unit 15. Negation, quantity and comparison.** The [lesson](typesetting/ch15/chapter-15.pdf) has 63 pages and the [key](typesetting/ch15/answer-key.pdf) has 30. The 105 tasks include Cook IX.28–30 and X, XI.31 in full. The three readings comprise 415 words and 27 notes. The [revision](docs/revisions/negation-2026-12/README.md) documents the source readings and practice in context. The [follow-up on 30.1](docs/revisions/coordination-2026-12/README.md) distinguishes *ne* before a verb from *nē* “nor” before each further phrase.
 
 **Unit 16. Extended narrative and speech.** The [lesson](typesetting/ch16/chapter-16.pdf) has 64 pages and the [key](typesetting/ch16/answer-key.pdf) has 32. The 76 tasks include all 59 Cook XII, XIII.32–36 prompts. The [revision](docs/revisions/requests-2026-12/README.md) follows the change of speaker from short exchanges to the 444-word scene in the baths.
 

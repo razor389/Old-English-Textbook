@@ -1571,7 +1571,7 @@ Retain the earlier inflections of the familiar words below. Their stated senses 
 
 <!-- teaching: NEW-U15-GRAM-U15-SWERIAN-THURH -->
 
-**An oath.** Swęrian with ðurh plus accusative names what one swears by. When a negative command is followed by several ne ðurh phrases, each phrase shares that command; the repeated ne does not create several positive assertions.
+**An oath.** Swęrian takes ðurh with the accusative of what one swears by. A single command may govern several such phrases. After a prohibition nē means “nor”.
 
 <!-- teaching: NEW-U15-GRAM-U15-ALIESAN-SEPARATION -->
 
@@ -2844,7 +2844,11 @@ Setl means “seat; throne”. Fōtsceamul retains -sceamul- in its inflected st
 
 <!-- support: U15-H-30-01 -->
 
-Use the supplied spelling ðurh before each accusative oath standard. Hierusalem is the supplied place name; its other cases are not required.
+<!-- teaching: NEW-U15-SUP-NOR -->
+
+<!-- support: NEW-U15-SUP-NOR -->
+
+Use the spellings ðurh and Hierusalem. Use nē for each “nor”.
 
 <!-- output: EX-IX-30-01-O001 -->
 
@@ -2870,7 +2874,7 @@ Hēafod uses hēafd- before endings. Hǣr is neuter and has no nominative/accusa
 
 <!-- support: U15-H-30-01 -->
 
-Use the supplied spelling ðurh “by” with the accusative of the thing sworn by.
+Use the spelling ðurh.
 
 <!-- output: EX-IX-30-02-O001 -->
 

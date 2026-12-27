@@ -4699,13 +4699,13 @@
     "reading_spans": 3,
     "source_notes": 27,
     "source_note_anchors": 33,
-    "inventory_lemma_entries": 198,
+    "inventory_lemma_entries": 199,
     "inventory_feature_entries": 130,
     "paradigms": 69,
     "logical_paradigm_cells": 691,
-    "teaching_records": 596,
+    "teaching_records": 597,
     "reading_help_groups": 114,
-    "cook_help_groups": 36,
+    "cook_help_groups": 37,
     "translated_teaching_examples": 8,
     "application_output_positions": 17
   },
@@ -85343,7 +85343,7 @@
         "target": "Singular negative swearing command and coordinated nor phrases; ðurh oaths; throne/footstool/city predicates. Omit both indicated articles; use strong genitive mǣres with bare cyninges.",
         "essential_meaning": "Retain all three prohibited grounds and all three because explanations, including mǣre king.",
         "defensible_alternatives": "The latter nor phrases may share a recoverable prohibition; repeated full commands are defensible if target and meaning remain.",
-        "likely_errors": "Losing a negative in coordination, translating for by a mismatched preposition, or treating Jerusalem as a productive ordinary-declension noun without support. Inserting ðæs before mǣran cyninges violates the second article-omission control; the bare phrase requires strong mǣres.",
+        "likely_errors": "Distinguish the particle before the imperative from the conjunction before each later ðurh phrase. Check all three accusatives and reasons and both omitted articles.",
         "requested_outputs": [
           {
             "kind": "old_english_translation",
@@ -85376,7 +85376,8 @@
         "swerian-imp-2-sg",
         "thu-nom-sg",
         "thurh-invariant-eth-source",
-        "wesan-pres-3-sg"
+        "wesan-pres-3-sg",
+        "ne-u16-nor-invariant"
       ],
       "required_output_sense_ids": [
         "burg-1",
@@ -85395,7 +85396,8 @@
         "swerian-1",
         "thu-personal",
         "thurh-u15-oath",
-        "wesan-be"
+        "wesan-be",
+        "ne-u16-nor"
       ],
       "local_support": [
         {
@@ -85418,7 +85420,7 @@
           "support_id": "U15-H-30-01",
           "feature_id": "U15-H-30-01",
           "title": "Swearing by a named standard",
-          "text": "Use the exact spelling ðurh before the accusative oath standard; it is the supplied spelling of the taught through preposition. Hierusalem is the supplied place-name object.",
+          "text": "Use the spellings ðurh and Hierusalem.",
           "bindings": [
             {
               "lemma_id": "thurh",
@@ -85426,7 +85428,7 @@
               "sense_id": "thurh-u15-oath",
               "form": "ðurh",
               "form_status": "supplied",
-              "sense_status": "supplied"
+              "sense_status": "new_production"
             },
             {
               "lemma_id": "hierusalem",
@@ -85459,6 +85461,46 @@
             "U15-H-30-01"
           ],
           "display_obligation": "Keep this exact help visible beside every assigned task and during its assessment; no independent recall of supplied material is tested."
+        },
+        {
+          "support_id": "NEW-U15-SUP-NOR",
+          "teaching_id": "NEW-U15-SUP-NOR",
+          "title": "Nor with a shared command",
+          "text": "Use nē for each “nor”.",
+          "bindings": [
+            {
+              "lemma_id": "ne-conjunction",
+              "form_id": "ne-u16-nor-invariant",
+              "sense_id": "ne-u16-nor",
+              "form": "nē",
+              "form_status": "supplied",
+              "sense_status": "supplied",
+              "model_positions": [
+                11,
+                19
+              ]
+            }
+          ],
+          "form_ids": [
+            "ne-u16-nor-invariant"
+          ],
+          "sense_ids": [
+            "ne-u16-nor"
+          ],
+          "feature_ids": [],
+          "evidence_refs": [
+            "U15-NOR-EX",
+            "U15-NOR-FB",
+            "U15-NOR-PAIR",
+            "U15-NOR-FULK"
+          ],
+          "knowledge_status": "supplied",
+          "display_required": true,
+          "display_obligation": "Keep nē visible during 30.1. Do not assess its recall.",
+          "used_in_tasks": [
+            "EX-IX-30-01"
+          ],
+          "origin_category": "new teaching material"
         }
       ],
       "output_positions": [
@@ -85484,7 +85526,8 @@
             "swerian-imp-2-sg",
             "thu-nom-sg",
             "thurh-invariant-eth-source",
-            "wesan-pres-3-sg"
+            "wesan-pres-3-sg",
+            "ne-u16-nor-invariant"
           ],
           "required_sense_ids": [
             "burg-1",
@@ -85503,12 +85546,82 @@
             "swerian-1",
             "thu-personal",
             "thurh-u15-oath",
-            "wesan-be"
+            "wesan-be",
+            "ne-u16-nor"
           ],
           "required_feature_ids": [
             "U15-H-30-01",
             "u15-swerian-thurh",
-            "u15-system-maere-strong-ngda"
+            "u15-system-maere-strong-ngda",
+            "u15-system-new-u15-nom-fotsceamul",
+            "u06-imperative-negative"
+          ],
+          "tested_form_ids": [
+            "burg-nom-sg",
+            "cyning-gen-sg",
+            "eorthe-acc-sg",
+            "for-thon-the-invariant",
+            "fotsceamul-nom-sg",
+            "god-gen-sg",
+            "he-f-nom-sg",
+            "he-m-gen-sg",
+            "he-m-nom-sg",
+            "heofon-acc-sg",
+            "maere-gen-m-sg-strong",
+            "ne-invariant",
+            "setl-nom-sg",
+            "swerian-imp-2-sg",
+            "thu-nom-sg",
+            "wesan-pres-3-sg"
+          ],
+          "supplied_form_ids": [
+            "hierusalem-u15-source-acc",
+            "thurh-invariant-eth-source",
+            "ne-u16-nor-invariant"
+          ],
+          "tested_sense_ids": [
+            "burg-1",
+            "cyning-source",
+            "eorthe-1",
+            "for-thon-the-because",
+            "fotsceamul-1",
+            "god-1",
+            "he-1",
+            "he-possessor",
+            "heofon-1",
+            "maere-u15-great",
+            "ne-1",
+            "setl-1",
+            "swerian-1",
+            "thu-personal",
+            "thurh-u15-oath",
+            "wesan-be"
+          ],
+          "supplied_sense_ids": [
+            "hierusalem-u15-source-sense",
+            "ne-u16-nor"
+          ],
+          "tested_feature_ids": [
+            "u15-swerian-thurh",
+            "u15-system-maere-strong-ngda",
+            "u15-system-new-u15-nom-fotsceamul",
+            "u06-imperative-negative"
+          ],
+          "supplied_feature_ids": [
+            "U15-H-30-01"
+          ],
+          "reference_output_positions": [
+            4,
+            11,
+            12,
+            19,
+            20,
+            21
+          ],
+          "reference_sense_output_positions": [
+            11,
+            19,
+            21
           ]
         }
       ],
@@ -85530,11 +85643,13 @@
         "swerian-imp-2-sg",
         "thu-nom-sg",
         "thurh-invariant-eth-source",
-        "wesan-pres-3-sg"
+        "wesan-pres-3-sg",
+        "ne-u16-nor-invariant"
       ],
       "supplied_form_ids": [
         "hierusalem-u15-source-acc",
-        "thurh-invariant-eth-source"
+        "thurh-invariant-eth-source",
+        "ne-u16-nor-invariant"
       ],
       "tested_form_ids": [
         "burg-nom-sg",
@@ -85571,10 +85686,12 @@
         "swerian-1",
         "thu-personal",
         "thurh-u15-oath",
-        "wesan-be"
+        "wesan-be",
+        "ne-u16-nor"
       ],
       "supplied_sense_ids": [
-        "hierusalem-u15-source-sense"
+        "hierusalem-u15-source-sense",
+        "ne-u16-nor"
       ],
       "tested_sense_ids": [
         "burg-1",
@@ -85598,7 +85715,8 @@
         "U15-H-30-01",
         "u15-swerian-thurh",
         "u15-system-maere-strong-ngda",
-        "u15-system-new-u15-nom-fotsceamul"
+        "u15-system-new-u15-nom-fotsceamul",
+        "u06-imperative-negative"
       ],
       "supplied_feature_ids": [
         "U15-H-30-01"
@@ -85606,7 +85724,8 @@
       "tested_feature_ids": [
         "u15-swerian-thurh",
         "u15-system-maere-strong-ngda",
-        "u15-system-new-u15-nom-fotsceamul"
+        "u15-system-new-u15-nom-fotsceamul",
+        "u06-imperative-negative"
       ],
       "nominal_requirement_audit": [
         {
@@ -86107,7 +86226,12 @@
         "U05-VI",
         "U05-WRIGHT-VI",
         "U05-J-PRESENT",
-        "FB149-150"
+        "FB149-150",
+        "U15-NOR-EX",
+        "U15-NOR-FB",
+        "U15-NOR-PAIR",
+        "U15-NOR-FULK",
+        "U06-SRC-NEGATIVE-COMMAND"
       ]
     },
     {
@@ -86232,7 +86356,7 @@
           "support_id": "U15-H-30-01",
           "feature_id": "U15-H-30-01",
           "title": "Swearing by a named standard",
-          "text": "Use the supplied spelling ðurh “by” with the accusative of the thing sworn by.",
+          "text": "Use the spelling ðurh.",
           "bindings": [
             {
               "lemma_id": "thurh",
@@ -86240,15 +86364,7 @@
               "sense_id": "thurh-u15-oath",
               "form": "ðurh",
               "form_status": "supplied",
-              "sense_status": "supplied"
-            },
-            {
-              "lemma_id": "hierusalem",
-              "form_id": "hierusalem-u15-source-acc",
-              "sense_id": "hierusalem-u15-source-sense",
-              "form": "Hierusalem",
-              "form_status": "supplied",
-              "sense_status": "supplied"
+              "sense_status": "new_production"
             }
           ],
           "used_in_tasks": [
@@ -86262,12 +86378,10 @@
           "display_required": true,
           "teaching_id": "U15-H-30-01",
           "form_ids": [
-            "thurh-invariant-eth-source",
-            "hierusalem-u15-source-acc"
+            "thurh-invariant-eth-source"
           ],
           "sense_ids": [
-            "thurh-u15-oath",
-            "hierusalem-u15-source-sense"
+            "thurh-u15-oath"
           ],
           "feature_ids": [
             "U15-H-30-01"
@@ -86314,7 +86428,58 @@
           ],
           "required_feature_ids": [
             "U15-H-30-01",
-            "u15-swerian-thurh"
+            "u15-swerian-thurh",
+            "u15-system-new-u15-nom-haer",
+            "u15-system-new-u15-nom-heafod",
+            "u15-system-wyrcean-inf",
+            "u06-imperative-negative",
+            "u06-modal-negation"
+          ],
+          "tested_form_ids": [
+            "an-acc-n-sg-strong",
+            "blaec-acc-n-sg-strong",
+            "for-thon-the-invariant",
+            "haer-acc-sg",
+            "heafod-acc-sg",
+            "hwit-acc-n-sg-strong",
+            "magan-pres-2-sg",
+            "ne-invariant",
+            "othothe-invariant",
+            "swerian-imp-2-sg",
+            "thin-poss-acc-n-sg-strong",
+            "thu-nom-sg",
+            "wyrcean-infinitive"
+          ],
+          "supplied_form_ids": [
+            "thurh-invariant-eth-source"
+          ],
+          "tested_sense_ids": [
+            "an-1",
+            "blaec-1",
+            "for-thon-the-because",
+            "haer-1",
+            "heafod-1",
+            "hwit-1",
+            "magan-1",
+            "ne-1",
+            "othothe-u13-or",
+            "swerian-1",
+            "thin-poss-1",
+            "thu-personal",
+            "thurh-u15-oath",
+            "wyrcean-make"
+          ],
+          "supplied_sense_ids": [],
+          "tested_feature_ids": [
+            "u15-swerian-thurh",
+            "u15-system-new-u15-nom-haer",
+            "u15-system-new-u15-nom-heafod",
+            "u15-system-wyrcean-inf",
+            "u06-imperative-negative",
+            "u06-modal-negation"
+          ],
+          "supplied_feature_ids": [
+            "U15-H-30-01"
           ]
         }
       ],
@@ -86390,7 +86555,9 @@
         "u15-swerian-thurh",
         "u15-system-new-u15-nom-haer",
         "u15-system-new-u15-nom-heafod",
-        "u15-system-wyrcean-inf"
+        "u15-system-wyrcean-inf",
+        "u06-imperative-negative",
+        "u06-modal-negation"
       ],
       "supplied_feature_ids": [
         "U15-H-30-01"
@@ -86399,7 +86566,9 @@
         "u15-swerian-thurh",
         "u15-system-new-u15-nom-haer",
         "u15-system-new-u15-nom-heafod",
-        "u15-system-wyrcean-inf"
+        "u15-system-wyrcean-inf",
+        "u06-imperative-negative",
+        "u06-modal-negation"
       ],
       "nominal_requirement_audit": [
         {
@@ -86638,7 +86807,12 @@
         "U12-SRC-P146",
         "U12-SRC-P145",
         "U13-FB324",
-        "U13-FB93"
+        "U13-FB93",
+        "U06-SRC-NEGATIVE-COMMAND",
+        "U02-NEG-CONTRACT",
+        "U06-BT-DURRAN",
+        "U06-INFINITIVE-USE",
+        "U06-BT-MAGAN"
       ]
     },
     {
@@ -185750,7 +185924,7 @@
       "support_id": "U15-H-30-01",
       "feature_id": "U15-H-30-01",
       "title": "Swearing by a named standard",
-      "text": "Use the exact spelling ðurh before the accusative oath standard; it is the supplied spelling of the taught through preposition. Hierusalem is the supplied place-name object.",
+      "text": "Use the spellings ðurh and Hierusalem.",
       "bindings": [
         {
           "lemma_id": "thurh",
@@ -185758,7 +185932,7 @@
           "sense_id": "thurh-u15-oath",
           "form": "ðurh",
           "form_status": "supplied",
-          "sense_status": "supplied"
+          "sense_status": "new_production"
         },
         {
           "lemma_id": "hierusalem",
@@ -185790,9 +185964,13 @@
       "feature_ids": [
         "U15-H-30-01"
       ],
-      "display_obligation": "Keep this exact help visible beside every assigned task and during its assessment; no independent recall of supplied material is tested.",
+      "display_obligation": "Display the task-specific help beside each prompt. Give the spelling ðurh in both items and Hierusalem in 30.1 alone.",
       "type": "supplied_support",
-      "graded": false
+      "graded": false,
+      "text_by_task": {
+        "EX-IX-30-01": "Use the spellings ðurh and Hierusalem.",
+        "EX-IX-30-02": "Use the spelling ðurh."
+      }
     },
     {
       "support_id": "U15-COOK-NOM-30-02",
@@ -193547,7 +193725,11 @@
         "u15-swerian-thurh"
       ],
       "evidence_refs": [
-        "U15-G-EX17"
+        "U15-G-EX17",
+        "U15-NOR-EX",
+        "U15-NOR-FB",
+        "U15-NOR-PAIR",
+        "U15-NOR-FULK"
       ]
     },
     {
@@ -193630,6 +193812,48 @@
         "U15-H-29-09"
       ],
       "display_obligation": "Keep this exact construction help visible beside the assigned task and throughout assessment; do not require unaided recall.",
+      "type": "supplied_support",
+      "graded": false
+    },
+    {
+      "support_id": "NEW-U15-SUP-NOR",
+      "teaching_id": "NEW-U15-SUP-NOR",
+      "title": "Nor with a shared command",
+      "text": "Use nē for each “nor”.",
+      "bindings": [
+        {
+          "lemma_id": "ne-conjunction",
+          "form_id": "ne-u16-nor-invariant",
+          "sense_id": "ne-u16-nor",
+          "form": "nē",
+          "form_status": "supplied",
+          "sense_status": "supplied",
+          "model_positions": [
+            11,
+            19
+          ]
+        }
+      ],
+      "form_ids": [
+        "ne-u16-nor-invariant"
+      ],
+      "sense_ids": [
+        "ne-u16-nor"
+      ],
+      "feature_ids": [],
+      "evidence_refs": [
+        "U15-NOR-EX",
+        "U15-NOR-FB",
+        "U15-NOR-PAIR",
+        "U15-NOR-FULK"
+      ],
+      "knowledge_status": "supplied",
+      "display_required": true,
+      "display_obligation": "Keep nē visible during 30.1. Do not assess its recall.",
+      "used_in_tasks": [
+        "EX-IX-30-01"
+      ],
+      "origin_category": "new teaching material",
       "type": "supplied_support",
       "graded": false
     }
@@ -226198,6 +226422,70 @@
           "assessed_in": []
         }
       ]
+    },
+    {
+      "lemma_id": "ne-conjunction",
+      "display_headword": "nē",
+      "part_of_speech": "conjunction",
+      "source_spellings": [
+        "nē"
+      ],
+      "prior_lemma": false,
+      "scope_note": "Supplied twice in 30.1.",
+      "evidence_refs": [
+        "U15-NOR-EX",
+        "U15-NOR-FB",
+        "U15-NOR-PAIR",
+        "U15-NOR-FULK"
+      ],
+      "prior_lemma_present": false,
+      "forms": [
+        {
+          "form_id": "ne-u16-nor-invariant",
+          "form": "nē",
+          "analysis": {
+            "part_of_speech": "conjunction",
+            "inflection": "invariant"
+          },
+          "knowledge_status": "supplied",
+          "teaching_ids": [
+            "NEW-U15-SUP-NOR"
+          ],
+          "evidence_refs": [
+            "U15-NOR-EX",
+            "U15-NOR-FB",
+            "U15-NOR-PAIR",
+            "U15-NOR-FULK"
+          ],
+          "used_in_tasks": [
+            "EX-IX-30-01"
+          ],
+          "assessed_in": [],
+          "scope_note": "Supplied twice in 30.1."
+        }
+      ],
+      "senses": [
+        {
+          "sense_id": "ne-u16-nor",
+          "gloss": "nor",
+          "prior_scope": null,
+          "knowledge_status": "supplied",
+          "teaching_ids": [
+            "NEW-U15-SUP-NOR"
+          ],
+          "evidence_refs": [
+            "U15-NOR-EX",
+            "U15-NOR-FB",
+            "U15-NOR-PAIR",
+            "U15-NOR-FULK"
+          ],
+          "used_in_tasks": [
+            "EX-IX-30-01"
+          ],
+          "assessed_in": [],
+          "scope_note": "Supplied twice in 30.1."
+        }
+      ]
     }
   ],
   "grammar_inventory": [
@@ -227440,11 +227728,15 @@
     {
       "feature_id": "u15-swerian-thurh",
       "title": "Swear by",
-      "description": "Swęrian with ðurh+accusative names the oath standard. Repeated ne ðurh phrases share the initial negative command.",
-      "scope_note": "Swęrian with ðurh+accusative names the oath standard. Repeated ne ðurh phrases share the initial negative command.",
+      "description": "Swęrian takes ðurh with the accusative of what one swears by. In 30.1 each nē ðurh phrase shares the opening command.",
+      "scope_note": "The oath construction is productive. The two conjunctions in 30.1 are supplied.",
       "knowledge_status": "new_production",
       "evidence_refs": [
-        "U15-G-EX17"
+        "U15-G-EX17",
+        "U15-NOR-EX",
+        "U15-NOR-FB",
+        "U15-NOR-PAIR",
+        "U15-NOR-FULK"
       ],
       "teaching_ids": [
         "NEW-U15-GRAM-U15-SWERIAN-THURH"
@@ -227661,7 +227953,7 @@
     {
       "feature_id": "U15-H-30-01",
       "title": "Swearing by a named standard",
-      "description": "Use the exact spelling ðurh before the accusative oath standard; it is the supplied spelling of the taught through preposition. Hierusalem is the supplied place-name object.",
+      "description": "Supply the spelling ðurh in 30.1 and 30.2 and the place name Hierusalem in 30.1 alone.",
       "scope_note": "Exact local help; do not assess unsupported independent recall.",
       "knowledge_status": "supplied",
       "evidence_refs": [
@@ -336894,11 +337186,15 @@
         "used_in_tasks": [
           "NEW-U15-C13",
           "EX-IX-30-07",
-          "NEW-U15-EXAMPLE-08"
+          "NEW-U15-EXAMPLE-08",
+          "EX-IX-30-01",
+          "EX-IX-30-02"
         ],
         "assessed_in": [
           "NEW-U15-C13",
-          "EX-IX-30-07"
+          "EX-IX-30-07",
+          "EX-IX-30-01",
+          "EX-IX-30-02"
         ],
         "evidence_refs": [
           "U06-SRC-NEGATIVE-COMMAND"
@@ -338345,13 +338641,15 @@
           "NEW-U06-X02",
           "NEW-U06-GRAM-MODAL-NEGATION",
           "NEW-U06-M11",
-          "EX-IX-29-03"
+          "EX-IX-29-03",
+          "EX-IX-30-02"
         ],
         "assessed_in": [
           "NEW-U06-M08",
           "NEW-U06-X02",
           "NEW-U06-M11",
-          "EX-IX-29-03"
+          "EX-IX-29-03",
+          "EX-IX-30-02"
         ],
         "evidence_refs": [
           "U02-NE-LEX",
@@ -369364,6 +369662,38 @@
       "section": "§105b",
       "personally_viewed": true,
       "scope": "The alternatives neom and neart occur beside nis. Neither is an extra required form."
+    },
+    "U15-NOR-EX": {
+      "source_id": "cook_ex_1895",
+      "printed_page": 55,
+      "pdf_page_one_based": 63,
+      "entry_or_section": "Column b, nor and not",
+      "origin_category": "exact source",
+      "review": "docs/revisions/coordination-2026-12/source-review.md"
+    },
+    "U15-NOR-FB": {
+      "source_id": "cook_fb_1895_2",
+      "printed_page": 306,
+      "pdf_page_one_based": 322,
+      "entry_or_section": "Column b, ne and nē",
+      "origin_category": "exact source",
+      "review": "docs/revisions/coordination-2026-12/source-review.md"
+    },
+    "U15-NOR-PAIR": {
+      "source_id": "cook_fb_1895_2",
+      "printed_page": 107,
+      "pdf_page_one_based": 123,
+      "entry_or_section": "§202c, correlative nē … nē",
+      "origin_category": "exact source",
+      "review": "docs/revisions/coordination-2026-12/source-review.md"
+    },
+    "U15-NOR-FULK": {
+      "source_id": "fulk_2020",
+      "printed_page": 295,
+      "pdf_page_one_based": 307,
+      "entry_or_section": "Column b, negating particle and coordinating conjunction",
+      "origin_category": "exact source",
+      "review": "docs/revisions/coordination-2026-12/source-review.md"
     }
   },
   "analysis_inputs": [
@@ -370533,6 +370863,22 @@
       ],
       "review_status": "verified_by_independent_review",
       "review_record": "chapters/ch15/review.md"
+    },
+    {
+      "amendment_id": "U15-IX30-REVIEW",
+      "date": "2026-12-27",
+      "stage": "after independent comparison",
+      "reason": "Clarify the two finite verbs and the scope of each local aid.",
+      "changes": [
+        "The key distinguishes swęre and meaht in 30.2 from the infinitive wyrcean.",
+        "Keep example 7 with its translation on the next page.",
+        "Distinguish the oath use of ðurh at position 3 of 30.2 from the earlier mediator sense.",
+        "Limit supplied Hierusalem to 30.1. Each prompt gives ðurh."
+      ],
+      "reviewed_model": {
+        "path": "docs/revisions/coordination-2026-12/reviewed-model-bindings.json",
+        "sha256": "37328790ca6bc7bfe4e4c00f8be71843e9b732bb0c30e79c4ff13645b1f1dff9"
+      }
     }
   ],
   "review_independence_protocol": {
@@ -371392,10 +371738,14 @@
         "swerian",
         "thurh"
       ],
-      "construction": "Swęrian with ðurh+accusative names the oath standard. Repeated ne ðurh phrases share the initial negative command.",
+      "construction": "Swęrian takes ðurh with the accusative of what one swears by. In 30.1 each nē ðurh phrase shares the opening command.",
       "knowledge_status": "new_production",
       "evidence_refs": [
-        "U15-G-EX17"
+        "U15-G-EX17",
+        "U15-NOR-EX",
+        "U15-NOR-FB",
+        "U15-NOR-PAIR",
+        "U15-NOR-FULK"
       ],
       "used_in_tasks": [
         "EX-IX-30-01",
@@ -374929,13 +375279,13 @@
       "previously_taught": 36,
       "new_production": 643,
       "new_recognition": 27,
-      "supplied": 136
+      "supplied": 137
     },
     "senses": {
       "previously_taught": 2,
       "new_production": 83,
       "new_recognition": 2,
-      "supplied": 125
+      "supplied": 126
     },
     "features": {
       "previously_taught": 0,
@@ -374945,11 +375295,11 @@
     }
   },
   "record_identity_counts": {
-    "new_lemma_ids": 125,
+    "new_lemma_ids": 126,
     "existing_lemma_entries": 73,
-    "new_form_ids": 760,
+    "new_form_ids": 761,
     "existing_form_ids": 82,
-    "new_sense_ids": 190,
+    "new_sense_ids": 191,
     "existing_sense_ids": 22,
     "new_feature_ids": 130,
     "existing_feature_ids": 0,
@@ -374979,11 +375329,6 @@
     "requested_output_positions": 339,
     "morphology_output_positions": 116,
     "application_output_positions": 17
-  },
-  "selected_model_corrections": {
-    "path": "chapters/ch15/author-only-model-corrections.json",
-    "sha256": "6a0daea93b48815ec618e1506a1a3116ddba76d456af41c2b835b5f3253af026",
-    "sha256_normalized_lf": "6a0daea93b48815ec618e1506a1a3116ddba76d456af41c2b835b5f3253af026"
   },
   "revision_history": [
     {
@@ -375241,46 +375586,104 @@
           "issues": []
         }
       }
+    },
+    {
+      "id": "coordination-2026-12-ch15",
+      "base": "806ed12",
+      "prior_acceptance": {
+        "status": "reviewed_complete",
+        "completion": {
+          "date": "2026-12-27",
+          "revision": "negation-2026-12-ch15",
+          "learner_pdf": "typesetting/ch15/chapter-15.pdf",
+          "learner_pdf_sha256": "6de72a80b6a85940083af9995fb4fed8bfeded6e4024acc6db143e651755c20c",
+          "key_pdf": "typesetting/ch15/answer-key.pdf",
+          "key_pdf_sha256": "cd14e88b12aac770c99f966293d9163c94fbeac522a263c9760841032bad91d1",
+          "task_count": 105,
+          "registers_integrated": true,
+          "pdfs_inspected": true
+        },
+        "presentation_review": {
+          "path": "docs/revisions/negation-2026-12/ch15-edition.json",
+          "sha256": "9424559273c3310039d6eedf69cd0f34227489ed8dc1a1719027a144a480493e"
+        },
+        "textual_review": {
+          "path": "docs/revisions/negation-2026-12/ch15-review.md",
+          "sha256": "bcc25f7d28a5428e43dd8d9b21d93b06f6e4f3c1ac9a61d4cd7067324785cd6f"
+        },
+        "review_status": "passed",
+        "draft_records": {
+          "student.md": {
+            "path": "chapters/ch15/student.md",
+            "sha256": "d8d8628899ba24b1279257f09327c31564528de10d739cace45a7572e721fe7f",
+            "sha256_normalized_lf": "d8d8628899ba24b1279257f09327c31564528de10d739cace45a7572e721fe7f"
+          },
+          "answer-key.md": {
+            "path": "chapters/ch15/answer-key.md",
+            "sha256": "f0d9fbd86e33d8662903abdc37eb909c89ee9e825271cfa9fa6f0136295514c4",
+            "sha256_normalized_lf": "f0d9fbd86e33d8662903abdc37eb909c89ee9e825271cfa9fa6f0136295514c4"
+          }
+        },
+        "active_revision_contract": "docs/revisions/negation-2026-12/ch15-contract.json",
+        "practice_revision": {
+          "id": "negation-2026-12-ch15",
+          "issue": "oec-045w",
+          "date": "2026-12-27",
+          "scope": "Practice negation and reference by changing number, person, tense and case. Retain all exercises of IX.28–30 and X, XI.31 and all three readings.",
+          "contract_before_prose": true,
+          "register_policy": "Preserve all teaching milestones. Reconcile required and assessed references for all tasks and worked examples, including prior learning."
+        },
+        "selected_model_corrections": {
+          "path": "chapters/ch15/author-only-model-corrections.json",
+          "sha256": "6a0daea93b48815ec618e1506a1a3116ddba76d456af41c2b835b5f3253af026",
+          "sha256_normalized_lf": "6a0daea93b48815ec618e1506a1a3116ddba76d456af41c2b835b5f3253af026"
+        }
+      }
     }
   ],
+  "active_revision_contract": "docs/revisions/coordination-2026-12/ch15-contract.json",
   "status": "reviewed_complete",
   "review_status": "passed",
-  "active_revision_contract": "docs/revisions/negation-2026-12/ch15-contract.json",
   "practice_revision": {
-    "id": "negation-2026-12-ch15",
-    "issue": "oec-045w",
+    "id": "coordination-2026-12-ch15",
+    "issue": "oec-tj9v",
     "date": "2026-12-27",
-    "scope": "Practice negation and reference by changing number, person, tense and case. Retain all exercises of IX.28–30 and X, XI.31 and all three readings.",
+    "scope": "Check the shared command in IX.30.1. Compare the finite negatives in 30.2. Keep the earlier Unit 15 revision and all assignments.",
     "contract_before_prose": true,
-    "register_policy": "Preserve all teaching milestones. Reconcile required and assessed references for all tasks and worked examples, including prior learning."
+    "register_policy": "Record nē as supplied in 30.1 without moving any production or recognition milestone."
+  },
+  "selected_model_corrections": {
+    "path": "docs/revisions/coordination-2026-12/reviewed-model-bindings.json",
+    "sha256": "37328790ca6bc7bfe4e4c00f8be71843e9b732bb0c30e79c4ff13645b1f1dff9",
+    "sha256_normalized_lf": "37328790ca6bc7bfe4e4c00f8be71843e9b732bb0c30e79c4ff13645b1f1dff9"
   },
   "draft_records": {
     "student.md": {
       "path": "chapters/ch15/student.md",
-      "sha256": "d8d8628899ba24b1279257f09327c31564528de10d739cace45a7572e721fe7f",
-      "sha256_normalized_lf": "d8d8628899ba24b1279257f09327c31564528de10d739cace45a7572e721fe7f"
+      "sha256": "a5c97ba5a0c626da7e7c3e1180ed664d25706fcb11303633ce2b53eb9bb79f4c",
+      "sha256_normalized_lf": "a5c97ba5a0c626da7e7c3e1180ed664d25706fcb11303633ce2b53eb9bb79f4c"
     },
     "answer-key.md": {
       "path": "chapters/ch15/answer-key.md",
-      "sha256": "f0d9fbd86e33d8662903abdc37eb909c89ee9e825271cfa9fa6f0136295514c4",
-      "sha256_normalized_lf": "f0d9fbd86e33d8662903abdc37eb909c89ee9e825271cfa9fa6f0136295514c4"
+      "sha256": "e6d8f6dab1daa3b6f5483c9f2d1f0bba5cc33bdb1f0c041df8244f4b80e69670",
+      "sha256_normalized_lf": "e6d8f6dab1daa3b6f5483c9f2d1f0bba5cc33bdb1f0c041df8244f4b80e69670"
     }
   },
   "textual_review": {
-    "path": "docs/revisions/negation-2026-12/ch15-review.md",
-    "sha256": "bcc25f7d28a5428e43dd8d9b21d93b06f6e4f3c1ac9a61d4cd7067324785cd6f"
+    "path": "docs/revisions/coordination-2026-12/ch15-review.md",
+    "sha256": "da746b132a5fd691aefc54ddfce3a35d4e622d94e2506df2a14c90455ccc90c4"
   },
   "presentation_review": {
-    "path": "docs/revisions/negation-2026-12/ch15-edition.json",
-    "sha256": "9424559273c3310039d6eedf69cd0f34227489ed8dc1a1719027a144a480493e"
+    "path": "docs/revisions/coordination-2026-12/ch15-edition.json",
+    "sha256": "0592e777ae0f14a14b6ed0f2ea50fa13edbeb51a54094f3a0d620d19439786ec"
   },
   "completion": {
     "date": "2026-12-27",
-    "revision": "negation-2026-12-ch15",
+    "revision": "coordination-2026-12-ch15",
     "learner_pdf": "typesetting/ch15/chapter-15.pdf",
-    "learner_pdf_sha256": "6de72a80b6a85940083af9995fb4fed8bfeded6e4024acc6db143e651755c20c",
+    "learner_pdf_sha256": "d7ac181fb2461aa4c7d1d7541352ab5ba546b2e657f63c043edeac4f3df6d8f4",
     "key_pdf": "typesetting/ch15/answer-key.pdf",
-    "key_pdf_sha256": "cd14e88b12aac770c99f966293d9163c94fbeac522a263c9760841032bad91d1",
+    "key_pdf_sha256": "6870890398df490a5cefc5b4201b77896855391f87e85a212c9279baa38da443",
     "task_count": 105,
     "registers_integrated": true,
     "pdfs_inspected": true

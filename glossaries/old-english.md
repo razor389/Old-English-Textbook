@@ -4170,7 +4170,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-ne-conjunction -->
 
-**nē** (conj.). nor. Supplied in 32.5, 39.7 and 48.7.
+**nē** (conj.). nor. Supplied in 30.1, 32.5, 39.7 and 48.7.
 
 <!-- entry: OE-neah-adverb -->
 

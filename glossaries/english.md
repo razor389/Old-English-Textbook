@@ -4888,7 +4888,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-fb14067bfdd0 -->
 
-**nor** — **nē** (conj.). Supplied in 32.5, 39.7 and 48.7.
+**nor** — **nē** (conj.). Supplied in 30.1, 32.5, 39.7 and 48.7.
 
 <!-- entry: EN-833a96cd8d60 -->
 

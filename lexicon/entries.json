@@ -38284,6 +38284,38 @@
       "entry_or_section": "Note on first and second hē, reading on preceding page",
       "origin_category": "exact source",
       "review": "docs/revisions/requests-2026-12/source-review.md"
+    },
+    "U15-NOR-EX": {
+      "source_id": "cook_ex_1895",
+      "printed_page": 55,
+      "pdf_page_one_based": 63,
+      "entry_or_section": "Column b, nor and not",
+      "origin_category": "exact source",
+      "review": "docs/revisions/coordination-2026-12/source-review.md"
+    },
+    "U15-NOR-FB": {
+      "source_id": "cook_fb_1895_2",
+      "printed_page": 306,
+      "pdf_page_one_based": 322,
+      "entry_or_section": "Column b, ne and nē",
+      "origin_category": "exact source",
+      "review": "docs/revisions/coordination-2026-12/source-review.md"
+    },
+    "U15-NOR-PAIR": {
+      "source_id": "cook_fb_1895_2",
+      "printed_page": 107,
+      "pdf_page_one_based": 123,
+      "entry_or_section": "§202c, correlative nē … nē",
+      "origin_category": "exact source",
+      "review": "docs/revisions/coordination-2026-12/source-review.md"
+    },
+    "U15-NOR-FULK": {
+      "source_id": "fulk_2020",
+      "printed_page": 295,
+      "pdf_page_one_based": 307,
+      "entry_or_section": "Column b, negating particle and coordinating conjunction",
+      "origin_category": "exact source",
+      "review": "docs/revisions/coordination-2026-12/source-review.md"
     }
   },
   "lemmas": [
@@ -1401702,15 +1401734,19 @@
         "nē"
       ],
       "prior_lemma": false,
-      "scope_note": "Supplied in 32.5.",
+      "scope_note": "Supplied in 30.1, 32.5, 39.7 and 48.7.",
       "evidence_refs": [
+        "U15-NOR-EX",
+        "U15-NOR-FB",
+        "U15-NOR-PAIR",
+        "U15-NOR-FULK",
         "U16-NOR-EX",
         "U16-NOR-FB",
         "U16-NOR-FULK"
       ],
       "prior_lemma_present": false,
       "metadata_by_chapter": {
-        "ch16": {
+        "ch15": {
           "lemma_id": "ne-conjunction",
           "display_headword": "nē",
           "part_of_speech": "conjunction",
@@ -1401718,13 +1401754,30 @@
             "nē"
           ],
           "prior_lemma": false,
+          "scope_note": "Supplied twice in 30.1.",
+          "evidence_refs": [
+            "U15-NOR-EX",
+            "U15-NOR-FB",
+            "U15-NOR-PAIR",
+            "U15-NOR-FULK"
+          ],
+          "prior_lemma_present": false
+        },
+        "ch16": {
+          "lemma_id": "ne-conjunction",
+          "display_headword": "nē",
+          "part_of_speech": "conjunction",
+          "source_spellings": [
+            "nē"
+          ],
+          "prior_lemma": true,
           "scope_note": "Supplied in 32.5.",
           "evidence_refs": [
             "U16-NOR-EX",
             "U16-NOR-FB",
             "U16-NOR-FULK"
           ],
-          "prior_lemma_present": false
+          "prior_lemma_present": true
         }
       },
       "forms": [
@@ -1401737,35 +1401790,66 @@
           },
           "knowledge_status": "supplied",
           "teaching_ids": [
+            "NEW-U15-SUP-NOR",
             "NEW-U16-SUP-NOR"
           ],
           "evidence_refs": [
+            "U15-NOR-EX",
+            "U15-NOR-FB",
+            "U15-NOR-PAIR",
+            "U15-NOR-FULK",
             "U16-NOR-EX",
             "U16-NOR-FB",
             "U16-NOR-FULK"
           ],
           "used_in_tasks": [
+            "EX-IX-30-01",
             "EX-XII-XIII-32-05",
             "EX-XII-XIII-39-07",
             "EX-XII-XIII-48-07"
           ],
           "assessed_in": [],
-          "scope_note": "Supplied in 32.5 and 39.7.",
+          "scope_note": "Supplied in 30.1, 32.5, 39.7 and 48.7.",
           "production_taught_in": null,
           "recognition_taught_in": null,
           "supplied_in": [
+            "ch15",
             "ch16",
             "ch17",
             "ch18"
           ],
           "status": "reviewed",
-          "reviewed_in": "ch16",
+          "reviewed_in": "ch15",
           "reviewed_chapters": [
+            "ch15",
             "ch16"
           ],
-          "review_record": "docs/revisions/requests-2026-12/source-review.md",
-          "coverage_contract": "chapters/ch16/coverage.json",
+          "review_record": "docs/revisions/coordination-2026-12/source-review.md",
+          "coverage_contract": "chapters/ch15/coverage.json",
           "records_by_chapter": {
+            "ch15": {
+              "form_id": "ne-u16-nor-invariant",
+              "form": "nē",
+              "analysis": {
+                "part_of_speech": "conjunction",
+                "inflection": "invariant"
+              },
+              "knowledge_status": "supplied",
+              "teaching_ids": [
+                "NEW-U15-SUP-NOR"
+              ],
+              "evidence_refs": [
+                "U15-NOR-EX",
+                "U15-NOR-FB",
+                "U15-NOR-PAIR",
+                "U15-NOR-FULK"
+              ],
+              "used_in_tasks": [
+                "EX-IX-30-01"
+              ],
+              "assessed_in": [],
+              "scope_note": "Supplied twice in 30.1."
+            },
             "ch16": {
               "form_id": "ne-u16-nor-invariant",
               "form": "nē",
@@ -1401799,39 +1401883,73 @@
           "prior_scope": null,
           "knowledge_status": "supplied",
           "teaching_ids": [
+            "NEW-U15-SUP-NOR",
             "NEW-U16-SUP-NOR"
           ],
           "evidence_refs": [
+            "U15-NOR-EX",
+            "U15-NOR-FB",
+            "U15-NOR-PAIR",
+            "U15-NOR-FULK",
             "U16-NOR-EX",
             "U16-NOR-FB",
             "U16-NOR-FULK"
           ],
           "used_in_tasks": [
+            "EX-IX-30-01",
             "EX-XII-XIII-32-05",
             "EX-XII-XIII-39-07",
             "EX-XII-XIII-48-07"
           ],
           "assessed_in": [],
-          "scope_note": "Supplied in 32.5 and 39.7.",
+          "scope_note": "Supplied in 30.1, 32.5, 39.7 and 48.7.",
           "production_taught_in": null,
           "recognition_taught_in": null,
           "supplied_in": [
+            "ch15",
             "ch16",
             "ch17",
             "ch18"
           ],
           "status": "reviewed",
-          "reviewed_in": "ch16",
+          "reviewed_in": "ch15",
           "reviewed_chapters": [
+            "ch15",
             "ch16"
           ],
-          "review_record": "docs/revisions/requests-2026-12/source-review.md",
-          "coverage_contract": "chapters/ch16/coverage.json",
+          "review_record": "docs/revisions/coordination-2026-12/source-review.md",
+          "coverage_contract": "chapters/ch15/coverage.json",
           "records_by_chapter": {
-            "ch16": {
+            "ch15": {
               "sense_id": "ne-u16-nor",
               "gloss": "nor",
               "prior_scope": null,
+              "knowledge_status": "supplied",
+              "teaching_ids": [
+                "NEW-U15-SUP-NOR"
+              ],
+              "evidence_refs": [
+                "U15-NOR-EX",
+                "U15-NOR-FB",
+                "U15-NOR-PAIR",
+                "U15-NOR-FULK"
+              ],
+              "used_in_tasks": [
+                "EX-IX-30-01"
+              ],
+              "assessed_in": [],
+              "scope_note": "Supplied twice in 30.1."
+            },
+            "ch16": {
+              "sense_id": "ne-u16-nor",
+              "gloss": "nor",
+              "prior_scope": {
+                "recognition_taught_in": null,
+                "production_taught_in": null,
+                "supplied_in": [
+                  "ch15"
+                ]
+              },
               "knowledge_status": "supplied",
               "teaching_ids": [
                 "NEW-U16-SUP-NOR"
