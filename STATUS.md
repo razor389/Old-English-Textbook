@@ -1,6 +1,12 @@
 # Status
 
-## Unit 13 · 27 December 2026
+## Unit 14 · 27 December 2026
+
+[Unit 14](docs/revisions/word-families-2026-12/README.md) occupies printed pp. 455–488 of the [Learner’s Book](typesetting/full-book/book.pdf#page=467) and pp. 323–343 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=327). In A01–05 students change one element in a sentence and account for the forms that result. A06 changes the governing verb. The six form exercises now end with paired applications. All 44 tasks, 38 paradigms, 21 Cook prompts and the 159-word reading are accounted for in the [audit](docs/revisions/word-families-2026-12/ch14-audit.json).
+
+The [source review](docs/revisions/word-families-2026-12/source-review.md) records the two corrected verb hints, the citation with *wlancan* and the spelling *geneahhe* in both dictionaries. The [independent review](docs/revisions/word-families-2026-12/ch14-review.md) covers all 55 standalone pages. The [glossary check](docs/revisions/word-families-2026-12/glossary-check.json) covers 5,589 spellings and 1,417 tasks. The [preservation record](book/preservation.json) lists 20 changes since **8356205**. Both volumes and 501 index references passed the [export review](typesetting/full-book/word-families-2026-12-export-review.json).
+
+## Unit 13 at 8356205 · 27 December 2026
 
 [Unit 13](docs/revisions/word-order-2026-12/README.md) occupies printed pp. 403–453 of the [Learner’s Book](typesetting/full-book/book.pdf#page=415) and pp. 293–322 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=297). In A05 students compare **hine** for a song with **hēo** for a woman. A12 asks why a verb can stand fourth in words and second in constituents. The [curriculum review](docs/revisions/word-order-2026-12/curriculum-review.md) compares the short exercises with Lambdin’s Gothic lessons.
 

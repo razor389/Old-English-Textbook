@@ -87,6 +87,16 @@ def cook_sources():
     if (correction["before"], correction["after"]) != ("wyrttruma", "wyrtruma") or original.count("wyrttruma") != 1:
         raise ValueError(f"{tid}: check the divided word in the scan")
     sources[tid] = [original.replace(correction["before"], correction["after"])]
+    notes = data("docs/revisions/word-families-2026-12/source-amendments.json")["corrections"]
+    for tid, before, after in (("EX-VIII-26-01", "gewendan", "gewęndan"),
+                               ("EX-VIII-27-06", "āhebban", "āhębban")):
+        original, = sources[tid]
+        note, = (row for row in notes if row["task_id"] == tid)
+        corrected = original.replace(before, after)
+        if (original.count(before) != 1 or note["original_text"] != original
+                or note["corrected_text"] != corrected):
+            raise ValueError(f"{tid}: check the printed verb hint")
+        sources[tid] = [corrected]
     return sources
 
 

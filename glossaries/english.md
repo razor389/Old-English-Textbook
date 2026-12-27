@@ -2788,7 +2788,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-a167ddeb1c00 -->
 
-**frequently** — **gelōmlice** (adv.). frequently; regularly. **genēahhe** (adv.). often; frequently.
+**frequently** — **gelōmlice** (adv.). frequently; regularly. **geneahhe** (adv.). often; frequently.
 
 <!-- entry: EN-cde48537ca2c -->
 
@@ -5022,7 +5022,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-93c68148f4ac -->
 
-**often** — **genēahhe** (adv.). often; frequently. **oft** (adv.).
+**often** — **geneahhe** (adv.). often; frequently. **oft** (adv.).
 
 <!-- entry: EN-7d819aaaa193 -->
 

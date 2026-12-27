@@ -1,10 +1,10 @@
 # Unit 14. Word formation and lexical families
 
-A familiar part can help you understand a word. It does not settle the whole word’s meaning. This unit distinguishes compounds and derived words from their inflected forms, then applies that distinction to the complete Cook exercises and a connected argument about the dangers of high station.
+In *leornunge* what part of the word means “study”? What part changes with the case?
 
-Sections 1–5 supply the forms, meanings and uses needed by the practice. The four translated examples and Exercises F, A, C and S are new teaching material. Cook VIII.26–27 retain their original prompts. The reading preserves the selected Old English; its modern orientation and helps are separate additions.
+Work A01–05 as you come to them. First read each table. Cover it and try the exercise, keeping the supplied help in view. Then read the sentences aloud with the changes you have made.
 
-**Scope and notation.** Productive forms may be used in the senses and constructions taught here or earlier. A table marked “plural reference” or “singular reference” supplies that number for recognition only. Infinitive and principal-part citations identify a verb; they do not by themselves assign a new syntactic use. Supplied help stays visible during its task and is not tested by unaided recall. In verbal tables, 1, 2 and 3 denote person. Preserve vowel length and the distinction between e and ę.
+**Notation.** A number marked “reference” is for recognition. In the verb tables 1, 2 and 3 indicate person. An infinitive may serve simply to name the verb. Distinguish e from ę and mark long vowels.
 
 ## 1. Formation and inflection
 
@@ -12,15 +12,33 @@ Sections 1–5 supply the forms, meanings and uses needed by the practice. The f
 
 <!-- teaching: NEW-U14-GRAM-U14-COMPOUND-ANALYSIS -->
 
-**Derivation** forms a lexical word; **inflection** gives that word a form required in a sentence. Rihtwīs, “righteous”, and rihtwīsnes, “righteousness”, are different words and different parts of speech. The -e of rihtwīsnesse instead marks an inflected form of the noun. An ending can serve more than one case: the clause, agreement and governing word determine which one is present.
+**Derivation** gives a new word. Thus *leornian* means “learn” and *leornung* “study”. **Inflection** gives us a form of the same word, as *leornung*, genitive *leornunge*.
 
-A **compound** joins lexical components. In the selected noun compounds the final noun is the head: it identifies the kind of thing named and supplies the inflectional pattern. Goldhord combines gold and the supplied citation hord, “treasure; hoard”. The whole noun means “treasure; hoard of gold”; the ending is added after the complete stem goldhord-. A phrase containing an adjective and a noun instead inflects the adjective for agreement as well as the noun for case and number.
+<!-- teaching: NEW-U14-EARLY-GOLDHORD -->
 
-The first component can specify material, source or a quality. Heofonfȳre has heofon + fȳr; hēaclifum has hēah + the supplied clif, “cliff”, with hēa- as the combining form. The local helps give these source forms’ meanings and cases. Do not turn that particular hēah/hēa- relationship into a rule for dropping h elsewhere. Learn the attested whole-word sense: gōdwębb means “purple cloth”, and wyrtgemang “spice; mixture of spices”. English component substitution will not reliably recover such meanings.[^formation]
+A **compound** joins two words. In the nouns considered here the last member determines the declension. Goldhord “treasure, hoard” is neuter. Like word it has no ending in the nominative and accusative of either number.
+
+Only the last member takes a case ending. Compare a phrase in which an adjective agrees with its noun. In compounds *hēah* “high” may appear as *hēa-*. Learn the sense of the whole. Thus *gōdwębb* is “purple cloth” and *wyrtgemang* “spices”.[^formation]
+
+### A01
+
+<!-- item: NEW-U14-A01 -->
+
+Divide each compound. Which noun gives the class? Give the sense of the whole and distinguish the endings. Now let him see several hoards. Which word shows the change?
+
+goldhord · heofonfȳre · hēaclifum
+
+**Hē geseah ðæt goldhord.**
+
+<!-- teaching: U14-DESIGN-COMPOUND-BASES -->
+
+<!-- support: U14-DESIGN-COMPOUND-BASES -->
+
+**Supplied help.** For this analysis, hord means treasure/hoard and clif means cliff. Heofonfȳre means fire from heaven (here lightning), dative singular; hēaclifum means high cliffs, dative plural. These source forms and component citations are supplied; do not reconstruct further forms from them.
 
 <!-- teaching: NEW-U14-GRAM-U14-DERIVED-NOUNS -->
 
-A suffix follows the family stem. The selected noun suffixes include -ung for an activity, -scipe for a state or relationship, -nes for an abstract quality, and -dōm for a state, position or authority. Agent nouns in -end name a doer. These are aids to analysing attested words, not instructions to invent a noun from any base. The derived noun has its own gender, meaning and declension.
+A **suffix** follows the stem. Compare *-ung* in names of activities, *-scipe* in names of relationships, *-nes* in names of qualities. Other noun suffixes are *-dōm* “rank, authority” and *-end* in names of persons who perform an action.
 
 | Family | Parts of speech and learned meanings | Formation |
 | --- | --- | --- |
@@ -29,35 +47,91 @@ A suffix follows the family stem. The selected noun suffixes include -ung for an
 | rihtwīs → rihtwīsnes | adjective “righteous” → feminine noun “righteousness” | rihtwīs- + -nes |
 | īdel → īdelnes | adjective “empty; void” → feminine noun “idleness” | īdel- + -nes; learn the noun’s established meaning |
 
-Leornian is supplied here as a dictionary citation of the earlier verb. Īdelnes demonstrates the limit of a family resemblance: the previously learned noun means “idleness”, not automatically “physical emptiness”. In nouns ending in -nes, s is doubled before endings: -nesse, -nessa, -nessum. That stem spelling belongs to the noun’s inflection.
+Before a vowel the *s* of *-nes* is doubled. Compare the endings of *-nesse*, *-nessa* and *-nessum*. Learn each noun with its gender and meaning.
+
+### A02
+
+<!-- item: NEW-U14-A02 -->
+
+Give the suffix and sense of each derived noun. Read the sentence with “companionship” and then with “idleness” in place of “study”. What is the case of all three objects? Is the last e always a case ending?
+
+leornian · leornung · gefēra · gefērscipe · rihtwīs · rihtwīsnes · īdel · īdelnes
+
+**Ðā munucas lufiað leornunge.**
+
+<!-- teaching: U14-DESIGN-LEORNIAN-CITATION -->
+
+<!-- support: U14-DESIGN-LEORNIAN-CITATION -->
+
+**Supplied help.** Leornian is the supplied infinitive citation of the already taught verb learn. This task analyzes its family; it does not require independent infinitive recall or use.
 
 <!-- teaching: NEW-U14-GRAM-U14-DERIVED-ADJECTIVES -->
 
 <!-- teaching: NEW-U14-GRAM-U14-ADVERB-FAMILIES -->
 
-The adjective-forming -lic gives heofonlic, “heavenly”, from heofon, “heaven”. The adjective then takes the ordinary strong or weak endings. In an inflected -lic adjective, separate the suffix from the following agreement ending. The source adjective eorðlican is analysed with its supplied case, number and gender below.
+The suffix *-lic* forms adjectives. From *heofon* “heaven” we have *heofonlic* “heavenly”. Add the strong or weak adjective endings to *-lic*.
 
 | Citation base | Adverb | Meaning |
 | --- | --- | --- |
 | swīð, “strong” | swīðe | very |
 | sōð, “true” | sōðlice | truly |
 
-Swīð and sōð are supplied adjective citations, not new full adjective paradigms. The attested adverbs use -e or -lice and do not agree with a noun. A final e is not enough to identify an adverb: it also occurs in many noun and adjective forms. Use the whole word and its clause function.[^adverbs]
+Adverbs in *-e* and *-lice* are invariable. To distinguish an adverb from an inflected adjective, change the number of the noun.[^adverbs]
+
+### A03
+
+<!-- item: NEW-U14-A03 -->
+
+Give the adjective or adverb formed in each pair and its meaning. Translate the sentence, taking heofonlice with ęnglas. Repeat it of one angel, without an article. Which words in -e change? Why?
+
+heofon · heofonlic · swīð · swīðe · sōð · sōðlice
+
+**Sōðlice, heofonlice ęnglas sindon swīðe gōde.**
+
+<!-- teaching: U14-DESIGN-ADJECTIVE-CITATIONS -->
+
+<!-- support: U14-DESIGN-ADJECTIVE-CITATIONS -->
+
+**Supplied help.** Swīð strong and sōð true are supplied citation bases, as in the earlier adverb lesson. No complete adjective systems or independent use of these bases are assigned.
 
 <!-- teaching: NEW-U14-GRAM-U14-PREFIX-LEXICAL-LIMITS -->
 
-A prefix precedes the family stem. In rihtwīsnes / unrihtwīsnes, “righteousness / unrighteousness”, un- marks opposition. Compare these supplied verb citations with the familiar finite verbs:
+A **prefix** precedes the stem. Thus *un-* in *unrihtwīsnes* “unrighteousness” reverses the sense of *rihtwīsnes*. Observe the effect of a prefix on the following verbs.
 
 | Base | Prefixed word | Learned relation |
 | --- | --- | --- |
 | berstan, “burst” | tōberstan, “break up; go to pieces” | tō- has an asunder sense here |
 | weorðan, “become” | forweorðan, “perish” | the prefixed whole word has a destructive-result meaning |
 
-Each whole verb keeps its own meaning, stem changes and government. The prefix for- does not simply equal English “for”, and tō- does not always mean the same thing. Likewise, ge- can belong to a verb’s lexical form or occur in a participle; neither its addition nor its removal is automatic. Use the selected forms below.
+Learn the meaning and construction of each verb. A prefix need not have the same force in two verbs. The *ge-* of a verb may belong to the stem or mark the participle.
+
+### A04
+
+<!-- item: NEW-U14-A04 -->
+
+Give the prefix in each pair and the meaning of both words. Translate the sentences and put both in the plural. Which verb takes a predicate adjective? Could you have inferred the sense of the other from its prefix?
+
+rihtwīsnes · unrihtwīsnes · berstan · tōberstan · weorðan · forweorðan
+
+**Se cyning wearð rihtwīs. Se cyning forwearð.**
+
+<!-- teaching: U14-DESIGN-PREFIX-CITATIONS -->
+
+<!-- support: U14-DESIGN-PREFIX-CITATIONS -->
+
+**Supplied help.** The infinitive labels berstan, tōberstan, weorðan and forweorðan are supplied here as dictionary citations of already taught finite verbs. Analyze the labels; no independent infinitive recall or nonfinite use is required.
+
+### A05
+
+<!-- item: NEW-U14-A05 -->
+
+Which step in rihtwīs → rihtwīsnes → rihtwīsnesse gives a new word? Parse rihtwīsnesse in the sentence. Could you tell its case from the word alone?
+
+Ic lufie rihtwīsnesse. · rihtwīs · rihtwīsnes
 
 <!-- teaching: NEW-U14-GRAM-U14-NOMINALIZED-EXPRESSIONS -->
 
-An adjective can stand for people without an expressed noun: the earlier ðā rihtwīsan means “the righteous people”. It remains an adjective, with weak inflection after the article and case determined by the clause. The new neuter noun gōd, used in the plural for “goods; property”, has its own lexical entry and noun paradigm. Endings can coincide across these categories; the absence of a following noun does not decide which category a word belongs to.[^nominal]
+An adjective may stand alone for a person or a group. After the article it still takes the weak endings. Compare the independent neuter noun *gōd*, used in the plural of goods or property.[^nominal]
 
 ## 2. Nouns
 
@@ -835,7 +909,7 @@ A verb’s forms and its government are separate facts. The following uses apply
 
 **Providing friends.** In the selected tilian construction the friends acquired are genitive; the personal beneficiary “for yourselves” is a dative reflexive. Both case requirements must be expressed. Singular and plural commands use the same government.
 
-**Earlier clause uses.** The bare relative particle ðe can introduce a relative clause without a preceding demonstrative inside that clause. The noun’s role in its main clause need not match the relative’s role. The purpose clauses in Cook 26.2 use subjunctives without an added “may” auxiliary. For Cook 27.9, use the earlier hālsian request construction: the addressee is accusative, and a following ðæt-clause expresses the requested action in the subjunctive. Sęndan retains its earlier accusative object and dative recipient where a recipient is expressed.
+**Earlier clause uses.** A relative clause may begin with ðe alone. The noun may have one function in the main clause and another in the relative clause. In 26.2 distinguish the result from the purpose. Use two subjunctives for the purpose, with no added “may”. In 27.9 put the person entreated in the accusative after hālsian. Use the subjunctive in the ðæt clause giving the request. With sęndan the person sent is accusative and a recipient, if named, is dative.
 
 <!-- example: NEW-U14-EXAMPLE01 -->
 
@@ -851,11 +925,11 @@ On + dative gives the location of the treasure. The compound is one neuter noun.
 
 **Example 2.**
 
-**Ic forlǣte ēow sibbe.**
+**Wē forlǣtað ðē sibbe.**
 
-I leave you peace.
+We leave you peace.
 
-Sibbe is the thing left; ēow names the plural recipients.
+The speakers are several. The dative ðē names one recipient and the accusative sibbe the thing left.
 
 <!-- example: NEW-U14-EXAMPLE03 -->
 
@@ -871,15 +945,23 @@ The thing received is dative after onfōn.
 
 **Example 4.**
 
-**Gemiltsa mē.**
+**Gemiltsiað ðǣm ðearfan.**
 
-Have mercy on me.
+Have mercy on the poor man.
 
-The singular command governs dative mē.
+The command is plural. To how many people is mercy to be shown?
+
+### A06
+
+<!-- item: NEW-U14-A06 -->
+
+Translate both sentences. Take the second to refer to several people. Parse the two objects and explain how each is used as a noun. Now say “I saw the goods.”
+
+Hē onfēng gōdum. · Ic geseah ðā rihtwīsan.
 
 ## 6. Practice in forms and word families
 
-Give the forms or explanations requested. For analysis tasks use the supplied citation meanings and source forms. Their use here does not require you to produce unassigned forms from memory.
+Give the forms from memory. Then use them in the phrases and sentences that follow.
 
 ### F01
 
@@ -887,11 +969,15 @@ Give the forms or explanations requested. For analysis tasks use the supplied ci
 
 Give nominative, genitive, dative and accusative, singular and plural, of wǣdla and ēage. Explain the masculine/neuter contrast in the singular and which cells ending in -an require context to distinguish them.
 
+Give in the nominative “the poor man’s eye” and “the poor men’s eyes”.
+
 ### F02
 
 <!-- item: NEW-U14-F02 -->
 
 Give the complete nominative, genitive, dative and accusative singular/plural of goldhord. Give the dative singular of wyrtgemang and gōdwębb. Explain where the case ending is attached in these compounds.
+
+Use on to give the location “in the hoard” and “in the hoards”.
 
 ### F03
 
@@ -899,11 +985,15 @@ Give the complete nominative, genitive, dative and accusative singular/plural of
 
 Give all six present and all six preterite indicative persons of liccian. Explain the present stems and the preterite stem shown by the paradigm.
 
+Translate “The dog licks the wound. The dogs licked the wounds.”
+
 ### F04
 
 <!-- item: NEW-U14-F04 -->
 
 Give these indicative forms: gewęndan present 2 singular; gelīefan present 3 singular; forgiefan present 3 singular; āhrēosan preterite 3 plural; gebiddan present 3 singular; ætīewan preterite 3 plural; āhębban present 3 singular; onfōn preterite 2 singular. Explain the stem choice in the two prefixed strong verbs āhrēosan and onfōn.
+
+Translate “He lifts his eyes. They lifted their eyes.”
 
 ### F05
 
@@ -911,83 +1001,15 @@ Give these indicative forms: gewęndan present 2 singular; gelīefan present 3 s
 
 Give the complete present and preterite subjunctive of gebiddan. Then give present subjunctive 3 singular of forweorðan, 2 singular of sęndan, 3 plural of gelīefan and 3 singular of ārīsan.
 
+Translate “We prayed. We went in order to pray.” Use a ðæt clause in the second sentence.
+
 ### F06
 
 <!-- item: NEW-U14-F06 -->
 
 Give present and past participle bases of forceorfan, weorpan, gemētan and geglęngan. Give singular and plural commands of gemiltsian and tilian.
 
-### A01
-
-<!-- item: NEW-U14-A01 -->
-
-Analyse goldhord and the source forms heofonfȳre and hēaclifum. For each, identify the two components and the final noun, separate any inflectional ending, and give the whole expression’s contextual meaning. Explain why a compound’s exact meaning must still be learned.
-
-**Inputs, in order:** goldhord · heofonfȳre · hēaclifum
-
-<!-- teaching: U14-DESIGN-COMPOUND-BASES -->
-
-<!-- support: U14-DESIGN-COMPOUND-BASES -->
-
-**Supplied help.** For this analysis, hord means treasure/hoard and clif means cliff. Heofonfȳre means fire from heaven (here lightning), dative singular; hēaclifum means high cliffs, dative plural. These source forms and component citations are supplied; do not reconstruct further forms from them.
-
-### A02
-
-<!-- item: NEW-U14-A02 -->
-
-Compare leornian/leornung, gefēra/gefērscipe, rihtwīs/rihtwīsnes and īdel/īdelnes. Identify the noun-forming suffix in each family, state the parts of speech and give the taught meanings. Explain why īdelnes cannot be translated merely by adding an English suffix to the previously taught meaning of īdel.
-
-**Inputs, in order:** leornian · leornung · gefēra · gefērscipe · rihtwīs · rihtwīsnes · īdel · īdelnes
-
-<!-- teaching: U14-DESIGN-LEORNIAN-CITATION -->
-
-<!-- support: U14-DESIGN-LEORNIAN-CITATION -->
-
-**Supplied help.** Leornian is the supplied infinitive citation of the already taught verb learn. This task analyses its family; it does not require independent infinitive recall or use.
-
-### A03
-
-<!-- item: NEW-U14-A03 -->
-
-Compare heofon/heofonlic, swīð/swīðe and sōð/sōðlice. Identify what forms an adjective and what forms an adverb; give each word’s supplied or taught meaning. Does the final e alone prove that a word is an adverb? Explain.
-
-**Inputs, in order:** heofon · heofonlic · swīð · swīðe · sōð · sōðlice
-
-<!-- teaching: U14-DESIGN-ADJECTIVE-CITATIONS -->
-
-<!-- support: U14-DESIGN-ADJECTIVE-CITATIONS -->
-
-**Supplied help.** Swīð strong and sōð true are supplied citation bases, as in the earlier adverb lesson. No complete adjective systems or independent use of these bases are assigned.
-
-### A04
-
-<!-- item: NEW-U14-A04 -->
-
-Compare rihtwīsnes/unrihtwīsnes, berstan/tōberstan and weorðan/forweorðan. Identify each added prefix and compare the taught whole-word meanings. Explain why the pairs do not license either free coinage or treating every prefixed verb as its unprefixed base.
-
-**Inputs, in order:** rihtwīsnes · unrihtwīsnes · berstan · tōberstan · weorðan · forweorðan
-
-<!-- teaching: U14-DESIGN-PREFIX-CITATIONS -->
-
-<!-- support: U14-DESIGN-PREFIX-CITATIONS -->
-
-**Supplied help.** The infinitive labels berstan, tōberstan, weorðan and forweorðan are supplied here as dictionary citations of already taught finite verbs. Analyse the labels; no independent infinitive recall or nonfinite use is required.
-
-### A05
-
-<!-- item: NEW-U14-A05 -->
-
-In the family rihtwīs → rihtwīsnes → rihtwīsnesse, distinguish derivation from inflection. Parse rihtwīsnesse in Ic lufie rihtwīsnesse. Would the isolated spelling rihtwīsnesse determine its case? Explain.
-
-**Inputs, in order:** Ic lufie rihtwīsnesse. · rihtwīs · rihtwīsnes
-
-### A06
-
-<!-- item: NEW-U14-A06 -->
-
-Translate Hē onfēng gōdum and Ic geseah ðā rihtwīsan. Parse gōdum as the assigned lexical noun and rihtwīsan as a substantival adjective. Explain each word’s case and the adjective’s agreement. Does the absence of an expressed following noun by itself settle a word’s lexical category?
-
-**Inputs, in order:** Hē onfēng gōdum. · Ic geseah ðā rihtwīsan.
+Say “Have mercy on us” to one person, then to several.
 
 ## 7. Short compositions
 
@@ -995,25 +1017,25 @@ Translate Hē onfēng gōdum and Ic geseah ðā rihtwīsan. Parse gōdum as the 
 
 <!-- item: NEW-U14-C01 -->
 
-Translate: The poor men saw the dogs and the wounds. Use wǣdla for poor man.
+The poor men saw the dogs and the wounds. Use wǣdla for poor man.
 
 ### C02
 
 <!-- item: NEW-U14-C02 -->
 
-Translate: I leave you [plural] peace, and I give the poor man the treasure. Use forlǣtan, forgiefan, ðearfa and goldhord.
+I leave you [plural] peace, and I give the poor man the treasure. Use forlǣtan, forgiefan, ðearfa and goldhord.
 
 ### C03
 
 <!-- item: NEW-U14-C03 -->
 
-Translate: The poor men believe in God. Use wǣdla and gelīefan.
+The poor men believe in God. Use wǣdla and gelīefan.
 
 ### C04
 
 <!-- item: NEW-U14-C04 -->
 
-Translate as singular commands: Have mercy on the poor man, and send him the gold. Use gemiltsian, wǣdla and sęndan.
+Address one person. Have mercy on the poor man, and send him the gold. Use gemiltsian, wǣdla and sęndan.
 
 ## 8. Cook, Group VIII
 
@@ -1027,7 +1049,7 @@ Translate the complete original prompts. Their parenthetical references are Cook
 
 <!-- item: EX-VIII-26-01 -->
 
-Thou art dust, and thou returnest (gewendan) to dust.
+Thou art dust, and thou returnest (gewęndan) to dust.
 
 ### Cook VIII.26.2
 
@@ -1103,7 +1125,7 @@ Then rained it, and there (ðǣr) came floods, and blew winds, and fell (āhrēo
 
 So every good tree beareth (beran) good fruits (wǣstm), and every evil tree beareth evil fruits.
 
-**Directions.** C01: retain Cook’s wǣstm in the prompt, but write the earlier selected wæstm, with short æ. See the editorial note.
+**Correction C01.** Write wæstm with short æ. See §11 for Cook’s wǣstm.
 
 ### Cook VIII.26.7
 
@@ -1197,7 +1219,7 @@ No man gave (om. unto) him; but dogs (hund, 43) came and licked (liccian, 118) h
 
 **Supplied help.** Nān means “no one” by itself, and “no” in nān mann. Also put ne with the finite verb; the two negatives express one negation.
 
-**Directions.** C04: the noun wund, “wound; sore”, is feminine. Its complete table is in §2; the printed §43 reference is not its feminine declension. The dogs are plural subjects; the wounds belong to the poor man.
+**Correction C04.** For wund “wound, sore” use the feminine table in §2. Cook’s §43 deals with masculine nouns. The dogs are plural subjects. The wounds belong to the poor man.
 
 ### Cook VIII.27.5
 
@@ -1221,7 +1243,7 @@ Then happened it that the poor man departed (gewītan); and angels bore him to A
 
 <!-- item: EX-VIII-27-06 -->
 
-Then lifted (āhebban) he his eyes up, and saw Abraham afar off [from afar].
+Then lifted (āhębban) he his eyes up, and saw Abraham afar off [from afar].
 
 <!-- teaching: U14-G-COOK-AFAR -->
 
@@ -1265,7 +1287,7 @@ O son, remember that thou didst receive goods in thy life.
 
 <!-- support: U14-G-COOK-LIFETIME -->
 
-**Supplied help.** On ðīnum līfe means “in; during your life”. The whole lifetime phrase is dative singular.
+**Supplied help.** On ðīnum līfe means “in, during your life”. The whole lifetime phrase is dative singular.
 
 ### Cook VIII.27.9
 
@@ -1305,7 +1327,7 @@ Provide for yourselves (184. a) friends (156. n) in (on) God’s poor (ðearfa).
 
 <!-- support: U14-G-COOK-POOR -->
 
-**Supplied help.** In this expression on Godes ðearfum means “in; among God’s poor”. The group after on is dative plural; Godes is its dependent genitive.
+**Supplied help.** In this expression on Godes ðearfum means “in, among God’s poor”. The group after on is dative plural; Godes is its dependent genitive.
 
 <!-- support: U14-G-COOK-AT-GATES -->
 
@@ -1327,7 +1349,7 @@ Provide for yourselves (184. a) friends (156. n) in (on) God’s poor (ðearfa).
 
 <!-- teaching: NEW-U14-GRAM-U14-LEXICAL-PARALLELISM -->
 
-The following authentic passage develops a general claim through concrete comparisons and returns to human affairs. Read it as one argument. Repeated words, paired verbs and parallel clauses can reinforce one idea rather than add separate events. Keep track of each subject, its dependent clauses and any pronoun referring back to it.
+Read the whole passage once. What does a tree have in common with a cliff? On a second reading, find the three comparisons and the words that carry each one over into the conclusion.
 
 Cook heads the reading “From Wulfstan’s Homilies, No. 49”, but his introduction questions the attribution. His full qualification is retained in the source notes. The assigned opening ends with tō nāhte; the following argument is not assigned. Page and prose-line divisions and apparatus cues are removed from the reading paragraph below. The linguistic spelling, including source hyphens and vowel marks, is retained; the single page division within geslægene is joined. Note attachments are listed after the reading questions.[^source]
 
@@ -1349,7 +1371,7 @@ These meanings and source-specific forms remain visible for S01–S07. They do n
 
 <!-- support: U14-READ-LEX-AR -->
 
-ār — honour; high office or position (nominative feminine singular; subject).
+ār — honor; high office or position (nominative feminine singular; subject).
 
 <!-- teaching: U14-READ-LEX-FRECNES -->
 
@@ -1361,7 +1383,7 @@ frēcnessum — danger; peril (dative feminine plural after mid); frēcnessa —
 
 <!-- support: U14-READ-LEX-WORULDGETHYNGTH -->
 
-woruldgeðyngða — worldly honour; worldly dignity (nominative feminine plural; subject).
+woruldgeðyngða — worldly honor; worldly dignity (nominative feminine plural; subject).
 
 <!-- teaching: U14-READ-LEX-BYSEN -->
 
@@ -1577,7 +1599,7 @@ In the cliff sentence, identify what hīe refers to and which verb governs feall
 
 <!-- item: NEW-U14-S05 -->
 
-Analyse ealdordōmes and eorðlican in the source. Separate the derivational element from the inflection, identify each word’s part of speech and contextual role, and explain the whole expression in English. Use the supplied source analyses; no additional forms are required.
+Analyze ealdordōmes and eorðlican in the source. Separate the derivational element from the inflection, identify each word’s part of speech and contextual role, and explain the whole expression in English. Use the supplied source analyses; no additional forms are required.
 
 <!-- teaching: U14-DESIGN-SOURCE-DERIVATIONS -->
 
@@ -1789,13 +1811,15 @@ Cf. Mod. Eng. come to naught.
 
 ## 11. Editorial and grammatical notes
 
-**C01 — wæstm.** Cook 26.6 prints wǣstm. The selected corrected form is wæstm, with short æ, as in the earlier noun table. Preserve the original prompt while using the corrected course form. Evidence: Baker’s *Old English Aerobics* glossary, s.v. wæstm; Stenroos (2024), printed 118, Table 1, as checked in the earlier lexical audit.
+**Correction C01 — wæstm.** Cook 26.6 prints wǣstm. For short æ see Baker’s *Old English Aerobics* glossary, s.v. wæstm, and Stenroos (2024), p. 118, Table 1.
 
-**C04 — wund.** Cook 27.4 prints “wund, 43”. The wound/sore noun is feminine and takes the selected strong-feminine pattern (§51.b, printed 35 / PDF 51), whereas §43 presents masculine nouns. Cook’s glossary adjective wund, “wounded”, is a separate word. Bosworth–Toller’s main volume, printed 1281a, identifies the feminine noun; its Supplement, printed 570b, quotes his wunda in Luke 16.21 and corroborates the accusative plural. The original hint remains printed; no explanation of how the error arose is inferred.
+**Correction C04 — wund.** For the feminine noun see Cook §51.b, p. 35 (PDF 51). Section 43 in the hint deals with masculines. The adjective wund “wounded” is a different word. Bosworth–Toller, p. 1281a, gives the feminine noun. Its Supplement, p. 570b, cites accusative plural his wunda in Luke 16.21.
 
-**C05 — the pointer in note 157.1.** The original says “See p. 156, n. 12.” The parallel explanation “the rest of the forest” is in 156.11, while 156.12 concerns “crag”. This is an apparent reference mismatch; the proposed connection with 156.11 is an inference, not Cook’s stated intention. Independently, ðā ōðre eorðan in the passage means “the rest of the earth”.
+**Correction C05 — note 157.1.** Cook refers to “p. 156, n. 12.” Note 12 concerns “crag”. He may have meant note 11, on “the rest of the forest”. Here ðā ōðre eorðan means “the rest of the earth”.
 
-**Quantities and lexical choice.** Cook’s glossary prints dūst and gōd-wębb with long ū and ō; the compound divider is omitted in the course headword gōdwębb. At printed 303 / one-based PDF 319, līeg is “thunderbolt; levin”. Accordingly līegum in the reading denotes thunderbolts or lightning. Geneahhe retains the reading’s unmarked spelling; it is not silently replaced by the glossary spelling genēahhe.
+**Spellings.** Cook gives dūst and gōd-wębb. We omit the divider in gōdwębb and in geneahhe “often” (p. 293, PDF 309), spelled as in the reading. For līegum “thunderbolts” see līeg on p. 303 (PDF 319). The hints in 26.1 and 27.6 follow Cook’s gewęndan and āhębban. In note 158.1 we expand Latin Fortunæ to Fortunae.
+
+The four examples and exercises A, F, C and S are new. The helps and reading introduction are editorial.
 
 [^formation]: Cook, *First Book in Old English*, second edition, §§142–147, printed 81–87 (one-based PDF 97–103): selected prefixes, noun and adjective suffixes, composition and the limits of mechanical translation. Lexical meanings follow the selected glossary entries.
 

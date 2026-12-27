@@ -2446,7 +2446,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-geneahhe -->
 
-**genēahhe** (adv.). often; frequently.
+**geneahhe** (adv.). often; frequently.
 
 <!-- entry: OE-genealaecan -->
 

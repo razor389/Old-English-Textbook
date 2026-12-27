@@ -164,6 +164,17 @@ def check_table_cells(doc,groups,error):
 
 def practice_tables(doc):
     """Apply declared editorial changes after checking the original table map."""
+    if doc['path'] == 'chapters/ch14/answer-key.md':
+        # The two word-family tables now precede the nine form tables.
+        if len(doc['tables']) != 12 or [
+                table['output_blocks'][0]['headers'][0] for table in doc['tables'][9:11]
+        ] != ['Expression', 'Family']:
+            raise ValueError('Unexpected original Unit 14 A1 and A2 tables')
+        for sequence in (doc['tables'], doc['rendering']['tables']):
+            sequence[:11] = sequence[9:11] + sequence[:9]
+        for number, table in enumerate(doc['tables']):
+            table['original_index_zero_based'] = number
+        return
     if doc['path'] in ('chapters/ch13/student.md', 'chapters/ch13/answer-key.md'):
         # Cook VII.23.8 and First Book 152, lines 9, 13, 19.
         # Change only the checked rows. The indices are zero-based.
@@ -306,7 +317,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

@@ -1,8 +1,18 @@
 # Unit 14 exports
 
+The [lesson](chapter-14.pdf) has 34 pages and the [answer key](answer-key.pdf) has 21. All 44 items follow the same order in both books. See the [revision notes](../../docs/revisions/word-families-2026-12/README.md), [source corrections](../../docs/revisions/word-families-2026-12/source-amendments.json) and [independent review](../../docs/revisions/word-families-2026-12/ch14-review.md).
+
+Edit the [lesson](../../chapters/ch14/student.md) and [key](../../chapters/ch14/answer-key.md) with the corresponding [lesson TeX](chapter-14.tex) and [key TeX](answer-key.tex). Run LuaLaTeX twice per file in this directory using `-output-directory=build`. Verify and inspect every page before replacing retained exports. From the repository root, verify the accepted edition with the following command.
+
+```powershell
+python -B -X utf8 scripts/check_course_exports.py --chapter 14 --revision docs/revisions/word-families-2026-12/ch14-edition.json --retained --report build/ch14-retained-check.json
+```
+
+## Earlier editions
+
 The accepted table-layout revision has a complete [learner PDF](chapter-14.pdf) of **34 pages** and a separate [answer-key PDF](answer-key.pdf) of **21 pages**. The changed pages and heading repairs passed independent visual review.
 
-Current [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.
+Earlier [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.
 
 Editable masters are [student.md](../../chapters/ch14/student.md) and [answer-key.md](../../chapters/ch14/answer-key.md); complete TeX sources are [chapter-14.tex](chapter-14.tex) and [answer-key.tex](answer-key.tex). The [course presentation revision](../../docs/revisions/table-layout/) records the mapping and checks separately from the original unit review.
 

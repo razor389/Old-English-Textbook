@@ -1,0 +1,522 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "revision": "word-families-2026-12",
+  "status": "accepted",
+  "prior_checkpoint": "8356205",
+  "issues": [
+    "oec-90ha"
+  ],
+  "volumes": {
+    "learner": {
+      "pdf": "typesetting/full-book/book.pdf",
+      "sha256": "91884b63fea34a1d3956cf98347e4735d52d52874f473365ec7c26f0a73fbc34",
+      "pages": 971,
+      "front_matter_pages": 12,
+      "index_first_physical": 955
+    },
+    "key": {
+      "pdf": "typesetting/full-book/answer-key.pdf",
+      "sha256": "08db33cf8d17c82babba3636d4a062ec4c28eb2d46a98e352990bb4017b186a1",
+      "pages": 488,
+      "front_matter_pages": 4,
+      "index_first_physical": null
+    }
+  },
+  "scope": "Unit 14 word families, the opening of The Dangers of Greatness, source corrections, graded tasks and two dictionaries.",
+  "prior_tex_checkout_line_endings": [],
+  "inputs": [
+    {
+      "path": "book/contents.json",
+      "sha256": "690bdb7a4a04eebee268cbe5c298a90fa2298cb5c2e63adde886e12b6c07c793"
+    },
+    {
+      "path": "book/proposals/word-families-components.json",
+      "sha256": "f1d901f47dc9632efd3d609e53c11eedab37477c64b5bbf3020e1522a8451228"
+    },
+    {
+      "path": "book/preservation.json",
+      "sha256": "6b30824d20ebe21db7428e07b69263dd1924c4f9cf8025a5b87d373d99123a0e"
+    },
+    {
+      "path": "book/grammar-index.json",
+      "sha256": "342d60ea7b80e04e7a1aa1aa198207be1235d73dbb409a954ab64b290ab27236"
+    },
+    {
+      "path": "scripts/render_full_book.py",
+      "sha256": "1ad9dbc584de2abdee6b17293950113ecc33d76a8da62475ec7a33f32e51d208"
+    },
+    {
+      "path": "scripts/check_course_exports.py",
+      "sha256": "e01a33dce0d026243b4833c03b0b6e325be38518c3a6db899d40e551981920e1"
+    },
+    {
+      "path": "scripts/check_full_book.py",
+      "sha256": "1f11fd3f2f41bb17ebf8cf547de13ce7443763466cae3fb3f222f0157778334e"
+    },
+    {
+      "path": "scripts/build_full_book.py",
+      "sha256": "d6f5988ef118b49b9a448ee1c256d77e00e5d674fb9e7d3da186b9d05253dbb8"
+    },
+    {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "a726c32fff20dbb87a2ce2972d0e61efcc9bb49d831b21c03ed26289e07680c5"
+    },
+    {
+      "path": "glossaries/exercise-lookup.json",
+      "sha256": "56603a4dc7ee4a5a97fb74f4e21295b2d6399c8fb9bf15bcebada44219863991"
+    },
+    {
+      "path": "glossaries/coverage.json",
+      "sha256": "c34cae4b4b891471c4ab7ea73459ca21ec26785e04e64e9c951c83c5982d1124"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/glossary-supplement.json",
+      "sha256": "0c237f7959908a8079155c764ec39e1138815bd6e7af105aec71224fcaa00c99"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/ch14-edition.json",
+      "sha256": "dcd52e7897d9c0ce1c66155707eddb73b05636fa037274fd886aa100cc9c13cd"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/ch14-contract.json",
+      "sha256": "2243037b49b68e4c658190ab71ac738d426cae8d32b912bda102f6846f9b4b68"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/ch14-amendment.json",
+      "sha256": "901f82660e3975d40e12a7df5af292c5fd0941fe82c91f30b00515a4de567d41"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/ch14-audit.json",
+      "sha256": "547058485a2434bbe33dd29328414adcf61bb50679f987ac7fc06944f00cf71c"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/source-amendments.json",
+      "sha256": "7790e87e19d6a8225d051a9be2a497ce97263c6097edd4842f3ae62a290c01fd"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/glossary-edition.json",
+      "sha256": "a0d51d763ed45aec7ca1f1cec85a354d84cc55137ad7b84fb61ea98210bcdb88"
+    },
+    {
+      "path": "glossaries/entries.json",
+      "sha256": "f1e4ff5a1d401dd6405e62a498d9e809a9d869a01c115515ba5f15d20c664834"
+    },
+    {
+      "path": "typesetting/glossaries/content-map.json",
+      "sha256": "438fab1ff4b9fb219577bf02a48898fe53bda5c47fca3ad2c750e3b27f25884b"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "typesetting/full-book/content-map.json",
+      "sha256": "aefdbc70cac06f1494cf9d9fffa96805aa5eb257da5b380c50121239f1058a5c"
+    },
+    {
+      "path": "typesetting/full-book/pagination.json",
+      "sha256": "4968cc5797d1f00f5b228392d26e37c848832006692e16c4b6d04fb7c30deb66"
+    },
+    {
+      "path": "typesetting/full-book/text-parity.json",
+      "sha256": "ad243f052e2a2c867df8d1518352821693e10fbb7c0bcd6de304aaaafe0c0390"
+    },
+    {
+      "path": "typesetting/full-book/navigation.json",
+      "sha256": "f1ab8b3a0fe15a4e203189a5f968043b9d8dfe792872b76374630ea34f42c8a1"
+    },
+    {
+      "path": "typesetting/full-book/index-locations.json",
+      "sha256": "c2125fb9b199e8956d32b321aaf7ee029cc17fdeeb9065fad1155549c5295a9b"
+    },
+    {
+      "path": "typesetting/full-book/checks.json",
+      "sha256": "c737f3f59bec34b4091efd944413a882f5668efcda3345ba044d22af50f6ffd9"
+    },
+    {
+      "path": "typesetting/full-book/raster-comparison.json",
+      "sha256": "d3dc1a3d978daf08214157854dd99e042e15bd26b8279858f0aa6b917c43a65b"
+    },
+    {
+      "path": "typesetting/full-book/word-families-2026-12-proofs.json",
+      "sha256": "c14714cc04c191034adc8b0252027f301a1af0d7a3a8f65a4074513f090a9f27"
+    },
+    {
+      "path": "typesetting/full-book/word-order-2026-12-proofs.json",
+      "sha256": "81d57ea55e36fd095f9d93f1059ac65641790536902770e8171f3f6c941f4f46"
+    },
+    {
+      "path": "typesetting/full-book/word-order-2026-12-export-review.json",
+      "sha256": "299dfcd3d2841a1d255ccd0bce95bc3e4e05782bc4330ddbf8d341b7ebae630b"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/glossary-check.json",
+      "sha256": "6d91116affeff998ba03ac895849e1dc62fd629669e88e9e826c903470fdd737"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/ch14-check.json",
+      "sha256": "437225d32abe7da2a9a325bebbeb9612920ab9da5e97ac89a5f015202e5553f0"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "path": "docs/revisions/word-families-2026-12/ch14-review.md",
+      "sha256": "5b8ee9d091d690e8f1742c3b77db9dc821886bd58ce97f217ca8d0a08219319f"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/source-review.md",
+      "sha256": "a7da56693c5a7cfb98ab2e745aadf81f9518449549be570d757b7560b6f4d936"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/curriculum-review.md",
+      "sha256": "6ff8ac63ce7cd52f86e50a8b3f3b659f0dc285c21ec2bb4582f99ca50d38c523"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/volume-review.md",
+      "sha256": "ab9bb67eb266c1b9fae476e1a367f80baf799a58fa831249345ea1aab184378c"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/navigation-review.md",
+      "sha256": "dd9f699595ab7e2fc59d36c79291a41f90c98eb9fc656d1ba904c741d29f75c8"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/sheets-review.md",
+      "sha256": "0398e8e6662f0551f1729564473e4c0a534a0ccc7326954f4580246fe705e163"
+    },
+    {
+      "path": "docs/revisions/word-families-2026-12/glossary-review.md",
+      "sha256": "1499a1da375bb2facbc8c593dffea3a2120c6672a7998d07645fc4b905588fef"
+    }
+  ],
+  "checks": {
+    "retained_status": "passed",
+    "protected_files": 221,
+    "protected_changes": 20,
+    "component_sources": 123,
+    "index": {
+      "semantic_sha256": "342d60ea7b80e04e7a1aa1aa198207be1235d73dbb409a954ab64b290ab27236",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 501,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 787,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20500,
+        "numeric_annotations_checked_one_for_one": 501,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "totals": {
+      "accepted_sources": 41,
+      "source_pages": 1415,
+      "combined_pages": 1459,
+      "retained_pages": 1415,
+      "exact_body_header_matches": 1415,
+      "mismatches": 0,
+      "new_pages": 44,
+      "guard_flags": 0
+    },
+    "all_component_text_pages": 1415,
+    "pixel_self_test": true,
+    "glossaries": {
+      "oe_entries": 1305,
+      "english_entries": 2054,
+      "surfaces": 5589,
+      "cross_references": 300,
+      "tasks": 1417,
+      "register_senses": 1689,
+      "protected_files": 137
+    },
+    "assignment_links_changed": {
+      "ch14": 570
+    },
+    "assignment_link_audit": {
+      "required_form_ids": {
+        "links": 871,
+        "distinct": 380,
+        "changes": 66
+      },
+      "tested_form_ids": {
+        "links": 495,
+        "distinct": 284,
+        "changes": 190
+      },
+      "required_sense_ids": {
+        "links": 722,
+        "distinct": 232,
+        "changes": 28
+      },
+      "tested_sense_ids": {
+        "links": 382,
+        "distinct": 150,
+        "changes": 122
+      },
+      "required_feature_ids": {
+        "links": 364,
+        "distinct": 131,
+        "changes": 73
+      },
+      "tested_feature_ids": {
+        "links": 242,
+        "distinct": 105,
+        "changes": 91
+      }
+    },
+    "course_audit_script_lf_sha256": "a5340e26d5eb294c8559779c29ea070680828d2a7dcc41cb433a94ee1213404f",
+    "assignment_review": "Checked all required and assessed task and example links against the registers. The 570 changes cover 256 form, 150 sense and 164 feature links. All 38 paradigms and 44 task IDs remain. The supplied expressions in Cook’s exercises are distinguished from independent recall.",
+    "index_tex": {
+      "path": "typesetting/full-book/grammar-index.tex",
+      "sha256": "22e00017cba420c4f1deaf616c4196461b97a6f7f4b801d0345dab797a420871"
+    },
+    "application_models_verified": 19
+  },
+  "page_inspection": {
+    "standalone_reviewed": 55,
+    "changed_dictionary_pages_reviewed": 3,
+    "combined_unit_pages_reviewed": 55,
+    "unchanged_full_page_images": 1396,
+    "changed_body_pages": 58,
+    "changed_navigation_pages": 5,
+    "changed_page_accounting": {
+      "key": {
+        "identical": 467,
+        "changed_physical_pages": [
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347
+        ],
+        "changed_navigation": [],
+        "changed_components": [
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347
+        ],
+        "other": []
+      },
+      "learner": {
+        "identical": 929,
+        "changed_physical_pages": [
+          9,
+          10,
+          467,
+          468,
+          469,
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          480,
+          481,
+          482,
+          483,
+          484,
+          485,
+          486,
+          487,
+          488,
+          489,
+          490,
+          491,
+          492,
+          493,
+          494,
+          495,
+          496,
+          497,
+          498,
+          499,
+          500,
+          818,
+          889,
+          915,
+          959,
+          960,
+          967
+        ],
+        "changed_navigation": [
+          9,
+          10,
+          959,
+          960,
+          967
+        ],
+        "changed_components": [
+          467,
+          468,
+          469,
+          470,
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          480,
+          481,
+          482,
+          483,
+          484,
+          485,
+          486,
+          487,
+          488,
+          489,
+          490,
+          491,
+          492,
+          493,
+          494,
+          495,
+          496,
+          497,
+          498,
+          499,
+          500,
+          818,
+          889,
+          915
+        ],
+        "other": []
+      }
+    },
+    "proof_counts": {
+      "contact": 92,
+      "folio": 62,
+      "full_size": 44
+    },
+    "earlier_combined_render_manifest_sha256": "03327c6b5e3d4879d91603c21c443fa9420c84e75642925d62422eb5ebccd02a",
+    "current_combined_render_manifest_sha256": "a891463b8ababc9deba7f9225150d5dea1ecbbad5b9f97421a04270236cf3616",
+    "proof_differences": {
+      "changed": {
+        "contact": [
+          "learner-contact-001.png",
+          "learner-contact-030.png",
+          "learner-contact-031.png",
+          "learner-contact-032.png",
+          "learner-contact-052.png",
+          "learner-contact-056.png",
+          "learner-contact-058.png",
+          "learner-contact-060.png",
+          "learner-contact-061.png",
+          "key-contact-021.png",
+          "key-contact-022.png"
+        ],
+        "folio": [],
+        "full_size": [
+          "learner-page-0009.png",
+          "learner-page-0010.png",
+          "learner-page-0959.png",
+          "learner-page-0960.png",
+          "learner-page-0967.png"
+        ]
+      },
+      "dropped": []
+    },
+    "folio_sheets_identical": 62,
+    "method": "Compared each 150 dpi page image with the same physical page in the prior edition. Independent reviewers inspected the whole unit in both volumes, contents, all 17 index pages and every changed proof sheet. Unchanged sheets match the earlier reviewed proofs by filename and image digest."
+  },
+  "observations": [
+    "Unit 14 occupies printed learner pp. 455–488 and key pp. 323–343. No component boundary moved.",
+    "Unit 14 has 16 index references on 6 pages for 15 targets. A1–5 accompany the rules in §1. A6 follows the examples in §5.",
+    "Refresh 259 first occurrences. Use geneahhe in both dictionaries. Restore the two hooks in the printed hints.",
+    "Refresh 44 Unit 14 exercise records, including 10 changes to English entry references.",
+    "All 21 prompts retain the complete English text. The key distinguishes case, number and changes in agreement. Reading and dictionary agree on geneahhe."
+  ],
+  "unresolved_material_findings": [],
+  "later_work": {
+    "oec-045w": "Check the reading of nānum in Unit 15 F4.",
+    "oec-tvhx": "Consider the two ōð entries and review pronoun and verb entries, repeated government under deny and rule over, the duplicate glosses under gelimpan and punctuation in ball, how and of what sort."
+  },
+  "retained_copy_verification": {
+    "schema_version": 1,
+    "status": "passed",
+    "protected_files": 221,
+    "component_sources": 123,
+    "components": 41,
+    "retained_body_pages_compared": 1415,
+    "volumes": {
+      "learner": {
+        "pdf": "typesetting/full-book/book.pdf",
+        "sha256": "91884b63fea34a1d3956cf98347e4735d52d52874f473365ec7c26f0a73fbc34",
+        "pages": 971,
+        "front_matter_pages": 12,
+        "index_first_physical": 955
+      },
+      "key": {
+        "pdf": "typesetting/full-book/answer-key.pdf",
+        "sha256": "08db33cf8d17c82babba3636d4a062ec4c28eb2d46a98e352990bb4017b186a1",
+        "pages": 488,
+        "front_matter_pages": 4,
+        "index_first_physical": null
+      }
+    },
+    "index": {
+      "semantic_sha256": "342d60ea7b80e04e7a1aa1aa198207be1235d73dbb409a954ab64b290ab27236",
+      "entries": 450,
+      "anchors": 369,
+      "printed_page_references": 501,
+      "substantive_heads": 112,
+      "see_heads": 75,
+      "see_also_heads": 32,
+      "actual_index_links": 787,
+      "first_physical_page": 955,
+      "first_printed_page": 943,
+      "ordered_verification": {
+        "complete_text_exact_order": true,
+        "normalized_character_count": 20500,
+        "numeric_annotations_checked_one_for_one": 501,
+        "ordered_wrapped_route_sequence_matches": true
+      }
+    },
+    "errors": []
+  }
+}

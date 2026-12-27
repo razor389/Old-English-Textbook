@@ -1,0 +1,3401 @@
+{
+  "schema_version": 1,
+  "revision_id": "word-families-2026-12",
+  "status": "validated_current_inventory",
+  "baseline": {
+    "surface_inventory": {
+      "path": "sources/audits/glossaries/old-english/inventory.json",
+      "sha256": "e74fbda0c4a1319c7806ccc4be67c14d67ac75dcca215172817b502fa0a3d0ae"
+    },
+    "task_inventory": {
+      "path": "sources/audits/glossaries/english/exercise-inventory.json",
+      "sha256": "d308c5cedca3e79b8f319ef988e16f86cd885e6ba72bb32ab563ee49889fff85"
+    },
+    "corpus_manifest": {
+      "path": "glossaries/corpus-manifest.json",
+      "sha256": "b70aa9582cd04b5e571cf2725d7e371dd8e6be25b63f7809757bba2831151b9a"
+    },
+    "course_boundary": {
+      "path": "glossaries/course-boundary.json",
+      "sha256": "72b9c608e94e1fcc61fa337180d1f55abc2505cee899195e895a07936c6e9cec"
+    },
+    "dictionary_presentation": {
+      "path": "glossaries/dictionary-presentation.json",
+      "sha256": "a87de35ca989e762f35eef96f0686f5f7d2370cfe3c3a9246ecff75a608c73d9"
+    }
+  },
+  "current": {
+    "surface_inventory": "docs/revisions/opening/word-families-2026-12/glossary-current-inventory.json",
+    "task_inventory": "docs/revisions/opening/word-families-2026-12/glossary-current-exercises.json",
+    "occurrences": "build/opening/glossary/word-families-occurrences.jsonl"
+  },
+  "authorized_file_deltas": [
+    {
+      "path": "chapters/ch01/answer-key.md",
+      "old_sha256": "6a5991a838b6212ad63c4c7c2a12f29733af63eab0488cec0dd65d4ac2004e00",
+      "new_sha256": "32d83ec6e1dad82dc3cd2a87d6ae02d32840cf4d7874bde65d7e63f5500d2b57",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "chapters/ch01/coverage.json",
+      "old_sha256": "b113e09c377723ae9fa5500a78942b1f95cf2bdf26fc85fee18e0cef192694ce",
+      "new_sha256": "b08aef15bd3e3400269c68dced7f0329fdfff9e8b6ec794b856365f5617bd89c",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "chapters/ch01/student.md",
+      "old_sha256": "10a5ce07db62799a8f37d51401f733fb1b6c4be028559e0e47694bfc9992fc1f",
+      "new_sha256": "0cc001ad1fc605870c989250592b511b7a134cfeb2e94816088e7c85aa9f01ad",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "chapters/ch02/answer-key.md",
+      "old_sha256": "e92678fabfb798725eb0c4d089e6a7e47b20961b402295cc5410ef151033dbab",
+      "new_sha256": "2b6aaf33535687e0cded47a0b7622a53b45d7ff9144686f3599c14615e8d23bc",
+      "reason": "Unit 2. Earlier practice and additional recall, agreement and spelling checks."
+    },
+    {
+      "path": "chapters/ch02/coverage.json",
+      "old_sha256": "fb5f367c7b0ac90848081697298422946e64aa8a96becef251bbff7cb9c807bf",
+      "new_sha256": "04d761f527a5b596d6a695ff383843f700bf2ac29455fac2304021596b67820f",
+      "reason": "Unit 2. Earlier practice and additional recall, agreement and spelling checks."
+    },
+    {
+      "path": "chapters/ch02/student.md",
+      "old_sha256": "8d1d5ca743749ccccda28cdaa13ebb534eee31053998e56baa975ec3940c2505",
+      "new_sha256": "b692934117cfae29452649a930d421d7d2ac69d7bfed471f5de46579e50736ca",
+      "reason": "Unit 2. Earlier practice and additional recall, agreement and spelling checks."
+    },
+    {
+      "path": "chapters/ch03/answer-key.md",
+      "old_sha256": "94c8b7ac365046bcf304f966d166673189ef8a88ebde024c8d8dbaae46aa0ee9",
+      "new_sha256": "f8cb703449a04904eea93cc674811caab390ebde8cf0720ab0b333889ad8913a",
+      "reason": "Unit 3. Graduated adjective practice and reordered comparison and key."
+    },
+    {
+      "path": "chapters/ch03/coverage.json",
+      "old_sha256": "c00fa61ca73df2b9aa6f456636dacc5400d6494b80723f04a5df80075127df37",
+      "new_sha256": "1be2a7013e94b7217aa796d3eb319c5ab38f41df93545ecdc8df33d878b3d435",
+      "reason": "Unit 3. Graduated adjective practice and reordered comparison and key."
+    },
+    {
+      "path": "chapters/ch03/student.md",
+      "old_sha256": "0c00a1f1d96fe7a4cbc11b9b633021a9c0cb7a73c1296e44a0d74a7d3da28b49",
+      "new_sha256": "86f5e815fcbf4dcc4b60e7919fbd5a275dbcc594aa86a6867cbe0591393c37d2",
+      "reason": "Unit 3. Graduated adjective practice and reordered comparison and key."
+    },
+    {
+      "path": "chapters/ch04/answer-key.md",
+      "old_sha256": "d32b83bfe09437697c011d6f5b29eea95e0e2d11e7ab0cc303d04487390a2da7",
+      "new_sha256": "6239b267f4a64292cfe14290f33db4ad87cdc3d9cd76a2a46cfce4e680ead193",
+      "reason": "Unit 4. Put practice beside the three verb classes, apply the endings in clauses and distinguish supplied reading forms."
+    },
+    {
+      "path": "chapters/ch04/coverage.json",
+      "old_sha256": "a8e96f177c08f5186a9466f36a8193b0f65af1e4b1403571b97758bfdab636e3",
+      "new_sha256": "d66ffd60020fab32ca2b8a0d64a0cf01258136fb32cbfab29ad9ecf058d15424",
+      "reason": "Unit 4. Put practice beside the three verb classes, apply the endings in clauses and distinguish supplied reading forms."
+    },
+    {
+      "path": "chapters/ch04/student.md",
+      "old_sha256": "d0e7f4922320ce5105ed2a67f53e0c2ea6774a60082da39f74e762a410596aa5",
+      "new_sha256": "ccfca3e5221cc12b6b321a1e47254b79e2e05c3b7fbd502b17a1ba2d42906078",
+      "reason": "Unit 4. Put practice beside the three verb classes, apply the endings in clauses and distinguish supplied reading forms."
+    },
+    {
+      "path": "chapters/ch05/answer-key.md",
+      "old_sha256": "16d3c595ef46d19d7f79a32b94063247effa7793f8f42feec4ad5b69ce4a5c70",
+      "new_sha256": "b31506129c9082429a2baa5adc056f055a1d686ac86f37ffb89931eb204e61b1",
+      "reason": "Align the genitive target in Cook I.5 and apply each new strong class through changes of subject and tense."
+    },
+    {
+      "path": "chapters/ch05/coverage.json",
+      "old_sha256": "97b1c9f3efaea3f8f308a53cee59521919114c1467fdf5d85b8cfeb36425fab4",
+      "new_sha256": "f94f7ec3f51113549da7197962eeb4a1aa165c20124dc621ba5dcdc2f198557f",
+      "reason": "Align the genitive target in Cook I.5 and apply each new strong class through changes of subject and tense."
+    },
+    {
+      "path": "chapters/ch05/student.md",
+      "old_sha256": "d6b0fea4a1444547e3d857f24c2683455b372f9de908164a04125ac7b9416ded",
+      "new_sha256": "76afda4f2119071633ba6389695464b8c3a2e4a798788838b22ec2086d61b57e",
+      "reason": "Align the genitive target in Cook I.5 and apply each new strong class through changes of subject and tense."
+    },
+    {
+      "path": "chapters/ch06/answer-key.md",
+      "old_sha256": "f32c7b7a4f9ca4d83c1694a268141ac4d49b3f5f9df20b98967c6fd1918e16a0",
+      "new_sha256": "67b349e5f6a41a0ceb4341d94a7d3a99acbba21404fbedc04f17f9d1981c256c",
+      "reason": "Match the Unit 6 labels and apply irregular forms in connected clauses and commands."
+    },
+    {
+      "path": "chapters/ch06/coverage.json",
+      "old_sha256": "ce62f68b09972cbe563cc2d0411ca051f1dff9f053c9c372b2898e04d9f6b3a6",
+      "new_sha256": "e5410edb1bf9cf59ce84ffcb51c9615f8ec46f8b6fa0313a3642887e4ded7314",
+      "reason": "Match the Unit 6 labels and apply irregular forms in connected clauses and commands."
+    },
+    {
+      "path": "chapters/ch06/student.md",
+      "old_sha256": "345c6edbcd113e28368865a2f456416bb2964a941ef097fb9bcc2906d037a545",
+      "new_sha256": "f9d7cf9865a5b87969e6b5c69e93300c86179709bd26b78838ae1a8ea39da94c",
+      "reason": "Match the Unit 6 labels and apply irregular forms in connected clauses and commands."
+    },
+    {
+      "path": "chapters/ch07/answer-key.md",
+      "old_sha256": "2e70c0efc0dc5eb9c83a8a2a4fa56c4ec1ee7778cf1d5bb65cb9bde82448d0b2",
+      "new_sha256": "029eca771aceb76420b352560d5156599bd3e2882b35b721aca7139102b4e0f6",
+      "reason": "Distinguish naming, wishes, commands and passives, with the same Cook prompts in learner and key order."
+    },
+    {
+      "path": "chapters/ch07/coverage.json",
+      "old_sha256": "c6179a5bcec03d445a96243e9b3b2c04c1eb5d21c3eb632c5f437ef58fecbeaa",
+      "new_sha256": "af22e37e9861c82fc76f9eac1a0310456514e44b63279dd305fc807e6af05895",
+      "reason": "Distinguish naming, wishes, commands and passives, with the same Cook prompts in learner and key order."
+    },
+    {
+      "path": "chapters/ch07/student.md",
+      "old_sha256": "ed4887966801964ff9eeab2b90ee7da65ba49edb598a57e125e35089cf4d3046",
+      "new_sha256": "259bb27702dbafefd2f8c1cffbd6fcea54f04be1a04dab47cf594fc5b8b00987",
+      "reason": "Distinguish naming, wishes, commands and passives, with the same Cook prompts in learner and key order."
+    },
+    {
+      "path": "chapters/ch08/answer-key.md",
+      "old_sha256": "1fc7d4f58230ef644b8ccedaafd54c14d27d4937ba64719e798179f5f9ab0100",
+      "new_sha256": "31676d92df549c57bf2b31f7b0534d2a6579eb828f94eec9b89704d5bfdbd8e1",
+      "reason": "Apply relative constructions to changed antecedents and participants. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch08/coverage.json",
+      "old_sha256": "f8dff2eef3cd34c6a2a8f138661cc93d3474826bebbad2e3abddbf11ad1ad585",
+      "new_sha256": "86b98960f874e005e6e527b1726e5bb5c289db2f4c280be56c48c86af258c9c2",
+      "reason": "Apply relative constructions to changed antecedents and participants. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch08/student.md",
+      "old_sha256": "ca944f867019c6a0d497bfb9702e86c6166f86c8306cae845bdc76c6b6d33cae",
+      "new_sha256": "a578f789f8fa3ad988d358440b32f63a231b0744655ab118ee3be39b4f78254b",
+      "reason": "Apply relative constructions to changed antecedents and participants. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch09/answer-key.md",
+      "old_sha256": "9c686ae7ec70b688baf7a861611bec2337407c707ce2bbfac9f2d5b9e37aaf73",
+      "new_sha256": "d058832de7ddc7469b1df72200b41fbcb446214b8de30b9e0899cffc391aad41",
+      "reason": "Give early practice with object complements and contrast a past fact with a present wish. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch09/coverage.json",
+      "old_sha256": "5228cebfef1e8a42624987926dc77d3d7893f2b07872e819dcd30755bf94d783",
+      "new_sha256": "cd060ad5261ab7822223da9700c81a61964e76ed4c324e8aab89453f74e0fdc2",
+      "reason": "Give early practice with object complements and contrast a past fact with a present wish. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch09/student.md",
+      "old_sha256": "900aef45e5ce5de5473217f46c4c11069f124740adf46546284b3bf2bc6fee6a",
+      "new_sha256": "1e79bf3fb253e86db5d3eb4272e1bfb03d7e81fa8d1a8c14b021c632c56f8675",
+      "reason": "Give early practice with object complements and contrast a past fact with a present wish. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch10/answer-key.md",
+      "old_sha256": "f87e5d18fcabcc4502d7b2b72312c835942362e38bdb41e8a42c05b0acd29c36",
+      "new_sha256": "7e0b9b9e58a146ac192741e28e95e0141b333ea3242f74ff012ddaed67037d85",
+      "reason": "Contrast case government and clarify weak adjective reference. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch10/coverage.json",
+      "old_sha256": "5e8cafe79fc2b325778cccd9e2636a85609839f9c86252f4d6a940e56476cce6",
+      "new_sha256": "268f598d495751e42df166fe2386956ef75b9fd66e923eece05c64d458b16da0",
+      "reason": "Contrast case government and clarify weak adjective reference. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch10/student.md",
+      "old_sha256": "ac21ffb18662e7666e79262a8f6d403696b00ba6d377c7a61354d9fc80bd8987",
+      "new_sha256": "cece0cfdaa1ed164a804faf524a32e3d0f3c98b86617a5be40d1da6b4427dded",
+      "reason": "Contrast case government and clarify weak adjective reference. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch11/answer-key.md",
+      "old_sha256": "fc0c8d0667c675f57673606e3d05bc3b7e6a75adc7c9a6d21e40bb747af58d42",
+      "new_sha256": "8c4fdf34ff658f78e260e142190cd5d0e98eb1d7ce3118c74b7b79060a25e82e",
+      "reason": "Clarify comparison and agreement. Practise time, cause, purpose and condition. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch11/coverage.json",
+      "old_sha256": "bbe7a3c0da1b9259b9355e2e8e8e877f9659875f7169eb446acfaa14c49aec7c",
+      "new_sha256": "d9f5db67810754143a1d4bf252f99284cd07fc1b9b8a25e383e78dbc2f3a2854",
+      "reason": "Clarify comparison and agreement. Practise time, cause, purpose and condition. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch11/student.md",
+      "old_sha256": "b134bcfe29fae274bf244cd22463d1b24bcc428814066dfcac174a2a673ab527",
+      "new_sha256": "00e891d646c20dcf1281c6bfebddf0bcfd016c738f2c0c2f898bd36706fe44ea",
+      "reason": "Clarify comparison and agreement. Practise time, cause, purpose and condition. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "chapters/ch12/answer-key.md",
+      "old_sha256": "c72444ddc74b7e7abac4c166b78f4f7164e541d74e0d858efc6cfc3c1e872dbf",
+      "new_sha256": "368b6ac0b08cbdd076bb608bcbf1d494d8450f4b615b2e058d481c83ef155f60",
+      "reason": "Revise practice in relative time, reporting and voice. Restore Cook’s spellings and the comma in VI.21.8. Distinguish the two datives. Keep the teaching milestones."
+    },
+    {
+      "path": "chapters/ch12/coverage.json",
+      "old_sha256": "b9ffcf25ee8dc397edc3b5e44996c1f301361712827247dc8d0d6c02ee31744c",
+      "new_sha256": "9acd13b1eeadb71e7247d4d9ae69ab292f45739daae9882ff356a5f8142059ba",
+      "reason": "Revise practice in relative time, reporting and voice. Restore Cook’s spellings and the comma in VI.21.8. Distinguish the two datives. Keep the teaching milestones."
+    },
+    {
+      "path": "chapters/ch12/student.md",
+      "old_sha256": "1ac857fe82fb5d50474162487e47a794c0f2afb50230a7f3323e36b55929c54b",
+      "new_sha256": "579bcf3f9ed96a765e76ef8e96398e9edbf213f482fd01d70d57e5d26adb45dd",
+      "reason": "Revise practice in relative time, reporting and voice. Restore Cook’s spellings and the comma in VI.21.8. Distinguish the two datives. Keep the teaching milestones."
+    },
+    {
+      "path": "chapters/ch13/answer-key.md",
+      "old_sha256": "8f997622ba66ec27326bca1fd9c88174064046eda3b236f5ec10e2e035a19811",
+      "new_sha256": "b3607bb164ceb1fb7343253906a32db9f405d40caaaaa21ddabfc07274637876",
+      "reason": "Revise clause order, reference and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "chapters/ch13/coverage.json",
+      "old_sha256": "85e3aa94e25a86ccc3f961ee13a35a6979a32417423bb88fa56577a3cb9b1903",
+      "new_sha256": "2e2bae65ff8e8b2144b413e9adf215aadf82b4c6fe4473fe0d0d8c7e994dd5e4",
+      "reason": "Revise clause order, reference and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "chapters/ch13/student.md",
+      "old_sha256": "23b35a247e66b72cf78bfe01c9ce7882c58af054ecffc4c42d5187efa43cb635",
+      "new_sha256": "d1b6f35b4b51bdeb1b4a433d10a1add0af5d114b7981c42d4d21a3663c026d57",
+      "reason": "Revise clause order, reference and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "chapters/ch14/answer-key.md",
+      "old_sha256": "e3d1e422aff8b3e9a2ff42a5b70e22ef5c2225d23ba94d359899a5a3b54545d5",
+      "new_sha256": "28a9735ea51bf4eea84e3a61021f203fd88117ccd0bc16f91b329dbff0c423c6",
+      "reason": "Revise word formation, inflection and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "chapters/ch14/coverage.json",
+      "old_sha256": "e4d7a49abd7fc78e384782e9bd3e178f394bdb21ed5f58a135651a92cf2d31ed",
+      "new_sha256": "406caa40af5e8f2b37bbb3b3daf061a0b2781084d551d698a2491381be10f001",
+      "reason": "Revise word formation, inflection and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "chapters/ch14/student.md",
+      "old_sha256": "bbede87fb135e09186ce222c455520b913c22c72fa3820c63fd729e30aaa290e",
+      "new_sha256": "f596192c5c6ebb8b4f8e14c4d3809a30cc7b7ad46fdcf2c731bc2a0445ef52f5",
+      "reason": "Revise word formation, inflection and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "curriculum/grammar.json",
+      "old_sha256": "1a90c1e1fb8c55c886f274c923d442b08d54edbbd3d339e96fbc2e511cec5961",
+      "new_sha256": "dc88ab3f64d578cd791f6c0708d1404b95e55cac9e5e998f517e83cd4f95034f",
+      "reason": "Reconcile the revised Unit 5 dependencies. Preserve all teaching milestones. Reconcile Unit 6 task references without changing teaching milestones. Reconcile Unit 7 task references without changing teaching milestones. Reconcile Unit 8 task references without changing teaching milestones. Reconcile Unit 9 task references without changing teaching milestones. Reconcile Unit 10 task references without changing teaching milestones. Reconcile Unit 11 task references without changing teaching milestones. Reconcile Unit 12 task references without changing teaching milestones. Reconcile Unit 13 task references without changing teaching milestones. Reconcile Unit 14 task references without changing teaching milestones."
+    },
+    {
+      "path": "guides/pronunciation/answer-key.md",
+      "old_sha256": "1f1f1191fb20e0e16b2c6d9f1d6d98311254f071eb86b20bdf6ce53ec3a65616",
+      "new_sha256": "da65ccf5dfd7c799e6a35a252d006513263f9b950f4c17b47ce3793cd4b60eaa",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "guides/pronunciation/coverage.json",
+      "old_sha256": "e0fd481c200abe8179cbdfcb355bc8b7ad996d237e1a8065991bda86944b863f",
+      "new_sha256": "506ad5dade92f24e0453deee109067a15bfde82a38a1bde91116616fecb0f147",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "guides/pronunciation/examples.json",
+      "old_sha256": "bd36bf3be5d2ac2e95efe5fb149683107951ee36cf271c6db62c64ebe7acadf9",
+      "new_sha256": "2fc956828a2a42f27d5d3528545809170fcafc0b6f28ce2c2c29be32d84bfd40",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "guides/pronunciation/student.md",
+      "old_sha256": "7c6b8e6907962362381148b077dbbbb23b6fbe4196f98064faef00d2988ec346",
+      "new_sha256": "7fb3c7fc32bea0c927cdbf689d3353d0e89f6e0c5ba3604ba4cfaabb547a732d",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "lexicon/entries.json",
+      "old_sha256": "109be47b2570a9fa0df2c51cf5e9649c450ab3a89072b6084d7c5b93e4d0f9f7",
+      "new_sha256": "f8d756286df6c6db8a739a496adec443f02c275070265b43485a4af97f94a991",
+      "reason": "Reconcile the revised Unit 5 dependencies. Preserve all teaching milestones. Reconcile Unit 6 task references without changing teaching milestones. Reconcile Unit 7 task references without changing teaching milestones. Reconcile Unit 8 task references without changing teaching milestones. Reconcile Unit 9 task references without changing teaching milestones. Reconcile Unit 10 task references without changing teaching milestones. Reconcile Unit 11 task references without changing teaching milestones. Reconcile Unit 12 task references without changing teaching milestones. Reconcile Unit 13 task references without changing teaching milestones. Reconcile Unit 14 task references without changing teaching milestones."
+    },
+    {
+      "path": "typesetting/ch01/answer-key.pdf",
+      "old_sha256": "f9b8161ccb8343f8c4e10396b36f5365607ca0f1305c30b9a75a38965452827f",
+      "new_sha256": "ebe0bdc941e10ca8a84cd5cde8a21b3215d23b3b2b459da3f9307140aa940646",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "typesetting/ch01/answer-key.tex",
+      "old_sha256": "1c9cd454401a6d337a06ecf1d1e6e8456eec49a4e6674ae8ecd37284195c07bc",
+      "new_sha256": "8af4a71c38be5caf3aa4852d5424923823db5bd12341084d172111599cdbffc7",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "typesetting/ch01/chapter-01.pdf",
+      "old_sha256": "44bc3de1cb75baf49c8f6fe1f86b0118cbc56bd5c8a3647a925feb8f834cbde8",
+      "new_sha256": "2eb2b2db26a6c043aba70f4d0efa8a135e445ed58ec9596840b94ea91b1e7287",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "typesetting/ch01/chapter-01.tex",
+      "old_sha256": "813d7078f3a10c16757c941dc6f8eae281bfcdb119574f048f7a41feac5693d8",
+      "new_sha256": "7024eaa8163a4db7a81145c046b78468ce4d8917cb8e47fcdff9fd01af713c43",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "typesetting/ch02/answer-key.pdf",
+      "old_sha256": "03f2211d492bb80655aa5dc4c1863e3a37f6b2f07afe8b07ac52ea89bedd4ab0",
+      "new_sha256": "39e571a3b1a334828f4e40412a4710110245483ec75ee1db2213596346c8004c",
+      "reason": "Unit 2. Earlier practice and additional recall, agreement and spelling checks."
+    },
+    {
+      "path": "typesetting/ch02/answer-key.tex",
+      "old_sha256": "a0eda3c76026cd31fa1a2648ab66e3821c63eea5a6d673e9650a5e5625a779de",
+      "new_sha256": "c2790daf5b7aa20c3ddae113c8883d04d19af656a8f3d4a115ef7fb4ea432101",
+      "reason": "Unit 2. Earlier practice and additional recall, agreement and spelling checks."
+    },
+    {
+      "path": "typesetting/ch02/chapter-02.pdf",
+      "old_sha256": "3b1e6f541d6bb996c9e60decf85fa8677cacaefcf7bfb9bd21575f17b42212f6",
+      "new_sha256": "087e2fa6baf7b1e181d938f2697764dfdbc59de126e512830f59a8a8b2b20442",
+      "reason": "Unit 2. Earlier practice and additional recall, agreement and spelling checks."
+    },
+    {
+      "path": "typesetting/ch02/chapter-02.tex",
+      "old_sha256": "4e3f8fac7e249f546e6953cadbd2665f39c4d5744c2270cb5636c5722476217f",
+      "new_sha256": "ed7b5fa33bdaf16aa9c5c4de4970cbe7441669420ad317e27439e9c6860cdaf0",
+      "reason": "Unit 2. Earlier practice and additional recall, agreement and spelling checks."
+    },
+    {
+      "path": "typesetting/ch03/answer-key.pdf",
+      "old_sha256": "eb40fc270f1b460acbd21c624ef9e3402f3951637ec97aebdaeea49fcb7cad0c",
+      "new_sha256": "0bfc2f40550bd92d24a01df7178724c9547a58e825a427e88a2d4edd8c717146",
+      "reason": "Unit 3. Graduated adjective practice and reordered comparison and key."
+    },
+    {
+      "path": "typesetting/ch03/answer-key.tex",
+      "old_sha256": "29a49aa657326e7fdf85750675564552a89275058106b83d2272a665f5f45136",
+      "new_sha256": "2c883d46a5464dc6d61dc97b5becddce750a0ca72299df0bb3dc0810dfec0782",
+      "reason": "Unit 3. Graduated adjective practice and reordered comparison and key."
+    },
+    {
+      "path": "typesetting/ch03/chapter-03.pdf",
+      "old_sha256": "bdd95bb5443071dd021750d0219e5c759c4e783bf0a7c5c5d736824c2184dd28",
+      "new_sha256": "d4a9bd581aa0ec01964daf2c0491eb559cdaaa3d82bdeee578db8520518af554",
+      "reason": "Unit 3. Graduated adjective practice and reordered comparison and key."
+    },
+    {
+      "path": "typesetting/ch03/chapter-03.tex",
+      "old_sha256": "2f956a0b777c2eecf48ea49e482230478df98f4c4e7f3791baa04c418f7d3337",
+      "new_sha256": "41b9716b9c31f982cace2b86ceec797d2d4eed8017fc5350e9c3a1d89671265c",
+      "reason": "Unit 3. Graduated adjective practice and reordered comparison and key."
+    },
+    {
+      "path": "typesetting/ch04/answer-key.pdf",
+      "old_sha256": "9cda70af32ebd6e7ad1cbf7e1f916b1e54938a758e5b82ea507a21ac38deded6",
+      "new_sha256": "9b2dc5bf08a794bc506858777c1714f018cccb0503a11e9f7f7d09bedbf9fcfb",
+      "reason": "Unit 4. Put practice beside the three verb classes, apply the endings in clauses and distinguish supplied reading forms."
+    },
+    {
+      "path": "typesetting/ch04/answer-key.tex",
+      "old_sha256": "6e7bd42d7f6151f92d3778ac83dcbb51d5addf61f010466d7ad841dfceff81cf",
+      "new_sha256": "092909459882af92355439998db59db549d0a65d163bfab5314589274cdadba6",
+      "reason": "Unit 4. Put practice beside the three verb classes, apply the endings in clauses and distinguish supplied reading forms."
+    },
+    {
+      "path": "typesetting/ch04/chapter-04.pdf",
+      "old_sha256": "5fb8ae56f6faf31e1d1d1fd7079a366affce917294a7f4c91eb0acdd26cd8187",
+      "new_sha256": "1c9a9dfbb5b41afb799368f9e0d394991dbe30cd390aaf08df89c36e7e04a0a2",
+      "reason": "Unit 4. Put practice beside the three verb classes, apply the endings in clauses and distinguish supplied reading forms."
+    },
+    {
+      "path": "typesetting/ch04/chapter-04.tex",
+      "old_sha256": "b942bfbccb0af34b1f49c5f80a5c2082cca2cd84c1279cfedcee0a9e8737734b",
+      "new_sha256": "a042191beb459c5414e2a9292e35028fc6e951c86ef1980607a3704d224cb55c",
+      "reason": "Unit 4. Put practice beside the three verb classes, apply the endings in clauses and distinguish supplied reading forms."
+    },
+    {
+      "path": "typesetting/ch05/answer-key.pdf",
+      "old_sha256": "d025534ea07655420a6a66c93371f29d8ee093f5cf75b14f34ba5fe7079bab61",
+      "new_sha256": "8bfd3dfaa12d81138423ea4bace745590cb3154f9ec5fa446098de423c094116",
+      "reason": "Align the genitive target in Cook I.5 and apply each new strong class through changes of subject and tense."
+    },
+    {
+      "path": "typesetting/ch05/answer-key.tex",
+      "old_sha256": "d9be53fc1cde8832e40b0250a8841d847ef33e1319377b71ad3232be4c836d9b",
+      "new_sha256": "8ffb3de766f7ccb44d7407cbe1fe924fd2c1312a3edc27d97f9f32a7aa20c8b9",
+      "reason": "Align the genitive target in Cook I.5 and apply each new strong class through changes of subject and tense."
+    },
+    {
+      "path": "typesetting/ch05/chapter-05.pdf",
+      "old_sha256": "6c090fd313d698b31e175124b58674b3ac9d81092c21cc7e8278a46d9e39b725",
+      "new_sha256": "46d267cab349c568598285e0d7e3a17a1f60f8d071631e8da93f1ec4a9bfce99",
+      "reason": "Align the genitive target in Cook I.5 and apply each new strong class through changes of subject and tense."
+    },
+    {
+      "path": "typesetting/ch05/chapter-05.tex",
+      "old_sha256": "26a1402072b7cdc8f07c1290929d93c79a19b36a8a74dd7dfe809cd3b6263e6f",
+      "new_sha256": "942075bc19a3ad8ba779983ba54e87240eb3fe3b9ba1cef2882b47a36ffe20d9",
+      "reason": "Align the genitive target in Cook I.5 and apply each new strong class through changes of subject and tense."
+    },
+    {
+      "path": "typesetting/ch06/answer-key.pdf",
+      "old_sha256": "78207bc055f004c5a9b6d51b28996d5346bbe4009335c463e95a34d9efbe99b4",
+      "new_sha256": "90d9123223f77fefd2751992c072f89d00b5bb103d3192ca96bdf99321aff984",
+      "reason": "Match the Unit 6 labels and apply irregular forms in connected clauses and commands."
+    },
+    {
+      "path": "typesetting/ch06/answer-key.tex",
+      "old_sha256": "902ca82d7ea6740654e964c0673450d0d4f2572a5584d36639740643909a4b1f",
+      "new_sha256": "90a92cc0195bf7de359aca2f6f1d6e5b5aca6b93e6dcc5219027d565caba6890",
+      "reason": "Match the Unit 6 labels and apply irregular forms in connected clauses and commands."
+    },
+    {
+      "path": "typesetting/ch06/chapter-06.pdf",
+      "old_sha256": "409c11816dc034cbb0c098a6a819be75c2205819cf7ebda76ece9b72d6f73f60",
+      "new_sha256": "3501be5291e30596356ff9bc5dc2686c651d0c97a60b841074073224206c910c",
+      "reason": "Match the Unit 6 labels and apply irregular forms in connected clauses and commands."
+    },
+    {
+      "path": "typesetting/ch06/chapter-06.tex",
+      "old_sha256": "5fdb79e4620559e0561090823b81ffc987888351e10ff9676cdc7d1f5c5229a1",
+      "new_sha256": "3684724f6eeff02c6595e41a2c00adb583447cb9cba3d549ee12c35551ee1125",
+      "reason": "Match the Unit 6 labels and apply irregular forms in connected clauses and commands."
+    },
+    {
+      "path": "typesetting/ch07/answer-key.pdf",
+      "old_sha256": "343e62f4f6fe3cd98475a04f02b983aef08010745966da74669c2c15a8122940",
+      "new_sha256": "71285082e46daebda547cbc838f665714dd1b1dc250180b7402d08f39920bee8",
+      "reason": "Distinguish naming, wishes, commands and passives, with the same Cook prompts in learner and key order."
+    },
+    {
+      "path": "typesetting/ch07/answer-key.tex",
+      "old_sha256": "761dfbd636dee2f7cfffbba043fc435fc1d4fa2c1cfbe09e72b2b860fdb0785e",
+      "new_sha256": "9fbf268f25a81e287ca9b65f91037c93b4f239eedbc52573d4d7466a6b7d06f5",
+      "reason": "Distinguish naming, wishes, commands and passives, with the same Cook prompts in learner and key order."
+    },
+    {
+      "path": "typesetting/ch07/chapter-07.pdf",
+      "old_sha256": "6e9e147e321bca50a250e14076006cabb4a865d78356623a9c6f9e33123a4f1b",
+      "new_sha256": "5e32cdca29f2eebac3aeea82e666ff139d004e50a25b2de3c55030c62a17bab2",
+      "reason": "Distinguish naming, wishes, commands and passives, with the same Cook prompts in learner and key order."
+    },
+    {
+      "path": "typesetting/ch07/chapter-07.tex",
+      "old_sha256": "deda328e6a45932ffd894cb63cdc381cd74213c5a66f6bd09cfd6cb4b0dc94f4",
+      "new_sha256": "f4b593c587676e6720c60aed001c2e4280e79bdd2e2de59a66158596295b8f2f",
+      "reason": "Distinguish naming, wishes, commands and passives, with the same Cook prompts in learner and key order."
+    },
+    {
+      "path": "typesetting/ch08/answer-key.pdf",
+      "old_sha256": "e238ef1bfdee2d9d141d8ca6032f7ada3bbae830e3484d2aaecdcc130ab15b54",
+      "new_sha256": "da33c3462344b2fa8784d29f4a4c435e45c4b0c6bef4fb09521a78598b979aac",
+      "reason": "Apply relative constructions to changed antecedents and participants. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch08/answer-key.tex",
+      "old_sha256": "89b0ee3b251b2c1155e58fbdcb580ec38c314aded5ff781106faef6890808499",
+      "new_sha256": "b8f5b83704eadcf56a694a9ca25824231fd12c9f65abc753e5957c650c65c89a",
+      "reason": "Apply relative constructions to changed antecedents and participants. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch08/chapter-08.pdf",
+      "old_sha256": "be3f039a97924b0c993541b2c7d32c88d3b706c4b12760c4b988bde57b9410c0",
+      "new_sha256": "6bd442c579aaf1f4f4921d454f411970393bec64c6d842015965e0d934a1d4d8",
+      "reason": "Apply relative constructions to changed antecedents and participants. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch08/chapter-08.tex",
+      "old_sha256": "a56dd4b5f1f538b123b3274825d540160c4f823d313d1444b17da169d0421a6c",
+      "new_sha256": "60081dda5b629aa7a453cf003952bdf50f2e7e0a3183ce3580cc918ec4e7d077",
+      "reason": "Apply relative constructions to changed antecedents and participants. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch09/answer-key.pdf",
+      "old_sha256": "998db87667d2e31783096adaf41548de13c9fe799f0f2d745fb7a9ff403a2338",
+      "new_sha256": "b3a27a2690b2dbf68a20d32f6ff2a6b352fc80e77f055243b5b8445ebc76c067",
+      "reason": "Give early practice with object complements and contrast a past fact with a present wish. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch09/answer-key.tex",
+      "old_sha256": "b5d2a34883d41cca2b7e3e549ee1a386500f18f7dc4886176a631bdb8016bebd",
+      "new_sha256": "c3c7073f2abf83d325003c7b2f1224fde6b194c5a24539f06e868a5ccb34a628",
+      "reason": "Give early practice with object complements and contrast a past fact with a present wish. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch09/chapter-09.pdf",
+      "old_sha256": "8dac8e3a062ab678bfb0385dd1225ef5352fad9500a652f8769b9c45f2b90628",
+      "new_sha256": "9219d2073da53ba68527f3d4a52798955f1eb74626e88fd2f488ec89650ec755",
+      "reason": "Give early practice with object complements and contrast a past fact with a present wish. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch09/chapter-09.tex",
+      "old_sha256": "01d8db87246d8f2c93844f787be347e4455cc7ca25aa14b16987f3389acda762",
+      "new_sha256": "65bbc9a5202e88e7d4a12beca13c3f9406c750cf0b6065f572aec953f6ae07e2",
+      "reason": "Give early practice with object complements and contrast a past fact with a present wish. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch10/answer-key.pdf",
+      "old_sha256": "cc1d12044ac75fc1143640d02b51810667309990926a818d12640f8de55714e5",
+      "new_sha256": "194501ef16d698b920653efd67048c225cb6543f5af2ee6acbef4117ae2a9aa0",
+      "reason": "Contrast case government and clarify weak adjective reference. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch10/answer-key.tex",
+      "old_sha256": "75bcffe9c5eefcdbb8885b535da128d59a469f575d9c7ae26b4376763696ed03",
+      "new_sha256": "a61a61da07b84d57bc97426726260cb5845aad7fd49896742a22347740cce389",
+      "reason": "Contrast case government and clarify weak adjective reference. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch10/chapter-10.pdf",
+      "old_sha256": "9aac3feeb2e35e787d6f89ee83ed23625380c403a944cd9697575f934422e132",
+      "new_sha256": "bc6792f6a4da3f9d128949a51a221a4e18e0f3ecd8dccb1f09fc01b59dc57c01",
+      "reason": "Contrast case government and clarify weak adjective reference. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch10/chapter-10.tex",
+      "old_sha256": "97cee02927051002a55a37785e708bd310bf2f2038eea019d4fb8c10f42a5235",
+      "new_sha256": "40777887af736a66a0f991ac340958a96894076fddfa107ec2c6a1580b5eeb85",
+      "reason": "Contrast case government and clarify weak adjective reference. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch11/answer-key.pdf",
+      "old_sha256": "7fab86500bfd598067552f3317b1ead82d369249e642ed13025c2ab8390febfd",
+      "new_sha256": "cc63fca4eed2348a4468f850d01dd67a756baa84b3b008da9ebb239340b1b295",
+      "reason": "Clarify comparison and agreement. Practise time, cause, purpose and condition. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch11/answer-key.tex",
+      "old_sha256": "899454eac097060698b4ecbdc761c6480952957834d4d1638ba4e8766567fb2a",
+      "new_sha256": "9f8cfee0318fe2f32ef956e0fd92865b3464b8852619a058afcb60e533fc35fa",
+      "reason": "Clarify comparison and agreement. Practise time, cause, purpose and condition. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch11/chapter-11.pdf",
+      "old_sha256": "15b8b8530090c140c949daefb191e88209cc5bedf937b0a2d1dcfbbc2e886632",
+      "new_sha256": "4e37b8b2085e804a1df772482c0d7f4a4a72a3e818abdfde6716f7adef77b6a0",
+      "reason": "Clarify comparison and agreement. Practise time, cause, purpose and condition. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch11/chapter-11.tex",
+      "old_sha256": "4ea86cc08ee01ebb979b9a1f1feeee47a152bde62dbf0dc4ff902399758bb08c",
+      "new_sha256": "9ce8aba469997bf34935793ced6fe75e69ce5a049fe8057b3f87225f0e8a4c7b",
+      "reason": "Clarify comparison and agreement. Practise time, cause, purpose and condition. Keep the Cook prompts, text and teaching milestones."
+    },
+    {
+      "path": "typesetting/ch12/answer-key.pdf",
+      "old_sha256": "7e156152d884bd6c5a6b2cb1fe219db183031fd6ac5c9b6d1046af9fb6ee18db",
+      "new_sha256": "5f9f0b233e56a22fd9d58151ab86e1690b60616e2ddfc9f7744f1132071a09f4",
+      "reason": "Revise practice in relative time, reporting and voice. Restore Cook’s spellings and the comma in VI.21.8. Distinguish the two datives. Keep the teaching milestones."
+    },
+    {
+      "path": "typesetting/ch12/answer-key.tex",
+      "old_sha256": "1fdcfaa828a7ee16c0da4b6d7decdf445701c242fbd143468829509b8f072dc5",
+      "new_sha256": "fe46b6c21e7e0948a42f40dc88d8af010c60f3b8bc57e1dde0c602d94b09a414",
+      "reason": "Revise practice in relative time, reporting and voice. Restore Cook’s spellings and the comma in VI.21.8. Distinguish the two datives. Keep the teaching milestones."
+    },
+    {
+      "path": "typesetting/ch12/chapter-12.pdf",
+      "old_sha256": "3e51e024af673e92d9271789a2e931be022fdeb8e739466c9323899553851799",
+      "new_sha256": "4d939131ced293e677b7042aaf403926d682026bc2e736e9bceacd522c7db3fa",
+      "reason": "Revise practice in relative time, reporting and voice. Restore Cook’s spellings and the comma in VI.21.8. Distinguish the two datives. Keep the teaching milestones."
+    },
+    {
+      "path": "typesetting/ch12/chapter-12.tex",
+      "old_sha256": "813254378a99b50253e8de3d95e28f6331860aff53cc6c53210680114f2d7f81",
+      "new_sha256": "659d1e42a1a7dabf5f8e069bbe4a47dff571a3fcf215fbdc19fedd578dc971d3",
+      "reason": "Revise practice in relative time, reporting and voice. Restore Cook’s spellings and the comma in VI.21.8. Distinguish the two datives. Keep the teaching milestones."
+    },
+    {
+      "path": "typesetting/ch13/answer-key.pdf",
+      "old_sha256": "32e2c4702478fda3c6408bf545b8d72aa84c6b5991990b3995772b24b6e40202",
+      "new_sha256": "57af0292cf1614fc825dd89c8d0c4a68d58c954530473a17b3c234c2c92bf920",
+      "reason": "Revise clause order, reference and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "typesetting/ch13/answer-key.tex",
+      "old_sha256": "fd61c130f68c870257df7ef7eec95f8bc527bde4d989b3b4478a0609f2fb54f2",
+      "new_sha256": "ab70396627417497e55ad7ee7bca3b59041d90a9a764d7820679d4d6c1421880",
+      "reason": "Revise clause order, reference and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "typesetting/ch13/chapter-13.pdf",
+      "old_sha256": "abe3c2e2765b1d48933c3a3e9c051fa65a86bf5fed1bdf8182e0bd5e218bf11c",
+      "new_sha256": "85ea62e75e0830aa18d81f6859cf1aa9308d4fe43dfc2b1362b5fcba21528fad",
+      "reason": "Revise clause order, reference and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "typesetting/ch13/chapter-13.tex",
+      "old_sha256": "884ff7fdc0f0703d48777b0cafffa719600de76a45c6c752c17a7ff30fca090b",
+      "new_sha256": "f486d8020693f2e652128d72457c5c384e30b4af71ec3caedf067535adce82c2",
+      "reason": "Revise clause order, reference and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "typesetting/ch14/answer-key.pdf",
+      "old_sha256": "1c8f773893b4bc9bfa58c3e76f10990d2cc42fbd339e06a43ffacca83e19cd44",
+      "new_sha256": "0b734bb2ea98df4dd9eb4d52e911a326216a3ca35d5220a53796c0fe0687e3fa",
+      "reason": "Revise word formation, inflection and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "typesetting/ch14/answer-key.tex",
+      "old_sha256": "8a217058c1341854f8c0412defe9cccefe39f1f06ca7b1199ec47bfa10e6f449",
+      "new_sha256": "4b3bcf7703b353580f92966f04efc28814e477a5366ef5ab578e483752ef2291",
+      "reason": "Revise word formation, inflection and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "typesetting/ch14/chapter-14.pdf",
+      "old_sha256": "a88975e0a74cf91207950930fc3d5f6f705da40bd229558d0bc71e743ae2c5f3",
+      "new_sha256": "05c4883d9209e03cace130e9a135f0a4877cfe5272fb6d04acebcb34fdfa8667",
+      "reason": "Revise word formation, inflection and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "typesetting/ch14/chapter-14.tex",
+      "old_sha256": "479c8a1f34bdfa17d4daef0671dc9b87349772862d6061e1410f6f7f9737342f",
+      "new_sha256": "3e1cee35af7d27fcae738c4fd14c06034225eeda31ed0b2df6d6a661b703b3f8",
+      "reason": "Revise word formation, inflection and practical applications. Preserve Cook’s prompts and all teaching milestones."
+    },
+    {
+      "path": "typesetting/pronunciation/answer-key.pdf",
+      "old_sha256": "99d90e4bf6e57d69569ed81cf2b849ace43e899311295baa0284957c773298bb",
+      "new_sha256": "4df9dc2c6362ed33ac5bcf0c6517241e4b1e4590349a182c94097274c5bbab42",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "typesetting/pronunciation/answer-key.tex",
+      "old_sha256": "b3ac762aea39464e0365e98c06f7a27c617db3dde9a5dfd388b6aa0120d50954",
+      "new_sha256": "d52a33e1a0952162afb3a3137f1fae4533962058cfc8f67c0edbc442faf8056f",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "typesetting/pronunciation/pronunciation.pdf",
+      "old_sha256": "b23f734a56ca7939947cab0603caef6b2016339a5382295a36c607171aa337dd",
+      "new_sha256": "9d7458c317ae720e3c90e9c2e7edc2ee4cfe2b3bac47f8ba4da2f9908022e7f4",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    },
+    {
+      "path": "typesetting/pronunciation/pronunciation.tex",
+      "old_sha256": "3c12c1a7b53365d07504c38627007d2a43829763cd6d59f5a7fed5f08092759c",
+      "new_sha256": "17c28c9d09714a7338d5afda2daa36b5eb4104b4bfbd291c60d2d89d63f793e4",
+      "reason": "Authorized opening revision: source-checked pronunciation; independently reviewed contextual Unit 1; bounded subject-prerequisite bridge; complete accepted exports. See docs/revisions/opening/contract.json and current independent receipts."
+    }
+  ],
+  "surface_dispositions": [
+    {
+      "surface": "andlīcness",
+      "classification": "nonlexical",
+      "reason": "Only the stem andlīcness- occurs here, explicitly before inflectional endings; the tokenizer omits its trailing hyphen. This is not a new nominative or standalone lexical form.",
+      "evidence_refs": [
+        "chapters/ch01/answer-key.md:95"
+      ]
+    },
+    {
+      "surface": "appendix",
+      "classification": "nonlexical",
+      "reason": "English name for the sound-history appendix in a source note.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:291"
+      ]
+    },
+    {
+      "surface": "back-vowel",
+      "classification": "nonlexical",
+      "reason": "English phonetic category in pronunciation exposition, not Old English vocabulary.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:65",
+        "guides/pronunciation/student.md:80"
+      ]
+    },
+    {
+      "surface": "before-consonant",
+      "classification": "nonlexical",
+      "reason": "English rule label attached to the letter c; not an Old English word.",
+      "evidence_refs": [
+        "guides/pronunciation/answer-key.md:50"
+      ]
+    },
+    {
+      "surface": "between-voiced-sounds",
+      "classification": "nonlexical",
+      "reason": "English phonetic rule label in a pronunciation question.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:234"
+      ]
+    },
+    {
+      "surface": "breaking",
+      "classification": "nonlexical",
+      "reason": "English name for a historical sound process in a source note.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:878"
+      ]
+    },
+    {
+      "surface": "calf",
+      "classification": "nonlexical",
+      "reason": "English supplied gloss of cealf.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:72"
+      ]
+    },
+    {
+      "surface": "conjugations",
+      "classification": "nonlexical",
+      "reason": "English grammatical explanation in a source note.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:871"
+      ]
+    },
+    {
+      "surface": "declined",
+      "classification": "nonlexical",
+      "reason": "English description of an inflected form.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:182",
+        "guides/pronunciation/answer-key.md:42"
+      ]
+    },
+    {
+      "surface": "deduce",
+      "classification": "nonlexical",
+      "reason": "English instruction describing what the learner is not asked to infer.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:234"
+      ]
+    },
+    {
+      "surface": "deducing",
+      "classification": "nonlexical",
+      "reason": "English explanatory verb in the treatment of lexical exceptions.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:74"
+      ]
+    },
+    {
+      "surface": "default",
+      "classification": "nonlexical",
+      "reason": "English noun referring to a pronunciation rule.",
+      "evidence_refs": [
+        "guides/pronunciation/answer-key.md:92"
+      ]
+    },
+    {
+      "surface": "defaults",
+      "classification": "nonlexical",
+      "reason": "English noun referring to pronunciation patterns.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:74"
+      ]
+    },
+    {
+      "surface": "dike",
+      "classification": "nonlexical",
+      "reason": "English supplied gloss of dīc.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:78"
+      ]
+    },
+    {
+      "surface": "dikes",
+      "classification": "nonlexical",
+      "reason": "English supplied plural gloss of dīcas.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:78"
+      ]
+    },
+    {
+      "surface": "ditch",
+      "classification": "nonlexical",
+      "reason": "English supplied gloss of dīc.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:78"
+      ]
+    },
+    {
+      "surface": "ditches",
+      "classification": "nonlexical",
+      "reason": "English supplied plural gloss of dīcas.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:78"
+      ]
+    },
+    {
+      "surface": "dēore",
+      "classification": "old_english",
+      "reason": "Regular taught dative singular of dēor, now used in the revised Unit 1 key after fram. Its precise register/contract form already exists; add the missing surface to the existing dictionary head, not a new entry.",
+      "evidence_refs": [
+        "LEX-deor",
+        "FB47",
+        "lexicon/entries.json#deor/deor-dat-sg",
+        "chapters/ch01/coverage.json#REQ-deor-dat-sg",
+        "chapters/ch01/answer-key.md:562"
+      ],
+      "entry_ids": [
+        "OE-deor"
+      ]
+    },
+    {
+      "surface": "for-lǣtan",
+      "classification": "nonlexical",
+      "reason": "Explicit editorial prefix division of the already supplied whole word forlǣtan; do not admit the segmentation as a new orthographic verb form.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:254"
+      ]
+    },
+    {
+      "surface": "fæstness",
+      "classification": "nonlexical",
+      "reason": "Only the stem fæstness- occurs here, explicitly before inflectional endings; the tokenizer omits its trailing hyphen. This is not a new nominative or standalone lexical form.",
+      "evidence_refs": [
+        "chapters/ch01/answer-key.md:95"
+      ]
+    },
+    {
+      "surface": "ge-scēop",
+      "classification": "nonlexical",
+      "reason": "Explicit editorial prefix division of the supplied form gescēop; the source note says the division does not respell the reading.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:272",
+        "guides/pronunciation/student.md:295"
+      ]
+    },
+    {
+      "surface": "ge-writ",
+      "classification": "nonlexical",
+      "reason": "Explicit editorial prefix division of the supplied whole word gewrit; do not admit the segmentation as a new orthographic noun form.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:250"
+      ]
+    },
+    {
+      "surface": "gelīcness",
+      "classification": "nonlexical",
+      "reason": "Only the stem gelīcness- occurs here, explicitly before inflectional endings; the tokenizer omits its trailing hyphen. This is not a new nominative or standalone lexical form.",
+      "evidence_refs": [
+        "chapters/ch01/answer-key.md:95"
+      ]
+    },
+    {
+      "surface": "græs",
+      "classification": "old_english",
+      "reason": "Exact unmarked source spelling quoted in the new Unit 1 source note. Wright §315.1 prints græs, grass; §345 explicitly identifies gærs as the later form of græs. Add an existing-head source-variant route while retaining course gærs.",
+      "evidence_refs": [
+        "OPEN-DISP-WRIGHT315",
+        "OPEN-DISP-WRIGHT345",
+        "chapters/ch01/student.md:878"
+      ],
+      "entry_ids": [
+        "OE-gaers"
+      ]
+    },
+    {
+      "surface": "guttural",
+      "classification": "nonlexical",
+      "reason": "English historical-phonology term in the source note.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:878"
+      ]
+    },
+    {
+      "surface": "hook",
+      "classification": "nonlexical",
+      "reason": "English description of the mark beneath ę.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:162",
+        "guides/pronunciation/answer-key.md:13"
+      ]
+    },
+    {
+      "surface": "illustrating",
+      "classification": "nonlexical",
+      "reason": "English source commentary about the dual/plural evidence.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:876"
+      ]
+    },
+    {
+      "surface": "inventory",
+      "classification": "nonlexical",
+      "reason": "English grammatical/source commentary about the subject-pronoun inventory.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:876"
+      ]
+    },
+    {
+      "surface": "lengthen",
+      "classification": "nonlexical",
+      "reason": "English instruction about consonant and vowel duration.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:242"
+      ]
+    },
+    {
+      "surface": "lǣ",
+      "classification": "nonlexical",
+      "reason": "A cited stressed syllable within forlǣtan, not an independent lexical item.",
+      "evidence_refs": [
+        "guides/pronunciation/answer-key.md:110"
+      ]
+    },
+    {
+      "surface": "modernizes",
+      "classification": "nonlexical",
+      "reason": "English editorial statement about the gloss of wēnde.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:296"
+      ]
+    },
+    {
+      "surface": "nested-genitive",
+      "classification": "nonlexical",
+      "reason": "English grammatical label in the reading support.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:794"
+      ]
+    },
+    {
+      "surface": "non",
+      "classification": "nonlexical",
+      "reason": "English prefix in non-y; Markdown emphasis interrupts the token. It is not an Old English negative particle.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:89",
+        "guides/pronunciation/student.md:98"
+      ]
+    },
+    {
+      "surface": "non-y",
+      "classification": "nonlexical",
+      "reason": "English pronunciation-category label in a heading.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:91"
+      ]
+    },
+    {
+      "surface": "noticing",
+      "classification": "nonlexical",
+      "reason": "English explanation of an insufficient pronunciation inference.",
+      "evidence_refs": [
+        "guides/pronunciation/answer-key.md:42"
+      ]
+    },
+    {
+      "surface": "one-syllable",
+      "classification": "nonlexical",
+      "reason": "English prosodic description, not an Old English form.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:144",
+        "guides/pronunciation/answer-key.md:102"
+      ]
+    },
+    {
+      "surface": "overpoints",
+      "classification": "nonlexical",
+      "reason": "English description of the editorial marks omitted from Fulk's words.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:291"
+      ]
+    },
+    {
+      "surface": "palatalization",
+      "classification": "nonlexical",
+      "reason": "English historical-phonology term in a source note.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:878"
+      ]
+    },
+    {
+      "surface": "passed",
+      "classification": "nonlexical",
+      "reason": "English setting for the noun-only exercise about evenings; not an Old English token.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:398"
+      ]
+    },
+    {
+      "surface": "precedence",
+      "classification": "nonlexical",
+      "reason": "English explanation of the priority of supplied lexical information.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:55",
+        "guides/pronunciation/student.md:234"
+      ]
+    },
+    {
+      "surface": "preview",
+      "classification": "nonlexical",
+      "reason": "English bibliographical label for the cited PDF.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:876"
+      ]
+    },
+    {
+      "surface": "priority",
+      "classification": "nonlexical",
+      "reason": "English explanation of pronunciation-rule order.",
+      "evidence_refs": [
+        "guides/pronunciation/answer-key.md:58",
+        "guides/pronunciation/answer-key.md:92"
+      ]
+    },
+    {
+      "surface": "prolonging",
+      "classification": "nonlexical",
+      "reason": "English instruction about a doubled consonant.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:242"
+      ]
+    },
+    {
+      "surface": "r-metathesis",
+      "classification": "nonlexical",
+      "reason": "English historical-phonology term in a source note.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:878"
+      ]
+    },
+    {
+      "surface": "respell",
+      "classification": "nonlexical",
+      "reason": "English editorial explanation of the separate prefix division.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:295"
+      ]
+    },
+    {
+      "surface": "restate",
+      "classification": "nonlexical",
+      "reason": "English instruction to change the number of participants in a sentence.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:434",
+        "chapters/ch01/student.md:438"
+      ]
+    },
+    {
+      "surface": "retention",
+      "classification": "nonlexical",
+      "reason": "English grammatical explanation of stem-vowel behavior.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:398"
+      ]
+    },
+    {
+      "surface": "single-letter",
+      "classification": "nonlexical",
+      "reason": "English pronunciation-rule label.",
+      "evidence_refs": [
+        "guides/pronunciation/answer-key.md:58"
+      ]
+    },
+    {
+      "surface": "sound-history",
+      "classification": "nonlexical",
+      "reason": "English appendix label in a source note.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:291"
+      ]
+    },
+    {
+      "surface": "source-based",
+      "classification": "nonlexical",
+      "reason": "English description of an evidential inference.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:878"
+      ]
+    },
+    {
+      "surface": "tan",
+      "classification": "nonlexical",
+      "reason": "The final syllable -tan within forlǣtan; the tokenizer omits the leading hyphen. It is not an independently used word.",
+      "evidence_refs": [
+        "guides/pronunciation/answer-key.md:110"
+      ]
+    },
+    {
+      "surface": "thrust",
+      "classification": "nonlexical",
+      "reason": "English supplied gloss of scūfan.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:206",
+        "guides/pronunciation/answer-key.md:66"
+      ]
+    },
+    {
+      "surface": "unpointed",
+      "classification": "nonlexical",
+      "reason": "English description of Fulk's printed letter c.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:878"
+      ]
+    },
+    {
+      "surface": "vetted",
+      "classification": "nonlexical",
+      "reason": "English description of the selected pronunciation example.",
+      "evidence_refs": [
+        "guides/pronunciation/answer-key.md:38"
+      ]
+    },
+    {
+      "surface": "weened",
+      "classification": "nonlexical",
+      "reason": "English historical gloss quoted from Cook; not an Old English form.",
+      "evidence_refs": [
+        "guides/pronunciation/student.md:296"
+      ]
+    },
+    {
+      "surface": "writ",
+      "classification": "nonlexical",
+      "reason": "A cited stressed root within gewrit in this sole occurrence, not a separately used word or new glossary head.",
+      "evidence_refs": [
+        "guides/pronunciation/answer-key.md:106"
+      ]
+    },
+    {
+      "surface": "yourself",
+      "classification": "nonlexical",
+      "reason": "English description of the speaker in task instructions.",
+      "evidence_refs": [
+        "chapters/ch01/student.md:422",
+        "chapters/ch01/student.md:434"
+      ]
+    },
+    {
+      "surface": "begun",
+      "classification": "nonlexical",
+      "reason": "English introductory prose, personal-pronoun tables begun in Unit 1; actual sole occurrence inspected at chapters/ch02/student.md line 3. It is not an Old English quotation or requested translation.",
+      "evidence_refs": [
+        "docs/revisions/opening/unit2-bridge.json#/orientation_changes/0",
+        "chapters/ch02/student.md:3"
+      ]
+    },
+    {
+      "surface": "lif",
+      "classification": "nonlexical",
+      "reason": "In lif- the hyphen marks the past stem of libban before the dental suffix. The tokenizer discards the hyphen. The glossary already gives lifde under OE-libban.",
+      "evidence_refs": [
+        "chapters/ch02/answer-key.md:205",
+        "glossaries/old-english.md#OE-libban"
+      ]
+    },
+    {
+      "surface": "rests",
+      "classification": "nonlexical",
+      "reason": "English gloss and translation of geręst. See the exercise and its reflexive model.",
+      "evidence_refs": [
+        "chapters/ch02/student.md:429",
+        "chapters/ch02/answer-key.md:113"
+      ]
+    },
+    {
+      "surface": "solution",
+      "classification": "nonlexical",
+      "reason": "English introduction to a possible composition in the key.",
+      "evidence_refs": [
+        "chapters/ch03/answer-key.md:657"
+      ]
+    },
+    {
+      "surface": "suited",
+      "classification": "nonlexical",
+      "reason": "English explanation of masculine agreement in the earlier example.",
+      "evidence_refs": [
+        "chapters/ch03/answer-key.md:652"
+      ]
+    },
+    {
+      "surface": "yesterday",
+      "classification": "nonlexical",
+      "reason": "English time cue for choosing preterite forms. The exercise requests only the verbs.",
+      "evidence_refs": [
+        "chapters/ch02/student.md:179",
+        "chapters/ch02/answer-key.md:87"
+      ]
+    },
+    {
+      "surface": "successively",
+      "classification": "nonlexical",
+      "reason": "English direction to change the subject one person at a time in A6.",
+      "evidence_refs": [
+        "chapters/ch04/student.md:214"
+      ]
+    },
+    {
+      "surface": "tribute",
+      "classification": "nonlexical",
+      "reason": "An English noun specifying what is paid. C2 asks only for the forms of gieldan and helpan. The four other occurrences explain the sense in the paradigm, notes and key.",
+      "evidence_refs": [
+        "chapters/ch04/student.md:433",
+        "chapters/ch04/student.md:544",
+        "chapters/ch04/student.md:1168",
+        "chapters/ch04/answer-key.md:213",
+        "chapters/ch04/answer-key.md:676",
+        "glossaries/old-english.md#OE-gieldan"
+      ]
+    },
+    {
+      "surface": "yielding",
+      "classification": "nonlexical",
+      "reason": "English participle in the source note contrasting the fruit construction in Cook I.6.9.",
+      "evidence_refs": [
+        "chapters/ch04/student.md:1168"
+      ]
+    },
+    {
+      "surface": "flowed",
+      "classification": "nonlexical",
+      "reason": "English preterite cue for flōwan in F21.",
+      "evidence_refs": [
+        "chapters/ch05/student.md:680"
+      ]
+    },
+    {
+      "surface": "hewed",
+      "classification": "nonlexical",
+      "reason": "English preterite cue for hēawan in F21.",
+      "evidence_refs": [
+        "chapters/ch05/student.md:680"
+      ]
+    },
+    {
+      "surface": "intervenes",
+      "classification": "nonlexical",
+      "reason": "English explanation of h in the comparison of seeing and boiling in X3.",
+      "evidence_refs": [
+        "chapters/ch05/answer-key.md:772"
+      ]
+    },
+    {
+      "surface": "likeliest",
+      "classification": "nonlexical",
+      "reason": "English explanation of the possible referents of hīe in T2.",
+      "evidence_refs": [
+        "chapters/ch05/answer-key.md:621"
+      ]
+    },
+    {
+      "surface": "seized",
+      "classification": "nonlexical",
+      "reason": "English preterite cue for fōn in F22.",
+      "evidence_refs": [
+        "chapters/ch05/student.md:686"
+      ]
+    },
+    {
+      "surface": "travels",
+      "classification": "nonlexical",
+      "reason": "English third singular cue for faran in F13.",
+      "evidence_refs": [
+        "chapters/ch05/student.md:462"
+      ]
+    },
+    {
+      "surface": "unasked",
+      "classification": "nonlexical",
+      "reason": "English description of the unused cells of the F17 table.",
+      "evidence_refs": [
+        "chapters/ch05/answer-key.md:249"
+      ]
+    },
+    {
+      "surface": "affect",
+      "classification": "nonlexical",
+      "reason": "English question about the scope of ne in X2.",
+      "evidence_refs": [
+        "chapters/ch06/student.md:1366"
+      ]
+    },
+    {
+      "surface": "arrives",
+      "classification": "nonlexical",
+      "reason": "English comment on the subject of the purpose construction in X5.",
+      "evidence_refs": [
+        "chapters/ch06/answer-key.md:917"
+      ]
+    },
+    {
+      "surface": "drop",
+      "classification": "nonlexical",
+      "reason": "English direction for forming the past.",
+      "evidence_refs": [
+        "chapters/ch06/student.md:112"
+      ]
+    },
+    {
+      "surface": "file",
+      "classification": "nonlexical",
+      "reason": "English explanation of PDF pagination.",
+      "evidence_refs": [
+        "chapters/ch06/answer-key.md:921"
+      ]
+    },
+    {
+      "surface": "forbid",
+      "classification": "nonlexical",
+      "reason": "English direction to give a negative command in I16.",
+      "evidence_refs": [
+        "chapters/ch06/student.md:922"
+      ]
+    },
+    {
+      "surface": "forecasts",
+      "classification": "nonlexical",
+      "reason": "English description of the two future uses in M12 and the key.",
+      "evidence_refs": [
+        "chapters/ch06/student.md:816",
+        "chapters/ch06/answer-key.md:185",
+        "chapters/ch06/answer-key.md:330"
+      ]
+    },
+    {
+      "surface": "habb",
+      "classification": "nonlexical",
+      "reason": "Bound stem, shown with a hyphen in the comparison of command forms in I3.",
+      "evidence_refs": [
+        "chapters/ch06/answer-key.md:384"
+      ]
+    },
+    {
+      "surface": "haf",
+      "classification": "nonlexical",
+      "reason": "Bound stem, shown with a hyphen in the comparison of command forms in I3.",
+      "evidence_refs": [
+        "chapters/ch06/answer-key.md:384"
+      ]
+    },
+    {
+      "surface": "luf",
+      "classification": "nonlexical",
+      "reason": "Bound stem, shown with a hyphen in the comparison of command forms in I3.",
+      "evidence_refs": [
+        "chapters/ch06/answer-key.md:384"
+      ]
+    },
+    {
+      "surface": "obeys",
+      "classification": "nonlexical",
+      "reason": "English question of compliance with the commands in R8.",
+      "evidence_refs": [
+        "chapters/ch06/answer-key.md:849"
+      ]
+    },
+    {
+      "surface": "shortens",
+      "classification": "nonlexical",
+      "reason": "English explanation of the vowel in sleah.",
+      "evidence_refs": [
+        "chapters/ch06/student.md:609"
+      ]
+    },
+    {
+      "surface": "unable",
+      "classification": "nonlexical",
+      "reason": "English explanation of ne mæg in X2.",
+      "evidence_refs": [
+        "chapters/ch06/answer-key.md:871"
+      ]
+    },
+    {
+      "surface": "wil",
+      "classification": "nonlexical",
+      "reason": "Part of the notation wil(l)e under Cook §139.",
+      "evidence_refs": [
+        "chapters/ch06/student.md:1396"
+      ]
+    },
+    {
+      "surface": "spite",
+      "classification": "nonlexical",
+      "reason": "English explanation of zero endings in R3.",
+      "evidence_refs": [
+        "chapters/ch07/answer-key.md:735"
+      ]
+    },
+    {
+      "surface": "undertakes",
+      "classification": "nonlexical",
+      "reason": "English description of the second speaker in D2.",
+      "evidence_refs": [
+        "chapters/ch07/answer-key.md:633"
+      ]
+    },
+    {
+      "surface": "utterances",
+      "classification": "nonlexical",
+      "reason": "English directions for the two sentences in P8.",
+      "evidence_refs": [
+        "chapters/ch07/student.md:1113"
+      ]
+    },
+    {
+      "surface": "abroad",
+      "classification": "nonlexical",
+      "reason": "English account of the destination in R4.",
+      "evidence_refs": [
+        "chapters/ch08/answer-key.md:633"
+      ]
+    },
+    {
+      "surface": "admitting",
+      "classification": "nonlexical",
+      "reason": "English direction for yes/no questions.",
+      "evidence_refs": [
+        "chapters/ch08/student.md:15"
+      ]
+    },
+    {
+      "surface": "agatha",
+      "classification": "nonlexical",
+      "reason": "Name in the title of Fulk’s reading.",
+      "evidence_refs": [
+        "chapters/ch08/answer-key.md:536"
+      ]
+    },
+    {
+      "surface": "checking",
+      "classification": "nonlexical",
+      "reason": "English introduction to assessing a translation.",
+      "evidence_refs": [
+        "chapters/ch08/answer-key.md:3"
+      ]
+    },
+    {
+      "surface": "deals",
+      "classification": "nonlexical",
+      "reason": "English reference to the subject matter of Unit 15.",
+      "evidence_refs": [
+        "chapters/ch08/student.md:545"
+      ]
+    },
+    {
+      "surface": "indication",
+      "classification": "nonlexical",
+      "reason": "English explanation of the invariant particle in L2.",
+      "evidence_refs": [
+        "chapters/ch08/answer-key.md:300"
+      ]
+    },
+    {
+      "surface": "interest",
+      "classification": "nonlexical",
+      "reason": "English comment on Cook’s notes.",
+      "evidence_refs": [
+        "chapters/ch08/answer-key.md:707"
+      ]
+    },
+    {
+      "surface": "leaders",
+      "classification": "nonlexical",
+      "reason": "English rendering of ealdormannum.",
+      "evidence_refs": [
+        "chapters/ch08/answer-key.md:605"
+      ]
+    },
+    {
+      "surface": "long-stemmed",
+      "classification": "nonlexical",
+      "reason": "English grammatical description of neuter nouns.",
+      "evidence_refs": [
+        "chapters/ch08/student.md:754"
+      ]
+    },
+    {
+      "surface": "rarely",
+      "classification": "nonlexical",
+      "reason": "English qualification of the personal construction.",
+      "evidence_refs": [
+        "chapters/ch08/student.md:655"
+      ]
+    },
+    {
+      "surface": "rejoined",
+      "classification": "nonlexical",
+      "reason": "English explanation of editorial line breaks.",
+      "evidence_refs": [
+        "chapters/ch08/student.md:1363"
+      ]
+    },
+    {
+      "surface": "reserve",
+      "classification": "nonlexical",
+      "reason": "English instruction on the use of hwā.",
+      "evidence_refs": [
+        "chapters/ch08/student.md:559"
+      ]
+    },
+    {
+      "surface": "settles",
+      "classification": "nonlexical",
+      "reason": "English comment on interpreting number in A7.",
+      "evidence_refs": [
+        "chapters/ch08/answer-key.md:105"
+      ]
+    },
+    {
+      "surface": "slowly",
+      "classification": "nonlexical",
+      "reason": "English response illustrating manner in Q5.",
+      "evidence_refs": [
+        "chapters/ch08/answer-key.md:191"
+      ]
+    },
+    {
+      "surface": "wreck",
+      "classification": "nonlexical",
+      "reason": "English explanation of the merchant’s escape.",
+      "evidence_refs": [
+        "chapters/ch08/student.md:1361"
+      ]
+    },
+    {
+      "surface": "admissible",
+      "classification": "nonlexical",
+      "reason": "English grading note on the strong adjective in address.",
+      "evidence_refs": [
+        "chapters/ch09/answer-key.md:512"
+      ]
+    },
+    {
+      "surface": "consultation",
+      "classification": "nonlexical",
+      "reason": "English direction on using the printed help.",
+      "evidence_refs": [
+        "chapters/ch09/answer-key.md:7"
+      ]
+    },
+    {
+      "surface": "cīep",
+      "classification": "nonlexical",
+      "reason": "Only the bound stem cīep- in an explanation of cīepte. The following hyphen falls outside the token.",
+      "evidence_refs": [
+        "chapters/ch09/student.md:1205"
+      ]
+    },
+    {
+      "surface": "designated",
+      "classification": "nonlexical",
+      "reason": "English explanation of hine.",
+      "evidence_refs": [
+        "chapters/ch09/answer-key.md:111"
+      ]
+    },
+    {
+      "surface": "geflītu",
+      "classification": "old_english",
+      "reason": "Accusative plural variant in Cook p. 133, printed line 5, PDF p. 149. Keep geflīt as the regular model.",
+      "evidence_refs": [
+        "chapters/ch09/student.md:2305",
+        "U09-G-FB-133",
+        "docs/revisions/objects-2026-12/source-review.md"
+      ],
+      "entry_ids": [
+        "OE-geflit"
+      ]
+    },
+    {
+      "surface": "purchases",
+      "classification": "nonlexical",
+      "reason": "English comment on the two buying clauses.",
+      "evidence_refs": [
+        "chapters/ch09/answer-key.md:666"
+      ]
+    },
+    {
+      "surface": "reporter",
+      "classification": "nonlexical",
+      "reason": "English description of the person giving the indirect account.",
+      "evidence_refs": [
+        "chapters/ch09/answer-key.md:35"
+      ]
+    },
+    {
+      "surface": "unprepared",
+      "classification": "nonlexical",
+      "reason": "English explanation of the circumstance of a wish.",
+      "evidence_refs": [
+        "chapters/ch09/student.md:279"
+      ]
+    },
+    {
+      "surface": "blowing",
+      "classification": "nonlexical",
+      "reason": "English explanation of blāwan in III.15.21.",
+      "evidence_refs": [
+        "chapters/ch10/answer-key.md:953"
+      ]
+    },
+    {
+      "surface": "feels",
+      "classification": "nonlexical",
+      "reason": "English explanation of subjective fear.",
+      "evidence_refs": [
+        "chapters/ch10/student.md:27"
+      ]
+    },
+    {
+      "surface": "munucum",
+      "classification": "old_english",
+      "reason": "Dative plural of munuc, Unit 9 masculine pattern. Cook pp. 28 and 306 (PDF 44 and 322).",
+      "evidence_refs": [
+        "chapters/ch10/student.md:51",
+        "docs/revisions/case-government-2026-12/source-review.md",
+        "docs/revisions/case-government-2026-12/ch10-contract.json"
+      ],
+      "entry_ids": [
+        "OE-munuc"
+      ]
+    },
+    {
+      "surface": "opinion",
+      "classification": "nonlexical",
+      "reason": "English prompt about ðyncð.",
+      "evidence_refs": [
+        "chapters/ch10/student.md:784"
+      ]
+    },
+    {
+      "surface": "scrȳtt",
+      "classification": "old_english",
+      "reason": "Attested third singular variant beside scrȳt, Bosworth–Toller 843a. See the source review.",
+      "evidence_refs": [
+        "chapters/ch10/answer-key.md:476",
+        "docs/revisions/case-government-2026-12/source-review.md",
+        "docs/revisions/case-government-2026-12/ch10-contract.json"
+      ],
+      "entry_ids": [
+        "OE-scrydan"
+      ]
+    },
+    {
+      "surface": "server",
+      "classification": "nonlexical",
+      "reason": "English explanation of the person pouring drinks.",
+      "evidence_refs": [
+        "chapters/ch10/answer-key.md:799"
+      ]
+    },
+    {
+      "surface": "shepherds",
+      "classification": "nonlexical",
+      "reason": "English plural in the translation of A6.",
+      "evidence_refs": [
+        "chapters/ch10/answer-key.md:83"
+      ]
+    },
+    {
+      "surface": "suffices",
+      "classification": "nonlexical",
+      "reason": "English guidance on future time.",
+      "evidence_refs": [
+        "chapters/ch10/answer-key.md:7"
+      ]
+    },
+    {
+      "surface": "untouched",
+      "classification": "nonlexical",
+      "reason": "English comment on the evidence gap in unnan.",
+      "evidence_refs": [
+        "chapters/ch10/student.md:1146"
+      ]
+    },
+    {
+      "surface": "untrume",
+      "classification": "old_english",
+      "reason": "Strong masculine accusative plural predicate in A11. See the model hungrig, Cook §§55, 173 (pp. 38 and 97, PDF 54 and 113).",
+      "evidence_refs": [
+        "chapters/ch10/student.md:1254",
+        "docs/revisions/case-government-2026-12/source-review.md",
+        "docs/revisions/case-government-2026-12/ch10-contract.json"
+      ],
+      "entry_ids": [
+        "OE-untrum"
+      ]
+    },
+    {
+      "surface": "connectives",
+      "classification": "nonlexical",
+      "reason": "English terminology in A3.",
+      "evidence_refs": [
+        "chapters/ch11/student.md:125"
+      ]
+    },
+    {
+      "surface": "disagree",
+      "classification": "nonlexical",
+      "reason": "English discussion of adjective agreement in IV.16.10.",
+      "evidence_refs": [
+        "chapters/ch11/answer-key.md:617"
+      ]
+    },
+    {
+      "surface": "end-of-line",
+      "classification": "nonlexical",
+      "reason": "English comment on the removal of printed line breaks.",
+      "evidence_refs": [
+        "chapters/ch11/student.md:2187"
+      ]
+    },
+    {
+      "surface": "figures",
+      "classification": "nonlexical",
+      "reason": "English directions for reading verb tables.",
+      "evidence_refs": [
+        "chapters/ch11/student.md:383"
+      ]
+    },
+    {
+      "surface": "secundi",
+      "classification": "nonlexical",
+      "reason": "Latin gloss for gesyndge in Cook, First Book 143/159 note 6.",
+      "evidence_refs": [
+        "chapters/ch11/student.md:2125"
+      ]
+    },
+    {
+      "surface": "succeed",
+      "classification": "nonlexical",
+      "reason": "English question after the purpose example.",
+      "evidence_refs": [
+        "chapters/ch11/student.md:177"
+      ]
+    },
+    {
+      "surface": "travelers",
+      "classification": "nonlexical",
+      "reason": "English description of the people in the sea passage.",
+      "evidence_refs": [
+        "chapters/ch11/student.md:1885"
+      ]
+    },
+    {
+      "surface": "undecided",
+      "classification": "nonlexical",
+      "reason": "English explanation of the open condition.",
+      "evidence_refs": [
+        "chapters/ch11/student.md:255"
+      ]
+    },
+    {
+      "surface": "watching",
+      "classification": "nonlexical",
+      "reason": "English gloss of the purpose in S3.",
+      "evidence_refs": [
+        "chapters/ch11/answer-key.md:1081"
+      ]
+    },
+    {
+      "surface": "advance",
+      "classification": "nonlexical",
+      "reason": "English explanation of the narrative preterite.",
+      "evidence_refs": [
+        "chapters/ch12/student.md:15"
+      ]
+    },
+    {
+      "surface": "anticipate",
+      "classification": "nonlexical",
+      "reason": "English question about the first ðæt in S3.",
+      "evidence_refs": [
+        "chapters/ch12/student.md:2123"
+      ]
+    },
+    {
+      "surface": "attacked",
+      "classification": "nonlexical",
+      "reason": "English retelling of the renewed attack in S5.",
+      "evidence_refs": [
+        "chapters/ch12/answer-key.md:810"
+      ]
+    },
+    {
+      "surface": "invaders",
+      "classification": "nonlexical",
+      "reason": "English identification of the combatants in S4.",
+      "evidence_refs": [
+        "chapters/ch12/answer-key.md:799"
+      ]
+    },
+    {
+      "surface": "personified",
+      "classification": "nonlexical",
+      "reason": "English description of the sea in VI.20.2.",
+      "evidence_refs": [
+        "chapters/ch12/student.md:1401"
+      ]
+    },
+    {
+      "surface": "readily",
+      "classification": "nonlexical",
+      "reason": "English explanation of wearð in A5.",
+      "evidence_refs": [
+        "chapters/ch12/answer-key.md:76"
+      ]
+    },
+    {
+      "surface": "triumph",
+      "classification": "nonlexical",
+      "reason": "English translation of sige in S1.",
+      "evidence_refs": [
+        "chapters/ch12/answer-key.md:754"
+      ]
+    },
+    {
+      "surface": "undergoes",
+      "classification": "nonlexical",
+      "reason": "English explanation of the man’s role in A5.",
+      "evidence_refs": [
+        "chapters/ch12/answer-key.md:74"
+      ]
+    },
+    {
+      "surface": "underwent",
+      "classification": "nonlexical",
+      "reason": "English explanation of the passive in S5.",
+      "evidence_refs": [
+        "chapters/ch12/answer-key.md:810"
+      ]
+    },
+    {
+      "surface": "unmentioned",
+      "classification": "nonlexical",
+      "reason": "English description of the missing agent in §3.",
+      "evidence_refs": [
+        "chapters/ch12/student.md:139"
+      ]
+    },
+    {
+      "surface": "whereabouts",
+      "classification": "nonlexical",
+      "reason": "English explanation of the limits of a report in §4.",
+      "evidence_refs": [
+        "chapters/ch12/student.md:229"
+      ]
+    },
+    {
+      "surface": "hardwick",
+      "classification": "nonlexical",
+      "reason": "Surname in the Matthew III.10 reference.",
+      "evidence_refs": [
+        "chapters/ch13/answer-key.md:590"
+      ]
+    },
+    {
+      "surface": "kemble",
+      "classification": "nonlexical",
+      "reason": "Surname in the Matthew III.10 reference.",
+      "evidence_refs": [
+        "chapters/ch13/answer-key.md:590"
+      ]
+    },
+    {
+      "surface": "marveling",
+      "classification": "nonlexical",
+      "reason": "English translation of the account of Owini.",
+      "evidence_refs": [
+        "chapters/ch13/answer-key.md:960"
+      ]
+    },
+    {
+      "surface": "misanalyze",
+      "classification": "nonlexical",
+      "reason": "English explanation of a predicate in the key.",
+      "evidence_refs": [
+        "chapters/ch13/answer-key.md:669"
+      ]
+    },
+    {
+      "surface": "mothers",
+      "classification": "nonlexical",
+      "reason": "English in the direction to use plural mōdrum.",
+      "evidence_refs": [
+        "chapters/ch13/student.md:1734"
+      ]
+    },
+    {
+      "surface": "ruma",
+      "classification": "nonlexical",
+      "reason": "The second part of the divided hint wyrt-ruma at the line break in VII.23.8. Look up wyrtruma.",
+      "evidence_refs": [
+        "chapters/ch13/student.md:2798"
+      ]
+    },
+    {
+      "surface": "student",
+      "classification": "nonlexical",
+      "reason": "English word in the title of Sweet’s dictionary.",
+      "evidence_refs": [
+        "chapters/ch13/student.md:2798"
+      ]
+    },
+    {
+      "surface": "studies",
+      "classification": "nonlexical",
+      "reason": "English gloss for begān.",
+      "evidence_refs": [
+        "chapters/ch13/student.md:1141"
+      ]
+    },
+    {
+      "surface": "swēt-u",
+      "classification": "nonlexical",
+      "reason": "Editorial division into stem and ending in F04. Look up swētu.",
+      "evidence_refs": [
+        "chapters/ch13/answer-key.md:220"
+      ]
+    },
+    {
+      "surface": "swētest-a",
+      "classification": "nonlexical",
+      "reason": "Editorial division into stem and ending in F04. Look up swētesta.",
+      "evidence_refs": [
+        "chapters/ch13/answer-key.md:220"
+      ]
+    },
+    {
+      "surface": "swētr-a",
+      "classification": "nonlexical",
+      "reason": "Editorial division into stem and ending in F04. Look up swētra.",
+      "evidence_refs": [
+        "chapters/ch13/answer-key.md:220"
+      ]
+    },
+    {
+      "surface": "unanalyzed",
+      "classification": "nonlexical",
+      "reason": "English discussion of clause boundaries.",
+      "evidence_refs": [
+        "chapters/ch13/answer-key.md:746"
+      ]
+    },
+    {
+      "surface": "wyrtrum",
+      "classification": "nonlexical",
+      "reason": "Stem with the ending removed in the noun table. See wyrtruma.",
+      "evidence_refs": [
+        "chapters/ch13/student.md:719"
+      ]
+    },
+    {
+      "surface": "analyzes",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/student.md:66"
+      ]
+    },
+    {
+      "surface": "cites",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/student.md:1816"
+      ]
+    },
+    {
+      "surface": "fortunæ",
+      "classification": "nonlexical",
+      "reason": "Latin word in Cook’s note 158.1, expanded to Fortunae in the apparatus.",
+      "evidence_refs": [
+        "chapters/ch14/student.md:1820"
+      ]
+    },
+    {
+      "surface": "gefēr-scipe",
+      "classification": "nonlexical",
+      "reason": "The key separates the stem, suffix or ending for analysis. See gefērscipe.",
+      "evidence_refs": [
+        "chapters/ch14/answer-key.md:36"
+      ]
+    },
+    {
+      "surface": "hardly",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/answer-key.md:52"
+      ]
+    },
+    {
+      "surface": "heofonlic-e",
+      "classification": "nonlexical",
+      "reason": "The key separates the stem, suffix or ending for analysis. See heofonlice.",
+      "evidence_refs": [
+        "chapters/ch14/answer-key.md:507"
+      ]
+    },
+    {
+      "surface": "hoards",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/student.md:27"
+      ]
+    },
+    {
+      "surface": "honor",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/student.md:1374"
+      ]
+    },
+    {
+      "surface": "honors",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/answer-key.md:459"
+      ]
+    },
+    {
+      "surface": "leorn-ung-e",
+      "classification": "nonlexical",
+      "reason": "The key separates the stem, suffix or ending for analysis. See leornunge.",
+      "evidence_refs": [
+        "chapters/ch14/answer-key.md:36"
+      ]
+    },
+    {
+      "surface": "licks",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/student.md:988"
+      ]
+    },
+    {
+      "surface": "rihtwīsness-e",
+      "classification": "nonlexical",
+      "reason": "The key separates the stem, suffix or ending for analysis. See rihtwīsnesse.",
+      "evidence_refs": [
+        "chapters/ch14/answer-key.md:63"
+      ]
+    },
+    {
+      "surface": "splendor",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/answer-key.md:480"
+      ]
+    },
+    {
+      "surface": "step",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/student.md:128"
+      ]
+    },
+    {
+      "surface": "try",
+      "classification": "nonlexical",
+      "reason": "English wording in the exercise, translation or explanation.",
+      "evidence_refs": [
+        "chapters/ch14/student.md:5"
+      ]
+    },
+    {
+      "surface": "īdel-ness-e",
+      "classification": "nonlexical",
+      "reason": "The key separates the stem, suffix or ending for analysis. See īdelnesse.",
+      "evidence_refs": [
+        "chapters/ch14/answer-key.md:36"
+      ]
+    }
+  ],
+  "reference_forms": [
+    {
+      "form_id": "OPEN-GLOSS-dic-gen-sg",
+      "form": "dīces",
+      "analysis": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "function": "dictionary_reference_only"
+      },
+      "evidence_refs": [
+        "OPEN-GLOSS-C283",
+        "OPEN-GLOSS-C43"
+      ],
+      "origin_category": "new teaching material",
+      "formation_evidence": "Cook dīc assigned to §43; apply fisc : fisces, preserving attested ī and adding -es.",
+      "printed_pages": [
+        283,
+        28
+      ],
+      "is_register_record": false,
+      "evidence_relation": "individually checked reference formation from specified source rule and source-checked lexical class",
+      "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+    },
+    {
+      "form_id": "OPEN-GLOSS-dic-nom-pl",
+      "form": "dīcas",
+      "analysis": {
+        "case": "nominative",
+        "number": "plural",
+        "gender": "masculine",
+        "function": "dictionary_reference_only"
+      },
+      "evidence_refs": [
+        "OPEN-GLOSS-F135B",
+        "OPEN-GLOSS-C283",
+        "OPEN-GLOSS-C43"
+      ],
+      "origin_category": "exact source",
+      "formation_evidence": "EXACT: Fulk §135b explicitly labels dīcas nominative plural. Cook class assignment establishes the selected masculine pattern.",
+      "printed_pages": [
+        103,
+        283,
+        28
+      ],
+      "is_register_record": false,
+      "evidence_relation": "exact source citation",
+      "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+    },
+    {
+      "form_id": "OPEN-GLOSS-scield-gen-sg",
+      "form": "scieldes",
+      "analysis": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "function": "dictionary_reference_only"
+      },
+      "evidence_refs": [
+        "OPEN-GLOSS-C311",
+        "OPEN-GLOSS-C43"
+      ],
+      "origin_category": "new teaching material",
+      "formation_evidence": "Cook scield assigned to §43; apply fisc : fisces. Retain selected short-ie stem scield- and add -es.",
+      "printed_pages": [
+        311,
+        28
+      ],
+      "is_register_record": false,
+      "evidence_relation": "individually checked reference formation from specified source rule and source-checked lexical class",
+      "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+    },
+    {
+      "form_id": "OPEN-GLOSS-scield-nom-pl",
+      "form": "scieldas",
+      "analysis": {
+        "case": "nominative",
+        "number": "plural",
+        "gender": "masculine",
+        "function": "dictionary_reference_only"
+      },
+      "evidence_refs": [
+        "OPEN-GLOSS-C311",
+        "OPEN-GLOSS-C43"
+      ],
+      "origin_category": "new teaching material",
+      "formation_evidence": "Cook scield assigned to §43; apply fisc : fiscas. Retain selected short-ie stem scield- and add -as.",
+      "printed_pages": [
+        311,
+        28
+      ],
+      "is_register_record": false,
+      "evidence_relation": "individually checked reference formation from specified source rule and source-checked lexical class",
+      "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+    },
+    {
+      "form_id": "OPEN-GLOSS-scufan-pret-1-sg",
+      "form": "scēaf",
+      "analysis": {
+        "tense": "preterite",
+        "person": 1,
+        "number": "singular",
+        "mood": "indicative",
+        "function": "dictionary_reference_only"
+      },
+      "evidence_refs": [
+        "OPEN-GLOSS-C311",
+        "OPEN-GLOSS-C103"
+      ],
+      "origin_category": "new teaching material",
+      "formation_evidence": "Cook scūfan explicitly assigned to class II §103; substitute scūf- into brūcan : brēac, using ēa and no ending. This is not claimed as a printed scēaf citation.",
+      "printed_pages": [
+        311,
+        60
+      ],
+      "is_register_record": false,
+      "evidence_relation": "individually checked reference formation from specified source rule and source-checked lexical class",
+      "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+    },
+    {
+      "form_id": "OPEN-GLOSS-scufan-pret-pl",
+      "form": "scufon",
+      "analysis": {
+        "tense": "preterite",
+        "number": "plural",
+        "mood": "indicative",
+        "function": "dictionary_reference_only"
+      },
+      "evidence_refs": [
+        "OPEN-GLOSS-C311",
+        "OPEN-GLOSS-C103"
+      ],
+      "origin_category": "new teaching material",
+      "formation_evidence": "Cook class-II ū series uses short u in preterite plural, as brucon; retain f and add -on. No macron inferred.",
+      "printed_pages": [
+        311,
+        60
+      ],
+      "is_register_record": false,
+      "evidence_relation": "individually checked reference formation from specified source rule and source-checked lexical class",
+      "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+    },
+    {
+      "form_id": "OPEN-GLOSS-scufan-past-ptcp",
+      "form": "scofen",
+      "analysis": {
+        "verb_form": "past_participle",
+        "function": "dictionary_reference_only"
+      },
+      "evidence_refs": [
+        "OPEN-GLOSS-C311",
+        "OPEN-GLOSS-C103"
+      ],
+      "origin_category": "new teaching material",
+      "formation_evidence": "Cook class-II ū series uses short o and -en in the uninflected participle, as brocen; retain f. No unverified ge- prefix is added.",
+      "printed_pages": [
+        311,
+        60
+      ],
+      "is_register_record": false,
+      "evidence_relation": "individually checked reference formation from specified source rule and source-checked lexical class",
+      "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+    }
+  ],
+  "verb_entries": [
+    {
+      "entry_id": "OE-scufan",
+      "lemma_id": "scufan",
+      "headword": "scūfan",
+      "verb_type": "strong",
+      "class_metadata": "strong II, Cook §103 ū series",
+      "has_complete_indicative_in_register": false,
+      "printed_diagnostics": [
+        {
+          "label": "pret. 1 sg.",
+          "forms": [
+            "scēaf"
+          ],
+          "form_ids": [
+            "OPEN-GLOSS-scufan-pret-1-sg"
+          ],
+          "evidence_refs": [
+            "OPEN-GLOSS-C311",
+            "OPEN-GLOSS-C103"
+          ]
+        },
+        {
+          "label": "pret. pl.",
+          "forms": [
+            "scufon"
+          ],
+          "form_ids": [
+            "OPEN-GLOSS-scufan-pret-pl"
+          ],
+          "evidence_refs": [
+            "OPEN-GLOSS-C311",
+            "OPEN-GLOSS-C103"
+          ]
+        },
+        {
+          "label": "past ptcp.",
+          "forms": [
+            "scofen"
+          ],
+          "form_ids": [
+            "OPEN-GLOSS-scufan-past-ptcp"
+          ],
+          "evidence_refs": [
+            "OPEN-GLOSS-C311",
+            "OPEN-GLOSS-C103"
+          ]
+        }
+      ],
+      "present_3sg_candidate": null,
+      "citation_scope_note": "",
+      "missing_core_reference_cells": [],
+      "glossary_only_reference_forms": [
+        {
+          "form_id": "OPEN-GLOSS-scufan-pret-1-sg",
+          "form": "scēaf",
+          "analysis": {
+            "tense": "preterite",
+            "person": 1,
+            "number": "singular",
+            "mood": "indicative",
+            "function": "dictionary_reference_only"
+          },
+          "evidence_refs": [
+            "OPEN-GLOSS-C311",
+            "OPEN-GLOSS-C103"
+          ],
+          "origin_category": "new teaching material",
+          "formation_evidence": "Cook scūfan explicitly assigned to class II §103; substitute scūf- into brūcan : brēac, using ēa and no ending. This is not claimed as a printed scēaf citation.",
+          "printed_pages": [
+            311,
+            60
+          ],
+          "is_register_record": false,
+          "evidence_relation": "individually checked reference formation from specified source rule and source-checked lexical class",
+          "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+        },
+        {
+          "form_id": "OPEN-GLOSS-scufan-pret-pl",
+          "form": "scufon",
+          "analysis": {
+            "tense": "preterite",
+            "number": "plural",
+            "mood": "indicative",
+            "function": "dictionary_reference_only"
+          },
+          "evidence_refs": [
+            "OPEN-GLOSS-C311",
+            "OPEN-GLOSS-C103"
+          ],
+          "origin_category": "new teaching material",
+          "formation_evidence": "Cook class-II ū series uses short u in preterite plural, as brucon; retain f and add -on. No macron inferred.",
+          "printed_pages": [
+            311,
+            60
+          ],
+          "is_register_record": false,
+          "evidence_relation": "individually checked reference formation from specified source rule and source-checked lexical class",
+          "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+        },
+        {
+          "form_id": "OPEN-GLOSS-scufan-past-ptcp",
+          "form": "scofen",
+          "analysis": {
+            "verb_form": "past_participle",
+            "function": "dictionary_reference_only"
+          },
+          "evidence_refs": [
+            "OPEN-GLOSS-C311",
+            "OPEN-GLOSS-C103"
+          ],
+          "origin_category": "new teaching material",
+          "formation_evidence": "Cook class-II ū series uses short o and -en in the uninflected participle, as brocen; retain f. No unverified ge- prefix is added.",
+          "printed_pages": [
+            311,
+            60
+          ],
+          "is_register_record": false,
+          "evidence_relation": "individually checked reference formation from specified source rule and source-checked lexical class",
+          "teaching_scope": "Dictionary reference only; adds no exercise recall, construction or teaching milestone."
+        }
+      ],
+      "class_evidence_refs": [
+        "OPEN-GLOSS-C311",
+        "OPEN-GLOSS-C103"
+      ],
+      "review_status": "source-checked proposal; final independent integration acceptance pending",
+      "scope_disposition": "class-appropriate dictionary reference; no productive paradigm added",
+      "render_scope_note_individually": false,
+      "core_complete_or_explicitly_bounded": true,
+      "ordinary_headword_is_infinitive_citation": true
+    }
+  ],
+  "nonverbal_overrides": [
+    {
+      "entry_id": "OE-dic",
+      "printed_diagnostics": [
+        {
+          "label": "gen. sg.",
+          "forms": [
+            "dīces"
+          ],
+          "form_ids": [
+            "OPEN-GLOSS-dic-gen-sg"
+          ],
+          "evidence_refs": [
+            "OPEN-GLOSS-C283",
+            "OPEN-GLOSS-C43"
+          ]
+        },
+        {
+          "label": "nom. pl.",
+          "forms": [
+            "dīcas"
+          ],
+          "form_ids": [
+            "OPEN-GLOSS-dic-nom-pl"
+          ],
+          "evidence_refs": [
+            "OPEN-GLOSS-F135B",
+            "OPEN-GLOSS-C283",
+            "OPEN-GLOSS-C43"
+          ]
+        }
+      ],
+      "dictionary_notes": []
+    },
+    {
+      "entry_id": "OE-scield",
+      "printed_diagnostics": [
+        {
+          "label": "gen. sg.",
+          "forms": [
+            "scieldes"
+          ],
+          "form_ids": [
+            "OPEN-GLOSS-scield-gen-sg"
+          ],
+          "evidence_refs": [
+            "OPEN-GLOSS-C311",
+            "OPEN-GLOSS-C43"
+          ]
+        },
+        {
+          "label": "nom. pl.",
+          "forms": [
+            "scieldas"
+          ],
+          "form_ids": [
+            "OPEN-GLOSS-scield-nom-pl"
+          ],
+          "evidence_refs": [
+            "OPEN-GLOSS-C311",
+            "OPEN-GLOSS-C43"
+          ]
+        }
+      ],
+      "dictionary_notes": []
+    }
+  ],
+  "sense_aliases": [
+    {
+      "sense_id": "ic-subject",
+      "target_sense_id": "ic-personal",
+      "entry_id": "OE-ic",
+      "headword": "ic",
+      "meaning": "I; we two; we, as subjects",
+      "target_meaning": "I; me; we; us",
+      "register_gloss": "I; we two; we, as subjects",
+      "scope": "Nominative subject forms only; reuse the established dictionary definition without advancing oblique teaching.",
+      "evidence_refs": [
+        "U02-PRON"
+      ]
+    },
+    {
+      "sense_id": "thu-subject",
+      "target_sense_id": "thu-personal",
+      "entry_id": "OE-thu",
+      "headword": "ðū",
+      "meaning": "you (singular); you two; you (plural), as subjects",
+      "target_meaning": "you",
+      "register_gloss": "you (singular); you two; you (plural), as subjects",
+      "scope": "Nominative subject forms only; reuse the established dictionary definition without advancing oblique teaching.",
+      "evidence_refs": [
+        "U02-PRON"
+      ]
+    },
+    {
+      "sense_id": "he-subject",
+      "target_sense_id": "he-1",
+      "entry_id": "OE-he",
+      "headword": "hē",
+      "meaning": "he; it; she; they, as subjects with grammatical-gender/number reference",
+      "target_meaning": "he; she; it; they",
+      "register_gloss": "he; it; she; they, as subjects with grammatical-gender/number reference",
+      "scope": "Nominative subject forms only; reuse the established dictionary definition without advancing oblique teaching.",
+      "evidence_refs": [
+        "U02-PRON"
+      ]
+    }
+  ],
+  "task_reviews": [
+    {
+      "chapter_id": "pronunciation",
+      "status": "accepted",
+      "student_sha256": "7fb3c7fc32bea0c927cdbf689d3353d0e89f6e0c5ba3604ba4cfaabb547a732d",
+      "key_sha256": "da65ccf5dfd7c799e6a35a252d006513263f9b950f4c17b47ce3793cd4b60eaa",
+      "contract_sha256": "506ad5dade92f24e0453deee109067a15bfde82a38a1bde91116616fecb0f147",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/opening/reviews/pronunciation-independent.json",
+          "sha256": "e8a4e03fd413e50869c4148d7a1d302b17c561fbdb8da0fd2dc9487209d63d55"
+        },
+        {
+          "path": "docs/revisions/opening/reviews/pronunciation-key-newlines.json",
+          "sha256": "59540c3a36ebc1d43ad417c9c0f087f680e8a53c193dde2d80eef9f392ae9e88"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch01",
+      "status": "accepted",
+      "student_sha256": "0cc001ad1fc605870c989250592b511b7a134cfeb2e94816088e7c85aa9f01ad",
+      "key_sha256": "32d83ec6e1dad82dc3cd2a87d6ae02d32840cf4d7874bde65d7e63f5500d2b57",
+      "contract_sha256": "b08aef15bd3e3400269c68dced7f0329fdfff9e8b6ec794b856365f5617bd89c",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/opening/reviews/unit1-independent.json",
+          "sha256": "da7eff992cd052f0373f42c25439d65cc807472862f624a99ff09ab95d258a05"
+        },
+        {
+          "path": "docs/revisions/opening/reviews/unit1-register-acceptance.json",
+          "sha256": "be25e45f382865a39264d75438ef6a037c2e37de207d2490a2bf607c53154f71"
+        },
+        {
+          "path": "docs/revisions/opening/unit1-reconciliation.json",
+          "sha256": "a8c99d7c9c432dca1ca581c4693be5b88ff3de8e3a7fb27a3c8cf6919dc8d7c9"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch02",
+      "status": "accepted",
+      "student_sha256": "b692934117cfae29452649a930d421d7d2ac69d7bfed471f5de46579e50736ca",
+      "key_sha256": "2b6aaf33535687e0cded47a0b7622a53b45d7ff9144686f3599c14615e8d23bc",
+      "contract_sha256": "04d761f527a5b596d6a695ff383843f700bf2ac29455fac2304021596b67820f",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/practice-2026-12/ch02-review.md",
+          "sha256": "7f413dbf50cf0c111ad6db73f80820e116f1c6a0ce4029a09bace270b923a806"
+        },
+        {
+          "path": "docs/revisions/practice-2026-12/ch02-edition.json",
+          "sha256": "f5118b54cd7e41647410031df3aa190c2ca6065b62350c1f57ffe78d60f5eb0f"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch03",
+      "status": "accepted",
+      "student_sha256": "86f5e815fcbf4dcc4b60e7919fbd5a275dbcc594aa86a6867cbe0591393c37d2",
+      "key_sha256": "f8cb703449a04904eea93cc674811caab390ebde8cf0720ab0b333889ad8913a",
+      "contract_sha256": "1be2a7013e94b7217aa796d3eb319c5ab38f41df93545ecdc8df33d878b3d435",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/practice-2026-12/ch03-review.md",
+          "sha256": "f94427a93bf2f9e55286aaf543c0acc5563d1b0d530bd7dd4626e160fa8171bf"
+        },
+        {
+          "path": "docs/revisions/practice-2026-12/ch03-edition.json",
+          "sha256": "882b252dd0c760fe6d2336ffc51030e3967b43a44c5e5448f49632e29ee315b9"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch04",
+      "status": "accepted",
+      "student_sha256": "ccfca3e5221cc12b6b321a1e47254b79e2e05c3b7fbd502b17a1ba2d42906078",
+      "key_sha256": "6239b267f4a64292cfe14290f33db4ad87cdc3d9cd76a2a46cfce4e680ead193",
+      "contract_sha256": "d66ffd60020fab32ca2b8a0d64a0cf01258136fb32cbfab29ad9ecf058d15424",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/strong-verbs-2026-12/ch04-review.md",
+          "sha256": "0acbbef7399d7bb33fee187d4d1bd4e560b9a8faa962714abedec342987a3b69"
+        },
+        {
+          "path": "docs/revisions/strong-verbs-2026-12/ch04-edition.json",
+          "sha256": "5e534291274aeffe598d3d1eb201206d5bdb3569944984d7d5e2f076a8d789b3"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch05",
+      "status": "accepted",
+      "student_sha256": "76afda4f2119071633ba6389695464b8c3a2e4a798788838b22ec2086d61b57e",
+      "key_sha256": "b31506129c9082429a2baa5adc056f055a1d686ac86f37ffb89931eb204e61b1",
+      "contract_sha256": "f94f7ec3f51113549da7197962eeb4a1aa165c20124dc621ba5dcdc2f198557f",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/strong-verbs-ii-2026-12/ch05-review.md",
+          "sha256": "22836f436f61994a59fc4fc15ba0c297b0001c0a282922770d7e61617721b2c8"
+        },
+        {
+          "path": "docs/revisions/strong-verbs-ii-2026-12/ch05-edition.json",
+          "sha256": "1d7a497b5ec5b3fd58f54dc1e4776c90be80a5971a37b547522fd6343b7b4fa6"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch06",
+      "status": "accepted",
+      "student_sha256": "f9d7cf9865a5b87969e6b5c69e93300c86179709bd26b78838ae1a8ea39da94c",
+      "key_sha256": "67b349e5f6a41a0ceb4341d94a7d3a99acbba21404fbedc04f17f9d1981c256c",
+      "contract_sha256": "e5410edb1bf9cf59ce84ffcb51c9615f8ec46f8b6fa0313a3642887e4ded7314",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/irregular-verbs-2026-12/ch06-review.md",
+          "sha256": "ee71fe363c8d61002b1736b6c6c6930fbea9e9e12e93256ba143b2edcab2b5ab"
+        },
+        {
+          "path": "docs/revisions/irregular-verbs-2026-12/ch06-edition.json",
+          "sha256": "e28ca0bbd3fb23cc3726da73b3a1ad7bee8c817d979d4c35c0507a8befb3a656"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch07",
+      "status": "accepted",
+      "student_sha256": "259bb27702dbafefd2f8c1cffbd6fcea54f04be1a04dab47cf594fc5b8b00987",
+      "key_sha256": "029eca771aceb76420b352560d5156599bd3e2882b35b721aca7139102b4e0f6",
+      "contract_sha256": "af22e37e9861c82fc76f9eac1a0310456514e44b63279dd305fc807e6af05895",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/subjunctive-2026-12/ch07-review.md",
+          "sha256": "264f83e97bd054586888e975436b26233f97c70070f52f7e77fdaa08f1f6ec04"
+        },
+        {
+          "path": "docs/revisions/subjunctive-2026-12/ch07-edition.json",
+          "sha256": "a15cd6ec3b51fa12e6c3d9d62f45e4e67c78c5a8153752f6cc65a6b7b65c5790"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch08",
+      "status": "accepted",
+      "student_sha256": "a578f789f8fa3ad988d358440b32f63a231b0744655ab118ee3be39b4f78254b",
+      "key_sha256": "31676d92df549c57bf2b31f7b0534d2a6579eb828f94eec9b89704d5bfdbd8e1",
+      "contract_sha256": "86b98960f874e005e6e527b1726e5bb5c289db2f4c280be56c48c86af258c9c2",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/relatives-2026-12/ch08-review.md",
+          "sha256": "e001bafe6264a007ff5803b147a1d75f057db69d5a344a9482e4a9a99c8b2806"
+        },
+        {
+          "path": "docs/revisions/relatives-2026-12/ch08-edition.json",
+          "sha256": "e9280d16863d442cba05b6b944ed0b19dd1c4cc19d31dfc7088eb14d0fe82b9d"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch09",
+      "status": "accepted",
+      "student_sha256": "1e79bf3fb253e86db5d3eb4272e1bfb03d7e81fa8d1a8c14b021c632c56f8675",
+      "key_sha256": "d058832de7ddc7469b1df72200b41fbcb446214b8de30b9e0899cffc391aad41",
+      "contract_sha256": "cd060ad5261ab7822223da9700c81a61964e76ed4c324e8aab89453f74e0fdc2",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/objects-2026-12/ch09-review.md",
+          "sha256": "aa2d98b05fb16c79baa4fb13e30123ad819686876f2efbcd27e44f57afb19087"
+        },
+        {
+          "path": "docs/revisions/objects-2026-12/ch09-edition.json",
+          "sha256": "2307f093b54c755a3da6fba3ae3342a27d61841a0c3575d5d10045912cd18b1b"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch10",
+      "status": "accepted",
+      "student_sha256": "cece0cfdaa1ed164a804faf524a32e3d0f3c98b86617a5be40d1da6b4427dded",
+      "key_sha256": "7e0b9b9e58a146ac192741e28e95e0141b333ea3242f74ff012ddaed67037d85",
+      "contract_sha256": "268f598d495751e42df166fe2386956ef75b9fd66e923eece05c64d458b16da0",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/case-government-2026-12/ch10-review.md",
+          "sha256": "2827733031be4adf9b9a0bafd02467ff9f361c34bdf56cbe3f54ae2bf7cd63b5"
+        },
+        {
+          "path": "docs/revisions/case-government-2026-12/ch10-edition.json",
+          "sha256": "9ca5de470328d051760f8703ab58e398807578680d9a91efc569ac0b85a2952a"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch11",
+      "status": "accepted",
+      "student_sha256": "00e891d646c20dcf1281c6bfebddf0bcfd016c738f2c0c2f898bd36706fe44ea",
+      "key_sha256": "8c4fdf34ff658f78e260e142190cd5d0e98eb1d7ce3118c74b7b79060a25e82e",
+      "contract_sha256": "d9f5db67810754143a1d4bf252f99284cd07fc1b9b8a25e383e78dbc2f3a2854",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/clauses-2026-12/ch11-review.md",
+          "sha256": "a2e5072d5c1cdbb484056abea03cd106e53766401c1c1aa970c428582d7159cf"
+        },
+        {
+          "path": "docs/revisions/clauses-2026-12/ch11-edition.json",
+          "sha256": "38e1b091a784ea35864cce19ba02e9fc54474feae68782a078326f5eb57d0010"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch12",
+      "status": "accepted",
+      "student_sha256": "579bcf3f9ed96a765e76ef8e96398e9edbf213f482fd01d70d57e5d26adb45dd",
+      "key_sha256": "368b6ac0b08cbdd076bb608bcbf1d494d8450f4b615b2e058d481c83ef155f60",
+      "contract_sha256": "9acd13b1eeadb71e7247d4d9ae69ab292f45739daae9882ff356a5f8142059ba",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/reports-2026-12/ch12-review.md",
+          "sha256": "4d3a49ea78ea9d901ea39c4b3bf134681f1528d5b262533e3b924b3b95b5b9f8"
+        },
+        {
+          "path": "docs/revisions/reports-2026-12/ch12-edition.json",
+          "sha256": "8d979dade0d726251985b7c2886997022fb3d8b5281657374151b55020f08a5c"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch13",
+      "status": "accepted",
+      "student_sha256": "d1b6f35b4b51bdeb1b4a433d10a1add0af5d114b7981c42d4d21a3663c026d57",
+      "key_sha256": "b3607bb164ceb1fb7343253906a32db9f405d40caaaaa21ddabfc07274637876",
+      "contract_sha256": "2e2bae65ff8e8b2144b413e9adf215aadf82b4c6fe4473fe0d0d8c7e994dd5e4",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/word-order-2026-12/ch13-review.md",
+          "sha256": "e741c39600f85c7e00f9659518655d55e77a269bfde2347d68a3ad065062996e"
+        },
+        {
+          "path": "docs/revisions/word-order-2026-12/ch13-edition.json",
+          "sha256": "6b21f85d1d51eac2988748a9de480d83b460c085e97da81349b20cb7e0cce179"
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch14",
+      "status": "accepted",
+      "student_sha256": "f596192c5c6ebb8b4f8e14c4d3809a30cc7b7ad46fdcf2c731bc2a0445ef52f5",
+      "key_sha256": "28a9735ea51bf4eea84e3a61021f203fd88117ccd0bc16f91b329dbff0c423c6",
+      "contract_sha256": "406caa40af5e8f2b37bbb3b3daf061a0b2781084d551d698a2491381be10f001",
+      "review_evidence": [
+        {
+          "path": "docs/revisions/word-families-2026-12/ch14-review.md",
+          "sha256": "5b8ee9d091d690e8f1742c3b77db9dc821886bd58ce97f217ca8d0a08219319f"
+        },
+        {
+          "path": "docs/revisions/word-families-2026-12/ch14-edition.json",
+          "sha256": "dcd52e7897d9c0ce1c66155707eddb73b05636fa037274fd886aa100cc9c13cd"
+        }
+      ]
+    }
+  ],
+  "source_evidence": [
+    {
+      "evidence_id": "OPEN-GLOSS-C43",
+      "source_id": "cook_fb_1895_2",
+      "original_identifier": "§43",
+      "printed_page": 28,
+      "pdf_page_one_based": 44,
+      "source_transcription_scope": "Selected forms and glosses only; punctuation/case descriptive where not material.",
+      "source_forms_and_glosses": "Masculines ending in a consonant; fisc, fisces, fiscas.",
+      "image": {
+        "path": "sources/evidence/cook-fb-pdf044.png",
+        "sha256": "d8c146c5e56f09744b1bb6cd7758623846fd2c7ce2e59f520492438d222ba9d7"
+      },
+      "actually_viewed_by_this_worker": true,
+      "viewing_scope": "Newly viewed for this glossary preparation."
+    },
+    {
+      "evidence_id": "OPEN-GLOSS-C103",
+      "source_id": "cook_fb_1895_2",
+      "original_identifier": "§103",
+      "printed_page": 60,
+      "pdf_page_one_based": 76,
+      "source_transcription_scope": "Selected forms and glosses only; punctuation/case descriptive where not material.",
+      "source_forms_and_glosses": "Strong class II: ēo or ū, ēa, u, o; brūcan, brēac, brucon, brocen.",
+      "image": {
+        "path": "sources/audits/unit04-grammar/cook-p60-pdf76.png",
+        "sha256": "69c92d7f3c6375c5e7c8d4f01b81c01927e134f253cf47a5653bad3206f4d72a"
+      },
+      "actually_viewed_by_this_worker": true,
+      "viewing_scope": "Newly viewed for this glossary preparation."
+    },
+    {
+      "evidence_id": "OPEN-GLOSS-C311",
+      "source_id": "cook_fb_1895_2",
+      "original_identifier": "Vocabulary: scield; scūfan; sēcean (sēcan)",
+      "printed_page": 311,
+      "pdf_page_one_based": 327,
+      "source_transcription_scope": "Selected forms and glosses only; punctuation/case descriptive where not material.",
+      "source_forms_and_glosses": "scield (scild) (43,18), shield; scūfan (II.103), thrust; sēcean (sēcan) (114), seek; seek out; visit.",
+      "image": {
+        "path": "build/opening/phonology/cook-p311-pdf327.png",
+        "sha256": "ba96bcfbfa9a15fffa3a9ea5cf29802f8626c1272dd710d06365cb29f2d9d7ab"
+      },
+      "actually_viewed_by_this_worker": true,
+      "viewing_scope": "Personally viewed in the opening source audit and again for the preceding bounded sēcan correction."
+    },
+    {
+      "evidence_id": "OPEN-GLOSS-C283",
+      "source_id": "cook_fb_1895_2",
+      "original_identifier": "Vocabulary: dīc",
+      "printed_page": 283,
+      "pdf_page_one_based": 299,
+      "source_transcription_scope": "Selected forms and glosses only; punctuation/case descriptive where not material.",
+      "source_forms_and_glosses": "dīc (43), dike.",
+      "image": {
+        "path": "sources/audits/unit12-source/cook_fb_1895_2-p283.png",
+        "sha256": "6cee73cced1fa365d9e697cd10d1ef3d59eb4d5178dd41a1f6fc0f6d24e5fced"
+      },
+      "actually_viewed_by_this_worker": true,
+      "viewing_scope": "Personally viewed in the opening pronunciation source audit; reused here."
+    },
+    {
+      "evidence_id": "OPEN-GLOSS-F135B",
+      "source_id": "fulk_2020",
+      "original_identifier": "§135b",
+      "printed_page": 103,
+      "pdf_page_one_based": 115,
+      "source_transcription_scope": "Selected forms and glosses only; punctuation/case descriptive where not material.",
+      "source_forms_and_glosses": "ċealf calf; dīċ ditch, dike; expressly labelled nom. pl. dīcas.",
+      "image": {
+        "path": "sources/audits/pronunciation/fulk/palatalization-01.png",
+        "sha256": "821890c11444e3deee851de67ffe5a4a8579e656061bd9b3b710a8f570cced16"
+      },
+      "actually_viewed_by_this_worker": true,
+      "viewing_scope": "Personally viewed in the opening audit and again for the preceding bounded sēcan correction."
+    },
+    {
+      "evidence_id": "OPEN-GLOSS-C6",
+      "source_id": "cook_fb_1895_2",
+      "original_identifier": "§4",
+      "printed_page": 6,
+      "pdf_page_one_based": 22,
+      "source_transcription_scope": "Selected forms and glosses only; punctuation/case descriptive where not material.",
+      "source_forms_and_glosses": "węnde, went, contrasted with wēnde, weened.",
+      "image": {
+        "path": "sources/audits/pronunciation/cook/cook-p006-pdf022.png",
+        "sha256": "23f6957c9c425a055032ee132413b3256906829a7ca116771c7de0fef3df4d51"
+      },
+      "actually_viewed_by_this_worker": true,
+      "viewing_scope": "Personally viewed in the opening pronunciation source audit; reused here."
+    },
+    {
+      "evidence_id": "OPEN-GLOSS-C309",
+      "source_id": "cook_fb_1895_2",
+      "original_identifier": "Vocabulary: adjective riht (58)",
+      "printed_page": 309,
+      "pdf_page_one_based": 325,
+      "source_transcription_scope": "Selected forms and glosses only; punctuation/case descriptive where not material.",
+      "source_forms_and_glosses": "riht (58), right; direct. The neighbouring noun riht is a separate entry.",
+      "image": {
+        "path": "build/opening/phonology/cook-p309-pdf325.png",
+        "sha256": "236beb929af919be7e521f4d617c1faba6e2ec3b5080c86fdc7ade7e0e16567b"
+      },
+      "actually_viewed_by_this_worker": true,
+      "viewing_scope": "Personally viewed in the opening pronunciation source audit; reused here."
+    }
+  ],
+  "proposal": {
+    "path": "docs/revisions/opening/proposals/glossary-additions.json",
+    "sha256": "c27390ef6db548df62cbadbdc937c33287cd101ccc44755730242645659a8320"
+  },
+  "access_bridges": [
+    {
+      "path": "appendices/sound-history/glossary-access.json",
+      "sha256": "e6ac63503e3d485c0006f59c3532767bdbbb06e78b3cc5006fa775984aa10f05"
+    }
+  ],
+  "scope": "Refresh both lookups for the revised Unit 14 questions, reading help and key. Record corrected print spellings, including the two verb hints. Keep prior reviews and teaching milestones.",
+  "dictionary_changes": {
+    "new_oe_entries": [
+      "OE-cealf",
+      "OE-dic",
+      "OE-scield",
+      "OE-scufan"
+    ],
+    "new_en_entries": [
+      "EN-7233abd7ea22",
+      "EN-5ac8dad60a3b",
+      "EN-f0fec9b2c0b4",
+      "EN-2081cc0de301",
+      "EN-bd7e83102fa3"
+    ],
+    "existing_oe_sense_appendices": [
+      "OE-wendan",
+      "OE-riht"
+    ],
+    "existing_en_route_appendices": [
+      "EN-072a626ed2d6",
+      "EN-d15690f08a57"
+    ]
+  },
+  "surface_disposition_integration": {
+    "proposal": {
+      "path": "docs/revisions/opening/proposals/current-glossary-dispositions.json",
+      "sha256": "1af28400f4cca5ad6ed2846f643232a740fdb0a65aa0b2c7efe538baa7d98484"
+    },
+    "approved_surface_types": 57,
+    "entry_ids": [
+      "OE-deor",
+      "OE-gaers"
+    ],
+    "scope": "Surface routes only; no task-review or authorization waiver."
+  },
+  "previous_revision": {
+    "path": "docs/revisions/word-order-2026-12/glossary-supplement.json",
+    "sha256": "b1058b3286acc8bcb769f11483b60efdd07ac0f489d09ae84be6bf1d4c28c241"
+  },
+  "practice_surface_review": {
+    "added": [
+      "lif",
+      "rests",
+      "solution",
+      "suited",
+      "yesterday"
+    ],
+    "scope": "All eight new occurrences read in context. Four English words and one bound stem. No change to the dictionary."
+  },
+  "strong_verbs_lexical_review": [
+    {
+      "path": "docs/revisions/strong-verbs-2026-12/lexical-review.md",
+      "sha256": "9f65549979292142e7c5a54918cc13542243ce16eba64993ea61a598b3c67aa2"
+    },
+    {
+      "path": "docs/revisions/strong-verbs-2026-12/glossary-edition.json",
+      "sha256": "867726ddc62c0a2f0f51368552fdfd7998b9d81a67355b94cf98e021e7c46063"
+    }
+  ],
+  "strong_verbs_surface_review": {
+    "added": [
+      "successively",
+      "tribute",
+      "yielding"
+    ],
+    "scope": "All seven occurrences checked. These three tokens are English."
+  },
+  "strong_verbs_dictionary_changes": {
+    "revised_sense": "gieldan-1",
+    "entries": {
+      "pay": "EN-9350872d712a",
+      "render": "EN-887270d0cbc5",
+      "yield": "EN-8bbcba42d48d"
+    },
+    "new_routes": [
+      "pay",
+      "render"
+    ],
+    "retained_fruit_example": "EX-I-06-09"
+  },
+  "strong_verbs_ii_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/strong-verbs-ii-2026-12/source-review.md",
+      "sha256": "152f5316bf12122a041fce2d606851ca01d4fb50a75c063cd5b896075fadd96a"
+    },
+    "additional_surface_routes": {
+      "fēol": [
+        "OE-feallan"
+      ],
+      "flīehþ": [
+        "OE-fleogan"
+      ]
+    },
+    "note": "Fulk §102(e) p. 72 / PDF 84 and Wright §476 p. 248 / PDF 268 respectively. Both forms occur only as cited alternatives. The printed entries and teaching milestones remain unchanged. The supported feminine lyfte shares the existing route to lyft."
+  },
+  "strong_verbs_ii_surface_review": {
+    "english_only": [
+      "flowed",
+      "hewed",
+      "intervenes",
+      "likeliest",
+      "seized",
+      "travels",
+      "unasked"
+    ],
+    "reviewed": "All seven occurrences are English directions or explanations. The four English verb cues retain their lexical routes through the exercise inventory."
+  },
+  "irregular_verbs_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/irregular-verbs-2026-12/source-review.md",
+      "sha256": "0fae3f59c25a376b33ae1fe4f28c0a369f1ca82aa36dfff6093557018909c720"
+    },
+    "note": "Fulk, p. 69 / PDF 81, prints both forms in the parallel fisherman reading. Only the note cites them. The excerpt and practice use Cook’s -anne. Retain the nominal spelling þing in the citation of Bosworth–Toller and compare the plurals of sc(e)olde in §2.",
+    "additional_surface_routes": {
+      "bēodenne": [
+        "OE-beodan"
+      ],
+      "sellenne": [
+        "OE-sellan"
+      ]
+    }
+  },
+  "irregular_verbs_surface_review": {
+    "english_only": [
+      "affect",
+      "arrives",
+      "drop",
+      "file",
+      "forbid",
+      "forecasts",
+      "obeys",
+      "shortens",
+      "unable"
+    ],
+    "fragments": [
+      "habb",
+      "haf",
+      "luf",
+      "wil"
+    ],
+    "reviewed": "All thirteen dispositions concern the directions, English explanations, or explicitly abbreviated forms. Neither of Fulk’s infinitives is excluded."
+  },
+  "subjunctive_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/subjunctive-2026-12/source-review.md",
+      "sha256": "a4ea46d65554e8ee0332f045cc778926d91854dde214b2b87f1406bf106e8a25"
+    },
+    "note": "Consult Cook for the printed spellings and Fulk for the cited alternatives. All forms in production were already introduced by Unit 7."
+  },
+  "subjunctive_surface_review": {
+    "english_only": [
+      "spite",
+      "undertakes",
+      "utterances"
+    ],
+    "reviewed": "Three English words in directions or explanations. All Old English spellings retain existing dictionary routes."
+  },
+  "relatives_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/relatives-2026-12/source-review.md",
+      "sha256": "119654ac2e1386356a7968b2ceea2d7bc861f1ff22bb6665f0fc856db484957c"
+    },
+    "note": "Consult Cook for the printed spellings and Fulk for the cited alternatives. All forms in production were already introduced by Unit 8."
+  },
+  "relatives_surface_review": {
+    "english_only": [
+      "abroad",
+      "admitting",
+      "agatha",
+      "checking",
+      "deals",
+      "indication",
+      "interest",
+      "leaders",
+      "long-stemmed",
+      "rarely",
+      "rejoined",
+      "reserve",
+      "settles",
+      "slowly",
+      "wreck"
+    ],
+    "reviewed": "Fourteen English expressions and a name in a title. Remove gelǣdst from the live concordance because the question after the excerpt is outside the selection, and hwilcere because the expanded variant was not verified on the cited page. Keep both dictionary records and the earlier inventory."
+  },
+  "objects_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/objects-2026-12/source-review.md",
+      "sha256": "b0c5205cd39562356f77576664e2a7e3825def2f9417d87ce82ca1bbd9069cb9"
+    },
+    "note": "Consult Cook for the printed spellings and Fulk for the cited alternatives. All forms in production were already introduced by Unit 9."
+  },
+  "objects_surface_review": {
+    "english_only": [
+      "admissible",
+      "consultation",
+      "designated",
+      "purchases",
+      "reporter",
+      "unprepared"
+    ],
+    "stem": "cīep-",
+    "variant": "geflītu",
+    "changes": {
+      "path": "docs/revisions/objects-2026-12/ch09-locations.json",
+      "sha256": "b6b3f28f3a76b20e900b6db6fbf4fb7a7e8e93b61bd329ff0e7fc24208f7d6b4"
+    }
+  },
+  "case_government_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/case-government-2026-12/source-review.md",
+      "sha256": "414ec027b30829dde0c2c547b94cbeefe80fccc6e675af7fd9bfa0fc35d98e0e"
+    },
+    "note": "Consult Cook for the printed spellings and Fulk for the cited alternatives. All forms in production were already introduced by Unit 10."
+  },
+  "case_government_surface_review": {
+    "english_only": [
+      "blowing",
+      "feels",
+      "opinion",
+      "server",
+      "shepherds",
+      "suffices",
+      "untouched"
+    ],
+    "added_routes": {
+      "munucum": [
+        "OE-munuc",
+        "Dative plural of munuc, Unit 9 masculine pattern. Cook pp. 28 and 306 (PDF 44 and 322)."
+      ],
+      "untrume": [
+        "OE-untrum",
+        "Strong masculine accusative plural predicate in A11. See the model hungrig, Cook §§55, 173 (pp. 38 and 97, PDF 54 and 113)."
+      ],
+      "scrȳtt": [
+        "OE-scrydan",
+        "Attested third singular variant beside scrȳt, Bosworth–Toller 843a. See the source review."
+      ]
+    },
+    "editorial_quotation": {
+      "surface": "ǣtes",
+      "classification": "source_quotation_outside_taught_vocabulary",
+      "headword": "ǣt",
+      "part_of_speech": "n.",
+      "gender": "n",
+      "analysis": "genitive singular",
+      "meaning": "food",
+      "note": "Valid alternative for mętes in III.15.4. Cook, First Book p. 136 (PDF 152), printed line 5. See ǣt (47) on p. 274 (PDF 290). This noun is distinct from ǣt “ate” and the preposition æt. No independent recall required.",
+      "corpus_contexts": [
+        {
+          "surface": "ǣtes",
+          "path": "chapters/ch10/answer-key.md",
+          "line": 766,
+          "column": 154,
+          "item": "KEY-EX-III-15-04",
+          "section": "Cook, Group III, Exercise 15",
+          "context": "**Forwiernst** agrees with **ðū**. Keep the person **mē** dative and the food **mętes** genitive. Accusative **męte** would suit giving. Cook also has **ǣtes** “of food” in this construction. Either genitive is acceptable. [4]"
+        },
+        {
+          "surface": "ǣtes",
+          "path": "chapters/ch10/answer-key.md",
+          "line": 1070,
+          "column": 269,
+          "section": "Source and form notes",
+          "context": "[4] Cook, §§174–178, pp. 97–99 (PDF 113–115), records instrumental usage after **mid**, especially in Anglian. For **standað** with the accusative of **hand** see the continuation on p. 134 (PDF 150), line 8. For **swā lange swā** see p. 135 (PDF 151), note 17. For **ǣtes** and **drincan** see p. 136 (PDF 152), printed line 5 and the next line."
+        }
+      ]
+    },
+    "prior_locations": [
+      {
+        "path": "chapters/ch10/student.md",
+        "line": 1897,
+        "surface": "Ælfric",
+        "context": "The reading is FB Reader III, “The Day of Judgment”, printed p. 134 / PDF p. 150. Cook's attribution is: “From Ælfric’s Homilies, vol. 2, pp. 106–108; being a paraphrase of Matt. 25:31–46.” The assigned 59-word extract is its first three complete sentences. Editorial line counting gives lines 1–7, anchored by the printed marginal 5; only 5 is a printed line number in this extract. The final assigned words occur partway through editorial line 7; the following royal speech is unassigned. Notes 1–14 are reproduced above without turning their questions into assignments. Note cues and printed line wrapping are kept in the separate apparatus; no word of the passage is modernized. Following material on pp. 134–136 corroborates selected expressions and local helps, without becoming additional assigned reading.",
+        "flags": [
+          "oe_letters"
+        ]
+      },
+      {
+        "surface": "unnað",
+        "classification": "reconstructed_or_rejected_or_correction",
+        "note": "Rejected manufactured indicative plural; selected present plural is unnon.",
+        "corpus_contexts": [
+          {
+            "path": "chapters/ch10/answer-key.md",
+            "line": 80,
+            "surface": "unnað",
+            "item": "NEW-U10-F04",
+            "context": "The dash marks a present indicative second-singular cell not established by the checked sources. It is not a lexical form and does not prove that no historical variant could ever exist. Do not fill it by analogy or manufacture plural **unnað**. Cook §129 labels **unne** imperative; Fulk §123 describes subjunctive substitution where a formal imperative is absent. The course uses the supported subjunctive analysis while preserving Cook's terminology. Past subjunctive second-singular **ūðe**, unlike indicative **ūðest**, has no **-st**. [3]",
+            "flags": [
+              "emphasized",
+              "oe_letters"
+            ]
+          }
+        ]
+      }
+    ],
+    "scope": "Lookup only. Printed headwords, productive vocabulary and diagnostics remain unchanged."
+  },
+  "clauses_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/clauses-2026-12/source-review.md",
+      "sha256": "a341fa26c6683d6b27fe12de897538b38c13d5b2f89dd47a690a6a158118bbb2"
+    },
+    "note": "Consult Cook for the printed spellings and Fulk for the cited alternatives. All forms in production were already introduced by Unit 11."
+  },
+  "clauses_dictionary_changes": {
+    "previous_policy": {
+      "path": "glossaries/dictionary-presentation.json",
+      "sha256": "b68f1ad9654ac1aab9c3a578cc2f763134381626eee3fce966b4b61967f2a208"
+    },
+    "current_edition": {
+      "path": "docs/revisions/clauses-2026-12/glossary-edition.json",
+      "sha256": "770242fcba401b306b4793a65285c3e7ca42eeefbd0fec5f34e48747192b1876"
+    },
+    "changes": {
+      "path": "docs/revisions/clauses-2026-12/source-amendments.json",
+      "sha256": "34f12bf3fc8d0d3d6fa612e1f0dfb06c075d7701257f3a0427c18e4ab27077ed"
+    },
+    "scope": "The Unit 11 corrections replace the two corresponding presentation records. Both participle witnesses now agree. One spurious personal-genitive sense is retired. Preserve all lemma, entry and cross-reference identifiers."
+  },
+  "clauses_surface_review": {
+    "nonlexical": {
+      "connectives": "English terminology in A3.",
+      "disagree": "English discussion of adjective agreement in IV.16.10.",
+      "figures": "English directions for reading verb tables.",
+      "secundi": "Latin gloss for gesyndge in Cook, First Book 143/159 note 6.",
+      "succeed": "English question after the purpose example.",
+      "travelers": "English description of the people in the sea passage.",
+      "undecided": "English explanation of the open condition.",
+      "watching": "English gloss of the purpose in S3.",
+      "end-of-line": "English comment on the removal of printed line breaks."
+    },
+    "retired_spellings": [
+      "biegde",
+      "ācenned",
+      "āwęg",
+      "ōrmōdnesse"
+    ],
+    "new_spellings": [
+      "ormōdnesse",
+      "āweg"
+    ],
+    "source_recheck": {
+      "path": "docs/revisions/clauses-2026-12/source-amendments.json",
+      "sha256": "34f12bf3fc8d0d3d6fa612e1f0dfb06c075d7701257f3a0427c18e4ab27077ed"
+    },
+    "note": "Keep onwęg as lookup for the Unit 12 backward reference until oec-46rp. No productive variant implied."
+  },
+  "reports_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/reports-2026-12/source-review.md",
+      "sha256": "1053a4829cf4d987e9b149976754b655709d11e9f6fd7953bc48e2e61e8bc42f"
+    },
+    "note": "Consult Cook for the printed spellings and Fulk for the cited alternatives. All forms in production were already introduced by Unit 12."
+  },
+  "reports_dictionary_changes": {
+    "previous_policy": {
+      "path": "glossaries/dictionary-presentation.json",
+      "sha256": "0758765f902aea44395a38f03b71c9a987481f2ea21f7ede51871336b6cc8242"
+    },
+    "current_edition": {
+      "path": "docs/revisions/reports-2026-12/glossary-edition.json",
+      "sha256": "2f31d18e077d58b0cd9c11cc1f770d925b34ae25af84983c9a3eb32a9bc69458"
+    },
+    "changes": {
+      "path": "docs/revisions/reports-2026-12/source-amendments.json",
+      "sha256": "9ed90e1203f69ffa61a6121b8a77982688ffdf3cd553179d2e866df957e10fd3"
+    },
+    "scope": "Use Cook’s Romanisc and Romane in both directions. Retire the spurious backward reference under onweg. Preserve all lemma, entry and cross-reference identifiers."
+  },
+  "reports_surface_review": {
+    "nonlexical": {
+      "advance": "English explanation of the narrative preterite.",
+      "anticipate": "English question about the first ðæt in S3.",
+      "attacked": "English retelling of the renewed attack in S5.",
+      "invaders": "English identification of the combatants in S4.",
+      "personified": "English description of the sea in VI.20.2.",
+      "readily": "English explanation of wearð in A5.",
+      "triumph": "English translation of sige in S1.",
+      "undergoes": "English explanation of the man’s role in A5.",
+      "underwent": "English explanation of the passive in S5.",
+      "unmentioned": "English description of the missing agent in §3.",
+      "whereabouts": "English explanation of the limits of a report in §4."
+    },
+    "retired_spellings": [
+      "onwęg",
+      "rōmane",
+      "rōmanisca"
+    ],
+    "new_spellings": [
+      "romane",
+      "romanisc",
+      "romanisca"
+    ],
+    "source_recheck": {
+      "path": "docs/revisions/reports-2026-12/source-amendments.json",
+      "sha256": "9ed90e1203f69ffa61a6121b8a77982688ffdf3cd553179d2e866df957e10fd3"
+    },
+    "note": "Cook has onweg in both units. Restore plain o in Romane, Romanisc and Romanisca."
+  },
+  "word_order_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/word-order-2026-12/source-review.md",
+      "sha256": "d7fce1b91fa13e499f29a6bfdc8e80a3a33821389c061ef43ee15c3dbe78d54a"
+    },
+    "note": "Consult Cook for the printed spellings and Fulk for the cited alternatives. All forms in production were already introduced by Unit 13."
+  },
+  "word_order_dictionary_changes": {
+    "previous_policy": {
+      "path": "glossaries/dictionary-presentation.json",
+      "sha256": "0758765f902aea44395a38f03b71c9a987481f2ea21f7ede51871336b6cc8242"
+    },
+    "current_edition": {
+      "path": "docs/revisions/word-order-2026-12/glossary-edition.json",
+      "sha256": "0dfb41e276b6e3679efa11fe319ebd49c651865f8256c50e0c786100a33c13dc"
+    },
+    "changes": {
+      "path": "docs/revisions/word-order-2026-12/source-amendments.json",
+      "sha256": "9e604bbe8574cc2fa19b26536de45147a99f246ed3fe0f33b4c6fafa6141f5cb"
+    },
+    "scope": "Follow the corrected text of ōð, ōð-ðæt, unāsęcgendre and wyrtruma. Distinguish the finite active underðīedde from a participle. Preserve all lemma, entry and cross-reference identifiers."
+  },
+  "word_order_surface_review": {
+    "nonlexical": {
+      "hardwick": "Surname in the Matthew III.10 reference.",
+      "kemble": "Surname in the Matthew III.10 reference.",
+      "marveling": "English translation of the account of Owini.",
+      "misanalyze": "English explanation of a predicate in the key.",
+      "mothers": "English in the direction to use plural mōdrum.",
+      "ruma": "The second part of the divided hint wyrt-ruma at the line break in VII.23.8. Look up wyrtruma.",
+      "student": "English word in the title of Sweet’s dictionary.",
+      "studies": "English gloss for begān.",
+      "unanalyzed": "English discussion of clause boundaries.",
+      "wyrtrum": "Stem with the ending removed in the noun table. See wyrtruma.",
+      "swēt-u": "Editorial division into stem and ending in F04. Look up swētu.",
+      "swētest-a": "Editorial division into stem and ending in F04. Look up swētesta.",
+      "swētr-a": "Editorial division into stem and ending in F04. Look up swētra."
+    },
+    "retired_spellings": [
+      "unasęcgendre",
+      "underðēodde",
+      "wyrttruma",
+      "wyrttrumena"
+    ],
+    "new_spellings": [
+      "underðīedan",
+      "underðīedde",
+      "unāsęcgendre",
+      "wyrtruma",
+      "wyrtruman",
+      "wyrtrumena"
+    ],
+    "source_recheck": {
+      "path": "docs/revisions/word-order-2026-12/source-amendments.json",
+      "sha256": "9e604bbe8574cc2fa19b26536de45147a99f246ed3fe0f33b4c6fafa6141f5cb"
+    },
+    "note": "The two prepositions share ōð. Retain the short spelling for the unmodified later keys and wyrttruman for the accepted alternative in 23.8. Retire the rejected mynsteru example from active contexts."
+  },
+  "word_families_lexical_review": {
+    "evidence": {
+      "path": "docs/revisions/word-families-2026-12/source-review.md",
+      "sha256": "a7da56693c5a7cfb98ab2e745aadf81f9518449549be570d757b7560b6f4d936"
+    },
+    "note": "Cook 157.5 and 293 agree on the spelling of the adverb. All forms in production were already introduced by Unit 14."
+  },
+  "word_families_dictionary_changes": {
+    "previous_policy": {
+      "path": "glossaries/dictionary-presentation.json",
+      "sha256": "a87de35ca989e762f35eef96f0686f5f7d2370cfe3c3a9246ecff75a608c73d9"
+    },
+    "current_edition": {
+      "path": "docs/revisions/word-families-2026-12/glossary-edition.json",
+      "sha256": "a0d51d763ed45aec7ca1f1cec85a354d84cc55137ad7b84fb61ea98210bcdb88"
+    },
+    "changes": {
+      "path": "docs/revisions/word-families-2026-12/source-amendments.json",
+      "sha256": "7790e87e19d6a8225d051a9be2a497ce97263c6097edd4842f3ae62a290c01fd"
+    },
+    "scope": "Use geneahhe in both directions, following Cook 157.5 and 293. Preserve all lemma, entry and cross-reference identifiers."
+  },
+  "word_families_surface_review": {
+    "nonlexical": {
+      "analyzes": "English wording in the exercise, translation or explanation.",
+      "cites": "English wording in the exercise, translation or explanation.",
+      "hardly": "English wording in the exercise, translation or explanation.",
+      "hoards": "English wording in the exercise, translation or explanation.",
+      "honor": "English wording in the exercise, translation or explanation.",
+      "honors": "English wording in the exercise, translation or explanation.",
+      "licks": "English wording in the exercise, translation or explanation.",
+      "splendor": "English wording in the exercise, translation or explanation.",
+      "step": "English wording in the exercise, translation or explanation.",
+      "try": "English wording in the exercise, translation or explanation.",
+      "fortunæ": "Latin word in Cook’s note 158.1, expanded to Fortunae in the apparatus.",
+      "gefēr-scipe": "The key separates the stem, suffix or ending for analysis. See gefērscipe.",
+      "heofonlic-e": "The key separates the stem, suffix or ending for analysis. See heofonlice.",
+      "leorn-ung-e": "The key separates the stem, suffix or ending for analysis. See leornunge.",
+      "rihtwīsness-e": "The key separates the stem, suffix or ending for analysis. See rihtwīsnesse.",
+      "īdel-ness-e": "The key separates the stem, suffix or ending for analysis. See īdelnesse."
+    },
+    "retired_spellings": [
+      "genēahhe",
+      "gewendan",
+      "āhebban"
+    ],
+    "new_spellings": [],
+    "source_recheck": {
+      "path": "docs/revisions/word-families-2026-12/source-amendments.json",
+      "sha256": "7790e87e19d6a8225d051a9be2a497ce97263c6097edd4842f3ae62a290c01fd"
+    },
+    "note": "Keep the printed verb hints distinct from other words in the course. The adverb geneahhe has one spelling in the reading and the vocabulary."
+  }
+}
