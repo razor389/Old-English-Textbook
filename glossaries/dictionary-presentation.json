@@ -27080,17 +27080,26 @@
           "headword": "hē",
           "label": "gen. pl.",
           "category": "pronoun_and_demonstrative",
-          "reason": "Opaque pronoun/demonstrative stem or case form, including secondary citation forms printed under another initial.",
+          "reason": "Unit 2 gives the genitive plural hiera. The same spelling in Alfred’s prayer has a locally supplied gloss.",
           "form_ids": [
-            "he-gen-pl"
+            "he-gen-pl",
+            "he-u15-source-hiera-gen-pl"
           ],
           "evidence_refs": [
             "U02-PRON",
-            "U02-POSS"
+            "U02-POSS",
+            "U15-FB-P163",
+            "U15-FB-P299"
           ],
           "accepted_surface_evidence": {
             "path": "chapters/ch02/student.md",
             "line": 34
+          },
+          "additional_surface_evidence": {
+            "path": "chapters/ch15/student.md",
+            "line": 4768,
+            "token_id": "FB-XI-ALFRED-PRAYER-T039",
+            "form_id": "he-u15-source-hiera-gen-pl"
           }
         }
       ],
@@ -28113,41 +28122,6 @@
       "first_location": {
         "path": "chapters/ch02/student.md",
         "line": 33
-      }
-    },
-    {
-      "entry_id": "XREF-9ca87e15f316",
-      "surface": "hīera",
-      "headword": "hīera",
-      "entry_ids": [
-        "OE-he"
-      ],
-      "targets": [
-        {
-          "entry_id": "OE-he",
-          "lemma_id": "he",
-          "headword": "hē",
-          "label": "gen. pl., read hiera",
-          "category": "pronoun_and_demonstrative",
-          "reason": "Keep access from the Unit 15 transcription. Cook FB 163.5 and 299a both have hiera. See oec-n865.",
-          "form_ids": [
-            "he-u15-source-hiera-gen-pl"
-          ],
-          "evidence_refs": [
-            "U15-FB-P163",
-            "U15-FB-P299"
-          ],
-          "accepted_surface_evidence": {
-            "path": "chapters/ch15/student.md",
-            "line": 4506
-          }
-        }
-      ],
-      "preserve_lexical_entry_ids": [],
-      "disposition": "standalone",
-      "first_location": {
-        "path": "chapters/ch15/student.md",
-        "line": 4506
       }
     },
     {
@@ -36925,6 +36899,21 @@
       "path": "docs/revisions/dictionaries-2026-12/ch13-contract.json",
       "sha256": "17becb68c70702903d91c891f539bf3c84420ba53caddd82c1f343ddc89f0388"
     },
-    "scope": "Complete the distinctive presents of dōn, gān, willan and nabban. Retain every previously printed diagnostic. Correct the hīera pointer. The lookup spelling remains in Unit 15 pending oec-n865."
+    "scope": "The earlier edition supplied the distinctive presents of dōn, gān, willan and nabban and directed readers of the Unit 15 transcription to hiera. See the subsequent prayer revision."
+  },
+  "prayer_revision": {
+    "revision": "prayer-2026-12",
+    "prior": {
+      "path": "glossaries/dictionary-presentation.json",
+      "sha256": "a45756220ed0d7dab29a589e1f2dff51098d28377325434c89a5ec371bddfe14",
+      "checkpoint": "616d5bc"
+    },
+    "source": {
+      "path": "docs/revisions/prayer-2026-12/source-amendments.json",
+      "sha256": "9eeca5f05e7f966303ad951fc6e37169839420674f5f5ad6e1273d52c8154aad"
+    },
+    "current_pointer": "XREF-a3e94eb22b36",
+    "retired_pointer": "XREF-9ca87e15f316",
+    "scope": "Join the two references under the single attested genitive hiera. Keep the lesson and reading status of each form ID."
   }
 }

@@ -1,0 +1,158 @@
+{
+  "chapter": "ch15",
+  "revision": "prayer-2026-12",
+  "issues": [
+    "oec-n865"
+  ],
+  "prior_checkpoint": "616d5bc",
+  "contract": {
+    "path": "docs/revisions/prayer-2026-12/ch15-contract.json",
+    "sha256": "7cf4523f71822ff83164dc222d7ad97ca4e458b051f9dbde5cb107836b4b2cd4"
+  },
+  "active_coverage": {
+    "path": "chapters/ch15/coverage.json",
+    "sha256": "1328362ce9b8dc6feaa01b8d911513c7aa0690d2cfc67dd7bcce1e41e1879199"
+  },
+  "registers": [
+    {
+      "path": "lexicon/entries.json",
+      "sha256": "e5decb83ce51eb8bfca403c802aa640034c733ab74f0612defaa99c08e3fb117"
+    },
+    {
+      "path": "curriculum/grammar.json",
+      "sha256": "5092228508dd88c1f3ba1c2303cef6b184ba3216b506b0d4e05c2c1350f375fa"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "docs/revisions/prayer-2026-12/ch15-review.md",
+      "sha256": "1d64cf9e7b7b59c5b73fcf8062a1bd27be4228142998695fe5fdeb6ff944ce65"
+    },
+    {
+      "path": "docs/revisions/prayer-2026-12/source-amendments.json",
+      "sha256": "9eeca5f05e7f966303ad951fc6e37169839420674f5f5ad6e1273d52c8154aad"
+    },
+    {
+      "path": "docs/revisions/prayer-2026-12/curriculum-review.md",
+      "sha256": "6019b92e7227be247cc86eb90118d14b5e473724644ba1cb1d1190467b3613bb"
+    },
+    {
+      "path": "docs/revisions/prayer-2026-12/source-review.md",
+      "sha256": "09cf79b25c4d60661d0a61e8f1a423acf6fe4b5d31edd4dc136370856bd1fc1e"
+    },
+    {
+      "path": "docs/revisions/prayer-2026-12/reader-xi.json",
+      "sha256": "72c43dff3ac34f852cdfd7fb43d7860d750acb036498b68b6c949b93a1b55047"
+    },
+    {
+      "path": "docs/revisions/prayer-2026-12/register-review.md",
+      "sha256": "b67261da22a314c3b312d9d0460939a23d44a137fe4af4335ae6a61b82c1073c"
+    },
+    {
+      "path": "docs/revisions/prayer-2026-12/old-english-review.md",
+      "sha256": "26d0b99c30acb0157ad696ff5b2895286c0b5385b87044d8d951adba1b9e9c1c"
+    }
+  ],
+  "unchanged_from_prior": [
+    "105 tasks in order, all 50 Cook prompts and 339 output IDs in order",
+    "69 paradigms with 691 logical cells and eight examples",
+    "All required, supplied and assessed IDs, all other task prompts and the prior IX.30 models",
+    "All source tokens except XI.39 and all 11 prayer note anchors"
+  ],
+  "counts": {
+    "tasks": 105,
+    "cook_items": 50,
+    "original_tasks": 55,
+    "paradigms": 69,
+    "matrices": 69,
+    "logical_cells": 691,
+    "literal_form_cells": 675,
+    "unassigned_table_slots": 16,
+    "component_form_occurrences": 680,
+    "literal_routes": 691,
+    "derived_cells": 0,
+    "new_examples": 8,
+    "source_words": [
+      103,
+      152,
+      160
+    ],
+    "source_notes": 27,
+    "source_note_anchors": 33,
+    "requested_output_positions": 339,
+    "morphology_output_positions": 116,
+    "application_output_positions": 17
+  },
+  "task_change": "NEW-U15-R02",
+  "source_checks": "Cook FB XI 163.5, PDF 179 and personal pronoun entry 299a, PDF 315 agree on hiera. Resolve one misread token and retire the duplicate pointer.",
+  "assessment": {
+    "scope": "Interpret the referents within the existing R02 response. No added form or independent exercise.",
+    "previously_taught": [
+      "he-gen-pl",
+      "he-possessor",
+      "genitive-relationship",
+      "thin-poss-gen-m-pl-strong",
+      "thin-poss-1"
+    ],
+    "supplied": [
+      "he-u15-source-hiera-gen-pl",
+      "he-u15-source-sense",
+      "u15-source-r-grounds-of-appeal",
+      "U15-READ-LEX-HE"
+    ],
+    "new_production": [],
+    "new_recognition": [],
+    "unresolved": [],
+    "assessment_limit": "Test the grounds and relations in context. Provide the reading and all its supports. The guided use of note 2 and the supplied pronoun are not independent recall."
+  },
+  "learner_control": "R02 asks whose merits are meant in the fifth phrase. The key contrasts the two possessors and explains note 2. The gloss remains available in all five tasks.",
+  "earlier_models": {
+    "path": "docs/revisions/coordination-2026-12/reviewed-model-bindings.json",
+    "sha256": "37328790ca6bc7bfe4e4c00f8be71843e9b732bb0c30e79c4ff13645b1f1dff9",
+    "sha256_normalized_lf": "37328790ca6bc7bfe4e4c00f8be71843e9b732bb0c30e79c4ff13645b1f1dff9"
+  },
+  "later_contracts": [
+    {
+      "path": "chapters/ch16/coverage.json",
+      "sha256": "446b8a061bad10abf2703a078818d417b5042c9d7457e58db2fe89726fb5aa98"
+    },
+    {
+      "path": "chapters/ch17/coverage.json",
+      "sha256": "601ec4d2bbd1f81d96dac689c05b8e593fd21d5923a8d36a865298315ab948fb"
+    },
+    {
+      "path": "chapters/ch18/coverage.json",
+      "sha256": "c9f44102e7828e39507212ab2121db5265a4b91a7a176c9dc2486f9a2557929c"
+    }
+  ],
+  "later_evidence_only": [
+    "U15-FB-P163",
+    "U15-FB-P299"
+  ],
+  "tasks_in_key_and_lookup_order": true,
+  "response_order_verified": true,
+  "course_check": {
+    "script": "docs/audits/course-2026-12/check.py",
+    "items": 1392,
+    "cook": 644,
+    "exercises": 48,
+    "reading_spans": 22,
+    "guide": 25
+  },
+  "dictionary": {
+    "source": {
+      "path": "glossaries/entries.json",
+      "sha256": "050f9ae6e54f799426b51d0a898f7171908b9de7768ba8ad33f387dccb7065ea"
+    },
+    "old_english_lemmas": 1306,
+    "oe_senses": 1735,
+    "english_headings": 2055,
+    "english_routes": 3243,
+    "all_prior_senses_and_routes_retained": true,
+    "surface_forms": 5590,
+    "cross_references": 299,
+    "targets": 305,
+    "task_links": 1417
+  },
+  "status": "passed"
+}

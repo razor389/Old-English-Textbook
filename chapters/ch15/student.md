@@ -4503,7 +4503,7 @@ Cook, First Book, printed p. 163 (PDF p. 179). The complete prayer.
 
 <!-- support: U15-READ-LEX-HE -->
 
-**hīera** — their (third-person genitive plural).
+**hiera** — their (third-person genitive plural).
 
 <!-- teaching: NEW-U15-RECORD-INWEARDLICE-U15-SOURCE-INVARIANT -->
 
@@ -4721,7 +4721,7 @@ Dryhten and God are direct address; ælmihtiga is weak singular. Wyrhta and Weal
 
 <!-- support: U15-READ-R-GROUNDS-OF-APPEAL -->
 
-The for phrases name grounds of appeal. In ðǣre hālgan rōde tācne, the genitive phrase “of the holy cross” depends on dative tācne. Sanctæ Marian and Sancti Michaeles are supplied names in genitive function with mixed foreign-name inflection; do not derive a new productive Latin paradigm. Gehīersumnesse is obedience. Hālgena means saints; lufan is the weak noun’s dative; earnungum means merits.
+Here for means “by” or “for the sake of” and takes the dative. In the phrase marked by note 2 a genitive precedes the noun it qualifies. Take Sanctæ Marian and Sancti Michaeles as genitives, “of Saint Mary” and “of Saint Michael.” Gehīersumnesse means “obedience.” The last for governs both lufan and earnungum.
 
 <!-- teaching: NEW-U15-RECORD-U15-SOURCE-R-GUIDANCE -->
 
@@ -4765,7 +4765,7 @@ XI. A PRAYER OF KING ALFRED.
 
 <!-- passage: FB-XI-ALFRED-PRAYER -->
 
-Dryhten,[^R1] ælmihtiga God,[^R1] Wyrhta and Wealdend ealra gesceafta, ic bidde ðē for ðīnre miclan mildheortnesse, and for ðǣre hālgan rōde tācne,[^R2] and for Sanctæ Marian mægðhāde, and for Sancti Michaeles gehīersumnesse, and for ealra ðīnra hālgena[^R3] lufan and hīera earnungum, ðæt ðū mē gewissie[^R4] bęt ðonne ic āworhte tō ðē; and gewissa mē tō ðīnum willan, and tō mīnre sāwle ðearfe,[^R5] bęt ðonne ic self cunne[^R6]; and gestaðela mīn mōd tō ðīnum willan and tō mīnre sāwle ðearfe; and gestranga mē wið ðæs dēofles[^R3] costnungum; and āfierr fram mē ðā fūlan gālnesse and ǣlce unrihtwīsnesse; and gescield mē wið mīnum wiðerwinnum, gesewenlicum and ungesewenlicum; and tǣc mē ðīnne willan[^R7] tō wyrceanne; ðæt ic mæge[^R8] ðē inweardlice lufian tōforan eallum ðingum, mid clǣnum geðance and mid clǣnum līchaman. For-ðon-ðe ðū eart mīn Scieppend,[^R9] and mīn Ālīesend, mīn Fultum, mīn Frōfor, mīn Trēownes, and mīn Tōhopa. Sīe ðē lof and wuldor nū and ā ā ā, tō worulde būtan ǣghwilcum ęnde. Amen.
+Dryhten,[^R1] ælmihtiga God,[^R1] Wyrhta and Wealdend ealra gesceafta, ic bidde ðē for ðīnre miclan mildheortnesse, and for ðǣre hālgan rōde tācne,[^R2] and for Sanctæ Marian mægðhāde, and for Sancti Michaeles gehīersumnesse, and for ealra ðīnra hālgena[^R3] lufan and hiera earnungum, ðæt ðū mē gewissie[^R4] bęt ðonne ic āworhte tō ðē; and gewissa mē tō ðīnum willan, and tō mīnre sāwle ðearfe,[^R5] bęt ðonne ic self cunne[^R6]; and gestaðela mīn mōd tō ðīnum willan and tō mīnre sāwle ðearfe; and gestranga mē wið ðæs dēofles[^R3] costnungum; and āfierr fram mē ðā fūlan gālnesse and ǣlce unrihtwīsnesse; and gescield mē wið mīnum wiðerwinnum, gesewenlicum and ungesewenlicum; and tǣc mē ðīnne willan[^R7] tō wyrceanne; ðæt ic mæge[^R8] ðē inweardlice lufian tōforan eallum ðingum, mid clǣnum geðance and mid clǣnum līchaman. For-ðon-ðe ðū eart mīn Scieppend,[^R9] and mīn Ālīesend, mīn Fultum, mīn Frōfor, mīn Trēownes, and mīn Tōhopa. Sīe ðē lof and wuldor nū and ā ā ā, tō worulde būtan ǣghwilcum ęnde. Amen.
 
 **Original notes — Cook.**
 
@@ -4831,7 +4831,7 @@ Identify the opening requested action after ic bidde and each of the six subsequ
 
 <!-- item: NEW-U15-R02 -->
 
-Explain the grounds of entreaty introduced by the repeated for phrases. In for ðǣre hālgan rōde tācne, distinguish the noun governed by for from its dependent genitive.
+Give the grounds of Alfred’s appeal in the five for phrases. In the last phrase, whose merits does he mean by hiera earnungum? In for ðǣre hālgan rōde tācne use note 2 to distinguish the governed noun from the genitive dependent on it.
 
 <!-- output: NEW-U15-R02-O001 -->
 <!-- output: NEW-U15-R02-O002 -->

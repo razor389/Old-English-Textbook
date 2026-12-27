@@ -9,7 +9,7 @@ The learner volume has twelve Roman-numbered front-matter pages, 938 Arabic-numb
 
 The index has **450 entries under 112 substantive headings**, 75 see headings and 32 see-also groups. Its **501 printed page references** derive from 369 actual explanation/paradigm targets. Contents links, nested PDF bookmarks and continuous page labels are verified. The learner volume contains no answer keys.
 
-The [manifest](../../book/contents.json) and [current inventory](../../book/proposals/dictionaries-components.json) bind 41 components and 123 source identities. The [preservation record](../../book/preservation.json) gives the 23 changes from checkpoint `fba29ff` for Unit 13, its key, both dictionaries, the registers and the glossary export scripts. Each fragment preserves the accepted component body and adds reversible navigation and local setup.
+The [manifest](../../book/contents.json) and [current inventory](../../book/proposals/prayer-components.json) bind 41 components and 123 source identities. The [preservation record](../../book/preservation.json) gives the 21 changes from checkpoint `616d5bc` for Unit 15, two copied source descriptions in Units 16–18, the registers and the glossaries. Each fragment preserves the accepted component body and adds reversible navigation and local setup.
 
 ## Reproduction
 
@@ -33,10 +33,10 @@ The checker compares all **1,411 component pages** in complete text, verifies ev
 
 ## Current acceptance
 
-The [export receipt](dictionaries-2026-12-export-review.json) identifies both PDFs and records [text parity](text-parity.json), [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [checks](checks.json) and [pixel comparison](raster-comparison.json). All 1,411 component pages match their standalone editions. The English glossary ends on printed page 938. The index starts four pages earlier than in the [previous edition](coordination-2026-12-export-review.json).
+The [export receipt](prayer-2026-12-export-review.json) identifies both PDFs and records [text parity](text-parity.json), [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [checks](checks.json) and [pixel comparison](raster-comparison.json). All 1,411 component pages match their standalone editions. The English glossary ends on printed page 938. The index starts on printed page 939, as in the [previous edition](dictionaries-2026-12-export-review.json).
 
-The [page review](../../docs/revisions/dictionaries-2026-12/volume-review.md) covers Unit 13 and both dictionaries. The [navigation review](../../docs/revisions/dictionaries-2026-12/navigation-review.md) checks the new index position and verifies its targets. The [proof review](../../docs/revisions/dictionaries-2026-12/sheets-review.md) covers the changed pages and folios in the [current proof manifest](dictionaries-2026-12-proofs.json).
+The [page review](../../docs/revisions/prayer-2026-12/volume-review.md) covers Unit 15 and the Old English dictionary. The [navigation review](../../docs/revisions/prayer-2026-12/navigation-review.md) verifies the unchanged index positions and targets. The [proof review](../../docs/revisions/prayer-2026-12/sheets-review.md) checks changed contact sheets and compares all folios in the [current proof manifest](prayer-2026-12-proofs.json).
 
-The 35 changed proofs comprise fifteen contact sheets, two folio sheets and eighteen full-size navigation pages. The remaining 163 proofs match the previous edition at the same positions. The old physical pages 968–971 fall outside the revised learner volume.
+The seven revised pages affect 4 contact sheets. The remaining 88 contact sheets, all 62 folio sheets and all 44 full-size pages match the previous edition.
 
 After copying accepted PDFs, run `python -B -X utf8 scripts/check_full_book.py --retained` to verify both retained copies.

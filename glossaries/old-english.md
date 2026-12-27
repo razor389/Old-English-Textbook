@@ -3118,10 +3118,6 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 **hiene** — acc. m. sg., variant: see **hē**.
 
-<!-- entry: XREF-9ca87e15f316 -->
-
-**hīera** — gen. pl., read hiera: see **hē**.
-
 <!-- entry: XREF-a3e94eb22b36 -->
 
 **hiera** — gen. pl.: see **hē**.

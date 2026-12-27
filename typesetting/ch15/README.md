@@ -1,11 +1,11 @@
 # Unit 15 exports
 
-The [lesson](chapter-15.pdf) has 63 pages and the [answer key](answer-key.pdf) has 30. All 105 tasks and 339 responses follow the same order in both. See the [correction to 30.1](../../docs/revisions/coordination-2026-12/README.md), [independent review](../../docs/revisions/coordination-2026-12/ch15-review.md) and [original practice revision](../../docs/revisions/negation-2026-12/README.md).
+The [lesson](chapter-15.pdf) has 63 pages and the [answer key](answer-key.pdf) has 30. All 105 tasks and 339 responses follow the same order in both. See the [prayer revision](../../docs/revisions/prayer-2026-12/README.md), [correction to 30.1](../../docs/revisions/coordination-2026-12/README.md), [independent review](../../docs/revisions/prayer-2026-12/ch15-review.md) and [original practice revision](../../docs/revisions/negation-2026-12/README.md).
 
 Edit the [lesson](../../chapters/ch15/student.md) and [key](../../chapters/ch15/answer-key.md) with the corresponding [lesson TeX](chapter-15.tex) and [key TeX](answer-key.tex). Run LuaLaTeX twice per file in this directory using `-output-directory=build`. Verify and inspect every page before replacing retained exports. From the repository root, verify the accepted edition with the following command.
 
 ```powershell
-python -B -X utf8 scripts/check_course_exports.py --chapter 15 --revision docs/revisions/coordination-2026-12/ch15-edition.json --retained --report build/ch15-retained-check.json
+python -B -X utf8 scripts/check_course_exports.py --chapter 15 --revision docs/revisions/prayer-2026-12/ch15-edition.json --retained --report build/ch15-retained-check.json
 ```
 
 ## Earlier editions

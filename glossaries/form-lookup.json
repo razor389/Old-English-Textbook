@@ -23658,7 +23658,12 @@
         "path": "chapters/ch02/student.md",
         "line": 34
       },
-      "route": "register_or_explicit_resolution"
+      "route": "register_or_explicit_resolution",
+      "note": "Unit 2 §1 and Alfred’s prayer, Cook FB 163.5. The reading gloss is supplied.",
+      "form_ids": [
+        "he-gen-pl",
+        "he-u15-source-hiera-gen-pl"
+      ]
     },
     {
       "surface": "hiere",
@@ -27522,18 +27527,6 @@
         "line": 414
       },
       "route": "register_or_explicit_resolution"
-    },
-    {
-      "surface": "hīera",
-      "entry_ids": [
-        "OE-he"
-      ],
-      "first_location": {
-        "path": "chapters/ch15/student.md",
-        "line": 4506
-      },
-      "route": "register_or_explicit_resolution",
-      "note": "Follow this Unit 15 spelling to hiera. Cook FB 163.5 and 299a use hiera."
     },
     {
       "surface": "hīeran",
@@ -62447,7 +62440,7 @@
       }
     }
   },
-  "source_inventory": "docs/revisions/opening/dictionaries-2026-12/glossary-current-inventory.json",
+  "source_inventory": "docs/revisions/opening/prayer-2026-12/glossary-current-inventory.json",
   "practice_revision": {
     "prior": {
       "path": "glossaries/form-lookup.json",
@@ -63631,5 +63624,22 @@
       "sha256": "e4826b510e0ac7b5c582948a2508f06c9fe060d2983afa657c63c6b5405fd9f0"
     },
     "scope": "Replace eastęngla by ēastęngla at VII.22.2 and refresh 0 other locations. Clarify oð, the separate conjunction and hiera."
+  },
+  "prayer_revision": {
+    "prior": {
+      "path": "glossaries/form-lookup.json",
+      "sha256": "37f07b8e86e9716c9abdd260ac28fed0d6c55fdcedb8518d7bba3ac40cb35206",
+      "checkpoint": "616d5bc"
+    },
+    "revision_id": "prayer-2026-12",
+    "current": {
+      "path": "docs/revisions/opening/prayer-2026-12/glossary-current-inventory.json",
+      "projection_sha256": "b75d82ee9054e73fa77997e7416db592323b35aa2e88e060d3c47ff2042de7eb"
+    },
+    "bridge": {
+      "path": "docs/revisions/prayer-2026-12/glossary-supplement.json",
+      "sha256": "888ba72e600f384c3965064040029674e7d42da05b8d2380f6874ba9a5e350ee"
+    },
+    "scope": "Remove the unverified spelling at XI 163.5. Use hiera from Unit 2 and refresh 0 other locations."
   }
 }

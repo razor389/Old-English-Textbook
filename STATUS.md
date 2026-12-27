@@ -1,12 +1,18 @@
 # Status
 
+## Alfred’s prayer in Unit 15 · 27 December 2026
+
+The [prayer revision](docs/revisions/prayer-2026-12/README.md) restores *hiera* at [Cook XI 163.5](typesetting/full-book/book.pdf#page=561). [R02](typesetting/full-book/book.pdf#page=562) now asks whose merits Alfred invokes. The [key](typesetting/full-book/answer-key.pdf#page=376) identifies the two possessors in *ealra ðīnra hālgena lufan and hiera earnungum*. Unit 2 already teaches the form. The prayer still supplies its gloss.
+
+The [lookup check](docs/revisions/prayer-2026-12/glossary-check.json) covers 5,590 spellings and 1,417 tasks. The [export review](typesetting/full-book/prayer-2026-12-export-review.json) records seven changed pages across the 967-page learner volume and 488-page key. The [handoff](docs/HANDOFF.md) lists three remaining follow-ups.
+
 ## Dictionaries and Unit 13 · 27 December 2026
 
 The [dictionary revision](docs/revisions/dictionaries-2026-12/README.md) restores *Ēastęngla* in the [help for 22.2](typesetting/full-book/book.pdf#page=450). The [key](typesetting/full-book/answer-key.pdf#page=305) works through the two genitives. The English prompt and all 90 assignments remain unchanged.
 
-The [Old English dictionary](typesetting/glossaries/old-english.pdf) has 58 pages and the [English dictionary](typesetting/glossaries/english.pdf) has 96. The new entries distinguish possessors, the two uses of *uncer* and the preterites of *gān* and *dōn*. The [lookup check](docs/revisions/dictionaries-2026-12/glossary-check.json) covers all 1,417 tasks and 5,591 spellings. The [export review](typesetting/full-book/dictionaries-2026-12-export-review.json) verifies the 967-page learner volume and 488-page key.
+The [Old English dictionary](typesetting/glossaries/old-english.pdf) has 58 pages and the [English dictionary](typesetting/glossaries/english.pdf) has 96. The new entries distinguish possessors, the two uses of *uncer* and the preterites of *gān* and *dōn*. At that checkpoint the [lookup check](docs/revisions/dictionaries-2026-12/glossary-check.json) covered all 1,417 tasks and 5,591 spellings. The [export review](typesetting/full-book/dictionaries-2026-12-export-review.json) verified the 967-page learner volume and 488-page key.
 
-The [handoff](docs/HANDOFF.md) lists four follow-ups. Cook prints *hiera* in Alfred’s prayer. The dictionary points to that spelling. The Unit 15 reading still has *hīera*.
+The dictionary review found a discrepancy in the transcription of Alfred’s prayer. The subsequent Unit 15 revision resolves it.
 
 ## Unit 15 · Cook IX.30.1–2 · 27 December 2026
 

@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "documents": [
+    {
+      "id": "old-english",
+      "pages": 58,
+      "blocks": 1640,
+      "master_sha256": "711560122ef61afe1cd65b596d5d10f51b15748ad082c9f2f6457d18f956c233",
+      "tex_sha256": "dcf4a6bb8ecd8059e13b0c89c11c8c8c529d7595211e4e8442ee8df25dcaf189",
+      "pdf_sha256": "0fea1c2668c5c22fa266ac5370aeb3562bb1fc5cd6853c3eef7e8b79bbaeedc1"
+    },
+    {
+      "id": "english",
+      "pages": 96,
+      "blocks": 2086,
+      "master_sha256": "75f121078f8d5c14653406dec98571534bc3626bc4b4a77cac25457a93f44b74",
+      "tex_sha256": "14ee1b359c15e07025209facb2930436797d4a53231c4f9effeec84a2447770a",
+      "pdf_sha256": "98749c9d8f0504526c2f9ab0c7d31b83cc1daa65928ecf35977883c742225040"
+    }
+  ],
+  "counts": {
+    "oe_entries": 1306,
+    "english_entries": 2055,
+    "surfaces": 5590,
+    "cross_references": 299,
+    "tasks": 1417,
+    "register_senses": 1693,
+    "protected_files": 137
+  },
+  "errors": [],
+  "limits": "Structural/text checks only; independent linguistic and every-page visual review are required.",
+  "revision": {
+    "id": "prayer-2026-12",
+    "bridge": "docs/revisions/prayer-2026-12/glossary-supplement.json",
+    "bridge_sha256": "888ba72e600f384c3965064040029674e7d42da05b8d2380f6874ba9a5e350ee",
+    "inventories": {
+      "surface_inventory": "docs/revisions/opening/prayer-2026-12/glossary-current-inventory.json",
+      "task_inventory": "docs/revisions/opening/prayer-2026-12/glossary-current-exercises.json",
+      "occurrences": "build/opening/glossary/prayer-occurrences.jsonl"
+    },
+    "sense_display_aliases": {
+      "ic-subject": {
+        "entry_id": "OE-ic",
+        "target_sense_id": "ic-personal"
+      },
+      "thu-subject": {
+        "entry_id": "OE-thu",
+        "target_sense_id": "thu-personal"
+      },
+      "he-subject": {
+        "entry_id": "OE-he",
+        "target_sense_id": "he-1"
+      }
+    },
+    "protected_files_checked": 137
+  }
+}

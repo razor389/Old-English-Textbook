@@ -1465,9 +1465,9 @@ The first action is requested in **ðæt ðū mē gewissie** after ic bidde. The
 <!-- output: NEW-U15-R02-O001 -->
 <!-- output: NEW-U15-R02-O002 -->
 
-The repeated **for** phrases appeal by or for the sake of God’s mercy, the sign of the holy cross, Mary’s virginity, Michael’s obedience, and the saints’ love and merits. In **for ðǣre hālgan rōde tācne**, **tācne** is the dative governed by for; **ðǣre hālgan rōde** is the dependent genitive, of the holy cross.
+Alfred appeals to God’s mercy, the sign of the holy cross, Mary’s virginity, Michael’s obedience and the love and merits of all the saints. In **ealra ðīnra hālgena**, “of all your saints,” **ðīnra** refers to God. In **hiera earnungum**, “their merits,” **hiera** refers to the saints.
 
-The syncretic feminine endings do not make rōde the directly governed noun. The exact source **gehīersumnesse** means obedience; translating it as intercession substitutes a different word.
+Cook’s note 2 marks **tācne**, “sign,” as the dative governed by **for**. The genitive **ðǣre hālgan rōde**, “of the holy cross,” depends on **tācne**. The ending of **rōde** alone cannot tell you its case.
 
 ### R03
 
