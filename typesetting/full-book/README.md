@@ -9,7 +9,7 @@ The learner volume has twelve Roman-numbered front-matter pages, 942 Arabic-numb
 
 The index has **450 entries under 112 substantive headings**, 75 see headings and 32 see-also groups. Its **501 printed page references** derive from 369 actual explanation/paradigm targets. Contents links, nested PDF bookmarks and continuous page labels are verified. The learner volume contains no answer keys.
 
-The [manifest](../../book/contents.json) and [current inventory](../../book/proposals/objects-components.json) bind 41 components and 123 source identities. The [preservation record](../../book/preservation.json) gives the 13 changes from checkpoint `82dd40b` for Unit 9, its key, registers and glossary data. The earlier [opening integration](../../docs/revisions/opening/book-integration.json) identifies the preceding changes. Each fragment preserves the accepted component body and adds reversible navigation and local setup.
+The [manifest](../../book/contents.json) and [current inventory](../../book/proposals/case-government-components.json) bind 41 components and 123 source identities. The [preservation record](../../book/preservation.json) gives the 13 changes from checkpoint `a621020` for Unit 10, its key, registers and glossary data. The earlier [opening integration](../../docs/revisions/opening/book-integration.json) identifies the preceding changes. Each fragment preserves the accepted component body and adds reversible navigation and local setup.
 
 ## Reproduction
 
@@ -33,8 +33,8 @@ The checker compares all **1,415 component pages** in complete text, verifies ev
 
 ## Current acceptance
 
-The [Unit 9 export receipt](objects-2026-12-export-review.json) identifies both PDFs and records [text parity](text-parity.json), [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [checks](checks.json) and [pixel comparison](raster-comparison.json). All 1,415 component pages match their standalone editions. Of the 1,459 full page images, 1,375 match the [previous edition](relatives-2026-12-export-review.json).
+The [Unit 10 export receipt](case-government-2026-12-export-review.json) identifies both PDFs and records [text parity](text-parity.json), [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [checks](checks.json) and [pixel comparison](raster-comparison.json). All 1,415 component pages match their standalone editions. Of the 1,459 full page images, 1,390 match the [previous edition](objects-2026-12-export-review.json).
 
-The [page review](../../docs/revisions/objects-2026-12/volume-review.md) covers all 68 pages of Unit 9. The [navigation review](../../docs/revisions/objects-2026-12/navigation-review.md) covers the contents and all 17 index pages. The [sheet review](../../docs/revisions/objects-2026-12/sheets-review.md) covers the 8 changed contact sheets and 16 changed navigation images. All 62 folio sheets match the [previous proofs](relatives-2026-12-proofs.json). See the [new proof manifest](objects-2026-12-proofs.json).
+The [page review](../../docs/revisions/case-government-2026-12/volume-review.md) covers all 69 pages of Unit 10. The [navigation review](../../docs/revisions/case-government-2026-12/navigation-review.md) covers the contents and all 17 index pages. The [sheet review](../../docs/revisions/case-government-2026-12/sheets-review.md) covers the 10 changed contact sheets and 7 changed navigation images. All 62 folio sheets match the [previous proofs](objects-2026-12-proofs.json). See the [new proof manifest](case-government-2026-12-proofs.json).
 
 After copying accepted PDFs, run `python -B -X utf8 scripts/check_full_book.py --retained` to verify both retained copies.

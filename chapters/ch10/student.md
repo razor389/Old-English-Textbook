@@ -1,20 +1,20 @@
 # Unit 10. The case system in extended sentences
 
-Case identifies a noun phrase's function in its clause and the relation of one noun to another. A dative recipient may contain a genitive possessor; a verb may itself require a genitive object. The same English word “with” may express accompaniment or means. This unit brings these distinctions together in longer sentences.
+In “The monk gave food to the stranger’s son,” who received the food? The son. The whole expression “the stranger’s son” is dative in Old English. The word for the stranger is genitive. Compare the following phrases.
 
-The fourteen translated examples, the exercises marked F, A, T, R and S, and “The stranger and the monk” are new teaching material. The three Cook exercise sets retain their original English prompts. “The Day of Judgment” is an exact source passage with supplied help and Cook's original notes.
+The fourteen examples, the lettered exercises and “The stranger and the monk” are new. Cook’s three sets of exercises and “The Day of Judgment” retain their wording. The reading has Cook’s notes and a separate set of helps.
 
-In the tables, 1, 2 and 3 denote person. A repeated spelling occupies a separate grammatical cell in each position. The ordinary nominative, genitive, dative and accusative forms are for use in composition unless expressly marked **reference**. Reference forms are for recognition; supplied expressions may be used with their printed help. Keep vowel lengths and the distinction between e and ę.
+In the tables 1, 2 and 3 indicate person. Learn the forms for composition except those marked **reference**, which you need only recognize. Use the helps where given. Observe vowel length and distinguish e from ę.
 
 ## 1. The case of a phrase and the dependent genitive
 
 <!-- teaching: NEW-U10-GRAM-u10-genitive-relations -->
 
-A noun phrase receives its case from its role in the clause. Its head noun and agreeing modifiers show that case. A genitive dependent inside the phrase keeps the case required by its relation to the head.
+First find the head of a phrase. Its function determines its case. The article and any adjectives that modify it agree with it.
 
-A dependent genitive may identify a possessor or a kinship relation, the source or belonging of something, or the person associated with an action named by a noun. In a definite possessive expression, this unit normally puts the genitive before the head: **ðæs cuman sunu**, “the stranger's son”. The article belongs to cuman; do not add a second article before sunu in this selected pattern.
+A genitive dependent on a noun may denote possession, relationship or source. In **ðæs cuman sunu**, “the stranger’s son,” the article belongs to cuman. In this construction sunu has no article of its own.
 
-The head can change case without changing its dependent genitive.
+Now make the son the recipient of a gift.
 
 <!-- example: NEW-U10-EXAMPLE01 -->
 
@@ -22,9 +22,9 @@ Se munuc sealde ðæs cuman suna męte.
 
 The monk gave food to the stranger’s son.
 
-The whole phrase **ðæs cuman suna** is the dative recipient of sealde. Its head suna is dative singular, while ðæs cuman is genitive singular, “of the stranger”. Męte, the food given, is accusative. The genitive does not make the complete recipient phrase genitive.
+Compare **ðæs cuman sunu** and **ðæs cuman suna**. The head changes from nominative sunu to dative suna. The genitive ðæs cuman remains unchanged. The gift, męte, is accusative.
 
-With a noun naming an action or feeling, a dependent genitive may denote the person performing it, a **subjective genitive**, or the person or thing toward which it is directed, an **objective genitive**. Determine the relation from the meaning: “the person's fear” can mean fear felt by that person, while “fear of the person” can mean that someone fears that person. The endings alone do not distinguish these readings. See source note 2 for Cook's objective-genitive example and correction C02.
+With a noun denoting an action or feeling, distinguish the **subjective genitive** from the **objective genitive**. In “the man’s fear” the man feels fear. In “fear of the man” someone fears him. Meaning decides between the two. See source note 2 and correction C02.
 
 <!-- teaching: NEW-U10-GRAM-u10-governed-case-contrast -->
 
@@ -36,31 +36,31 @@ With a noun naming an action or feeling, a dependent genitive may denote the per
 
 <!-- teaching: NEW-U10-VOC-UNNAN -->
 
-A **governed genitive** depends directly on a verb. It is not a possessor inside an object phrase. Keep the earlier constructions: **gīeman + genitive**, “rule over”, and **geswīcan + genitive**, “cease from” an action or work. An English object does not by itself justify an Old English accusative.
+A verb may govern a genitive directly. Recall **gīeman** “rule over” and **geswīcan** “cease from.” With geswīcan put the work or activity given up in the genitive.
 
-Two further verbs take both a dative person and a genitive thing:
+Learn the following two verbs together.
 
-**Forwiernan**, “deny, refuse”: the person denied is dative; the thing refused is genitive.
+**Forwiernan** “deny, refuse” takes the person in the dative and the thing refused in the genitive.
 
-**Unnan**, “grant, allow”: the person receiving the grant is dative; the thing granted is genitive.
+**Unnan** “grant, allow” takes the same cases.
 
-These case frames remain the same with a statement, a question or a command. The complete verb forms follow in §7.
+Keep these cases in questions and commands too. See §7.
 
 <!-- example: NEW-U10-EXAMPLE02 -->
 
-Ðū forwiernst mē mętes.
+Se cyning forwiernde ðǣm munucum wīnes.
 
-You deny me food.
+The king denied the monks wine.
 
-Mē is the dative person; mętes is the genitive of the food refused. Compare sęllan, “give”: its person is also dative, but the thing given is accusative. Similar English word order does not make the constructions identical.
+The monks are dative, ðǣm munucum. The wine refused is genitive, wīnes. Substitute **sealde** “gave” for **forwiernde**. The person remains dative. The gift becomes accusative, **wīn**.
 
 ## 2. Nouns: complete models and lexical diagnostics
 
 <!-- teaching: NEW-U10-LEXICAL-DIAGNOSTICS -->
 
-Each new noun has its gender, meaning, stem and diagnostic forms below. A **stem** is the part retained when an ending is added. For a noun assigned to a printed model, use the cell with the same case and number, replace the model stem by the listed stem, and retain that cell's ending. A cell with no ending retains no ending in the new noun. The stated full headword is used wherever the rule specifies it.
+Each noun below has a model. Find the required case and number in the model, then substitute the stem of the new noun. Keep the ending, even where it is zero. Observe the special forms given with each noun.
 
-The tables give all four cases in both numbers. **Crīst** is a proper name used only in the singular. **Dōm**, “judgment”, **rēaf**, “raiment”, and **woruld**, “world”, are used here in the singular; their complete plural forms are reference forms, without an additional plural meaning to learn. The remaining nouns have both numbers available in their assigned meanings.
+Use **Crīst** as a singular proper name. Use **dōm** “judgment,” **rēaf** “raiment” and **woruld** “world” in the singular here. Their plurals are for reference. Learn the remaining nouns in both numbers.
 
 ### Masculine models
 
@@ -315,11 +315,31 @@ In the singular diagnostic column the order is **genitive / dative / accusative*
 
 The model assignment gives every remaining form. For example, dēofol takes the ending -um of ęnglum after dēofl-, producing **dēoflum**; the nominative singular remains **dēofol**. Nama replaces cum- in cumena with nam-, producing **namena**. Wǣd replaces ðēod- in ðēode with wǣd-, producing **wǣde** in each corresponding singular oblique cell. Apply the same operation separately to each case and number.
 
+### A. The case of a phrase
+
+**A1.**
+
+<!-- item: NEW-U10-A01 -->
+
+Translate. Which word governs each genitive? What is the case of weorc in each sentence?
+
+**a.** Ðæs munuces weorc is gōd.
+
+**b.** Ic geswāc ðæs weorces.
+
+**A2.**
+
+<!-- item: NEW-U10-A02 -->
+
+Translate. Who gave what to whom? Give the case of each noun and show which words go together.
+
+Ðæs cuman sunu sealde ðæs cyninges sunum wæter.
+
 ## 3. Adjectives: agreement, complete patterns and people
 
-Adjectives agree in gender, number and case with the noun they modify. Use the strong form in the ordinary indefinite and predicate uses already learned; use the weak form with the definite article in a definite attributive phrase. A separately predicated adjective remains strong even when its noun phrase contains an article.
+An adjective agrees with its noun in gender, number and case. Use the weak form between the definite article and the noun. An adjective used as a predicate remains strong even when the subject has the article.
 
-The following tables give complete strong and weak systems. Nominative, genitive, dative and accusative forms are for composition in these uses. The distinct masculine and neuter singular instrumental cells in these new adjective tables are **reference only**. “As dative” means the form is identical to the dative in the same gender and number. Productive instrumental practice in this unit uses the separately taught gōd and demonstrative forms in §6.
+For each adjective read the strong singular and plural first, then the weak singular and plural. **Swīðra** has only the weak pair. Learn the four ordinary cases for composition. The distinct instrumental forms here are for reference. “As dative” means the two forms coincide. For the instrumentals of gōd and the demonstrative see §6.
 
 ### The hungrig pattern
 
@@ -596,11 +616,11 @@ For **untrum, sellic, cwic** and **nacod**, replace the exact stem **hungrig-** 
 | nacod, naked; naked people | nacod | Replace hungrig- by nacod- in both tables. |
 | swīðra, right, in a right-hand/side expression | swīðr | Full weak comparative table only; genitive plural swīðra. |
 
-For example, hungrigre gives **untrumre** at the same feminine singular genitive or dative coordinate; weak hungrigan gives **nacodan** at each corresponding coordinate. Dēorwierðe gives **ēce** where its lexical -e is retained, while dēorwierðum gives **ēcum**. Choosing a form still requires the case, gender, number and strong or weak use; matching one ending does not identify a unique cell.
+Compare the feminine singular genitive and dative **hungrigre**, **untrumre**. For weak hungrigan substitute **nacodan**. Where dēorwierðe retains its final -e, use **ēce**. For dēorwierðum use **ēcum**. A single ending may serve several cases.
 
 <!-- teaching: NEW-U10-GRAM-u10-substantival-personal-adjectives -->
 
-The article and a weak adjective can name people without an expressed noun: **the hungry, the sick, the naked, the unrighteous**. Use hungrig, untrum, nacod and unrihtwīs respectively. The whole phrase has the case required by its clause and the number intended. A plural group uses the plural adjective; a phrase describing one expressed person uses singular agreement.
+The article with a weak adjective may name a person or a group. For “the hungry,” “the sick,” “the naked” and “the unrighteous” use hungrig, untrum, nacod and unrihtwīs. Determine the number from the context and the case from the construction.
 
 <!-- example: NEW-U10-EXAMPLE14 -->
 
@@ -608,15 +628,15 @@ Fēd ðā hungrigan.
 
 Feed the hungry.
 
-Fēd addresses one person. Ðā hungrigan is the accusative plural object, naming the hungry people. The number of the command belongs to its addressee, not to its object. With an expressed masculine singular noun, “the hungry stranger” instead has singular agreement, such as nominative **se hungriga cuma**.
+One person receives the command **fēd**. Here **ðā hungrigan** denotes several hungry people and is accusative plural. Compare **se hungriga cuma**, “the hungry stranger,” with a noun expressed.
 
 ## 4. A member of a group and a quantity
 
 <!-- teaching: NEW-U10-GRAM-u10-partitive-group -->
 
-A word naming a member or some members can take a **genitive plural whole**: ān, “one”, sum, “some”, and hwilc, “which”, can stand as heads followed by the group from which the selection is made. The head takes its case from the clause; the group remains genitive. Gender and number of the selecting word follow the intended member or members.
+**Ān** “one,” **sum** “some” and **hwilc** “which” may stand for one or more members of a group. Put the group in the genitive plural. The selecting word has the gender and number of the member or members and takes its case from the clause.
 
-Distinguish this from an agreeing word before an expressed noun. In **ān munuc**, “one monk”, ān modifies nominative singular munuc. In **ān ðāra munuca**, “one of the monks”, ān names the selected member and ðāra munuca is the genitive plural whole. This cardinal use of ān does not introduce the wider indefinite-article system.
+Compare **ān munuc** “one monk” and **ān ðāra munuca** “one of the monks.” In the first phrase ān agrees with munuc. In the second it stands alone.
 
 <!-- example: NEW-U10-EXAMPLE04 -->
 
@@ -624,21 +644,43 @@ Distinguish this from an agreeing word before an expressed noun. In **ān munuc*
 
 One of the monks came to the house.
 
-Ān is nominative singular, the subject of cōm; ðāra munuca remains genitive plural. The same relation is available with plural sum, “some of”, and with interrogative hwilc, “which of”. A question can select one member or several; choose the corresponding singular or plural form and verb. These nominal genitive groups extend the earlier selected “of you/of them” phrases, without introducing every possible personal-pronoun genitive.
+Ān is nominative singular as subject of cōm. The whole group, ðāra munuca, is genitive plural. Compare “some of the monks” and “which of the monks?” In a question decide whether you mean one or several and choose the number of hwilc and the verb accordingly.
 
 <!-- teaching: NEW-U10-GRAM-u10-fela-genitive -->
 
 <!-- teaching: NEW-U10-VOC-FELA -->
 
-**Fela**, “many, a large number of”, is invariant in the selected construction and takes a genitive plural. Do not make it agree like an ordinary attributive adjective or a numeral.
+**Fela** “many” remains unchanged. Put the things meant in the genitive plural.
 
 <!-- example: NEW-U10-EXAMPLE03 -->
 
-Ic hæbbe fela scēapa.
+Ic hæbbe fela scipa.
 
-I have many sheep.
+I have many ships.
 
-Scēapa is genitive plural after fela. In the ordinary counted phrase **twā scēap**, “two sheep”, the numeral and noun instead share the case required by the clause. The genitive after fela is therefore not the form of scēap required directly by habban. Higher numerals and singular manig are outside the present construction.
+Compare **twā scipu** “two ships” with **fela scipa** “many ships.” With twā the noun takes the case required by the verb. After fela it is genitive plural.
+
+### Selecting and counting
+
+**A3.**
+
+<!-- item: NEW-U10-A03 -->
+
+Translate. What is the case of ānne in each sentence? Account for the change from munuc to munuca.
+
+**a.** Ic geseah ānne munuc.
+
+**b.** Ic geseah ānne ðāra munuca.
+
+**A4.**
+
+<!-- item: NEW-U10-A04 -->
+
+Translate. Why does gǣt become gāta? Give the case and number of each.
+
+**a.** Hē hæfð twā gǣt.
+
+**b.** Hē hæfð fela gāta.
 
 ## 5. Datives and experiencers
 
@@ -648,12 +690,12 @@ Scēapa is genitive plural after fela. In the ordinary counted phrase **twā sc�
 
 <!-- teaching: NEW-U10-VOC-DON -->
 
-The dative has several functions. Identify the construction that requires it:
+In each of the following uses ask what requires the dative.
 
-- A **recipient** receives something: with sęllan, “give”, the thing is accusative and the recipient dative; tōgelǣdan, “bring”, follows the same case arrangement.
-- A **beneficiary or affected person** is the person for or to whom a deed is done. In the selected use of dōn, “do”, the deed or “it” is accusative and the person dative.
-- A **governed person** has the case required by a particular verb or adjective. Continue to use helpan, fręmman and behēfe within their learned meanings and dative frames. Forwiernan and unnan likewise require a dative person, although their thing is genitive.
-- An **experiencer** is the person to whom something seems a certain way. The construction with ðyncan below uses a dative experiencer.
+- With **sęllan** “give” and **tōgelǣdan** “bring” the **recipient** is dative and the thing given or brought accusative.
+- With **dōn** “do” put the deed or “it” in the accusative and the **person affected** in the dative.
+- A verb or adjective may **govern** the dative. Recall helpan, fręmman and behēfe. Forwiernan and unnan take a dative person with a genitive thing.
+- With **ðyncan** the dative names the **experiencer**, the person to whom something seems so.
 
 <!-- example: NEW-U10-EXAMPLE05 -->
 
@@ -669,13 +711,13 @@ Sēo gāt is ðǣm scēaphierde behēfu.
 
 The goat is useful to the shepherd.
 
-The goat is the nominative subject. Behēfu agrees with feminine nominative singular gāt; ðǣm scēaphierde is dative, the person to whom the goat is useful. The adjective's agreement and the case of its complement are separate requirements.
+Behēfu agrees with the subject, feminine nominative singular gāt. The shepherd, to whom the goat is useful, is dative.
 
 <!-- teaching: NEW-U10-GRAM-u10-thyncan-experiencer -->
 
 <!-- teaching: NEW-U10-VOC-THYNCAN -->
 
-In **ðyncan**, “seem”, the selected construction has a dative experiencer, a singular neuter nominative subject **hit, ðæt** or **ðis**, and the strong neuter predicate **gōd**. The finite verb is third-person singular: present ðyncð, preterite ðūhte. This is the complete present/preterite system needed for that defined construction.
+With **ðyncan** “seem” use neuter nominative singular **hit, ðæt** or **ðis** as subject and strong neuter **gōd** as predicate. Learn the two third singular forms below.
 
 <!-- teaching: NEW-U10-PAR-thyncan-EXPERIENCER-IND -->
 
@@ -691,13 +733,13 @@ Mē ðyncð ðis gōd.
 
 This seems good to me.
 
-Ðis is the nominative subject: “this” seems good. Mē is the dative experiencer. A plural experiencer does not make this singular subject plural. This use has an expressed nominative subject; it is not the subjectless construction that follows. Do not infer a general content-clause or passive construction from these forms.
+What seems good? Ðis, the nominative subject. To whom? Mē, the dative experiencer.
 
 <!-- teaching: NEW-U10-GRAM-u10-hyngran-impersonal -->
 
 <!-- teaching: NEW-U10-VOC-HYNGRAN -->
 
-**Hyngran**, “be hungry”, is used here impersonally, with **no nominative subject**. The experiencer is accusative. The verb remains third-person singular even if the experiencer denotes several people: present hyngreð, preterite hyngrede. These two cells constitute the complete assigned impersonal indicative system; do not construct first- or second-person forms for it.
+**Hyngran** “be hungry” is impersonal here. It takes an accusative of the person hungry and has **no nominative subject**. Use the third singular for one person or several.
 
 <!-- teaching: NEW-U10-PAR-hyngran-IMPERSONAL-IND -->
 
@@ -713,7 +755,45 @@ Hine hyngrede.
 
 He was hungry.
 
-Hine is accusative, although English requires “he” as its subject. Compare the ordinary copular construction **Hē wæs hungrig**, “he was hungry”: hē is nominative, wæs agrees with it, and hungrig is a predicate adjective. Both express hunger, but their grammar differs. The accusative experiencer pattern is the one to use when a task expressly requires impersonal hyngran.
+Old English has accusative hine where English requires “he.” Compare **Hē wæs hungrig**, also “he was hungry.” Here hē is nominative. Both wæs and the predicate adjective hungrig agree with it.
+
+### The person affected
+
+**A5.**
+
+<!-- item: NEW-U10-A05 -->
+
+Translate. Why does the form of the word for water change while ðǣm cuman stays the same? Forwiernde means “denied.”
+
+**a.** Hē sealde ðǣm cuman wæter.
+
+**b.** Hē forwiernde ðǣm cuman wæteres.
+
+**A6.**
+
+<!-- item: NEW-U10-A06 -->
+
+Translate. What is useful, and to whom? Explain the forms gǣt, scēaphierdum and behēfa.
+
+Ðā gǣt sindon ðǣm scēaphierdum behēfa.
+
+**A7.**
+
+<!-- item: NEW-U10-A07 -->
+
+Translate. What is the subject? Why is ðyncð singular when more than one monk gives an opinion?
+
+Ðǣm munucum ðyncð ðis gōd.
+
+**A8.**
+
+<!-- item: NEW-U10-A08 -->
+
+Translate. Give the case of ðā cuman in each sentence. Why does the number of the verb change?
+
+**a.** Ðā cuman hyngreð.
+
+**b.** Ðā cuman sindon hungrige.
 
 ## 6. Accompaniment, means and the instrumental
 
@@ -723,7 +803,7 @@ Hine is accusative, although English requires “he” as its subject. Compare t
 
 <!-- teaching: NEW-U10-GRAM-u10-fedan-accusative-means -->
 
-**Mid + dative** can express accompaniment, “with”, or means, “with, by means of”. The preposition governs the dative in both uses. The relation must be read from the situation.
+Compare two uses of **mid** with the dative.
 
 **Fēdan**, “feed, nourish”, takes the person or animal fed in the accusative. Food used for feeding can be expressed by mid + dative.
 
@@ -741,15 +821,15 @@ Se munuc fēdde ðone cuman mid gōdum męte.
 
 The monk fed the stranger with good food.
 
-Here mid names the means of feeding. Ðone cuman is the accusative person fed; gōdum męte is dative after mid. This is the ordinary prose means construction.
+Here mid expresses the means of feeding. Ðone cuman is accusative and gōdum męte dative.
 
 <!-- teaching: NEW-U10-GRAM-u10-bare-instrument -->
 
 <!-- teaching: NEW-U10-GRAM-u10-instrumental-morphology -->
 
-Means may also be expressed by a **bare instrumental**, without a preposition. This use is especially characteristic of poetry; mid + dative is the usual prose choice. The present exercises deliberately practise the bare construction in the feeding expression.
+Means can also be expressed without a preposition by a **bare instrumental**. This is common especially in verse. The usual prose construction is mid with the dative.
 
-The demonstrative has distinct masculine/neuter singular instrumental **ðȳ**, with variant **ðon**. Strong gōd has instrumental **gōde** in those two genders. Compare their dative forms ðǣm and gōdum. Only these distinct instrumental forms are newly required for composition here; the previously displayed instruments of ðes and hwā remain reference.
+The masculine and neuter singular have distinct instrumentals. Learn **ðȳ** or **ðon** for the demonstrative and **gōde** for strong gōd. Compare dative ðǣm and gōdum. The instrumental forms of ðes and hwā remain for reference.
 
 <!-- teaching: NEW-U10-PAR-se-SELECTED-INSTR -->
 
@@ -769,7 +849,7 @@ The demonstrative has distinct masculine/neuter singular instrumental **ðȳ**, 
 | Masculine singular | gōde |
 | Neuter singular | gōde |
 
-Nouns use the dative-shaped form for this instrumental relation: **męte** does not acquire a new ending. Feminine singular and all plural modifiers likewise share their forms with the dative. Thus the feminine singular forms are **ðǣre** and strong **gōdre**, and the plural forms **ðǣm** and **gōdum**. Shared shape does not remove the distinction of function. In a weak adjective, use the corresponding weak dative shape; the new adjectives' separate instrumental cells remain reference.
+The noun itself has the same form as in the dative. So do weak adjectives, feminine singular modifiers and all plural modifiers. Compare feminine **ðǣre** and **gōdre**, plural **ðǣm** and **gōdum**. The new adjectives’ distinct instrumental forms in §3 remain for reference.
 
 <!-- example: NEW-U10-EXAMPLE11 -->
 
@@ -777,7 +857,7 @@ Se munuc fēdde ðone cuman gōde męte.
 
 The monk fed the stranger with good food.
 
-Gōde is a distinct strong masculine singular instrumental. Męte has the same shape as the dative singular, but the phrase expresses bare means.
+Gōde is masculine singular instrumental. Męte alone would give no indication of the difference in case.
 
 <!-- example: NEW-U10-EXAMPLE12 -->
 
@@ -785,7 +865,7 @@ Se munuc fēdde ðone cuman ðȳ męte.
 
 The monk fed the stranger with that food.
 
-Ðȳ is the demonstrative instrumental agreeing with masculine męte. Adding mid changes the construction: use the dative **mid ðǣm męte**. Do not treat mid + a distinct instrumental as the ordinary prose pattern taught here. An instrumental meaning, a distinct morphological form, and the case governed by a preposition are three separate facts.
+Ðȳ agrees with masculine męte. With mid use **mid ðǣm męte** here. Cook also records mid with an instrumental, especially in Anglian (§175).
 
 ## 7. Complete verb systems and their constructions
 
@@ -803,7 +883,7 @@ The ordinary selected present endings are singular -e, -st, -ð and plural -að,
 
 <!-- teaching: NEW-U10-GRAM-u10-fedan-commands -->
 
-**Fēdan**, “feed, nourish”, has present stem fēd- and preterite stem fēdd-. It feeds an accusative person or animal; its means expressions were given in §6. The singular command is the bare stem fēd; the plural command equals fēdað.
+**Fēdan** “feed, nourish” has present stem fēd- and preterite stem fēdd-. The person or animal fed is accusative. For the means see §6. Use **fēd** in a command to one person, **fēdað** to several.
 
 ### Fēdan: indicative
 
@@ -1029,9 +1109,9 @@ Distinguish this departure verb from the different verb meaning “know”. An a
 
 <!-- teaching: NEW-U10-GRAM-u10-unnan-indicative -->
 
-**Unnan**, “grant, allow”, is a preterite-present verb: the present indicative has ann in the first and third singular and unnon throughout the plural. Its dental preterite has ūð-. Remember its dative person and genitive thing.
+**Unnan** “grant, allow” is a preterite-present verb. For a statement use **ann** in the first and third singular present and **unnon** throughout the plural. The preterite stem is ūð-. Keep the dative person and genitive thing.
 
-The checked sources do not supply a second-singular present indicative form for this table. The dash is an **evidence gap**, not a form and not a claim that the form could never occur. Do not fill it by analogy.
+The dash marks a gap in our evidence for the second singular present indicative. Leave this place open.
 
 ### Unnan: indicative
 
@@ -1048,7 +1128,7 @@ The checked sources do not supply a second-singular present indicative form for 
 
 <!-- teaching: NEW-U10-GRAM-u10-unnan-subjunctive-command -->
 
-The present subjunctive is **unne** in every singular person and **unnen** in every plural person. The preterite subjunctive is **ūðe** throughout the singular and **ūðen** throughout the plural. These forms serve the earlier uses of subjunctive wishes: a present grant or wish uses unne/unnen; an unreal present wish can use the preterite subjunctive. Case government remains unchanged.
+For a present wish use the present subjunctive **unne** in the singular, **unnen** in the plural. For an unreal present wish use the preterite subjunctive **ūðe**, plural **ūðen**. Each form serves all three persons of its number.
 
 ### Unnan: subjunctive
 
@@ -1063,21 +1143,43 @@ The present subjunctive is **unne** in every singular person and **unnen** in ev
 | 3 sg. | unne | ūðe |
 | 1–3 pl. | unnen | ūðen |
 
-For a direct addressed command “grant”, use **unne** to one addressee and **unnen** to several. These are the second-person subjunctive forms used as command substitutes. Cook labels unne “Imper.”; Fulk describes the subjunctive substitution. Both accounts support the same singular surface. Do not make a formal plural command in -að, or mistake command unne for the missing indicative cell. The preterite plural indicative ūðon and subjunctive ūðen differ in their final vowel.
+To say “grant!” use **unne** to one person, **unnen** to several. These are the second persons of the present subjunctive used as commands. Cook calls unne an imperative. This use leaves the gap in the indicative untouched. Compare also indicative ūðon with subjunctive ūðen.
+
+### Accompaniment and means
+
+**A9.**
+
+<!-- item: NEW-U10-A09 -->
+
+Translate. What does mid express in each sentence? Give the case it governs. Fēdde means “fed.”
+
+**a.** Ðā męnn cōmon mid ðǣm scēaphierde.
+
+**b.** Hē fēdde ðā gǣt mid gōdum fōdre.
+
+**A10.**
+
+<!-- item: NEW-U10-A10 -->
+
+Translate. How many people does each command address? Replace each phrase of means by one with mid. Which words change?
+
+**a.** Fēd ðā cuman gōde męte.
+
+**b.** Fēdað ðā cuman ðȳ męte.
 
 ## 8. Further constructions for the exercises
 
 <!-- teaching: NEW-U10-GRAM-u10-perception-object-predicate -->
 
-**Gesēon**, “see”, can take an accusative object followed by an adjective describing the object's perceived condition. The predicate adjective is strong and agrees with the object in case, gender and number. It does not describe the observer.
+After **gesēon** “see” a strong adjective may describe the condition of the object. It agrees with the object in case, gender and number.
 
 <!-- example: NEW-U10-EXAMPLE13 -->
 
-Ic geseah ðone cuman untrumne.
+Ic geseah ðone munuc untrumne.
 
-I saw the stranger sick.
+I saw the monk sick.
 
-Untrumne is masculine accusative singular, agreeing with ðone cuman. It is a description of the object, distinct from the earlier accusative actor followed by an infinitive naming an action.
+Untrumne agrees with ðone munuc, masculine accusative singular. To say what you saw the monk do, put a plain infinitive in place of the adjective.
 
 <!-- teaching: NEW-U10-GRAM-u10-hieran-perception-infinitive -->
 
@@ -1091,15 +1193,15 @@ Untrumne is masculine accusative singular, agreeing with ðone cuman. It is a de
 
 <!-- teaching: NEW-U10-VOC-BYCGAN -->
 
-**Hīeran**, “hear”, now takes the same defined action construction as gesēon: an **accusative perceived actor + plain infinitive**. The infinitive names what the actor is heard doing and has no preceding tō. **Blāwan**, “blow”, is available as that plain infinitive. If the actor is a noun denoting an instrument or implement, it is still accusative in this construction.
+Use the same construction after **hīeran** “hear” for an action heard. The actor is accusative even if it is an instrument. The plain infinitive, e.g. **blāwan** “blow,” names the action.
 
-The plain infinitives **cīepan**, “sell”, and **bycgan**, “buy”, are also available after volitional **willan**. The person who wills is the understood subject of the infinitive. Keep each infinitive's ordinary accusative thing sold or bought. This use concerns willingness or intention; it does not establish a mechanical future tense.
+Use the plain infinitives **cīepan** “sell” and **bycgan** “buy” after **willan** to express willingness or intention. The subject of willan does the selling or buying. The thing sold or bought is accusative.
 
 <!-- teaching: NEW-U10-GRAM-u10-present-future -->
 
-An Old English present can refer to a future event when the context makes the time clear. English “will come”, “will see” or “will separate” can therefore be translated with the ordinary present. **Willan + infinitive** is appropriate when intention or willingness is actually meant, including the farmer's and workman's stated plans. English “will” alone does not require willan; likewise “shall come” can predict an event without commanding it.
+A present indicative can refer to the future. For “will come,” “will see” or “will separate” use the present if the meaning is a prediction. The same holds for “shall come.” Use **willan** with an infinitive when the point is what someone intends or is willing to do.
 
-Keep the earlier negative volitional use: ne with willan expresses unwillingness or refusal. Use that meaning when it suits the speaker's refusal to act. Where a prompt admits either prediction or intention, the construction must express the chosen meaning consistently.
+With a negative, willan can express refusal. Where English leaves the choice open, decide which meaning you intend.
 
 <!-- teaching: NEW-U10-GRAM-u10-to-destination -->
 
@@ -1133,277 +1235,183 @@ The earlier **tōtwǣman**, “separate”, can now also separate beings: the pe
 
 <!-- teaching: NEW-U10-VOC-HWONNE -->
 
-Invariant **hwonne**, “when?”, introduces a direct question about time. The finite verb expresses the tense and person; use the ordinary interrogative order with hwonne before it and the subject following. English auxiliary “do/did” is not an additional Old English verb in these questions. The past form of “see” itself expresses “did see”. This question word does not yet introduce a general system of temporal subordinate clauses.
+**Hwonne** “when?” asks about time. Put the finite verb next, then the subject. In “when did you see?” the preterite of “see” alone expresses “did see.”
 
 <!-- teaching: NEW-U10-GRAM-u10-coordinated-predicate-ellipsis -->
 
-In a coordination with a new expressed subject, a repeated predicate may be left understood from the preceding clause. The following subject still has its own nominative case. This accounts for the two coming subjects in Cook III.15.9 and for the angels' understood coming in the source reading. Supply the repeated action in understanding; this bounded pattern does not permit arbitrary deletion of verbs.
+In two clauses joined by “and,” the second may omit a verb already expressed in the first. Its subject is still nominative. Compare III.15.9 and the angels in the reading.
 
 <!-- teaching: NEW-U10-VOC-MICEL-COMP -->
 
-The familiar comparative **māra**, neuter **māre**, can express greater value or importance, “more than”. Use that evaluation sense in the comparison of life and raiment, with the already learned comparative connection ðonne. No new comparative formation is needed.
+The comparative **māra**, neuter **māre**, may refer to value or importance. Use it with ðonne for “more than” in the comparison of life and raiment.
 
-## 9. New practice
-
-### Forms
-
-**F01.**
-
-<!-- item: NEW-U10-F01 -->
-
-Give the complete nominative, genitive, dative and accusative singular and plural of fæder. Identify the selected endingless singular cells.
-
-**F02.**
-
-<!-- item: NEW-U10-F02 -->
-
-Give the complete nominative, genitive, dative and accusative singular and plural of gāt. Name every cell represented by gǣt in the selected paradigm.
-
-**F03.**
-
-<!-- item: NEW-U10-F03 -->
-
-Give all persons of the present and preterite indicative of forwiernan. Keep its present and preterite stems distinct.
-
-**F04.**
-
-<!-- item: NEW-U10-F04 -->
-
-Give the supported present and preterite indicative of unnan, marking the unsupported second-singular present cell with a dash. Give its singular and plural subjunctive forms in both tenses and identify the forms used for a grant or wish.
-
-**F05.**
-
-<!-- item: NEW-U10-F05 -->
-
-Give the second and third singular and third plural present indicative of fēdan, its first singular and third plural preterite, and both commands.
-
-**F06.**
-
-<!-- item: NEW-U10-F06 -->
-
-Give the distinct masculine/neuter singular instrumental forms of se and strong gōd. Then give the corresponding dative forms. State how the feminine singular and plural express the instrumental relation.
-
-### Analysis and contrasts
-
-**A01.**
-
-<!-- item: NEW-U10-A01 -->
-
-Translate both sentences. Identify the genitive in each and explain what governs it.
-
-**a.** Ðæs cuman sunu cōm.
-
-**b.** Ic geswāc ðæs weorces.
-
-**A02.**
-
-<!-- item: NEW-U10-A02 -->
-
-Translate the sentence. Identify the recipient, the thing given, and the possessor of the recipient; give their cases.
-
-Se munuc sealde ðæs cuman suna męte.
-
-**A03.**
-
-<!-- item: NEW-U10-A03 -->
-
-Translate both sentences and explain the difference in the phrases beginning ān.
-
-**a.** Ān munuc cōm.
-
-**b.** Ān ðāra munuca cōm.
-
-**A04.**
-
-<!-- item: NEW-U10-A04 -->
-
-Translate both sentences. Explain the different case of scēap and scēapa.
-
-**a.** Ic hæbbe twā scēap.
-
-**b.** Ic hæbbe fela scēapa.
-
-**A05.**
-
-<!-- item: NEW-U10-A05 -->
-
-Translate both sentences. Explain why the person has the same case but the food has different cases.
-
-**a.** Hē sealde ðǣm cuman męte.
-
-**b.** Hē forwiernde ðǣm cuman mętes.
-
-**A06.**
-
-<!-- item: NEW-U10-A06 -->
-
-Translate the sentence. Identify who is useful and to whom; explain the forms of gāt, scēaphierde and behēfu.
-
-Sēo gāt is ðǣm scēaphierde behēfu.
-
-**A07.**
-
-<!-- item: NEW-U10-A07 -->
-
-Translate the sentence and identify the experiencer. Explain why mē is not a nominative subject.
-
-Mē ðyncð ðis gōd.
-
-**A08.**
-
-<!-- item: NEW-U10-A08 -->
-
-Translate both sentences. Compare the case of the pronoun and the agreement of the finite verb.
-
-**a.** Hine hyngrede.
-
-**b.** Hē wæs hungrig.
-
-**A09.**
-
-<!-- item: NEW-U10-A09 -->
-
-Translate both sentences. Distinguish the relations expressed by mid and state the case it governs in each.
-
-**a.** Se munuc cōm mid ðǣm cuman.
-
-**b.** Se munuc fēdde ðone cuman mid gōdum męte.
-
-**A10.**
-
-<!-- item: NEW-U10-A10 -->
-
-Translate both sentences. Explain the form of gōde or ðȳ and state whether the noun ending alone distinguishes dative from instrumental.
-
-**a.** Se munuc fēdde ðone cuman gōde męte.
-
-**b.** Se munuc fēdde ðone cuman ðȳ męte.
+### The object and its description
 
 **A11.**
 
 <!-- item: NEW-U10-A11 -->
 
-Translate the sentence. State the case, number and gender of cuman and untrumne, and explain the agreement.
+Translate. With what does untrume agree? Change the last word to say “I saw the strangers go.”
 
-Ic geseah ðone cuman untrumne.
+Ic geseah ðā cuman untrume.
 
 **A12.**
 
 <!-- item: NEW-U10-A12 -->
 
-Translate both sentences. Explain the number and function of each adjective and the difference in reference.
+In (a) several men need clothing. Translate both sentences and explain the two uses of nacodan. If (a) referred to one woman, which words would have to change?
 
 **a.** Se munuc scrȳt ðā nacodan.
 
 **b.** Se munuc scrȳt ðone nacodan cuman.
 
-### Controlled composition
+## 9. Review and composition
 
-**T01.**
+### Forms
+
+**F1.**
+
+<!-- item: NEW-U10-F01 -->
+
+Decline fæder in both numbers. Which singular forms have no ending?
+
+**F2.**
+
+<!-- item: NEW-U10-F02 -->
+
+Decline gāt in both numbers. Which cases and numbers have the form gǣt?
+
+**F3.**
+
+<!-- item: NEW-U10-F03 -->
+
+Give the present and preterite indicative of forwiernan in all persons. Where does the stem change?
+
+**F4.**
+
+<!-- item: NEW-U10-F04 -->
+
+Give the indicative of unnan in both tenses. Leave a dash in the second singular present. Give the singular and plural subjunctives in both tenses. Which forms express a present statement, a wish and a command?
+
+**F5.**
+
+<!-- item: NEW-U10-F05 -->
+
+Give the second and third singular and third plural present indicative of fēdan, its first singular and third plural preterite, and both commands.
+
+**F6.**
+
+<!-- item: NEW-U10-F06 -->
+
+Give the masculine and neuter singular instrumental of se and strong gōd. Give the corresponding datives. How is the instrumental expressed in the feminine singular and in the plural?
+
+### Translate into Old English
+
+**T1.**
 
 <!-- item: NEW-U10-T01 -->
 
-Translate: The monks deny the stranger food. Use forwiernan.
+The monks deny the stranger food. Use forwiernan.
 
-**T02.**
+**T2.**
 
 <!-- item: NEW-U10-T02 -->
 
-Translate: I grant the stranger food. Use unnan.
+Use unnan. Translate “I grant the stranger food.” Now let the stranger say to several monks, “Grant me food!”
 
-**T03.**
+**T3.**
 
 <!-- item: NEW-U10-T03 -->
 
-Translate both sentences: Some of the monks came with the stranger. Which of the monks came? Use sum and hwilc with a genitive whole.
+Some of the monks came with the stranger. Which of the monks came? Use sum and hwilc with a genitive plural.
 
-**T04.**
+**T4.**
 
 <!-- item: NEW-U10-T04 -->
 
-Translate: The shepherd has many sheep. Use fela.
+The shepherd has many sheep. Use fela.
 
-**T05.**
+**T5.**
 
 <!-- item: NEW-U10-T05 -->
 
-Translate: The monks feed the strangers with good food. Express the means without a preposition.
+The monks feed the strangers with good food. Express the means without a preposition.
 
-**T06.**
+**T6.**
 
 <!-- item: NEW-U10-T06 -->
 
-Translate: With that food I fed the sick. Use the distinct instrumental of se and an adjective naming the sick people.
+Translate “With that food I fed the sick. He visits the sick.” Use the instrumental of se and an adjective for the sick people. Now tell one monk, “Visit them!”
 
-**T07.**
+**T7.**
 
 <!-- item: NEW-U10-T07 -->
 
-Translate: They were hungry. Use the impersonal verb hyngran.
+They were hungry. Use hyngran.
 
-**T08.**
+**T8.**
 
 <!-- item: NEW-U10-T08 -->
 
-Translate: That seemed good to us. Use the chapter’s ðyncan construction.
+That seemed good to us. Use ðyncan.
 
 ## 10. Cook III.13–15
 
-Translate into Old English. Preserve the stated number of an addressee and the number of a named object. Where a prompt leaves a second-person number unstated, choose a consistent reading. “Om.” instructs omission of the specified English word; it is not vocabulary to translate. Direct speech stays direct speech. The English “will” and “shall” should be interpreted by the meaning, as explained in §8.
+Translate into Old English. Observe the directions about number. Where the number of “you” is open, choose one and keep it throughout. “Om.” means “omit.” Keep direct speech direct. For “will” and “shall” see §8.
 
-The complete original sets follow. Their grammatical references are preserved. The two local helps supply expressions beyond the independent composition scope; use them for their stated items.
+Cook’s sets are complete. Use the two helps with the items indicated.
 
 ### III.13
 
-**III.13.01.**
+**III.13.1.**
 
 <!-- item: EX-III-13-01 -->
 
 Christ is the Son of God [God’s Son].
 
-**III.13.02.**
+**III.13.2.**
 
 <!-- item: EX-III-13-02 -->
 
 Christ is our Lord.
 
-**III.13.03.**
+**III.13.3.**
 
 <!-- item: EX-III-13-03 -->
 
 When saw I you (sing.) hungry?
 
-**III.13.04.**
+**III.13.4.**
 
 <!-- item: EX-III-13-04 -->
 
 Gold is precious.
 
-**III.13.05.**
+**III.13.5.**
 
 <!-- item: EX-III-13-05 -->
 
 The Day of Judgment will come.
 
-**III.13.06.**
+**III.13.6.**
 
 <!-- item: EX-III-13-06 -->
 
 The farmer says to the workman, I will sell this house.
 
-**III.13.07.**
+**III.13.7.**
 
 <!-- item: EX-III-13-07 -->
 
 The workman answers the farmer, I will buy your house.
 
-**III.13.08.**
+**III.13.8.**
 
 <!-- item: EX-III-13-08 -->
 
 Life is more than raiment.
 
-**III.13.09.**
+**III.13.9.**
 
 <!-- item: EX-III-13-09 -->
 
@@ -1453,55 +1461,55 @@ The monks drank water.
 
 ### III.14
 
-**III.14.01.**
+**III.14.1.**
 
 <!-- item: EX-III-14-01 -->
 
 The king sat on the throne.
 
-**III.14.02.**
+**III.14.2.**
 
 <!-- item: EX-III-14-02 -->
 
 Stand on my right hand.
 
-**III.14.03.**
+**III.14.3.**
 
 <!-- item: EX-III-14-03 -->
 
 All nations shall come to the judgment.
 
-**III.14.04.**
+**III.14.4.**
 
 <!-- item: EX-III-14-04 -->
 
 The devil is (om. the) father of the unrighteous.
 
-**III.14.05.**
+**III.14.5.**
 
 <!-- item: EX-III-14-05 -->
 
 All men are sinful.
 
-**III.14.06.**
+**III.14.6.**
 
 <!-- item: EX-III-14-06 -->
 
 The priest is sick.
 
-**III.14.07.**
+**III.14.7.**
 
 <!-- item: EX-III-14-07 -->
 
 Grant (sing.) me garments.
 
-**III.14.08.**
+**III.14.8.**
 
 <!-- item: EX-III-14-08 -->
 
 The horse is useful to the king.
 
-**III.14.09.**
+**III.14.9.**
 
 <!-- item: EX-III-14-09 -->
 
@@ -1565,55 +1573,55 @@ The living God is eternal.
 
 ### III.15
 
-**III.15.01.**
+**III.15.1.**
 
 <!-- item: EX-III-15-01 -->
 
 He stood before the king.
 
-**III.15.02.**
+**III.15.2.**
 
 <!-- item: EX-III-15-02 -->
 
 The goat eats grass.
 
-**III.15.03.**
+**III.15.3.**
 
 <!-- item: EX-III-15-03 -->
 
 The angel flies to the earth.
 
-**III.15.04.**
+**III.15.4.**
 
 <!-- item: EX-III-15-04 -->
 
 You (sing.) deny me food.
 
-**III.15.05.**
+**III.15.5.**
 
 <!-- item: EX-III-15-05 -->
 
 The monk did it in Christ’s name.
 
-**III.15.06.**
+**III.15.6.**
 
 <!-- item: EX-III-15-06 -->
 
 He will separate the goats from the sheep.
 
-**III.15.07.**
+**III.15.7.**
 
 <!-- item: EX-III-15-07 -->
 
 He poured her out wine and water.
 
-**III.15.08.**
+**III.15.8.**
 
 <!-- item: EX-III-15-08 -->
 
 The Lord will come with his angels.
 
-**III.15.09.**
+**III.15.9.**
 
 <!-- item: EX-III-15-09 -->
 
@@ -1659,7 +1667,7 @@ As long as you (plur.) fed the hungry, you did it to the Lord.
 
 <!-- support: U10-EXHELP-AS-LONG-AS -->
 
-**Local help.** Use the supplied connection swā lange swā for the opening As long as. Cook’s note17 explains the biblical expression as inasmuch as: the deeds done to the hungry are counted as done to the Lord. Both swā words belong to this whole connection; the earlier so/thus sense does not teach it. The two you references are plural; use the taught past forms and case frames.
+**Local help.** Use the supplied connection swā lange swā for the opening As long as. Cook’s note 17 explains the biblical expression as inasmuch as: the deeds done to the hungry are counted as done to the Lord. Both swā words belong to this whole connection; the earlier so/thus sense does not teach it. The two you references are plural; use the taught past forms and case frames.
 
 **III.15.16.**
 
@@ -1707,31 +1715,31 @@ In III.15.22, **(om.) applies to English Do**. Use the finite interrogative cons
 
 ## 11. The stranger and the monk
 
-New teaching material. This connected account uses the vocabulary and constructions taught above.
+New teaching material. Follow the pronouns as the speakers change.
 
 <!-- composition: NEW-U10-READING-01 -->
 
 Sum cuma cōm tō ðǣm giesthūse. Hine hyngrede, and hē wæs untrum. Ān ðāra munuca geseah ðone cuman. Se munuc sealde him męte and wæter. Se cuma cwæð: “Ðū ne forwiernst mē mętes.” Se munuc cwæð: “Ic fēde ðē gōde męte.” Se cuma ǣt ðone męte and dranc ðæt wæter.
 
-**R01.**
+**R1.**
 
 <!-- item: NEW-U10-R01 -->
 
 In the new account, identify the referents of hine, him, mē and ðē at each occurrence. State their cases and the words or constructions governing them.
 
-**R02.**
+**R2.**
 
 <!-- item: NEW-U10-R02 -->
 
 In the new account, explain the case and function of ðāra munuca and mętes. Distinguish the functions of the forms cuma and cuman.
 
-**R03.**
+**R3.**
 
 <!-- item: NEW-U10-R03 -->
 
-In the monk’s final reply, explain the ending of gōde. Rewrite only that means phrase using mid.
+Explain the ending of gōde in the monk’s reply. Let several monks make the same reply to several strangers. Use mid with the dative.
 
-**R04.**
+**R4.**
 
 <!-- item: NEW-U10-R04 -->
 
@@ -1793,7 +1801,7 @@ The genitive of quality characterizes a noun by an associated quality: the thron
 
 <!-- support: U10-HELP05 -->
 
-**5. setle his mægenðrymnesse.** Throne/seat of his majesty. Mægenðrymnesse is a feminine genitive singular characterizing the throne; Cook note7 refers to the genitive of quality (§153.f).
+**5. setle his mægenðrymnesse.** Throne/seat of his majesty. Mægenðrymnesse is a feminine genitive singular characterizing the throne; Cook note 7 refers to the genitive of quality (§153.f).
 
 <!-- support: U10-HELP06 -->
 
@@ -1809,7 +1817,7 @@ The genitive of quality characterizes a noun by an associated quality: the thron
 
 <!-- support: U10-HELP09 -->
 
-**9. gelōgað … on his swīðran hand … on his winstran.** He places the sheep at his right hand and the goats at his left. Gelōgað is an exact supplied third-singular present. The two animal phrases are accusative plural objects. The right/left expressions share a placement frame; on takes accusative hand in this bounded right/left-side expression (the final hand is understood). The following unassigned source line8 uses the same expression with static standað; this is not a universal motion-versus-rest rule. Swīðran/winstran are weak feminine singular forms. Their -an alone does not distinguish accusative from dative; judge the complete clause and the bare hand form.
+**9. gelōgað … on his swīðran hand … on his winstran.** He places the sheep at his right hand and the goats at his left. Gelōgað is an exact supplied third-singular present. The two animal phrases are accusative plural objects. The right/left expressions share a placement frame; on takes accusative hand in this bounded right/left-side expression (the final hand is understood). The following unassigned source line 8 uses the same expression with static standað; this is not a universal motion-versus-rest rule. Swīðran/winstran are weak feminine singular forms. Their -an alone does not distinguish accusative from dative; judge the complete clause and the bare hand form.
 
 The familiar **cymð** and **sitt** are the selected third-singular forms of cuman and sittan. **Miclan** is the weak form of micel with its reduced stem. The passage has six overt finite predicates. The angels' coming is understood in the coordination; recover it from cymð rather than treating the angels as the object of mid.
 
@@ -1866,25 +1874,25 @@ The numbers and anchors below preserve Cook's apparatus separately from the pass
 
 Use all the printed local help in these tasks.
 
-**S01.**
+**S1.**
 
 <!-- item: NEW-U10-S01 -->
 
 Using the printed local help, identify who comes, who is gathered, and what separation follows. Give the boundaries of the corresponding clauses.
 
-**S02.**
+**S2.**
 
 <!-- item: NEW-U10-S02 -->
 
-In the separation and placement clauses, identify the cases and roles of hīe, ðā scēap and ðā gǣt. Distinguish the genders of the animal nouns.
+What does each tōscǣt take as its object? Give the case and function of hīe, scēap, gātum, ðā scēap and ðā gǣt. Give the gender of each animal noun.
 
-**S03.**
+**S3.**
 
 <!-- item: NEW-U10-S03 -->
 
-Using the printed help, explain the two occurrences of ðonne and the relation introduced by swā-swā. Distinguish a sequencing adverb from a clause-introducing expression.
+Which actions follow each ðonne? Does the shepherd perform another action in this sequence? Show what swā-swā compares.
 
-**S04.**
+**S4.**
 
 <!-- item: NEW-U10-S04 -->
 
@@ -1902,7 +1910,7 @@ The reading is FB Reader III, “The Day of Judgment”, printed p. 134 / PDF p.
 
 4. **Adjective models and variants.** FB §§55–60, pp. 38–41; personal substantival adjectives, §181, p. 100. Cook's §57.3 allows internal-vowel variation; the chapter selects the explicitly printed retained-vowel stems consistently. The genitive plural swīðra applies the consonant-cluster simplification of §35.c, p. 25, with the earlier comparative model; it is a declared derivation rather than a claim that Cook prints that whole swīðra table. The distinct instruments of the new adjectives are reference forms. Demonstrative instruments: §§83–84, p. 50. Bare means and mid: §§174–178, pp. 97–99. Cook notes the especially poetic use of bare instruments and the Anglian tendency to put a distinct instrument after mid; the latter is not the prose target here.
 
-5. **Verbs and clause constructions.** Finite endings: FB §§93–95, pp. 54–55; dental changes: §§33–35, pp. 24–25. Weak I: §§113,117, pp. 68–69,72; weak II: §§118–119, pp. 73–74; strong I: §102, p. 59. Unnan: §129, p. 77 / PDF p. 93; subjunctive commands: §193.a, p. 103. Compare Wright, *Old English Grammar* (1914), §542, p. 284, and Fulk, *An Introductory Grammar of Old English* (2020), §123, pp. 89–90: the absent assigned indicative second singular and the subjunctive command analysis are explicit evidence limits. Cook's label “Imper.” for unne is retained alongside Fulk's explanation.
+5. **Verbs and clause constructions.** Finite endings: FB §§93–95, pp. 54–55; dental changes: §§33–35, pp. 24–25. Weak I: §§113, 117, pp. 68–69, 72; weak II: §§118–119, pp. 73–74; strong I: §102, p. 59. Unnan: §129, p. 77 / PDF p. 93; subjunctive commands: §193.a, p. 103. Compare Wright, *Old English Grammar* (1914), §542, p. 284, and Fulk, *An Introductory Grammar of Old English* (2020), §123, pp. 89–90: the absent assigned indicative second singular and the subjunctive command analysis are explicit evidence limits. Cook's label “Imper.” for unne is retained alongside Fulk's explanation.
 
 Impersonal constructions: FB §§189–191, p. 102, with Fulk §66, p. 42. Present with future reference: FB §188, p. 101. Perception: §169, p. 96, and predicative constructions §173, p. 97. Cook §172.1, p. 97, warns against treating motion/rest as an invariable predictor of prepositional case. The bounded on … hand idiom is checked against p. 134, including its static standað in the unassigned continuation. Infinitives: §§198–200, pp. 105–106. The give-to-drink help is adapted from p. 136, editorial lines 5–6: the source is a negative past statement, while III.14.11 requests a positive singular command. The swā lange swā help draws on p. 135, editorial lines 12–14 and note 17; Cook explicitly explains the inasmuch-as force. Only these bounded expressions are supplied, not an unrestricted purpose or temporal-clause system.
 

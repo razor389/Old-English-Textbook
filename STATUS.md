@@ -1,6 +1,12 @@
 # Status
 
-## Unit 9 · 26 December 2026
+## Unit 10 · 26 December 2026
+
+The [revised Unit 10](docs/revisions/case-government-2026-12/README.md) occupies printed pp. 275–314 of the [Learner’s Book](typesetting/full-book/book.pdf#page=287) and pp. 203–231 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=207). Short contrasts follow the treatment of each construction. A12 asks whether **ðā nacodan** would change if it referred to one woman. The key explains why the answer depends on the article, adjective and context. A fresh model of refusal leaves III.15.4 for the student to translate.
+
+See the [source review](docs/revisions/case-government-2026-12/source-review.md), [curriculum review](docs/revisions/case-government-2026-12/curriculum-review.md) and [independent solutions and page review](docs/revisions/case-government-2026-12/ch10-review.md). Both readings, all 56 paradigms and Cook’s 55 prompts remain intact. The [glossary check](docs/revisions/case-government-2026-12/glossary-check.json) covers 5,592 spellings and 1,417 tasks. The [preservation record](book/preservation.json) lists 13 changes since **a621020**. The [export review](typesetting/full-book/case-government-2026-12-export-review.json) covers both volumes and 501 printed index references.
+
+## Unit 9 at a621020 · 26 December 2026
 
 The [revised Unit 9](docs/revisions/objects-2026-12/README.md) occupies printed pp. 233–274 of the [Learner’s Book](typesetting/full-book/book.pdf#page=245) and pp. 177–202 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=181). Short exercises on statements, questions, infinitives and wishes follow each explanation. A change from one companion to several tests agreement. A past fact and a present wish require the same spelling of **hæfde**.
 
