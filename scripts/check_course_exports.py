@@ -175,6 +175,23 @@ def practice_tables(doc):
         for number, table in enumerate(doc['tables']):
             table['original_index_zero_based'] = number
         return
+    if doc['path'] == 'chapters/ch15/student.md':
+        # Exercises IX.29.10 and First Book §44.4. Only the two
+        # declensions change. Check each original row, including repeats.
+        edits = [(3, 'leornungcniht', 'leorningcniht', 2), (26, 'Engl', 'Ęngl', 1)]
+        for number, old, new, count in edits:
+            table = doc['tables'][number]
+            block, = table['output_blocks']
+            if len(block['rows']) != 4:
+                raise ValueError('Unexpected Unit 15 declension')
+            for row in block['rows']:
+                if sum(cell.count(old) for cell in row) != count:
+                    raise ValueError('Unexpected Unit 15 source row')
+                original = ' | '.join(row)
+                row[:] = [cell.replace(old, new) for cell in row]
+                block['raw'] = block['raw'].replace(original, ' | '.join(row))
+            table['revised'] = block['raw']
+        return
     if doc['path'] in ('chapters/ch13/student.md', 'chapters/ch13/answer-key.md'):
         # Cook VII.23.8 and First Book 152, lines 9, 13, 19.
         # Change only the checked rows. The indices are zero-based.
@@ -317,7 +334,7 @@ def main():
     edition = None
     if args.revision:
         edition = json.loads((ROOT/args.revision).read_text(encoding='utf8'))
-        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14) or edition['chapter'] != f'ch{args.chapter:02d}':
+        if args.chapter not in (2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15) or edition['chapter'] != f'ch{args.chapter:02d}':
             parser.error('Select the matching chapter for this practice revision')
     manifest=json.loads((ROOT/'docs/revisions/table-layout/tables.json').read_text(encoding='utf8'))
     accepted=json.loads((ROOT/'docs/revisions/table-layout/table-review.json').read_text(encoding='utf8'))

@@ -97,6 +97,15 @@ def cook_sources():
                 or note["corrected_text"] != corrected):
             raise ValueError(f"{tid}: check the printed verb hint")
         sources[tid] = [corrected]
+    tid = "EX-IX-29-10"
+    original, = sources[tid]
+    notes = data("docs/revisions/negation-2026-12/source-amendments.json")["corrections"]
+    note, = (row for row in notes if row.get("task_id") == tid)
+    corrected = original.replace("leornungcniht", "leorningcniht")
+    if (original.count("leornungcniht") != 1 or note["original_text"] != original
+            or note["corrected_text"] != corrected):
+        raise ValueError(f"{tid}: check the printed noun hint")
+    sources[tid] = [corrected]
     return sources
 
 

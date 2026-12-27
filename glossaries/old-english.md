@@ -1474,7 +1474,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-eft -->
 
-**eft, ęft** (adv.). again; also. The source note also permits the additive sense. again; back. again; afterwards.
+**ęft** (adv.). again; also. The source note also permits the additive sense. again; back. again; afterwards.
 
 <!-- entry: OE-efthweorfan -->
 
@@ -1546,15 +1546,15 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-engle -->
 
-**Engle** (n. m.); nom. pl. Engle. the English. People, distinct from the language/adjective.
+**Ęngle** (n. m.); nom. pl. Ęngle. the English. People, distinct from the language/adjective.
 
 <!-- entry: OE-englisc -->
 
-**Englisc** (adj.). English.
+**Ęnglisc** (adj.). English.
 
 <!-- entry: OE-englisc-language -->
 
-**Englisc** (adjective used substantivally). English, the language. Language noun.
+**Ęnglisc** (adjective used substantivally). English, the language. Language noun.
 
 <!-- entry: XREF-28ba8477649a -->
 
@@ -3546,7 +3546,7 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 <!-- entry: OE-inweardlice -->
 
-**inweardlīce** (adv.). fervently; wholeheartedly.
+**inweardlice** (adv.). fervently; wholeheartedly.
 
 <!-- entry: OE-iosep -->
 
@@ -3712,13 +3712,13 @@ The definitions and spelling follow the course's checked Cook sources, with the 
 
 **leornian** (v. weak); pret. 1 sg. leornode; past ptcp. leornod. learn. Accusative thing learned; æt + dative person/source.
 
+<!-- entry: OE-leornungcniht -->
+
+**leorningcniht** (n. m.); gen. sg. leorningcnihtes; nom. pl. leorningcnihtas. disciple.
+
 <!-- entry: OE-leornung -->
 
 **leornung** (n. f.); gen. sg. leornunge; nom. pl. leornunga. study; learning.
-
-<!-- entry: OE-leornungcniht -->
-
-**leornungcniht** (n. m.); gen. sg. leornungcnihtes; nom. pl. leornungcnihtas. disciple.
 
 <!-- entry: OE-leoth -->
 

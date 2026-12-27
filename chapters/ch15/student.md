@@ -61,7 +61,7 @@ The nominative and accusative singular have no ending. The other singular ending
 
 <!-- teaching: NEW-U15-VOC-LEORNUNGCNIHT -->
 
-**leornungcniht** — masculine; disciple. Stem **leornungcniht-**.
+**leorningcniht** — masculine; disciple. Stem **leorningcniht-**.
 
 <!-- teaching: NEW-U15-NOM-LEORNUNGCNIHT -->
 
@@ -69,10 +69,10 @@ The nominative and accusative singular have no ending. The other singular ending
 
 | Case | Singular | Plural |
 | --- | --- | --- |
-| Nominative | leornungcniht | leornungcnihtas |
-| Genitive | leornungcnihtes | leornungcnihta |
-| Dative | leornungcnihte | leornungcnihtum |
-| Accusative | leornungcniht | leornungcnihtas |
+| Nominative | leorningcniht | leorningcnihtas |
+| Genitive | leorningcnihtes | leorningcnihta |
+| Dative | leorningcnihte | leorningcnihtum |
+| Accusative | leorningcniht | leorningcnihtas |
 
 <!-- teaching: NEW-U15-VOC-LAREOW -->
 
@@ -268,7 +268,7 @@ These long-stem nouns have no nominative singular ending. The other singular cas
 
 <!-- teaching: NEW-U15-VOC-BECRAEDING -->
 
-**bēcrǣding** — feminine; reading; reading books. Stem **bēcrǣding-**. **Plural reference:** the meaning practised here is singular “reading”.
+**bēcrǣding** — feminine; reading; reading books. Stem **bēcrǣding-**. **Plural reference:** the meaning practiced here is singular “reading”.
 
 <!-- teaching: NEW-U15-NOM-BECRAEDING -->
 
@@ -434,11 +434,11 @@ The complete class model strengu follows. It is **for recognition only in both n
 
 ### People names and an agent noun
 
-Engle and Dęne name peoples in the plural. They take nominative/accusative -e, genitive -a and dative -um. No singular is assigned. Dęniga and Dęnia are recognized genitive plural alternatives.
+Ęngle and Dęne name peoples in the plural. They take nominative/accusative -e, genitive -a and dative -um. No singular is assigned. Dęniga and Dęnia are recognized genitive plural alternatives.
 
 <!-- teaching: NEW-U15-VOC-ENGLE -->
 
-**Engle** — masculine; the English (people). Stem **Engl-**. **Singular unassigned.**
+**Ęngle** — masculine; the English (people). Stem **Ęngl-**. **Singular unassigned.**
 
 <!-- teaching: NEW-U15-NOM-ENGLE -->
 
@@ -446,10 +446,10 @@ Engle and Dęne name peoples in the plural. They take nominative/accusative -e, 
 
 | Case | Singular | Plural |
 | --- | --- | --- |
-| Nominative | Unassigned | Engle |
-| Genitive | Unassigned | Engla |
-| Dative | Unassigned | Englum |
-| Accusative | Unassigned | Engle |
+| Nominative | Unassigned | Ęngle |
+| Genitive | Unassigned | Ęngla |
+| Dative | Unassigned | Ęnglum |
+| Accusative | Unassigned | Ęngle |
 
 <!-- teaching: NEW-U15-VOC-DENE -->
 
@@ -557,7 +557,7 @@ Keep the earlier declensions. These meanings are needed in the following exercis
 
 <!-- teaching: NEW-U15-GRAM-U15-NEGATIVE-COPULA -->
 
-Place ne before the finite verb to deny a proposition. Some common verbs have contracted negative forms. The following complete table covers **the present indicative eom/eart/is/sindon and the preterite indicative wæs/wǣre/wǣron only**. It does not replace every form of bēon/wesan. Ne eom, ne eart and ne sindon remain two words; nis and the negative preterites are contracted. Separate ne with the ordinary positive form is also valid.[^negation]
+To deny a statement, put ne immediately before the finite verb. With certain common verbs the two words may contract. In the following indicative of wesan use nis for ne is and the contracted forms throughout the preterite. Elsewhere in this table write ne separately.[^negation]
 
 <!-- teaching: NEW-U15-GRAM-U15-NEGATIVE-COPULA -->
 
@@ -580,7 +580,7 @@ Place ne before the finite verb to deny a proposition. Some common verbs have co
 
 <!-- teaching: NEW-U15-GRAM-U15-NABBAN-INDICATIVE -->
 
-The complete negative possession series is now available for use. Distinguish first singular næbbe from second and third singular næfst, næfð; the present plural has bb again. A present form denies present possession; a preterite form denies past possession.
+Nabban is the negative of habban. Observe the change from bb to f in næfst and næfð and throughout the preterite. Compare næbbe “I have no …” with næfde “I had no …”.
 
 <!-- teaching: NEW-U15-GRAM-U15-NABBAN-INDICATIVE -->
 
@@ -603,7 +603,7 @@ The complete negative possession series is now available for use. Distinguish fi
 
 <!-- teaching: NEW-U15-GRAM-U15-NEGATIVE-WILLAN -->
 
-Negative willan expresses refusal or unwillingness and governs a plain infinitive. The present and preterite distinguish the time of that unwillingness; English “would not” may need a past refusal, not a future form. These are indicative forms. A supplied subjunctive nolde encountered earlier does not thereby acquire every use of this table.
+Negative willan with a plain infinitive expresses unwillingness or refusal. Compare “I will not go” and “I refused to go”. Both nelle and nele occur in the first and third singular. Use the distribution shown here.
 
 <!-- teaching: NEW-U15-GRAM-U15-NEGATIVE-WILLAN -->
 
@@ -626,7 +626,7 @@ Negative willan expresses refusal or unwillingness and governs a plain infinitiv
 
 **nān** — no; no one.
 
-Nān agrees with its noun or stands alone for “no one”. It has the strong long-stem adjective endings in the four cases below. Keep long ā; note masculine accusative singular nānne, feminine plural nāna and neuter nominative/accusative plural nān. Only this strong four-case system is required here.
+Nān “no” takes the strong endings of a long stem. Used alone it may mean “no one”. Observe nānne in the masculine accusative singular and nān in the neuter nominative and accusative plural. For the corresponding feminine plural use nāna. Nāne also occurs.
 
 <!-- teaching: NEW-U15-PAR-NAN-STRONG-NGDA -->
 
@@ -650,11 +650,11 @@ Nān agrees with its noun or stands alone for “no one”. It has the strong lo
 
 <!-- teaching: NEW-U15-GRAM-U15-NEGATIVE-CONCORD -->
 
-Nān, nāwiht and nǣfre can accompany finite ne or a contracted negative verb. They express **one denial**. This is negative concord: adding a second negative does not turn the clause into an affirmation. Determine what is denied from the roles of the negative expressions, not by counting them.
+With ne or a contracted negative, nān “no”, nāwiht “nothing” and nǣfre “never” reinforce a single denial. This agreement of negatives is called **negative concord**.
 
 <!-- teaching: NEW-U15-VOC-NAWIHT -->
 
-**nāwiht** — nothing. Use the selected accusative nāwiht as the thing denied: “nothing”. Other cases are not assigned by this form.
+**nāwiht** — nothing. Learn the accusative here.
 
 <!-- teaching: NEW-U15-VOC-NA -->
 
@@ -662,7 +662,7 @@ Nān, nāwiht and nǣfre can accompany finite ne or a contracted negative verb. 
 
 <!-- teaching: NEW-U15-GRAM-U15-CONSTITUENT-NA -->
 
-Nā can deny one contrasted participant rather than the whole finite assertion. In ic self and nā ōðer, it excludes “another”; the assertion about “I myself” can remain affirmative. Distinguish this constituent use from finite ne. For a negative command, put ne before the imperative; the familiar affirmative command form remains.
+In ic self and nā ōðer “I myself and no other”, nā excludes ōðer alone. To forbid an action put ne before the imperative.
 
 ## 3. Indefinite reference, groups and comparison
 
@@ -1679,7 +1679,7 @@ Ne negates a singular command. The king remains the dative recipient and the boo
 
 ## 6. Practice — new teaching material
 
-The form grids identify each requested position even when several answers have the same spelling. Give English explanations for the analysis questions and Old English for composition. In composition, the directions specify the construction being practised. A different grammatical expression may convey the meaning without meeting that particular direction. Keep all supplied help visible.
+Fill each numbered place, even when a form occurs more than once. Translate the English sentences into Old English. Give explanations in English. Use the forms selected in §§1–2 and consult the helps as needed.
 
 ### 1. Negative propositions and complete indicative systems
 
@@ -1687,7 +1687,7 @@ The form grids identify each requested position even when several answers have t
 
 <!-- item: NEW-U15-F01 -->
 
-Give the complete present and preterite indicative negative be-series for I, you singular, he, we, you plural and they. Use the selected contracted forms where the table gives them; retain separate ne where it does not. Explain why these are twelve logical positions even where forms coincide.
+Give the negative indicative of wesan in both tenses. Follow §2 in the use of separate ne and of contractions.
 
 **Response grid: wesan**
 
@@ -1715,13 +1715,21 @@ Give the complete present and preterite indicative negative be-series for I, you
 
 <!-- output: NEW-U15-F01-O013 -->
 
-**Then explain:** (13) why twelve positions remain distinct; where ne stays separate.
+(13) Why are twelve places needed? In which do you write ne separately?
+
+<!-- output: NEW-U15-F01-O014 -->
+
+(14) I am not a king.
+
+<!-- output: NEW-U15-F01-O015 -->
+
+(15) We were not kings.
 
 **F02**
 
 <!-- item: NEW-U15-F02 -->
 
-Give the complete present and preterite indicative of nabban for the six person/number positions. Interpret the first-person singular and third-person plural in each tense as denial of possession.
+Give both tenses of the indicative of nabban.
 
 **Response grid: nabban**
 
@@ -1752,13 +1760,21 @@ Give the complete present and preterite indicative of nabban for the six person/
 <!-- output: NEW-U15-F02-O015 -->
 <!-- output: NEW-U15-F02-O016 -->
 
-**Then explain:** (13) meaning of present first singular; (14) meaning of present third plural; (15) meaning of preterite first singular; (16) meaning of preterite third plural.
+Translate (13) the first singular and (14) the third plural of the present, then (15) the first singular and (16) the third plural of the preterite.
+
+<!-- output: NEW-U15-F02-O017 -->
+
+(17) You have no book. Address one person.
+
+<!-- output: NEW-U15-F02-O018 -->
+
+(18) You had no books. Address several.
 
 **F03**
 
 <!-- item: NEW-U15-F03 -->
 
-Give the complete present and preterite indicative of the selected negative willan system. Interpret the first-person singular and second-person singular of each tense as refusal to go.
+Give both tenses of the negative indicative of willan. Use the forms of §2.
 
 **Response grid: willan**
 
@@ -1789,7 +1805,15 @@ Give the complete present and preterite indicative of the selected negative will
 <!-- output: NEW-U15-F03-O015 -->
 <!-- output: NEW-U15-F03-O016 -->
 
-**Then explain:** (13) meaning of present first singular; (14) meaning of present second singular; (15) meaning of preterite first singular; (16) meaning of preterite second singular.
+Express refusal to go in English. Translate (13) the first and (14) the second singular of the present, then (15) the first and (16) the second singular of the preterite.
+
+<!-- output: NEW-U15-F03-O017 -->
+
+(17) The king refuses to go.
+
+<!-- output: NEW-U15-F03-O018 -->
+
+(18) The kings refused to go.
 
 **A01**
 
@@ -1850,7 +1874,7 @@ Translate: He himself goes, and not another. The referent is a man. Use self and
 
 <!-- item: NEW-U15-F04 -->
 
-Give all nominative, genitive, dative and accusative forms of nān, singular and plural, in masculine, feminine and neuter. Explain why a form such as nānum needs its noun or sentence to identify the particular case/number/gender.
+Decline nān in the four cases, both numbers and all three genders.
 
 **Response grid: nān**
 
@@ -1895,13 +1919,19 @@ Give all nominative, genitive, dative and accusative forms of nān, singular and
 
 <!-- output: NEW-U15-F04-O025 -->
 
-**Then explain:** (25) how the sentence identifies the form’s case, number and gender.
+(25) Which case does nānum mark? List all possible combinations of number and gender. Translate each sentence. Which combination does its noun select?
+
+Hē ne cōm mid nānum cyninge. Hē ne cōm mid nānum horse. Hē ne cōm mid nānum bōcum.
+
+<!-- output: NEW-U15-F04-O026 -->
+
+(26) Repeat the last sentence with “book” in the singular.
 
 **F05**
 
 <!-- item: NEW-U15-F05 -->
 
-Give all nominative, genitive, dative and accusative singular forms of gehwā/gehwæt, distinguishing personal and neuter reference. Explain why no plural column is required for this system.
+Decline gehwā and gehwæt in the singular.
 
 **Response grid: gehwā / gehwæt**
 
@@ -1923,13 +1953,21 @@ Give all nominative, genitive, dative and accusative singular forms of gehwā/ge
 
 <!-- output: NEW-U15-F05-O009 -->
 
-**Then explain:** (9) reason no plural column is needed.
+(9) Why is there no plural column?
+
+<!-- output: NEW-U15-F05-O010 -->
+
+(10) I give each person a book.
+
+<!-- output: NEW-U15-F05-O011 -->
+
+(11) I saw everything.
 
 **A03**
 
 <!-- item: NEW-U15-A03 -->
 
-For each clause identify whether hwā is interrogative, indefinite, or part of a free-choice expression; give the clause meaning and identify its subject.
+In each sentence is hwā interrogative, indefinite or part of a free-choice expression? Translate the sentence and give the subject of each clause.
 
 (1) Hwā cymð?
 
@@ -1947,7 +1985,7 @@ For each clause identify whether hwā is interrogative, indefinite, or part of a
 <!-- output: NEW-U15-A03-O008 -->
 <!-- output: NEW-U15-A03-O009 -->
 
-**Responses, in order:** (1) clause 1: function of hwā; (2) clause 1: meaning; (3) clause 1: subject; (4) clause 2: function of hwā; (5) clause 2: meaning; (6) clause 2: subject; (7) clause 3: function of hwā; (8) clause 3: meaning; (9) clause 3: subject.
+**Responses, in order.** For each sentence give the use of hwā, the translation and the subject or subjects. Use (1–3) for the first sentence, (4–6) for the second and (7–9) for the third.
 
 **A04**
 
@@ -2021,11 +2059,11 @@ Using the supplied meanings, interpret each clause and say whether it asks a que
 
 <!-- item: NEW-U15-A11 -->
 
-The same words Ān mann cōm occur in two settings: first, a story introduces an unnamed visitor; second, an explicit count contrasts one man with two. Give the sense of ān in each setting, and explain why the nominative agreement is the same.
+Read the first sentence as the opening of a story. In the second a witness corrects someone who counted two monks. Translate both. Does the change of sense affect agreement?
 
-(1) Ān mann cōm.
+(1) Ān munuc cōm.
 
-(2) Ān mann cōm.
+(2) Ān munuc cōm.
 
 <!-- output: NEW-U15-A11-O001 -->
 <!-- output: NEW-U15-A11-O002 -->
@@ -2134,15 +2172,15 @@ Explain the contribution of ǣgðer ge … ge and identify the two coordinated c
 
 <!-- item: NEW-U15-A08 -->
 
-In Swā hwā swā cume, ic him bōc sęlle, identify the case required for the subject that comes and the case required for the recipient of the book. Explain how the explicit pronoun in the main clause keeps the two roles separate.
+Who comes? Who gives the food, and to whom? Explain the cases of hwā and him.
 
-(1) Swā hwā swā cume, ic him bōc sęlle.
+(1) Swā hwā swā cume, se cyning him męte sęlð.
 
 <!-- output: NEW-U15-A08-O001 -->
 <!-- output: NEW-U15-A08-O002 -->
 <!-- output: NEW-U15-A08-O003 -->
 
-**Responses, in order:** (1) subject of cume and its case; (2) recipient of the book and its case; (3) function of the explicit main-clause pronoun.
+**Responses, in order:** (1) subject of cume and its case; (2) recipient of the food and its case; (3) function of the explicit main-clause pronoun.
 
 **A09**
 
@@ -2193,7 +2231,7 @@ Translate: I see both the king and his son. Use ǣgðer ge … ge.
 
 Distinguish the meanings of the three comparisons. Identify the comparison standard or correlated clause in each.
 
-(1) Ðēos bōc is swā gōd swā sēo bōc.
+(1) Ðis hūs is swā gōd swā ðæt hūs.
 
 (2) Ic lufie lēoht swīðor ðonne ðīestru.
 
@@ -2238,7 +2276,7 @@ Translate: He loves food more than wine. Use preferential swīðor.
 
 <!-- item: NEW-U15-F06 -->
 
-Give all nominative, genitive, dative and accusative singular/plural forms of bōc and tōð. Identify the forms that change the stem vowel and distinguish a syncretic surface from a uniquely identifiable case.
+Decline bōc and tōð in both numbers. Use the forms selected in §1.
 
 **Response grid: bōc**
 
@@ -2279,13 +2317,21 @@ Give all nominative, genitive, dative and accusative singular/plural forms of b�
 <!-- output: NEW-U15-F06-O017 -->
 <!-- output: NEW-U15-F06-O018 -->
 
-**Then explain:** (17) positions with vowel changes; (18) forms whose cases need context.
+(17) Where does the stem vowel change? (18) Which forms admit more than one case?
+
+<!-- output: NEW-U15-F06-O019 -->
+
+(19) I saw the books.
+
+<!-- output: NEW-U15-F06-O020 -->
+
+(20) I saw the teeth.
 
 **F07**
 
 <!-- item: NEW-U15-F07 -->
 
-Give the complete nominative, genitive, dative and accusative singular/plural of sweostor. Compare the number of distinct surfaces with bōc; explain why the frequent surface sweostor still requires a case analysis in a sentence.
+Decline sweostor in both numbers. Use the forms selected in §1.
 
 **Response grid: sweostor**
 
@@ -2308,13 +2354,21 @@ Give the complete nominative, genitive, dative and accusative singular/plural of
 <!-- output: NEW-U15-F07-O009 -->
 <!-- output: NEW-U15-F07-O010 -->
 
-**Then explain:** (9) contrast with bōc; (10) reason a sentence still requires case analysis.
+(9) How many different forms has each of the nouns sweostor and bōc? (10) How do you tell the case of sweostor?
+
+<!-- output: NEW-U15-F07-O011 -->
+
+(11) I saw the sister.
+
+<!-- output: NEW-U15-F07-O012 -->
+
+(12) I saw the sisters. Can a listener tell the difference?
 
 **F08**
 
 <!-- item: NEW-U15-F08 -->
 
-Give nominative, genitive, dative and accusative singular of hǣtu and hǣlu. Use the selected forms in the tables. Explain why the plural positions are labelled unassigned and why this neither licenses a count meaning nor claims that no historical plural ever existed.
+Decline hǣtu and hǣlu in the singular. Use the forms selected in §1.
 
 **Response grid: hǣtu**
 
@@ -2347,13 +2401,21 @@ Give nominative, genitive, dative and accusative singular of hǣtu and hǣlu. Us
 <!-- output: NEW-U15-F08-O009 -->
 <!-- output: NEW-U15-F08-O010 -->
 
-**Then explain:** (9) selected singular patterns; (10) meaning and limits of the unassigned plural cells.
+(9) Compare the singular endings. (10) Why are the plural columns unassigned? What can you infer about the use of these nouns elsewhere?
+
+<!-- output: NEW-U15-F08-O011 -->
+
+(11) Give “the heat” in the nominative and accusative.
+
+<!-- output: NEW-U15-F08-O012 -->
+
+(12) Do the same with “the salvation”.
 
 **F09**
 
 <!-- item: NEW-U15-F09 -->
 
-Give the complete nominative, genitive, dative and accusative singular/plural of gerēfa and lēoðwyrhta. Explain why the word-formation of lēoðwyrhta does not change where its weak-noun ending belongs.
+Decline gerēfa and lēoðwyrhta in both numbers.
 
 **Response grid: gerēfa**
 
@@ -2393,7 +2455,15 @@ Give the complete nominative, genitive, dative and accusative singular/plural of
 
 <!-- output: NEW-U15-F09-O017 -->
 
-**Then explain:** (17) relation of the compound’s structure to its inflection.
+(17) Which member of lēoðwyrhta determines the declension? Where does the ending go?
+
+<!-- output: NEW-U15-F09-O018 -->
+
+(18) Give “the reeve’s poet” in the nominative.
+
+<!-- output: NEW-U15-F09-O019 -->
+
+(19) Now give “the reeves’ poets”.
 
 **A12**
 
@@ -2730,7 +2800,7 @@ Use the supplied frame ēow bið giefen, “it will be given to you (plural).”
 
 <!-- item: EX-IX-29-10 -->
 
-The disciple (leornungcniht, 43) is not above (ofer, 172) his master (lārēow).
+The disciple (leorningcniht, 43) is not above (ofer, 172) his master (lārēow).
 
 <!-- output: EX-IX-29-10-O001 -->
 
@@ -2800,7 +2870,7 @@ Hēafod uses hēafd- before endings. Hǣr is neuter and has no nominative/accusa
 
 <!-- support: U15-H-30-01 -->
 
-Use the supplied spelling ðurh before each accusative oath standard. Hierusalem is the supplied place name; its other cases are not required.
+Use the supplied spelling ðurh “by” with the accusative of the thing sworn by.
 
 <!-- output: EX-IX-30-02-O001 -->
 
@@ -2856,7 +2926,7 @@ He that doeth and teacheth it, he shall be called great (micel).
 
 <!-- support: U15-H-30-05 -->
 
-The emphatic resumed sē is a supplied long-vowel nominative masculine singular. In ān of ðissum lǣstum bebodum, “one of these least commandments”, of takes dative to identify the group. The same long sē may be used in 30.6.
+Use sē with long ē for the emphatic “he” that takes up the subject again.
 
 <!-- output: EX-IX-30-06-O001 -->
 
@@ -2908,7 +2978,7 @@ He has from his labor what he can.
 
 <!-- support: U15-COOK-NOM-30-09 -->
 
-Gewinne, “labour”, is a supplied noun form in the expression æt his gewinne.
+Gewinne, “labor”, is a supplied noun form in the expression æt his gewinne.
 
 <!-- teaching: NEW-U15-LOCAL-HELPS -->
 
@@ -2916,7 +2986,7 @@ Gewinne, “labour”, is a supplied noun form in the expression æt his gewinne
 
 <!-- support: U15-H-30-09 -->
 
-Use æt his gewinne, “from his labour”. In the supported ðæt hē mæg, “what he can”, an action such as “obtain” is understood. Retain this supplied expression without deriving further forms of gewinn.
+Use æt his gewinne, “from his labor”. In the supported ðæt hē mæg, “what he can”, an action such as “obtain” is understood. Retain this supplied expression without deriving further forms of gewinn.
 
 <!-- output: EX-IX-30-09-O001 -->
 
@@ -2940,7 +3010,7 @@ The roads (weg) should blossom (blōstmian, 118), the roads should bloom, so fai
 
 <!-- support: U15-COOK-NOM-30-11 -->
 
-Brȳd is feminine; the selected accusative singular is brȳde. Hām is the noun “home”, here an accusative object, rather than the directional adverb. Use the given infinitive blōstmian for “blossom”.
+Brȳd “bride” is feminine. Hām is the noun “home” here. Use blōstmian for “blossom”.
 
 <!-- output: EX-IX-30-11-O001 -->
 
@@ -3090,7 +3160,7 @@ No king of the English was so great as Alfred.
 
 <!-- support: U15-H-31-NAMES -->
 
-The names Ælfred, Osburg, Æthelwulf and Asser are supplied; Ælfredes is the genitive for 31.14. Use supplied dative Lǣdene for “Latin”, following Cook’s glossary Lǣden. The Preface reading below retains its printed Lædene without a length mark.
+Use Ælfred for “Alfred”.
 
 <!-- output: EX-X-XI-31-07-O001 -->
 
@@ -3106,7 +3176,7 @@ He fought with the Danes (44. 2); he judged his people; he made translations fro
 
 <!-- support: U15-COOK-NOM-31-08 -->
 
-Dęne and Engle name peoples in the plural. Lēoðwyrhta is a weak masculine noun, “poet”. Āwęndednes means “translation” and doubles s before endings. The language-name dative is supplied separately.
+Dęne and Ęngle name peoples in the plural. Lēoðwyrhta is a weak masculine noun, “poet”. Āwęndednes means “translation” and doubles s before endings. The language-name dative is supplied separately.
 
 <!-- teaching: NEW-U15-LOCAL-HELPS -->
 
@@ -3116,7 +3186,7 @@ Dęne and Engle name peoples in the plural. Lēoðwyrhta is a weak masculine nou
 
 <!-- support: U15-H-31-NAMES -->
 
-The names Ælfred, Osburg, Æthelwulf and Asser are supplied; Ælfredes is the genitive for 31.14. Use supplied dative Lǣdene for “Latin”, following Cook’s glossary Lǣden. The Preface reading below retains its printed Lædene without a length mark.
+Use Lædene, the dative of Læden “Latin”.
 
 <!-- output: EX-X-XI-31-08-O001 -->
 
@@ -3136,7 +3206,7 @@ His mother hight Osburg, and his father Æthelwulf.
 
 <!-- support: U15-H-31-NAMES -->
 
-The names Ælfred, Osburg, Æthelwulf and Asser are supplied; Ælfredes is the genitive for 31.14. Use supplied dative Lǣdene for “Latin”, following Cook’s glossary Lǣden. The Preface reading below retains its printed Lædene without a length mark.
+The names are Osburg and Æthelwulf.
 
 <!-- teaching: NEW-U15-LOCAL-HELPS -->
 
@@ -3210,7 +3280,7 @@ Bōc is accusative singular “book”; bēc belongs to other cases in its table
 
 <!-- support: U15-H-31-12 -->
 
-Use Engliscra lēoða, “of English poems”. The supplied recipient expression is swā hwæðrum hiere twēgra suna swā hīe ǣrest leornode. Hwæðrum is dative because the whole expression is the recipient of the promise; the same person is understood as the learner in the subordinate clause. Leornode is prospective preterite subjunctive, identical in spelling to the indicative; the learning is still to occur. This case attraction is supplied. In the independent free-choice exercises, keep the internal subject nominative and resume it with an explicit dative recipient.
+Use Ęngliscra lēoða, “of English poems”. The supplied recipient expression is swā hwæðrum hiere twēgra suna swā hīe ǣrest leornode. Hwæðrum is dative because the whole expression is the recipient of the promise; the same person is understood as the learner in the subordinate clause. Leornode is prospective preterite subjunctive, identical in spelling to the indicative; the learning is still to occur. This case attraction is supplied. In the independent free-choice exercises, keep the internal subject nominative and resume it with an explicit dative recipient.
 
 <!-- output: EX-X-XI-31-12-O001 -->
 
@@ -3230,7 +3300,7 @@ Alfred asked her, Wilt thou in fact give that book to one of us two (uncer), (om
 
 <!-- support: U15-H-31-NAMES -->
 
-The names Ælfred, Osburg, Æthelwulf and Asser are supplied; Ælfredes is the genitive for 31.14. Use supplied dative Lǣdene for “Latin”, following Cook’s glossary Lǣden. The Preface reading below retains its printed Lædene without a length mark.
+Use Ælfred for “Alfred”.
 
 <!-- output: EX-X-XI-31-13-O001 -->
 
@@ -3250,7 +3320,7 @@ Asser, Alfred’s bishop, wrote a book of (153) the king’s life.
 
 <!-- support: U15-H-31-NAMES -->
 
-The names Ælfred, Osburg, Æthelwulf and Asser are supplied; Ælfredes is the genitive for 31.14. Use supplied dative Lǣdene for “Latin”, following Cook’s glossary Lǣden. The Preface reading below retains its printed Lædene without a length mark.
+Use Asser and the genitive Ælfredes.
 
 <!-- output: EX-X-XI-31-14-O001 -->
 
@@ -3336,7 +3406,7 @@ Cook, First Book, printed p. 159 (PDF p. 175). This is the complete first argume
 
 <!-- support: U15-READ-LEX-FOR -->
 
-**for** — for what reason; why, in for hwȳ/hwon. **for** — for; for the sake of, selected accusative/dative expressions supplied locally.
+**for** — for what reason; why, in for hwȳ/hwon. **for** — for; for the sake of, dative expressions supplied here.
 
 <!-- teaching: NEW-U15-RECORD-GEDON-U15-SOURCE-PRES-3-SG -->
 
@@ -3500,7 +3570,7 @@ Cook, First Book, printed p. 159 (PDF p. 175). This is the complete first argume
 
 <!-- support: U15-READ-D-ORIENTATION -->
 
-The Savior addresses a rich man. This selection contains the complete opening argument and its embedded gospel quotation. The Savior’s speech continues on the next page: the unmatched outer quotation mark is present in this bounded source selection.
+The Savior addresses a rich man. His speech continues on p. 160 of Cook’s First Book.
 
 <!-- teaching: NEW-U15-RECORD-U15-SOURCE-D-GENITIVE-CONTROLS -->
 
@@ -3720,7 +3790,7 @@ Cook, First Book, printed p. 162 (PDF p. 178). The complete preface.
 
 <!-- support: U15-READ-LEX-BISGIAN -->
 
-**bisgodon** — occupy; trouble (preterite indicative third plural; syncopated form).
+**bisgedon** — occupy; trouble (preterite indicative third plural with -edon).
 
 <!-- teaching: NEW-U15-RECORD-BISGU-U15-SOURCE-NOM-PL -->
 
@@ -3760,7 +3830,7 @@ Cook, First Book, printed p. 162 (PDF p. 178). The complete preface.
 
 <!-- support: U15-READ-LEX-EFT -->
 
-**eft** — again; afterwards.
+**ęft** — again; afterwards.
 
 <!-- teaching: NEW-U15-LOCAL-HELPS -->
 
@@ -3770,7 +3840,7 @@ Cook, First Book, printed p. 162 (PDF p. 178). The complete preface.
 
 <!-- support: U15-READ-LEX-ENGLISC -->
 
-**Engliscum** — English (strong dative neuter singular).
+**Ęngliscum** — English (strong dative neuter singular).
 
 <!-- teaching: NEW-U15-RECORD-ENGLISC-LANGUAGE-U15-SOURCE-ACC-SG -->
 
@@ -3780,7 +3850,7 @@ Cook, First Book, printed p. 162 (PDF p. 178). The complete preface.
 
 <!-- support: U15-READ-LEX-ENGLISC-LANGUAGE -->
 
-**Englisc** — English, the language (accusative language name after on, goal of translation).
+**Ęnglisc** — English, the language (accusative language name after on, goal of translation).
 
 <!-- teaching: NEW-U11-LOCAL-HELPS -->
 
@@ -3790,7 +3860,7 @@ Cook, First Book, printed p. 162 (PDF p. 178). The complete preface.
 
 <!-- support: U15-READ-LEX-FOR -->
 
-**for** — because of, with dative of hindering circumstance. **for** — for; for the sake of, selected accusative/dative expressions supplied locally.
+**for** — because of, with dative of hindering circumstance. **for** — for; for the sake of, dative expressions supplied here.
 
 <!-- teaching: NEW-U15-RECORD-FOR-THAM-THE-U15-SOURCE-INVARIANT -->
 
@@ -4080,7 +4150,7 @@ Cook, First Book, printed p. 162 (PDF p. 178). The complete preface.
 
 <!-- support: U15-READ-P-TRANSLATION -->
 
-Ælfred is subject. The feminine hīe/hēo refers to bōc. The source-language phrases use of plus dative; on Englisc gives the translation’s goal. Word be worde contrasts literal verbal correspondence with andgiet of andgiete, sense for sense. Gedōn describes the work’s resulting arrangement.
+Ælfred is subject. The feminine hīe/hēo refers to bōc. The source-language phrases use of plus dative; on Ęnglisc gives the translation’s goal. Word be worde contrasts literal verbal correspondence with andgiet of andgiete, sense for sense. Gedōn describes the work’s resulting arrangement.
 
 <!-- teaching: NEW-U15-RECORD-U15-SOURCE-P-HINDRANCES -->
 
@@ -4096,7 +4166,7 @@ The two superlative adverbs mean “most clearly and most intelligibly”. For w
 
 <!-- support: U15-READ-P-ANTERIOR-ACTIONS -->
 
-Hæfde underfangen = “had received/taken charge of.” The repeated hæfde governs both geleornod and gewęnd: “had studied ... and translated ...”. Ðēah here is “nevertheless”; ðā ... ðā frames “when ... then.” Tō Engliscum spelle and tō lēoðe mark resulting literary form. Hīe/hēo still refers to the book.
+Hæfde underfangen = “had received/taken charge of.” The repeated hæfde governs both geleornod and gewęnd: “had studied ... and translated ...”. Ðēah here is “nevertheless”; ðā ... ðā frames “when ... then.” Tō Ęngliscum spelle and tō lēoðe mark resulting literary form. Hīe/hēo still refers to the book.
 
 <!-- teaching: NEW-U15-RECORD-U15-SOURCE-P-APPEAL -->
 
@@ -4132,7 +4202,7 @@ X. ALFRED’S PREFACE TO BOETHIUS.
 
 <!-- passage: FB-X-ALFRED-PREFACE -->
 
-Ælfred cyning wæs wealhstōd[^P1] ðisse bēc, and hīe of Bōclædene[^P2] on Englisc węnde, swā hēo nū is gedōn. Hwīlum hē sętte word be worde, hwīlum andgiet of andgiete, swā-swā hē hit ðā sweotolost and andgietfullicost geręccan meahte for ðǣm mislicum and manigfealdum woruldbisgum ðe hine oft ǣgðer ge on mōde ge on līchaman bisgodon. Ðā bisga[^P3] ūs sind swīðe earfoðrīme ðe on his dagum on ðā rīcu becōmon ðe hē underfangen hæfde, and ðēah, ðā hē ðās bōc hæfde geleornod, and of Lædene tō Engliscum spelle gewęnd, ðā geworhte hē hīe eft tō lēoðe, swā-swā hēo nū gedōn is. And nū bitt[^P4] and for Godes naman hālsað ǣlcne ðāra ðe ðās bōc rǣdan lyste,[^P5] ðæt hē for hine gebidde, and him ne wīte gif hē[^P6] hit rihtlicor ongiete ðonne hē[^P7] meahte; for-ðām-ðe ǣlc mann sceal be his andgietes mǣðe, and be his ǣmettan, sprecan ðæt hē spricð, and dōn ðæt-ðæt hē dēð.
+Ælfred cyning wæs wealhstōd[^P1] ðisse bēc, and hīe of Bōclædene[^P2] on Ęnglisc węnde, swā hēo nū is gedōn. Hwīlum hē sętte word be worde, hwīlum andgiet of andgiete, swā-swā hē hit ðā sweotolost and andgietfullicost geręccan meahte for ðǣm mislicum and manigfealdum woruldbisgum ðe hine oft ǣgðer ge on mōde ge on līchaman bisgedon. Ðā bisga[^P3] ūs sind swīðe earfoðrīme ðe on his dagum on ðā rīcu becōmon ðe hē underfangen hæfde, and ðēah, ðā hē ðās bōc hæfde geleornod, and of Lædene tō Ęngliscum spelle gewęnd, ðā geworhte hē hīe ęft tō lēoðe, swā-swā hēo nū gedōn is. And nū bitt[^P4] and for Godes naman hālsað ǣlcne ðāra ðe ðās bōc rǣdan lyste,[^P5] ðæt hē for hine gebidde, and him ne wīte gif hē[^P6] hit rihtlicor ongiete ðonne hē[^P7] meahte; for-ðām-ðe ǣlc mann sceal be his andgietes mǣðe, and be his ǣmettan, sprecan ðæt hē spricð, and dōn ðæt-ðæt hē dēð.
 
 **Original notes — Cook.**
 
@@ -4277,7 +4347,7 @@ Cook, First Book, printed p. 163 (PDF p. 179). The complete prayer.
 
 <!-- support: U15-READ-LEX-AWYRCEAN -->
 
-**āworhte** — do; perform, here deserve by one's conduct (preterite indicative first singular with tō ðē).
+**āworhte** — do; perform, here deserve by one’s conduct (preterite indicative first singular with tō ðē).
 
 <!-- teaching: NEW-U15-RECORD-CLAENE-U15-SOURCE-DAT-M-SG-STRONG -->
 
@@ -4439,7 +4509,7 @@ Cook, First Book, printed p. 163 (PDF p. 179). The complete prayer.
 
 <!-- support: U15-READ-LEX-INWEARDLICE -->
 
-**inweardlīce** — fervently; wholeheartedly.
+**inweardlice** — fervently; wholeheartedly.
 
 <!-- teaching: NEW-U15-RECORD-LOF-U15-SOURCE-NOM-SG -->
 
@@ -4691,7 +4761,7 @@ XI. A PRAYER OF KING ALFRED.
 
 <!-- passage: FB-XI-ALFRED-PRAYER -->
 
-Dryhten,[^R1] ælmihtiga God,[^R1] Wyrhta and Wealdend ealra gesceafta, ic bidde ðē for ðīnre miclan mildheortnesse, and for ðǣre hālgan rōde tācne,[^R2] and for Sanctæ Marian mægðhāde, and for Sancti Michaeles gehīersumnesse, and for ealra ðīnra hālgena[^R3] lufan and hīera earnungum, ðæt ðū mē gewissie[^R4] bęt ðonne ic āworhte tō ðē; and gewissa mē tō ðīnum willan, and tō mīnre sāwle ðearfe,[^R5] bęt ðonne ic self cunne[^R6]; and gestaðela mīn mōd tō ðīnum willan and tō mīnre sāwle ðearfe; and gestranga mē wið ðæs dēofles[^R3] costnungum; and āfierr fram mē ðā fūlan gālnesse and ǣlce unrihtwīsnesse; and gescield mē wið mīnum wiðerwinnum, gesewenlicum and ungesewenlicum; and tǣc mē ðīnne willan[^R7] tō wyrceanne; ðæt ic mæge[^R8] ðē inweardlīce lufian tōforan eallum ðingum, mid clǣnum geðance and mid clǣnum līchaman. For-ðon-ðe ðū eart mīn Scieppend,[^R9] and mīn Ālīesend, mīn Fultum, mīn Frōfor, mīn Trēownes, and mīn Tōhopa. Sīe ðē lof and wuldor nū and ā ā ā, tō worulde būtan ǣghwilcum ęnde. Amen.
+Dryhten,[^R1] ælmihtiga God,[^R1] Wyrhta and Wealdend ealra gesceafta, ic bidde ðē for ðīnre miclan mildheortnesse, and for ðǣre hālgan rōde tācne,[^R2] and for Sanctæ Marian mægðhāde, and for Sancti Michaeles gehīersumnesse, and for ealra ðīnra hālgena[^R3] lufan and hīera earnungum, ðæt ðū mē gewissie[^R4] bęt ðonne ic āworhte tō ðē; and gewissa mē tō ðīnum willan, and tō mīnre sāwle ðearfe,[^R5] bęt ðonne ic self cunne[^R6]; and gestaðela mīn mōd tō ðīnum willan and tō mīnre sāwle ðearfe; and gestranga mē wið ðæs dēofles[^R3] costnungum; and āfierr fram mē ðā fūlan gālnesse and ǣlce unrihtwīsnesse; and gescield mē wið mīnum wiðerwinnum, gesewenlicum and ungesewenlicum; and tǣc mē ðīnne willan[^R7] tō wyrceanne; ðæt ic mæge[^R8] ðē inweardlice lufian tōforan eallum ðingum, mid clǣnum geðance and mid clǣnum līchaman. For-ðon-ðe ðū eart mīn Scieppend,[^R9] and mīn Ālīesend, mīn Fultum, mīn Frōfor, mīn Trēownes, and mīn Tōhopa. Sīe ðē lof and wuldor nū and ā ā ā, tō worulde būtan ǣghwilcum ęnde. Amen.
 
 **Original notes — Cook.**
 
@@ -4780,7 +4850,7 @@ Compare the two bęt ðonne clauses. State the standard in each and explain why 
 
 <!-- item: NEW-U15-R04 -->
 
-Distinguish the purpose clause ðæt ic mæge … lufian from the concluding Sīe ðē lof and wuldor. Identify the actor/addressee, the mood and the function of each.
+In ðæt ic mæge … lufian, who is to love whom? In Sīe ðē lof and wuldor, who receives praise? Give the case of each ðē and the mood and force of each finite verb.
 
 <!-- output: NEW-U15-R04-O001 -->
 <!-- output: NEW-U15-R04-O002 -->
@@ -4789,7 +4859,7 @@ Distinguish the purpose clause ðæt ic mæge … lufian from the concluding Sī
 <!-- output: NEW-U15-R04-O005 -->
 <!-- output: NEW-U15-R04-O006 -->
 
-**Responses, in order:** (1) first clause: actor/addressee; (2) first clause: mood; (3) first clause: function; (4) second clause: actor/addressee; (5) second clause: mood; (6) second clause: function.
+**Responses, in order.** (1) Persons and case of ðē with lufian, (2) mood of mæge, (3) force of the clause, (4) recipient and case of ðē with Sīe, (5) mood of Sīe, (6) force of the clause.
 
 **R05**
 
@@ -4805,7 +4875,7 @@ Translate the complete prayer, including the grounds of entreaty, the commands, 
 
 [^abstracts]: Wright, Old English Grammar, p. 184, §§382–383, supplies the complete strengu class and its variants. Bosworth–Toller, p. 500b, treats hǣlu as indeclinable. These facts support the selected singular tables without assigning plural count uses.
 
-[^negation]: Cook, First Book, pp. 23, 74, 78–79 and 100. The selected negative indicative forms combine the positive systems with the stated contractions; the multiword entries remain ordinary ne plus a verb.
+[^negation]: Cook, First Book, §§29, 89a, 121, 138–139. Compare Fulk, §105b, p. 73, for neom and neart beside the separate forms.
 
 [^pronouns]: Cook, First Book, pp. 52–53; Wright, Old English Grammar, pp. 239–240. Further indefinite and free-choice families are acknowledged only within the limits stated above.
 

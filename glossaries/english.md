@@ -158,11 +158,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-9d45cbf87d33 -->
 
-**afterwards** — **eft, ęft** (adv.). again; afterwards. **siððan** (adv.; conj.). since; after; afterwards. Conjunction since/after versus adverb afterwards.
+**afterwards** — **ęft** (adv.). again; afterwards. **siððan** (adv.; conj.). since; after; afterwards. Conjunction since/after versus adverb afterwards.
 
 <!-- entry: EN-b4c9e14061c2 -->
 
-**again** — **eft, ęft** (adv.). again; also. The source note also permits the additive sense. again; back. again; afterwards. eft is the repeated-occurrence adverb. **mā** (adv.). more; again. In the negative phrase never more/never again. **ongēan** (adv.; prep.; conj.). back; again.
+**again** — **ęft** (adv.). again; also. The source note also permits the additive sense. again; back. again; afterwards. ęft is the repeated-occurrence adverb. **mā** (adv.). more; again. In the negative phrase never more/never again. **ongēan** (adv.; prep.; conj.). back; again.
 
 <!-- entry: EN-a718e3e9aefa -->
 
@@ -258,7 +258,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-bb8c8605c55d -->
 
-**also** — **ēac** (adv.). Also in the combination ēac swilce. **eft, ęft** (adv.). again; also. The source note also permits the additive sense.
+**also** — **ēac** (adv.). Also in the combination ēac swilce. **ęft** (adv.). again; also. The source note also permits the additive sense.
 
 <!-- entry: EN-2e1d76579d44 -->
 
@@ -596,7 +596,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-3c482346f375 -->
 
-**back** — **eft, ęft** (adv.). again; back. **ongēan** (adv.; prep.; conj.). back; again.
+**back** — **ęft** (adv.). again; back. **ongēan** (adv.; prep.; conj.). back; again.
 
 <!-- entry: EN-2f05d4b689d2 -->
 
@@ -1940,7 +1940,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-e25d68d5b755 -->
 
-**disciple** — **leornungcniht** (n.).
+**disciple** — **leorningcniht** (n.).
 
 <!-- entry: EN-bfcf44328d2b -->
 
@@ -2194,11 +2194,11 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-ba118bf7fc9c -->
 
-**English** — **Englisc** (adjective used substantivally). English, the language. Language noun. **Englisc** (adj.).
+**English** — **Ęnglisc** (adjective used substantivally). English, the language. Language noun. **Ęnglisc** (adj.).
 
 <!-- entry: EN-dcdcd00d25f6 -->
 
-**English people** — **Engle** (n.). the English. People, distinct from the language/adjective.
+**English people** — **Ęngle** (n.). the English. People, distinct from the language/adjective.
 
 <!-- entry: EN-ad2185d66d5a -->
 
@@ -2464,7 +2464,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-f7ccf90e109f -->
 
-**fervently** — **inweardlīce** (adv.). fervently; wholeheartedly.
+**fervently** — **inweardlice** (adv.). fervently; wholeheartedly.
 
 <!-- entry: EN-e7d3799ecc09 -->
 
@@ -5090,7 +5090,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-629f49dc4604 -->
 
-**once more** — **eft, ęft** (adv.). eft is the repeated-occurrence adverb.
+**once more** — **ęft** (adv.). ęft is the repeated-occurrence adverb.
 
 <!-- entry: EN-7692c3ad3540 -->
 
@@ -7096,7 +7096,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-aa6da1b92664 -->
 
-**the English** — **Engle** (n.). People, distinct from the language/adjective.
+**the English** — **Ęngle** (n.). People, distinct from the language/adjective.
 
 <!-- entry: EN-785d30f19e49 -->
 
@@ -7950,7 +7950,7 @@ Old English citation forms retain the book's spelling and length marks. Some sou
 
 <!-- entry: EN-2f50355a6f15 -->
 
-**wholeheartedly** — **inweardlīce** (adv.). fervently; wholeheartedly.
+**wholeheartedly** — **inweardlice** (adv.). fervently; wholeheartedly.
 
 <!-- entry: EN-8e5efdde68f0 -->
 

@@ -1,6 +1,12 @@
 # Status
 
-## Unit 14 · 27 December 2026
+## Unit 15 · 27 December 2026
+
+[Unit 15](docs/revisions/negation-2026-12/README.md) occupies printed pp. 489–551 of the [Learner’s Book](typesetting/full-book/book.pdf#page=501) and pp. 345–374 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=349). Each of the nine form exercises now ends with practice in context. In F04 students identify five possible readings of *nānum*, use three nouns to select among them and put *bōcum* into the singular. Both books use the same five practice groups. The [audit](docs/revisions/negation-2026-12/ch15-audit.json) accounts for 105 tasks, 339 responses, 69 paradigms, 50 Cook prompts and three readings.
+
+The [source review](docs/revisions/negation-2026-12/source-review.md) and [review changes](docs/revisions/negation-2026-12/ch15-amendment.json) document *leorningcniht*, *Ęngle*, *Lædene* and the readings of Cook 162–163. The [independent review](docs/revisions/negation-2026-12/ch15-review.md) covers all 93 standalone pages. The [glossary check](docs/revisions/negation-2026-12/glossary-check.json) covers 5,586 spellings and 1,417 tasks. The [preservation record](book/preservation.json) lists 20 changes since **221f965**. Both volumes and 501 index references passed the [export review](typesetting/full-book/negation-2026-12-export-review.json).
+
+## Unit 14 at 221f965 · 27 December 2026
 
 [Unit 14](docs/revisions/word-families-2026-12/README.md) occupies printed pp. 455–488 of the [Learner’s Book](typesetting/full-book/book.pdf#page=467) and pp. 323–343 of the [Answer Key](typesetting/full-book/answer-key.pdf#page=327). In A01–05 students change one element in a sentence and account for the forms that result. A06 changes the governing verb. The six form exercises now end with paired applications. All 44 tasks, 38 paradigms, 21 Cook prompts and the 159-word reading are accounted for in the [audit](docs/revisions/word-families-2026-12/ch14-audit.json).
 

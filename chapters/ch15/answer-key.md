@@ -4,9 +4,9 @@ The Old English composition answers are new teaching material. The three reading
 
 Preserve the meaning, case relations, agreement, tense and clause connections. Cook’s explicit lexical hints, omissions and word-order controls are separate requirements. Original composition directions likewise name their required patterns. Elsewhere, a different grammatical order or an evidenced spelling variant is acceptable. Supplied expressions and reading helps remain available during the tasks; their unaided recall is not required.
 
-N = nominative, G = genitive, D = dative, A = accusative. Complete tables below answer each requested position, including positions whose spellings coincide. Negative concord normally requires one negative English proposition, rather than a word-for-word accumulation of English negatives.
+N = nominative, G = genitive, D = dative, A = accusative. A repeated spelling can answer several questions. Translate a concord of negatives by a single denial.
 
-## F. Complete forms
+## 1. Negative propositions and complete indicative systems
 
 ### F01
 
@@ -35,9 +35,17 @@ N = nominative, G = genitive, D = dative, A = accusative. Complete tables below 
 | 3 sg. | nis | næs |
 | 1–3 pl. | ne sindon | nǣron |
 
-There are six person/number positions in each of two tenses. Identical plural forms do not erase those distinctions. Present **ne eom**, **ne eart** and **ne sindon** contain two words; **nis** and the displayed negative preterites are contractions. The table covers the eom/wæs series.
+(13) Each tense has three persons in each number. In the present write **ne eom**, **ne eart** and **ne sindon** separately. Contract in the third singular **nis** and throughout the preterite.
 
-Uncontracted ne with the corresponding positive verb can express valid negation, but this task explicitly requests the selected contractions where available. **Nis** is third singular, not an all-purpose negative form.
+Fulk (§105b) gives **neom** and **neart** as well. Accept these contractions as Old English. For F01 use the spellings in §2.
+
+<!-- output: NEW-U15-F01-O014 -->
+
+(14) Ic ne eom cyning.
+
+<!-- output: NEW-U15-F01-O015 -->
+
+(15) Wē nǣron cyningas.
 
 ### F02
 
@@ -69,9 +77,17 @@ Uncontracted ne with the corresponding positive verb can express valid negation,
 | 3 sg. | næfð | næfde |
 | 1–3 pl. | nabbað | næfdon |
 
-Present: **næbbe**, “I do not have (it)”; **nabbað**, “they do not have (it)”. Preterite: **næfde**, “I did not have (it)”; **næfdon**, “they did not have (it)”. The understood object depends on the context; these forms deny possession.
+(13) **Næbbe**, “I have no …”. (14) **Nabbað**, “they have no …”. (15) **Næfde**, “I had no …”. (16) **Næfdon**, “they had no …”.
 
-Keep present **næfst/næfð** distinct from past **næfdest/næfde**. A separate-ne construction may be grammatical but does not supply the requested nabban paradigm.
+Observe the change of tense and number. The object is accusative in both sentences.
+
+<!-- output: NEW-U15-F02-O017 -->
+
+(17) Ðū næfst bōc.
+
+<!-- output: NEW-U15-F02-O018 -->
+
+(18) Gē næfdon bēc.
 
 ### F03
 
@@ -103,9 +119,70 @@ Keep present **næfst/næfð** distinct from past **næfdest/næfde**. A separat
 | 3 sg. | nele | nolde |
 | 1–3 pl. | nellað | noldon |
 
-With going as the complement: **nelle**, “I am unwilling/refuse to go”; **nelt**, “you singular are unwilling/refuse to go”; **nolde**, “I was unwilling/refused to go”; **noldest**, “you singular were unwilling/refused to go”. The forms express unwillingness here, rather than merely predicting that no going will occur.
+(13) **Nelle**, “I refuse to go”. (14) **Nelt**, “you refuse to go”. (15) **Nolde**, “I refused to go”. (16) **Noldest**, “you refused to go”. Each “you” is singular.
 
-Cook also records the y-series and variation in single/double l. Those are genuine alternatives, but the exercise requests the displayed e-series. Do not use the past **nolde** for every present refusal.
+Cook (§139) allows both **nele** and **nelle** for either first or third singular, also forms with y. Use the forms of §2 here. The infinitive stays unchanged.
+
+<!-- output: NEW-U15-F03-O017 -->
+
+(17) Se cyning nele gān.
+
+<!-- output: NEW-U15-F03-O018 -->
+
+(18) Ðā cyningas noldon gān.
+
+### A01
+
+<!-- key: KEY-NEW-U15-A01 -->
+
+<!-- output: NEW-U15-A01-O001 -->
+<!-- output: NEW-U15-A01-O002 -->
+<!-- output: NEW-U15-A01-O003 -->
+<!-- output: NEW-U15-A01-O004 -->
+<!-- output: NEW-U15-A01-O005 -->
+<!-- output: NEW-U15-A01-O006 -->
+
+(1–2) **Nān** and **ne**: “No man comes.” The denial excludes any person’s coming.
+
+(3–4) **Nǣfre** and **ne**: “The king never came.” The denial covers every occasion in the relevant past.
+
+(5–6) **Nān**, **nāwiht** and **ne**: “No man has anything.” The negative expressions reinforce one denial; they do not affirm possession.
+
+“Nobody comes” and “nobody has anything” are idiomatic alternatives. Turning the third clause into a positive statement loses its essential meaning.
+
+### A02
+
+<!-- key: KEY-NEW-U15-A02 -->
+
+<!-- output: NEW-U15-A02-O001 -->
+<!-- output: NEW-U15-A02-O002 -->
+<!-- output: NEW-U15-A02-O003 -->
+
+**Ic self gā, and nā ōðer** affirms the speaker’s going and excludes **ōðer**, another person, as the goer. **Nā** negates that contrasted participant. **Ic ne gā** instead denies the speaker’s going: finite **ne** negates the proposition.
+
+“I myself go, and no one else” and “I do not go” preserve the distinction. Do not translate the first clause as the speaker’s refusal or failure to go.
+
+### C02
+
+<!-- key: KEY-NEW-U15-C02 -->
+
+Ic næfde ðā bōc, and ic nolde gān.
+
+<!-- output: NEW-U15-C02-O001 -->
+
+**Næfde** denies past possession, and **nolde** expresses past unwillingness with plain **gān**. The two meanings must remain separate. Uncontracted ne hæfde/ne wolde can express valid language, but the specified task requires the contractions.
+
+### C14
+
+<!-- key: KEY-NEW-U15-C14 -->
+
+Hē self gǣð, and nā ōðer.
+
+<!-- output: NEW-U15-C14-O001 -->
+
+The going is affirmed of **hē self**. **Nā ōðer** excludes another man as the goer; it does not negate gǣð. The stated male referent accounts for self and ōðer in these selected forms.
+
+## 2. Negative, indefinite and distributive reference
 
 ### F04
 
@@ -153,9 +230,13 @@ Cook also records the y-series and variation in single/double l. Those are genui
 | Dative | nānum | nānum | nānum |
 | Accusative | nāne | nān | nāna |
 
-**Nānum** is D singular masculine or neuter, or D plural of any gender. The noun and clause determine which position is intended. A repeated ending is not a unique gender/number label.
+(25) **Nānum** is dative in five places. The singular may be masculine (3) or neuter (19). The plural may be masculine (7), feminine (15) or neuter (23).
 
-The target is the complete strong N/G/D/A system. In clauses, the negative noun phrase can combine with finite ne or a contracted negative verb to express one denial.
+“He came with no king” (masculine singular), “He came with no horse” (neuter singular), “He came with no books” (feminine plural). The noun settles number and gender. In each sentence ne and nānum express one denial.
+
+<!-- output: NEW-U15-F04-O026 -->
+
+(26) Hē ne cōm mid nānre bēc. Both nānre and bēc are dative feminine singular after mid.
 
 ### F05
 
@@ -180,9 +261,320 @@ The target is the complete strong N/G/D/A system. In clauses, the negative noun 
 | Dative | gehwǣm | gehwǣm |
 | Accusative | gehwæt | gehwone |
 
-**Gehwā** distributes over persons, **gehwæt** over things. Their potentially numerous referents do not make the pronoun grammatically plural. This defined system has personal and neuter singular columns.
+(9) **Gehwā** takes persons one at a time, **gehwæt** things one at a time. The pronoun is singular even when the English equivalent suggests many.
 
-Distinguish personal A **gehwone** from N **gehwā**; G **gehwæs** and D **gehwǣm** serve both columns. No plural is to be invented from an English gloss such as everyone.
+**Gehwǣm** is dative as recipient. **Gehwæt** as object has the same form as the nominative.
+
+<!-- output: NEW-U15-F05-O010 -->
+
+(10) Ic gehwǣm bōc sęlle.
+
+<!-- output: NEW-U15-F05-O011 -->
+
+(11) Ic geseah gehwæt.
+
+### A03
+
+<!-- key: KEY-NEW-U15-A03 -->
+
+<!-- output: NEW-U15-A03-O001 -->
+<!-- output: NEW-U15-A03-O002 -->
+<!-- output: NEW-U15-A03-O003 -->
+<!-- output: NEW-U15-A03-O004 -->
+<!-- output: NEW-U15-A03-O005 -->
+<!-- output: NEW-U15-A03-O006 -->
+<!-- output: NEW-U15-A03-O007 -->
+<!-- output: NEW-U15-A03-O008 -->
+<!-- output: NEW-U15-A03-O009 -->
+
+(1–3) **Hwā cymð?**: interrogative, “Who comes?” Hwā is the nominative singular subject.
+
+(4–6) **Gif hwā cume, ic him bōc sęlle**: indefinite, “If anyone comes, I shall give him a book.” Hwā is the subordinate subject; ic is the main subject.
+
+(7–9) **Swā hwā swā cume, ic him bōc sęlle**: free choice, “Whoever comes, I shall give him a book.” Hwā again supplies the subordinate subject, ic the main subject.
+
+“If someone comes” is possible for the indefinite clause. The repeated swā marks the unrestricted choice in the third; it is not another question asking the person’s identity.
+
+### A04
+
+<!-- key: KEY-NEW-U15-A04 -->
+
+<!-- output: NEW-U15-A04-O001 -->
+<!-- output: NEW-U15-A04-O002 -->
+<!-- output: NEW-U15-A04-O003 -->
+<!-- output: NEW-U15-A04-O004 -->
+
+**Ǣlc mann** treats the men one by one: each has one penny. The head mann is singular and takes **hæfð**. **Ealle ðā męnn** includes the entire group: all the men have food. The head męnn is plural and takes **habbað**.
+
+The two statements do not make the same distribution claim. Collective all does not itself say that each member has exactly one item.
+
+### A06
+
+<!-- key: KEY-NEW-U15-A06 -->
+
+<!-- output: NEW-U15-A06-O001 -->
+<!-- output: NEW-U15-A06-O002 -->
+<!-- output: NEW-U15-A06-O003 -->
+<!-- output: NEW-U15-A06-O004 -->
+<!-- output: NEW-U15-A06-O005 -->
+
+**Man sceal gān** means “One must go” or “People must go”: impersonal man supplies a generic subject, with third-singular **sceal**. **Se mann gǣð**, “The man goes”, identifies a particular person; **gǣð** is also third singular.
+
+The generic use is a nominative-singular subject expression. It introduces no new oblique or plural pronoun paradigm. English “people” in the translation does not change the Old English verb to a plural.
+
+### A10
+
+<!-- key: KEY-NEW-U15-A10 -->
+
+<!-- output: NEW-U15-A10-O001 -->
+<!-- output: NEW-U15-A10-O002 -->
+<!-- output: NEW-U15-A10-O003 -->
+<!-- output: NEW-U15-A10-O004 -->
+
+(1) **Hæfð hē āwiht?** — “Does he have anything?” A question about possession.
+
+(2) **Hē nāwiht ne hæfð.** — “He has nothing” or “He does not have anything.” A denial of possession.
+
+(3) **Hē hæfð hwæthwega.** — “He has something.” A positive assertion.
+
+(4) **Nāwiht** and finite **ne** express a single negative in the middle clause. The supplied meanings may be consulted; the task does not require memorizing the two supplied indefinite expressions.
+
+### A11
+
+<!-- key: KEY-NEW-U15-A11 -->
+
+<!-- output: NEW-U15-A11-O001 -->
+<!-- output: NEW-U15-A11-O002 -->
+<!-- output: NEW-U15-A11-O003 -->
+
+(1) “A monk came.” (2) “One monk came.” In the story **ān** introduces a person. In the correction it gives the number.
+
+(3) In both settings **ān** agrees with **munuc**, nominative masculine singular.
+
+### C01
+
+<!-- key: KEY-NEW-U15-C01 -->
+
+Nān mann ne hæfð bōc; gehwā hæfð męte.
+
+<!-- output: NEW-U15-C01-O001 -->
+
+**Nān … ne** gives one denial; **gehwā** is singular “each person”. Bōc and męte are accusative objects. A different grammatical order is possible, but the directions require nān and personal gehwā; a generic plural all would not meet that distributive target.
+
+### C03
+
+<!-- key: KEY-NEW-U15-C03 -->
+
+Hæfð se cyning ǣnige bōc? Hē ne hæfð nāne bōc.
+
+<!-- output: NEW-U15-C03-O001 -->
+
+**Ǣnige** and **nāne** agree with accusative feminine singular bōc. The question is not already negative; the reply uses **nān** with finite **ne**. A contracted negative possession verb is also possible in the reply if agreement and the specified nān are preserved.
+
+### C04
+
+<!-- key: KEY-NEW-U15-C04 -->
+
+Gif hwā bōc hæbbe, ic him pęning sęlle.
+
+<!-- output: NEW-U15-C04-O001 -->
+
+The directions make the condition potential: **hwā** is indefinite and **hæbbe** present subjunctive. **Him** is the main-clause recipient; the present **sęlle** expresses the promised giving. An indicative condition can be grammatical in a factual setting but would not meet the stated potential-clause target.
+
+### C07
+
+<!-- key: KEY-NEW-U15-C07 -->
+
+Man mæg gān.
+
+<!-- output: NEW-U15-C07-O001 -->
+
+Impersonal **man** takes third-singular **mæg** and plain **gān**: “one can go”. A specific se mann would introduce a particular man. Sceal would express obligation rather than the requested ability.
+
+### C08
+
+<!-- key: KEY-NEW-U15-C08 -->
+
+Ǣlc sunu hæfð āne bōc; ealle ðā suna habbað męte.
+
+<!-- output: NEW-U15-C08-O001 -->
+
+**Ǣlc sunu … hæfð** is singular and distributive; **ealle ðā suna … habbað** is plural and collective. **Āne** agrees with feminine accusative bōc. “All” does not make the first clause’s one-per-son distribution explicit.
+
+### C15
+
+<!-- key: KEY-NEW-U15-C15 -->
+
+Ic nānum męnn nāwiht ne sęlle.
+
+<!-- output: NEW-U15-C15-O001 -->
+
+**Nānum męnn** is the dative recipient. **Nānum** alone also means “to no one”. **Nāwiht** is the thing given. With **ne** the two negatives express a single denial, “I give nothing to anyone”.
+
+### C16
+
+<!-- key: KEY-NEW-U15-C16 -->
+
+Nānes mannes sunu ne cymð.
+
+<!-- output: NEW-U15-C16-O001 -->
+
+**Nānes mannes** is the negative genitive possessor of subject sunu. **Ne cymð** agrees with the singular son. The task requires nān inside that genitive phrase; a different placement of no could change the scope or miss the specified construction.
+
+### C17
+
+<!-- key: KEY-NEW-U15-C17 -->
+
+Se cyning næfð nāna bēc.
+
+<!-- output: NEW-U15-C17-O001 -->
+
+**Næfð** is third-singular negative possession. **Nāna bēc** is accusative feminine plural: no books. Bēc here is not the identical-looking genitive or dative singular. The contracted verb already includes finite negation.
+
+### C18
+
+<!-- key: KEY-NEW-U15-C18 -->
+
+Se cyning gesiehð gehwone; gehwæs sunu is gōd.
+
+<!-- output: NEW-U15-C18-O001 -->
+
+**Gehwone** is the accusative person seen; **gehwæs** is the genitive person whose son is good. Neither the repeated English each nor the common reference licenses nominative gehwā in those two positions.
+
+### C19
+
+<!-- key: KEY-NEW-U15-C19 -->
+
+Ān mann cōm, and hē hæfde bōc.
+
+<!-- output: NEW-U15-C19-O001 -->
+
+**Ān mann** introduces an unnamed man and hē refers back to him. Sum mann could introduce the man, but the direction calls for ān. No article is needed before bōc in the second clause.
+
+## 3. Free choice, case, parts and groups
+
+### A05
+
+<!-- key: KEY-NEW-U15-A05 -->
+
+<!-- output: NEW-U15-A05-O001 -->
+<!-- output: NEW-U15-A05-O002 -->
+<!-- output: NEW-U15-A05-O003 -->
+<!-- output: NEW-U15-A05-O004 -->
+
+**Ǣgðer ge … ge** includes both objects: **ðone cyning**, accusative masculine singular, and **his sunu**, accusative masculine singular. His identifies the king as the son’s possessor. The meaning is “I love both the king and his son.”
+
+The relation is inclusive, not an exclusive choice of one object. The two ge elements are paired coordinators here.
+
+### A08
+
+<!-- key: KEY-NEW-U15-A08 -->
+
+<!-- output: NEW-U15-A08-O001 -->
+<!-- output: NEW-U15-A08-O002 -->
+<!-- output: NEW-U15-A08-O003 -->
+
+“Whoever comes, the king gives him food.” (1) **Hwā** is nominative as subject of cume. (2) **Him** is dative as recipient of męte.
+
+(3) **Se cyning** is the subject of sęlð. Him takes up the visitor again in his new role as recipient.
+
+### A09
+
+<!-- key: KEY-NEW-U15-A09 -->
+
+<!-- output: NEW-U15-A09-O001 -->
+<!-- output: NEW-U15-A09-O002 -->
+<!-- output: NEW-U15-A09-O003 -->
+<!-- output: NEW-U15-A09-O004 -->
+
+In **ānum uncer**, **ānum** is dative singular because the setting makes the selected person a recipient. **Uncer** is the personal genitive dual, “of us two”, naming the group from which that one is chosen.
+
+In subject **uncer hūs**, **uncer** is the agreeing possessive, nominative neuter singular, “our house” belonging to the two of us. The dual identifies the possessors, not two houses.
+
+The identical spelling does not erase the distinction between a personal genitive dependent on ānum and a possessive agreeing with hūs.
+
+### C05
+
+<!-- key: KEY-NEW-U15-C05 -->
+
+Swā hwā swā gā, ic him pęning sęlle.
+
+<!-- output: NEW-U15-C05-O001 -->
+
+The complete **swā hwā swā** expression means whoever. **Gā** is the requested present subjunctive; **him** resumes the person as dative recipient. Omitting the free-choice frame and writing an ordinary question changes the meaning.
+
+### C06
+
+<!-- key: KEY-NEW-U15-C06 -->
+
+Swā hwæðer ðissa twēgra suna swā ǣrest cume, ic him ðā bōc sęlle.
+
+<!-- output: NEW-U15-C06-O001 -->
+
+**Hwæðer** is nominative as subject of **cume**. **Ðissa twēgra suna** is the genitive group “of these two sons”; **him** separately expresses the main-clause recipient. This is the requested potential clause with internal case, not the specially supplied attracted-case construction in Cook 31.12.
+
+### C09
+
+<!-- key: KEY-NEW-U15-C09 -->
+
+Ic gesēo ǣgðer ge ðone cyning ge his sunu.
+
+<!-- output: NEW-U15-C09-O001 -->
+
+The paired **ǣgðer ge … ge** includes both accusative objects. His sunu is the king’s son. An ordinary and-coordination may preserve the broad meaning but does not demonstrate the required paired construction.
+
+## 4. Equality, preference and proportion
+
+### A07
+
+<!-- key: KEY-NEW-U15-A07 -->
+
+<!-- output: NEW-U15-A07-O001 -->
+<!-- output: NEW-U15-A07-O002 -->
+<!-- output: NEW-U15-A07-O003 -->
+<!-- output: NEW-U15-A07-O004 -->
+<!-- output: NEW-U15-A07-O005 -->
+<!-- output: NEW-U15-A07-O006 -->
+
+(1–2) **Ðis hūs is swā gōd swā ðæt hūs.** “This house is as good as that house.” The standard of equality is ðæt hūs, with is gōd understood.
+
+(3–4) **Ic lufie lēoht swīðor ðonne ðīestru**: preference, “I love light more than darkness.” Darkness is the contrasted object, accusative like light.
+
+(5–6) **Swā ðēos bōc māre is, swā hēo bętere is**: proportion, “The larger this book is, the better it is.” Each correlated clause has its own subject and comparative predicate.
+
+In the third sentence size and quality increase together. The second expresses a preference between two objects.
+
+### C10
+
+<!-- key: KEY-NEW-U15-C10 -->
+
+Swā ðæt hūs māre is, swā hit bętere is.
+
+<!-- output: NEW-U15-C10-O001 -->
+
+The two **swā** clauses correlate increasing size and goodness. **Māre** and **bętere** are neuter singular with hūs; **hit** resumes it. This is a proportional comparison, not equal-degree as … as.
+
+### C11
+
+<!-- key: KEY-NEW-U15-C11 -->
+
+Ðēos bōc is swā gōd swā sēo bōc, ac ðæs cyninges bōc is bętere.
+
+<!-- output: NEW-U15-C11-O001 -->
+
+The first **swā … swā** compares the books’ goodness as equal. **Ðæs cyninges** is the possessor of the third book; **bętere** is its comparative predicate. Inserting ðonne for the equality standard would change the comparison.
+
+### C12
+
+<!-- key: KEY-NEW-U15-C12 -->
+
+Hē lufað męte swīðor ðonne wīn.
+
+<!-- output: NEW-U15-C12-O001 -->
+
+**Swīðor** expresses preference. **Wīn** is the contrasted object. Supply lufað after ðonne. Both “more than” and “rather than” convey the sense.
+
+## 5. Noun systems and commands
 
 ### F06
 
@@ -225,9 +617,17 @@ Distinguish personal A **gehwone** from N **gehwā**; G **gehwæs** and D **gehw
 | Dative | tēð | tōðum |
 | Accusative | tōð | tēð |
 
-**Bōc** has **bēc** in G/D singular and N/A plural; G/D plural return to **bōca/bōcum**. **Tōð** has **tēð** in D singular and N/A plural, but **tōðes** in G singular and **tōða/tōðum** in G/D plural. The two vowel patterns are not identical.
+(17) The stem vowel changes in D singular and N/A plural of both nouns, and also in G singular of bōc.
 
-For example, **bēc** alone has four possible positions, whereas **bōcum** identifies D plural within this table. **Tēð** can be D singular or N/A plural. Sentence function resolves a syncretic spelling; do not assign every front-vowel form the same case.
+(18) **Bōc** and **tōð** are N/A singular. **Bēc** is G/D singular or N/A plural, **tēð** D singular or N/A plural. The objects below are A plural. Elsewhere allow G singular bōce, D singular tōðe and N/A plural tōðas.
+
+<!-- output: NEW-U15-F06-O019 -->
+
+(19) Ic geseah ðā bēc.
+
+<!-- output: NEW-U15-F06-O020 -->
+
+(20) Ic geseah ðā tēð.
 
 ### F07
 
@@ -253,9 +653,17 @@ For example, **bēc** alone has four possible positions, whereas **bōcum** iden
 | Dative | sweostor | sweostrum |
 | Accusative | sweostor | sweostor |
 
-The selected table has three distinct surfaces: **sweostor**, **sweostra**, **sweostrum**. Bōc has four: bōc, bēc, bōca, bōcum. **Sweostor** occupies all four singular positions and N/A plural.
+(9) Three spellings occur for “sister”, **sweostor**, **sweostra**, **sweostrum**, and four for “book”, **bōc**, **bēc**, **bōca**, **bōcum**.
 
-Case still follows the phrase’s role: an object sweostor is accusative even though its spelling is also nominative. The number of endings is not the number of grammatical cases. Documented variants remain possible, but this task asks for the selected table.
+(10) **Sweostor** fills all four singular places and N/A plural. The object of geseah is accusative.
+
+<!-- output: NEW-U15-F07-O011 -->
+
+(11) Ic geseah ðā sweostor.
+
+<!-- output: NEW-U15-F07-O012 -->
+
+(12) Ic geseah ðā sweostor. Only the context can decide. Even ðā is the same in both phrases.
 
 ### F08
 
@@ -290,9 +698,17 @@ Case still follows the phrase’s role: an object sweostor is accusative even th
 | Dative | hǣlu |
 | Accusative | hǣlu |
 
-The selected **hǣtu** singular has nominative -u and oblique -e. **Hǣlu** is invariant in the selected singular system. The attested alternatives listed in the lesson remain alternatives; the present form task asks for its selected spellings.
+(9) **Hǣtu** has -u in the nominative and -e elsewhere. **Hǣlu** is unchanged.
 
-The unassigned plural slots mark a teaching and sense limit. They neither establish count meanings such as separate salvations/heats nor assert that no historical plural ever occurred. The full strengu class reference shows class morphology without assigning those meanings to hǣlu or hǣtu.
+(10) Here “heat” and “salvation” are abstract singulars. The tables leave open the question of plural uses elsewhere.
+
+<!-- output: NEW-U15-F08-O011 -->
+
+(11) sēo hǣtu, ðā hǣte
+
+<!-- output: NEW-U15-F08-O012 -->
+
+(12) sēo hǣlu, ðā hǣlu
 
 ### F09
 
@@ -334,179 +750,17 @@ The unassigned plural slots mark a teaching and sense limit. They neither establ
 | Dative | lēoðwyrhtan | lēoðwyrhtum |
 | Accusative | lēoðwyrhtan | lēoðwyrhtan |
 
-Both nouns have weak masculine endings: nominative singular -a, other singular cases -an, plural N/A -an, G -ena, D -um. In **lēoðwyrhta**, the head is wyrhta and the ending belongs at the end of the whole compound.
+(17) The second member **wyrhta** determines the declension. Add the weak masculine endings to the whole compound.
 
-**Lēoð-** remains the fixed first element. Do not give it a separate case ending or confuse **lēoðwyrhtena** with the dative plural **lēoðwyrhtum**.
+The first member **lēoð-** remains unchanged. In the following phrases the possessor is genitive, the poet or poets nominative.
 
-## A. Analysis
+<!-- output: NEW-U15-F09-O018 -->
 
-### A01
+(18) ðæs gerēfan lēoðwyrhta
 
-<!-- key: KEY-NEW-U15-A01 -->
+<!-- output: NEW-U15-F09-O019 -->
 
-<!-- output: NEW-U15-A01-O001 -->
-<!-- output: NEW-U15-A01-O002 -->
-<!-- output: NEW-U15-A01-O003 -->
-<!-- output: NEW-U15-A01-O004 -->
-<!-- output: NEW-U15-A01-O005 -->
-<!-- output: NEW-U15-A01-O006 -->
-
-1. **Nān** and **ne**: “No man comes.” The denial excludes any person’s coming.
-
-2. **Nǣfre** and **ne**: “The king never came.” The denial covers every occasion in the relevant past.
-
-3. **Nān**, **nāwiht** and **ne**: “No man has anything.” The negative expressions reinforce one denial; they do not affirm possession.
-
-“Nobody comes” and “nobody has anything” are idiomatic alternatives. Turning the third clause into a positive statement loses its essential meaning.
-
-### A02
-
-<!-- key: KEY-NEW-U15-A02 -->
-
-<!-- output: NEW-U15-A02-O001 -->
-<!-- output: NEW-U15-A02-O002 -->
-<!-- output: NEW-U15-A02-O003 -->
-
-**Ic self gā, and nā ōðer** affirms the speaker’s going and excludes **ōðer**, another person, as the goer. **Nā** negates that contrasted participant. **Ic ne gā** instead denies the speaker’s going: finite **ne** negates the proposition.
-
-“I myself go, and no one else” and “I do not go” preserve the distinction. Do not translate the first clause as the speaker’s refusal or failure to go.
-
-### A03
-
-<!-- key: KEY-NEW-U15-A03 -->
-
-<!-- output: NEW-U15-A03-O001 -->
-<!-- output: NEW-U15-A03-O002 -->
-<!-- output: NEW-U15-A03-O003 -->
-<!-- output: NEW-U15-A03-O004 -->
-<!-- output: NEW-U15-A03-O005 -->
-<!-- output: NEW-U15-A03-O006 -->
-<!-- output: NEW-U15-A03-O007 -->
-<!-- output: NEW-U15-A03-O008 -->
-<!-- output: NEW-U15-A03-O009 -->
-
-1. **Hwā cymð?**: interrogative, “Who comes?” Hwā is the nominative singular subject.
-
-2. **Gif hwā cume, ic him bōc sęlle**: indefinite, “If anyone comes, I shall give him a book.” Hwā is the subordinate subject; ic is the main subject.
-
-3. **Swā hwā swā cume, ic him bōc sęlle**: free choice, “Whoever comes, I shall give him a book.” Hwā again supplies the subordinate subject, ic the main subject.
-
-“If someone comes” is possible for the indefinite clause. The repeated swā marks the unrestricted choice in the third; it is not another question asking the person’s identity.
-
-### A04
-
-<!-- key: KEY-NEW-U15-A04 -->
-
-<!-- output: NEW-U15-A04-O001 -->
-<!-- output: NEW-U15-A04-O002 -->
-<!-- output: NEW-U15-A04-O003 -->
-<!-- output: NEW-U15-A04-O004 -->
-
-**Ǣlc mann** treats the men one by one: each has one penny. The head mann is singular and takes **hæfð**. **Ealle ðā męnn** includes the entire group: all the men have food. The head męnn is plural and takes **habbað**.
-
-The two statements do not make the same distribution claim. Collective all does not itself say that each member has exactly one item.
-
-### A05
-
-<!-- key: KEY-NEW-U15-A05 -->
-
-<!-- output: NEW-U15-A05-O001 -->
-<!-- output: NEW-U15-A05-O002 -->
-<!-- output: NEW-U15-A05-O003 -->
-<!-- output: NEW-U15-A05-O004 -->
-
-**Ǣgðer ge … ge** includes both objects: **ðone cyning**, accusative masculine singular, and **his sunu**, accusative masculine singular. His identifies the king as the son’s possessor. The meaning is “I love both the king and his son.”
-
-The relation is inclusive, not an exclusive choice of one object. The two ge elements are paired coordinators here.
-
-### A06
-
-<!-- key: KEY-NEW-U15-A06 -->
-
-<!-- output: NEW-U15-A06-O001 -->
-<!-- output: NEW-U15-A06-O002 -->
-<!-- output: NEW-U15-A06-O003 -->
-<!-- output: NEW-U15-A06-O004 -->
-<!-- output: NEW-U15-A06-O005 -->
-
-**Man sceal gān** means “One must go” or “People must go”: impersonal man supplies a generic subject, with third-singular **sceal**. **Se mann gǣð**, “The man goes”, identifies a particular person; **gǣð** is also third singular.
-
-The generic use is a nominative-singular subject expression. It introduces no new oblique or plural pronoun paradigm. English “people” in the translation does not change the Old English verb to a plural.
-
-### A07
-
-<!-- key: KEY-NEW-U15-A07 -->
-
-<!-- output: NEW-U15-A07-O001 -->
-<!-- output: NEW-U15-A07-O002 -->
-<!-- output: NEW-U15-A07-O003 -->
-<!-- output: NEW-U15-A07-O004 -->
-<!-- output: NEW-U15-A07-O005 -->
-<!-- output: NEW-U15-A07-O006 -->
-
-1. **Ðēos bōc is swā gōd swā sēo bōc**: equality, “This book is as good as that book.” Sēo bōc is the standard after the second swā, with is gōd understood.
-
-2. **Ic lufie lēoht swīðor ðonne ðīestru**: preference, “I love light more than darkness.” Darkness is the contrasted object, accusative like light.
-
-3. **Swā ðēos bōc māre is, swā hēo bętere is**: proportion, “The larger this book is, the better it is.” Each correlated clause has its own subject and comparative predicate.
-
-The proportional statement connects two degrees; it does not call size and goodness equal. In the second clause “rather than” can express the preference, provided the two objects remain clear.
-
-### A08
-
-<!-- key: KEY-NEW-U15-A08 -->
-
-<!-- output: NEW-U15-A08-O001 -->
-<!-- output: NEW-U15-A08-O002 -->
-<!-- output: NEW-U15-A08-O003 -->
-
-**Hwā** is nominative, as subject of **cume** within the free-choice clause. **Him** is dative, as recipient with **sęlle** in the main clause. The two forms refer to the same possible person but perform different grammatical jobs.
-
-The explicit main-clause pronoun keeps those jobs separate. Making hwā dative simply because that person later receives the gift would miss the task’s internal-case construction.
-
-### A09
-
-<!-- key: KEY-NEW-U15-A09 -->
-
-<!-- output: NEW-U15-A09-O001 -->
-<!-- output: NEW-U15-A09-O002 -->
-<!-- output: NEW-U15-A09-O003 -->
-<!-- output: NEW-U15-A09-O004 -->
-
-In **ānum uncer**, **ānum** is dative singular because the setting makes the selected person a recipient. **Uncer** is the personal genitive dual, “of us two”, naming the group from which that one is chosen.
-
-In subject **uncer hūs**, **uncer** is the agreeing possessive, nominative neuter singular, “our house” belonging to the two of us. The dual identifies the possessors, not two houses.
-
-The identical spelling does not erase the distinction between a personal genitive dependent on ānum and a possessive agreeing with hūs.
-
-### A10
-
-<!-- key: KEY-NEW-U15-A10 -->
-
-<!-- output: NEW-U15-A10-O001 -->
-<!-- output: NEW-U15-A10-O002 -->
-<!-- output: NEW-U15-A10-O003 -->
-<!-- output: NEW-U15-A10-O004 -->
-
-1. **Hæfð hē āwiht?** — “Does he have anything?” A question about possession.
-
-2. **Hē nāwiht ne hæfð.** — “He has nothing” or “He does not have anything.” A denial of possession.
-
-3. **Hē hæfð hwæthwega.** — “He has something.” A positive assertion.
-
-**Nāwiht** and finite **ne** express a single negative in the middle clause. The supplied meanings may be consulted; the task does not require memorizing the two supplied indefinite expressions.
-
-### A11
-
-<!-- key: KEY-NEW-U15-A11 -->
-
-<!-- output: NEW-U15-A11-O001 -->
-<!-- output: NEW-U15-A11-O002 -->
-<!-- output: NEW-U15-A11-O003 -->
-
-In the story opening, **ān** introduces “a certain man”, an unnamed new participant. In the numerical contrast it means “one man”, as opposed to two. In both settings it agrees with nominative masculine singular **mann**.
-
-Context changes the sense, not the agreement. “A man came” is idiomatic for the first setting; a translation of the second must retain the explicit numerical contrast.
+(19) ðāra gerēfena lēoðwyrhtan
 
 ### A12
 
@@ -521,128 +775,6 @@ The ending-bearing stem of **hēafod** is **hēafd-**, as in hēafdes, hēafde, 
 
 These lexical diagnostics govern the selected forms. Deleting every medial vowel would fail to produce the fōtsceamul table; it is not a general operation licensed by the word’s length.
 
-## C. Original composition
-
-### C01
-
-<!-- key: KEY-NEW-U15-C01 -->
-
-Nān mann ne hæfð bōc; gehwā hæfð męte.
-
-<!-- output: NEW-U15-C01-O001 -->
-
-**Nān … ne** gives one denial; **gehwā** is singular “each person”. Bōc and męte are accusative objects. A different grammatical order is possible, but the directions require nān and personal gehwā; a generic plural all would not meet that distributive target.
-
-### C02
-
-<!-- key: KEY-NEW-U15-C02 -->
-
-Ic næfde ðā bōc, and ic nolde gān.
-
-<!-- output: NEW-U15-C02-O001 -->
-
-**Næfde** denies past possession, and **nolde** expresses past unwillingness with plain **gān**. The two meanings must remain separate. Uncontracted ne hæfde/ne wolde can express valid language, but the specified task requires the contractions.
-
-### C03
-
-<!-- key: KEY-NEW-U15-C03 -->
-
-Hæfð se cyning ǣnige bōc? Hē ne hæfð nāne bōc.
-
-<!-- output: NEW-U15-C03-O001 -->
-
-**Ǣnige** and **nāne** agree with accusative feminine singular bōc. The question is not already negative; the reply uses **nān** with finite **ne**. A contracted negative possession verb is also possible in the reply if agreement and the specified nān are preserved.
-
-### C04
-
-<!-- key: KEY-NEW-U15-C04 -->
-
-Gif hwā bōc hæbbe, ic him pęning sęlle.
-
-<!-- output: NEW-U15-C04-O001 -->
-
-The directions make the condition potential: **hwā** is indefinite and **hæbbe** present subjunctive. **Him** is the main-clause recipient; the present **sęlle** expresses the promised giving. An indicative condition can be grammatical in a factual setting but would not meet the stated potential-clause target.
-
-### C05
-
-<!-- key: KEY-NEW-U15-C05 -->
-
-Swā hwā swā gā, ic him pęning sęlle.
-
-<!-- output: NEW-U15-C05-O001 -->
-
-The complete **swā hwā swā** expression means whoever. **Gā** is the requested present subjunctive; **him** resumes the person as dative recipient. Omitting the free-choice frame and writing an ordinary question changes the meaning.
-
-### C06
-
-<!-- key: KEY-NEW-U15-C06 -->
-
-Swā hwæðer ðissa twēgra suna swā ǣrest cume, ic him ðā bōc sęlle.
-
-<!-- output: NEW-U15-C06-O001 -->
-
-**Hwæðer** is nominative as subject of **cume**. **Ðissa twēgra suna** is the genitive group “of these two sons”; **him** separately expresses the main-clause recipient. This is the requested potential clause with internal case, not the specially supplied attracted-case construction in Cook 31.12.
-
-### C07
-
-<!-- key: KEY-NEW-U15-C07 -->
-
-Man mæg gān.
-
-<!-- output: NEW-U15-C07-O001 -->
-
-Impersonal **man** takes third-singular **mæg** and plain **gān**: “one can go”. A specific se mann would introduce a particular man. Sceal would express obligation rather than the requested ability.
-
-### C08
-
-<!-- key: KEY-NEW-U15-C08 -->
-
-Ǣlc sunu hæfð āne bōc; ealle ðā suna habbað męte.
-
-<!-- output: NEW-U15-C08-O001 -->
-
-**Ǣlc sunu … hæfð** is singular and distributive; **ealle ðā suna … habbað** is plural and collective. **Āne** agrees with feminine accusative bōc. “All” does not make the first clause’s one-per-son distribution explicit.
-
-### C09
-
-<!-- key: KEY-NEW-U15-C09 -->
-
-Ic gesēo ǣgðer ge ðone cyning ge his sunu.
-
-<!-- output: NEW-U15-C09-O001 -->
-
-The paired **ǣgðer ge … ge** includes both accusative objects. His sunu is the king’s son. An ordinary and-coordination may preserve the broad meaning but does not demonstrate the required paired construction.
-
-### C10
-
-<!-- key: KEY-NEW-U15-C10 -->
-
-Swā ðæt hūs māre is, swā hit bętere is.
-
-<!-- output: NEW-U15-C10-O001 -->
-
-The two **swā** clauses correlate increasing size and goodness. **Māre** and **bętere** are neuter singular with hūs; **hit** resumes it. This is a proportional comparison, not equal-degree as … as.
-
-### C11
-
-<!-- key: KEY-NEW-U15-C11 -->
-
-Ðēos bōc is swā gōd swā sēo bōc, ac ðæs cyninges bōc is bętere.
-
-<!-- output: NEW-U15-C11-O001 -->
-
-The first **swā … swā** compares the books’ goodness as equal. **Ðæs cyninges** is the possessor of the third book; **bętere** is its comparative predicate. Inserting ðonne for the equality standard would change the comparison.
-
-### C12
-
-<!-- key: KEY-NEW-U15-C12 -->
-
-Hē lufað męte swīðor ðonne wīn.
-
-<!-- output: NEW-U15-C12-O001 -->
-
-**Swīðor** compares preference for the two objects, męte and wīn. The standard is an understood second object of lufað, not a new agent. “More than” and “rather than” express the intended preference here; the direction specifically requests swīðor.
-
 ### C13
 
 <!-- key: KEY-NEW-U15-C13 -->
@@ -652,66 +784,6 @@ Ne gā; sęle ðǣm wǣdlan ðā bōc.
 <!-- output: NEW-U15-C13-O001 -->
 
 **Ne gā** is a singular negative command; **sęle** a singular affirmative command. **Ðǣm wǣdlan** is the dative recipient and **ðā bōc** the accusative gift. Subject pronoun ðū may be expressed; plural commands would not address the specified one person.
-
-### C14
-
-<!-- key: KEY-NEW-U15-C14 -->
-
-Hē self gǣð, and nā ōðer.
-
-<!-- output: NEW-U15-C14-O001 -->
-
-The going is affirmed of **hē self**. **Nā ōðer** excludes another man as the goer; it does not negate gǣð. The stated male referent accounts for self and ōðer in these selected forms.
-
-### C15
-
-<!-- key: KEY-NEW-U15-C15 -->
-
-Ic nānum męnn nāwiht ne sęlle.
-
-<!-- output: NEW-U15-C15-O001 -->
-
-**Nānum męnn** is the dative recipient, **nāwiht** the thing given, and **ne** finite negation. Together they mean “I give nothing to anyone”. The two specified negative expressions do not cancel each other. Other idiomatic negative phrasings can be valid but do not meet this three-part target.
-
-### C16
-
-<!-- key: KEY-NEW-U15-C16 -->
-
-Nānes mannes sunu ne cymð.
-
-<!-- output: NEW-U15-C16-O001 -->
-
-**Nānes mannes** is the negative genitive possessor of subject sunu. **Ne cymð** agrees with the singular son. The task requires nān inside that genitive phrase; a different placement of no could change the scope or miss the specified construction.
-
-### C17
-
-<!-- key: KEY-NEW-U15-C17 -->
-
-Se cyning næfð nāna bēc.
-
-<!-- output: NEW-U15-C17-O001 -->
-
-**Næfð** is third-singular negative possession. **Nāna bēc** is accusative feminine plural: no books. Bēc here is not the identical-looking genitive or dative singular. The contracted verb already includes finite negation.
-
-### C18
-
-<!-- key: KEY-NEW-U15-C18 -->
-
-Se cyning gesiehð gehwone; gehwæs sunu is gōd.
-
-<!-- output: NEW-U15-C18-O001 -->
-
-**Gehwone** is the accusative person seen; **gehwæs** is the genitive person whose son is good. Neither the repeated English each nor the common reference licenses nominative gehwā in those two positions.
-
-### C19
-
-<!-- key: KEY-NEW-U15-C19 -->
-
-Ān mann cōm, and hē hæfde bōc.
-
-<!-- output: NEW-U15-C19-O001 -->
-
-**Ān mann** introduces an unnamed person rather than insisting on a numerical contrast. **Hē** then maintains that reference. “Sum mann” can also introduce a certain man, but the direction here requires indefinite ān. No English-style indefinite article is needed before the second bōc.
 
 ## Cook IX.28
 
@@ -753,7 +825,7 @@ Hē geseah ōðre on strǣte īdle standan.
 
 <!-- output: EX-IX-28-04-O001 -->
 
-The perception construction has **hīe/ōðre** as an accusative participant with plain **standan**: he saw others stand/standing. **Īdle** agrees with those people; **on strǣte** uses the newly taught public-place sense without an article. English standing does not require a participle when the exercise explicitly selects this infinitive construction.
+“He saw others standing idle in the street.” **Ōðre** is accusative and supplies the subject of the plain infinitive **standan**. **Īdle** agrees with ōðre. Substitution of hīe would give “them” and lose “others”.
 
 ### Cook IX.28.5
 
@@ -783,7 +855,7 @@ The perception construction has **hīe/ōðre** as an accusative participant wit
 
 <!-- output: EX-IX-28-07-O001 -->
 
-The supplied **ðā endleftan tīd** is accusative after ymbe. **Ōðre** is the object of funde and **standende** the explicitly requested present participle describing them. A perception infinitive may be possible elsewhere, but it would not meet this item’s participle control.
+The supplied **ðā endleftan tīd** is accusative after ymbe. The object of **funde** is ōðre, modified by the present participle standende. Unit 4 also allows third singular **fand**. An infinitive would miss the requested participle.
 
 ### Cook IX.28.8
 
@@ -925,13 +997,13 @@ Giefað, and ēow bið giefen.
 
 <!-- output: EX-IX-29-09-O001 -->
 
-**Giefað** is plural imperative. The following supplied impersonal passive **ēow bið giefen** keeps the dative recipients and omits it as directed. An English translation may need “it will be given to you”; that does not require an Old English hit in this controlled response.
+**Giefað** addresses several people. For one use **Gief, and ðē bið giefen.** Both ēow and ðē mark the recipient. The passive is impersonal. Omit “it” as directed.
 
 ### Cook IX.29.10
 
 <!-- key: KEY-EX-IX-29-10 -->
 
-Se leornungcniht nis ofer his lārēow.
+Se leorningcniht nis ofer his lārēow.
 
 <!-- output: EX-IX-29-10-O001 -->
 
@@ -945,7 +1017,7 @@ Se leornungcniht nis ofer his lārēow.
 
 <!-- output: EX-IX-29-11-O001 -->
 
-**Ætīew** is the singular command show; its first vowel remains short in the selected spelling. **Unne** is the second-singular present subjunctive used as an addressed request, as taught in Unit 10. Unnan takes dative **ūs** and genitive **ðīnre hǣlu** for what is granted. Do not copy the accusative mildheortnesse frame into the grant clause merely because the two verbs share the same English object order.
+**Ætīew** is a singular command. **Unne** is a second singular present subjunctive of request. Unnan takes dative ūs and genitive **ðīnre hǣlu**. Genitive hǣle is also possible. The preceding mildheortnesse is accusative.
 
 ## Cook IX.30
 
@@ -967,7 +1039,7 @@ Ne swęre ðurh ðīn hēafod, for-ðon-ðe ðū ne meaht ān hǣr hwīt oððe 
 
 <!-- output: EX-IX-30-02-O001 -->
 
-**Hēafod** and **hǣr** are neuter. In **ān hǣr hwīt oððe blæc wyrcean**, the one hair is the accusative object and the two colors are its agreeing neuter complements. **Ne meaht** denies ability. Masculine ānne/hwītne/blæcne would not agree with this noun. **Ðurh** introduces what the speaker swears by.
+**Hēafod** and **hǣr** are neuter. In **ān hǣr hwīt oððe blæc wyrcean**, the one hair is the accusative object and the two colors are its agreeing neuter complements. **Ne meaht** denies ability. Masculine ānne/hwītne/blæcne would not agree with this noun. **Ðurh** introduces what the hearer is forbidden to swear by.
 
 ### Cook IX.30.3
 
@@ -987,7 +1059,7 @@ Gē hīerdon ðæt cweden wæs, Ēage for ēagan, and tōð for tēð.
 
 <!-- output: EX-IX-30-04-O001 -->
 
-**Gē hīerdon** follows the omitted English perfect auxiliary. The passive **cweden wæs** has no inserted it. In the formula, **ēage/tōð** are nominative and **ēagan/tēð** dative after the specified for. The second tēð is dative singular, not automatically plural teeth. Preserve both exchanges.
+**Gē hīerdon** omits the perfect auxiliary and **cweden wæs** has no expressed subject. In the two exchanges ēage and tōð are nominative. After for, ēagan and tēð are dative singular. The variant **tōðe** also fits.
 
 ### Cook IX.30.5
 
@@ -1007,7 +1079,7 @@ Se ðe hit dēð and lǣrð, sē bið micel hāten.
 
 <!-- output: EX-IX-30-06-O001 -->
 
-The two verbs share object **hit**. **Se ðe** is resumed by **sē**; **micel hāten** says that the person will be called great. The original prompt does not require an additional the same. Do not carry least from the preceding item into this one.
+Both verbs govern **hit**. Emphatic **sē** takes up se ðe again. **Micel hāten** means “called great”. Omit “the same” in translating the resumption into English.
 
 ### Cook IX.30.7
 
@@ -1027,7 +1099,7 @@ Is hit ðīn eorðe?
 
 <!-- output: EX-IX-30-08-O001 -->
 
-**Is hit ðīn eorðe?** asks about the singular addressee’s earth. The prompt says earth, not oath. **Ðīn** agrees with feminine eorðe; hit provides the identifying subject. Plural ēower would fail the explicit singular-your direction.
+**Ðīn** refers to one person and agrees with eorðe, nominative feminine singular. Addressing several people would require **ēowru** here. Hit is the subject of the question.
 
 ### Cook IX.30.9
 
@@ -1057,7 +1129,7 @@ Sēo sunne forbærnde his æcer.
 
 <!-- output: EX-IX-30-11-O001 -->
 
-Both parallel clauses use plural **sceoldon** with plain **blōstmian**; preserve their repetition. The bride is feminine, hence selected **fægeru**, and **hiere hām** is the accusative home left. **Sceal** is singular with brȳd. The noun hām is distinct from the earlier homewards adverb; the modal complements remain infinitives, not participles. The model takes should as modal ought to, using **sceoldon**. English should is not a mechanical instruction to place the event in the past: a coherent present expectation or obligation can use **sculon**. A subjunctive wish such as **scylen** changes the modality and needs an explicit wish reading.
+Keep both parallel clauses. **Sceoldon** with blōstmian expresses obligation. For present obligation sculon is possible. **Fægeru** agrees with feminine brȳd. With sceal use the infinitive **forlǣtan** and the accusative **hiere hām**, “her home”. For a prediction use **forlǣtt** (Unit 10).
 
 ### Cook IX.30.12
 
@@ -1067,7 +1139,7 @@ Gif hīe magon, lǣt hīe libban būtan mē.
 
 <!-- output: EX-IX-30-12-O001 -->
 
-The condition uses ability, **gif hīe magon**, as the prompt says can. Supplied **lǣt hīe libban** is a singular command with accusative participants and a plain infinitive; **būtan mē** means without me. Replacing magon with a wish/volition verb changes the condition.
+**Gif hīe magon** expresses ability. In **lǣt hīe libban** the command is singular and hīe is the accusative subject of libban. A third person plural wish may also convey “let them live”. **Būtan mē** means “without me”.
 
 ### Cook IX.30.13
 
@@ -1109,7 +1181,7 @@ Hē wæs lǣred Godes willan tō dōnne.
 
 <!-- output: EX-X-XI-31-03-O001 -->
 
-The supplied **wæs lǣred … tō dōnne** is passive teaching with an inflected infinitive. The subject he is also the understood doer. **Godes** is the genitive possessor of accusative **willan**, the thing to be done. Ordinary willa and the modal willan are different lexemes; neither their spelling nor the passive licenses exchanging those roles.
+In the supplied **wæs lǣred … tō dōnne** the person taught, **hē**, is also to perform the action. **Godes** depends on accusative **willan**, “will”, the object of dōnne. Here willan is a form of the noun willa.
 
 ### Cook X, XI.31.4
 
@@ -1145,21 +1217,21 @@ Geweorðe ðīn willa on eorðan swā-swā on heofonum.
 
 <!-- key: KEY-EX-X-XI-31-07 -->
 
-Nān cyning Engla næs swā micel swā Ælfred.
+Nān cyning Ęngla næs swā micel swā Ælfred.
 
 <!-- output: EX-X-XI-31-07-O001 -->
 
-**Nān … næs** gives one negative statement. **Engla** is the genitive plural group, of the English; **swā micel swā Ælfred** is an equality standard denied for any king in the statement. The comparison concerns greatness, not numerical quantity, and the title’s historical claim is simply being translated.
+**Nān … næs** expresses one denial. **Ęngla** means “of the English”. The comparison **swā micel swā Ælfred** concerns greatness. Translate the claim made in the prompt.
 
 ### Cook X, XI.31.8
 
 <!-- key: KEY-EX-X-XI-31-08 -->
 
-Hē feaht wið ðǣm Dęnum; hē dēmde his folc; hē worhte āwęndednessa of Lǣdene; hē wæs lēoðwyrhta.
+Hē feaht wið ðā Dęne; hē dēmde his folc; hē worhte āwęndednessa of Lædene; hē wæs lēoðwyrhta.
 
 <!-- output: EX-X-XI-31-08-O001 -->
 
-The four predicates retain fighting, judging, translating and being a poet. **Wið ðǣm Dęnum** uses the given people’s dative plural; **his folc** is the object judged; **āwęndednessa** is the translations made. The supplied **of Lǣdene** follows Cook’s glossary spelling with long ǣ. The reading’s exact **Lædene** remains a source spelling of its own. Do not regularize that reading silently to match this composed model.
+In **feaht wið ðā Dęne**, “fought against the Danes”, the opponent is accusative (Units 11–12). Bare **wið Dęne** is also possible. **His folc** is the object judged, **āwęndednessa** the translations made. Use **of Lædene** as in the Preface.
 
 ### Cook X, XI.31.9
 
@@ -1195,11 +1267,11 @@ Hē leornode bēcrǣdinge æfter ðǣm ðe hē twęlf wintra eald wæs.
 
 <!-- key: KEY-EX-X-XI-31-12 -->
 
-His mōdor hæfde āne bōc Engliscra lēoða, ðe hēo gehēt swā hwæðrum hiere twēgra suna swā hīe ǣrest leornode.
+His mōdor hæfde āne bōc Ęngliscra lēoða, ðe hēo gehēt swā hwæðrum hiere twēgra suna swā hīe ǣrest leornode.
 
 <!-- output: EX-X-XI-31-12-O001 -->
 
-**Engliscra lēoða** is genitive plural, the poems contained in the book. Relative **ðe** is the object of **gehēt**, with the mother as subject: the book which she promised. The entire **swā hwæðrum … swā … leornode** is supplied: the recipient form is dative by attraction while the chosen son performs the learning; **hīe** is the feminine book learned. The preterite subjunctive conveys the prospective choice. The regular internal-nominative/resumptive construction practised in C06 can express a defensible alternative if both clauses are fully reconstructed; do not generalize this exceptional dative into a rule for every relative subject.
+**Ęngliscra lēoða** is genitive plural, the poems contained in the book. Relative **ðe** is the object of **gehēt**, with the mother as subject: the book which she promised. The entire **swā hwæðrum … swā … leornode** is supplied: the recipient form is dative by attraction while the chosen son performs the learning; **hīe** is the feminine book learned. The preterite subjunctive conveys the prospective choice. The regular internal-nominative/resumptive construction practiced in C06 can express a defensible alternative if both clauses are fully reconstructed; do not generalize this exceptional dative into a rule for every relative subject.
 
 ### Cook X, XI.31.13
 
@@ -1209,7 +1281,7 @@ His mōdor hæfde āne bōc Engliscra lēoða, ðe hēo gehēt swā hwæðrum hi
 
 <!-- output: EX-X-XI-31-13-O001 -->
 
-**Hīe** after āscode is the accusative person asked, following the Unit 13 government frame. **Ānum uncer** is one recipient selected from us two: dative ānum plus the personal genitive dual uncer. **Ðǣm ðe …** further identifies that recipient. The feminine book is **hīe**, object of **ongiett**; the person who understands is the relative subject. The agreeing possessive uncer, “our”, would not supply the stated partitive relation.
+**Hīe** after āscode is the person asked. Dative **ānum** with genitive dual **uncer** means “to one of us two”. The relative clause identifies the recipient. Its subject is the person who understands, its object hīe, the book. Allow **ongiet** beside **ongiett**.
 
 ### Cook X, XI.31.14
 
@@ -1420,11 +1492,11 @@ The first **bęt ðonne** sets the speaker’s desert—what his conduct toward 
 <!-- output: NEW-U15-R04-O005 -->
 <!-- output: NEW-U15-R04-O006 -->
 
-In the purpose clause, **ic** is the person who is to love **ðē**, the divine addressee. **Mæge** is present subjunctive first singular, governing plain **lufian**; the clause gives the intended purpose of the requested help and teaching.
+(1) The speaker, Alfred, is to love God. **Ic** is the subject. **Ðē** is accusative as object of lufian. (2) **Mæge** is first singular present subjunctive. (3) The clause gives the purpose of the prayer for help.
 
-In **Sīe ðē lof and wuldor**, the addressee receives the wished-for praise and glory. **Sīe** is the source’s present subjunctive wish form. This is an independent concluding wish, not another subordinate purpose clause.
+(4) **Ðē** is dative. God receives the praise and glory. (5) **Sīe** is present subjunctive. (6) It expresses an independent wish.
 
-“So that I may love you” and “May praise and glory be yours” preserve their different functions. Do not make God the actor of the first-person loving merely because he is addressed throughout the prayer.
+Compare “so that I may love you” with “May praise and glory be yours.”
 
 ### R05
 

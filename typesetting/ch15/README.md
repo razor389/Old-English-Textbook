@@ -1,14 +1,24 @@
 # Unit 15 exports
 
+The [lesson](chapter-15.pdf) has 63 pages and the [answer key](answer-key.pdf) has 30. All 105 items follow the same order in both books. See the [revision notes](../../docs/revisions/negation-2026-12/README.md), [source corrections](../../docs/revisions/negation-2026-12/source-amendments.json) and [independent review](../../docs/revisions/negation-2026-12/ch15-review.md).
+
+Edit the [lesson](../../chapters/ch15/student.md) and [key](../../chapters/ch15/answer-key.md) with the corresponding [lesson TeX](chapter-15.tex) and [key TeX](answer-key.tex). Run LuaLaTeX twice per file in this directory using `-output-directory=build`. Verify and inspect every page before replacing retained exports. From the repository root, verify the accepted edition with the following command.
+
+```powershell
+python -B -X utf8 scripts/check_course_exports.py --chapter 15 --revision docs/revisions/negation-2026-12/ch15-edition.json --retained --report build/ch15-retained-check.json
+```
+
+## Earlier editions
+
 The accepted table-layout revision has a complete [learner PDF](chapter-15.pdf) of **63 pages** and a separate [answer-key PDF](answer-key.pdf) of **30 pages**. The changed pages and heading repairs passed independent visual review.
 
-Current [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.
+Earlier [export identities and page counts](../../docs/revisions/table-layout/exports.json), [page acceptance](../../docs/revisions/table-layout/page-review.json), and the [validated build report](../../docs/revisions/table-layout/build-report.json) document this presentation revision. The [complete-content checks](../../docs/revisions/table-layout/export-text-review.json) and [logical-table review](../../docs/revisions/table-layout/table-review.json) preserve the teaching and source scope.
 
 Editable masters are [student.md](../../chapters/ch15/student.md) and [answer-key.md](../../chapters/ch15/answer-key.md); complete TeX sources are [chapter-15.tex](chapter-15.tex) and [answer-key.tex](answer-key.tex). The [course presentation revision](../../docs/revisions/table-layout/) records the mapping and checks separately from the original unit review.
 
 Tables follow the shared [layout](../book-layout.tex): 10.5-point type with 13.2-point leading, bold headings, horizontal rules and consistent case/person labels. Identical verbal plural cells share `1–3 pl.`; distinct forms remain separate. Counts of grammatical forms and cells describe the complete logical paradigm, which is unchanged by fewer printed rows. Nominal cases, variants, supported uses and teaching milestones retain their stated scope.
 
-## Reproduction
+### Reproduction of the earlier edition
 
 Run from the repository root with the configured TeX Live, Cambria, Xpdf and Ghostscript installation:
 
