@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "revision": "a4",
+  "status": "accepted",
+  "prior_checkpoint": "99f565b",
+  "issues": [
+    "oec-z3cl"
+  ],
+  "volumes": {
+    "learner": {
+      "pdf": "typesetting/full-book/book.pdf",
+      "sha256": "d9ad44e4bff0b0e77da8f9d52b32fa14642d567b4ae9a665a374f825fb687d36",
+      "pages": 615,
+      "front_matter_pages": 10,
+      "index_first_physical": 605
+    },
+    "key": {
+      "pdf": "typesetting/full-book/answer-key.pdf",
+      "sha256": "c63af08a5ee6efa1fc32f2168e3202c1c91642ef613bf19eca1c9fc9badeb28e",
+      "pages": 284,
+      "front_matter_pages": 4,
+      "index_first_physical": null
+    }
+  },
+  "paper_mm": [
+    210,
+    297
+  ],
+  "scope": "Reflow the entire course on A4 in black and white, preserve wording and identifiers, regenerate the contents and index. All reviews use digital page images.",
+  "prior_pages": {
+    "learner": 967,
+    "key": 488
+  },
+  "inputs": [
+    {
+      "path": "book/contents.json",
+      "sha256": "50a10fd7867aa2146f4be45c6ebb7a3225f37c30fdf253987ba30554be006349"
+    },
+    {
+      "path": "book/proposals/a4-components.json",
+      "sha256": "07cf0b5f1a96b75f29fd8550ff1af5dcd20c04112db32a4906a7f4aea533de1c"
+    },
+    {
+      "path": "book/preservation.json",
+      "sha256": "5a0deba0b3a0bfd70566c0798266af99643408d3c711c6ddcb0a9744bd1c575e"
+    },
+    {
+      "path": "book/grammar-index.json",
+      "sha256": "e8b37e7f17f6a97d3dbbb4d3262a4048248650eabc9c65dcc3eae2dc720fcdd1"
+    },
+    {
+      "path": "book/front-matter.md",
+      "sha256": "f80a2d67406f6095eb9f72596b5c6ea6dd142b12c7a41a72b42656bad663924e"
+    },
+    {
+      "path": "typesetting/book-layout.tex",
+      "sha256": "1a0f8833949b23d3e8c7a04ed398db0b0dee75b59ff9e87acac8e72f99281c19"
+    },
+    {
+      "path": "scripts/build_a4.py",
+      "sha256": "fa2550748f537fcb24b186f30f009ae006ef8dec9e829011d95b9d8cd1babbb5"
+    },
+    {
+      "path": "scripts/build_full_book.py",
+      "sha256": "2b8cbd6c5ba53ca6200ca4a450d4cad86f001c6c3d96807a316342285a30d431"
+    },
+    {
+      "path": "scripts/check_full_book.py",
+      "sha256": "564cfe4c3fbc321aaa3f4ddc75cedb4e312b8836b784d0409d335b8972c41e2c"
+    },
+    {
+      "path": "scripts/check_glossary_exports.py",
+      "sha256": "1c0b6ed3f3e50a9cc40a09bda79554ad0651a861ce5a0f494517bad26c5c7b11"
+    },
+    {
+      "path": "scripts/render_full_book.py",
+      "sha256": "00043f63e3ce413eba5ec352283e2f2369620401e9bb3398f5dd224e052cfe7d"
+    },
+    {
+      "path": "scripts/inspect_book_pdf.lua",
+      "sha256": "62ea0a23b330ec9d87afa4090997334055d41e168a72d7c3871fe346b6d44b80"
+    }
+  ],
+  "review": [
+    {
+      "path": "docs/revisions/a4/components.json",
+      "sha256": "75d5487399e4216ed691c8fa26c2f910784025acb61c994e5fffd2d2186815af"
+    },
+    {
+      "path": "docs/revisions/a4/domain-check.json",
+      "sha256": "81fbcf1f7791a28fd5553956c5e8d6aa8909867b297cbf58ee582142a560fe24"
+    },
+    {
+      "path": "docs/revisions/a4/early-review.md",
+      "sha256": "a7c7ceea5ee1da0ffbace085da842e69d2f503b7a4003d3ca113c2aefb541566"
+    },
+    {
+      "path": "docs/revisions/a4/glossary-check.json",
+      "sha256": "aee85db9385801a56947ff0bbfc6455a42c0fccb36b38431e0888938019e0d16"
+    },
+    {
+      "path": "docs/revisions/a4/glossary-supplement.json",
+      "sha256": "bb022b8b1a6ddb3e0cc4bc43174f72d6b84ab618e9c0035d5ad7ba9701ba7c2b"
+    },
+    {
+      "path": "docs/revisions/a4/index-correction.json",
+      "sha256": "08c317cfc888a76475f6096d6745f5517e555db0a8b182b8be810f1bc4440236"
+    },
+    {
+      "path": "docs/revisions/a4/key-headers.md",
+      "sha256": "db22faace7c6b56cd92f7469670f90425214190e0b5e804d2b94b5c036920651"
+    },
+    {
+      "path": "docs/revisions/a4/late-review.md",
+      "sha256": "873f27086533e727102d3c2753d6febae004294ca45d09780aab2668805ed759"
+    },
+    {
+      "path": "docs/revisions/a4/learner-headers.md",
+      "sha256": "3f707182e417f6d64a03f672927ea1545dfce31a2848160552b5c30b41968d6d"
+    },
+    {
+      "path": "docs/revisions/a4/navigation.md",
+      "sha256": "91ac83a22697a5e400c5b18745f2eb3b11e9e0234e3e41ed067bd54bf3ae6528"
+    },
+    {
+      "path": "docs/revisions/a4/opening-controls.json",
+      "sha256": "923d6f6ac2a52a933942d3205af275b2ac33a0ca70b99c1d5ea2ac6c1d244820"
+    },
+    {
+      "path": "docs/revisions/a4/reading-review.md",
+      "sha256": "ec84f74bad9e0d9cfff0a0f49896ba1d32bc4c0d0b31230ea393a1e1ac89486d"
+    },
+    {
+      "path": "docs/revisions/a4/README.md",
+      "sha256": "eb54520a05579876f0defaef57267a8195a5fefc37d474e789de53c9564b1bc1"
+    },
+    {
+      "path": "docs/revisions/a4/retained-checks.json",
+      "sha256": "80ded88cecb94947e3e7e6012f47a5fde231e144f71e1b011cd77e29ce4a4343"
+    },
+    {
+      "path": "docs/revisions/opening/a4/glossary-current-exercises.json",
+      "sha256": "123381b50bb4200339c5123c5f57e0136f953951e6bc759408fbb36356e5a491"
+    },
+    {
+      "path": "docs/revisions/opening/a4/glossary-current-inventory.json",
+      "sha256": "98e66c28ffe984619e9af75080ab142395e32cb47c8b89460d4c7626c3c35fa6"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "typesetting/full-book/book.tex",
+      "sha256": "11ed183e269b774298a1fc45a26542110abb66552164c09d004cecdae2de8549"
+    },
+    {
+      "path": "typesetting/full-book/answer-key.tex",
+      "sha256": "8c1f32b1e4606e36f12bb29316df42e08afcc351ccdc91a9837165e1b19db8f0"
+    },
+    {
+      "path": "typesetting/full-book/grammar-index.tex",
+      "sha256": "88b720c71963318347aae658f0d5d6eafa4cf93c896fafee7ab7a459abc541a0"
+    },
+    {
+      "path": "typesetting/full-book/content-map.json",
+      "sha256": "8f4a527abc2aed26c897016c8598a72b26511a3b3c9442be6f6188e0513567fd"
+    },
+    {
+      "path": "typesetting/full-book/index-locations.json",
+      "sha256": "678c24124f3c053c45609bf8a9510490fa2b85cf7a766e994fe2bf92f538119d"
+    },
+    {
+      "path": "typesetting/full-book/pagination.json",
+      "sha256": "406919af1ed1b2d560da40122136de0cdeec661be92e81abe46debd26f892b5c"
+    },
+    {
+      "path": "typesetting/full-book/text-parity.json",
+      "sha256": "effef0d8d200e8503c01874fa51009eae58a39c468e0ece64e124221ffa3569f"
+    },
+    {
+      "path": "typesetting/full-book/checks.json",
+      "sha256": "91bf7a81c66197c71534bc56f3c27f71f2587770688135d1d6ae03a7041f9093"
+    },
+    {
+      "path": "typesetting/full-book/navigation.json",
+      "sha256": "e219557691d9c4b49eab59624d80b50b66f3a94749408455f9dc3e6bfef72159"
+    },
+    {
+      "path": "typesetting/full-book/raster-comparison.json",
+      "sha256": "32870857e46a34357816c6d029397613d27f794dd7f1f83e82f5ad37bd46c086"
+    },
+    {
+      "path": "typesetting/full-book/a4-proofs.json",
+      "sha256": "09c7dbba12df16bfdb2521110e8c64bba3f4d17e8c206c1623ac717afe852a9b"
+    }
+  ],
+  "unit_1_print_trial": {
+    "learner": {
+      "trial": "typesetting/large-page/lesson-a4.pdf",
+      "trial_sha256": "f02809b8d2759f565f53e6b0f2e49f311bd607400a55d83778f128d8ebff26ad",
+      "final_sha256": "c368d2a99664d5eb0163671d6cf70324b2ae0be986a5168bec283c26e889dc65",
+      "pages": 14,
+      "different_pngs": []
+    },
+    "key": {
+      "trial": "typesetting/large-page/key-a4.pdf",
+      "trial_sha256": "84581dd8e9a6083fc69fa82c68c23cb631657be6acfa417549da48932060fbc9",
+      "final_sha256": "e8630466fa0f687c42d2f6ddf1a50a5c02ef633be98bad31d794d9f15719270d",
+      "pages": 9,
+      "different_pngs": []
+    }
+  },
+  "totals": {
+    "accepted_sources": 41,
+    "source_pages": 852,
+    "combined_pages": 899,
+    "retained_pages": 852,
+    "exact_body_header_matches": 852,
+    "mismatches": 0,
+    "new_pages": 47,
+    "guard_flags": 0,
+    "source_non_grey_pixels": 0,
+    "combined_non_grey_pixels": 0,
+    "flagged_pages": 0
+  },
+  "index": {
+    "semantic_sha256": "e8b37e7f17f6a97d3dbbb4d3262a4048248650eabc9c65dcc3eae2dc720fcdd1",
+    "entries": 450,
+    "anchors": 370,
+    "printed_page_references": 497,
+    "substantive_heads": 112,
+    "see_heads": 75,
+    "see_also_heads": 32,
+    "actual_index_links": 771,
+    "first_physical_page": 605,
+    "first_printed_page": 595,
+    "ordered_verification": {
+      "complete_text_exact_order": true,
+      "normalized_character_count": 20420,
+      "numeric_annotations_checked_one_for_one": 497,
+      "ordered_wrapped_route_sequence_matches": true
+    }
+  },
+  "proof_counts": {
+    "contact": 57,
+    "folio": 65,
+    "full_size": 47
+  },
+  "reviewed": "All component pages, headers, contents, index, blank versos and final correction. See docs/revisions/a4/README.md."
+}

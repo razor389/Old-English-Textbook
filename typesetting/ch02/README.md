@@ -1,6 +1,20 @@
 # Unit 2 exports
 
-The revised [learner chapter](chapter-02.pdf) has **20 pages** and the [key](answer-key.pdf) **14 pages**. Pronoun practice follows §1 and the first verb set follows §3. The 61 tasks retain their IDs. See the [learning contract](../../docs/revisions/practice-2026-12/ch02-contract.json), [independent review](../../docs/revisions/practice-2026-12/ch02-review.md) and [export record](../../docs/revisions/practice-2026-12/ch02-edition.json).
+## Current A4 edition
+
+The revised [learner chapter](chapter-02.pdf) has **13 pages** and the [key](answer-key.pdf) **9 pages**. Pronoun practice follows §1 and the first verb set follows §3. The 61 tasks retain their IDs. See the [learning contract](../../docs/revisions/practice-2026-12/ch02-contract.json), [independent review](../../docs/revisions/practice-2026-12/ch02-review.md) and [export record](../../docs/revisions/practice-2026-12/ch02-edition.json).
+
+The [A4 record](../../docs/revisions/a4/components.json) covers these PDFs. Run the following from the repository root to compile the [lesson TeX](chapter-02.tex) and [key TeX](answer-key.tex) into separate build directories.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py ch02/learner ch02/key
+~~~
+
+Follow the [current print workflow](../README.md#reproduction) for verification and composite assembly.
+
+## Before the A4 conversion
+
+The commands and receipts below apply to earlier checkpoints through 99f565b. Their PDF links now open the A4 files.
 
 To check these files from the repository root, run the following command.
 
@@ -38,7 +52,7 @@ Editable masters are [student.md](../../chapters/ch02/student.md) and [answer-ke
 
 Tables follow the shared [layout](../book-layout.tex): 10.5-point type with 13.2-point leading, bold headings, horizontal rules and consistent case/person labels. Identical verbal plural cells share `1–3 pl.`; distinct forms remain separate. Counts of grammatical forms and cells describe the complete logical paradigm, which is unchanged by fewer printed rows. Nominal cases, variants, supported uses and teaching milestones retain their stated scope.
 
-## Reproduction
+### Earlier reproduction
 
 Run from the repository root with the configured TeX Live, Cambria, Xpdf and Ghostscript installation:
 

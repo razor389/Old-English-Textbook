@@ -32,6 +32,8 @@ def md_plain(text):
 
 def tex_plain(text):
     text = re.sub(r"(?m)^\\needspace.*\n?", "", text).strip()
+    # The final glossary section starts its two columns below a full-width heading.
+    text = text.removesuffix("\n" + r"\parallelstart")
     if text.startswith(r"\booktitle{GLOSSARY}{"):
         text = text[len(r"\booktitle{GLOSSARY}{"):-1]
     elif re.match(r"\\(?:sub)?section\*\{", text):
@@ -272,6 +274,13 @@ def main():
         command = ["C:/Program Files/Git/mingw64/bin/pdftotext.exe", "-enc", "UTF-8", "-raw", str(pdf), "-"]
         extracted = subprocess.check_output(command).decode("utf-8")
         pages = extracted.count("\f")
+        running = "Old English–English" if stem == "old-english" else "English–Old English"
+        body = []
+        for number, page in enumerate(extracted.split("\f"), 1):
+            first, _, rest = page.partition("\n")
+            header = f"{running} {number}" if number % 2 else f"{number} {running}"
+            body.append(rest if number > 1 and " ".join(first.split()) == header else page)
+        extracted = "\n".join(body)
         furniture = {"Old English", "Old English–English", "English–Old English", "Old English Old English–English", "Old English–English Old English", "Old English English–Old English", "English–Old English Old English"}
         filtered = "\n".join(line for line in extracted.splitlines() if " ".join(line.split()) not in furniture and not re.fullmatch(r"\s*\d+\s*", line))
         continuous = normalized(filtered)

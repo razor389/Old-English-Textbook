@@ -57,6 +57,10 @@ def boundary_check():
 
 def insert_point(line, command):
     """Attach a zero-width anchor after the first complete word/group, inside its paragraph."""
+    # A list item may start on the next page. Its label can still be in vertical
+    # mode, so keep the destination with the first word of the item itself.
+    if line.startswith(r"\item "):
+        return r"\item " + insert_point(line[len(r"\item "):], command)
     depth = 0
     for i, char in enumerate(line):
         if char == "{" and (i == 0 or line[i - 1] != "\\"):
@@ -187,7 +191,7 @@ def assemble():
                  r"\thispagestyle{empty}\vspace*{32mm}",
                  r"\booktitle{" + escape(title.upper()) + r"}{Old English}",
                  r"{\fontsize{16}{20}\selectfont A grammar-led course\par}",
-                 r"\vfill Cook / Lambdin-style course\par November 2026\par\clearpage",
+                 r"\vfill Cook / Lambdin-style course\par A4 edition, December 2026\par\clearpage",
                  r"\renewcommand{\runningtitle}{About this volume}",
                  r"\section*{About this volume}"]
         lines.extend(inline(p) + r"\par" for p in front_text(volume))
@@ -198,8 +202,8 @@ def assemble():
         if volume == "learner":
             lines += [r"\BookRecto\begingroup\renewcommand{\runningtitle}{Grammatical index}",
                       r"\phantomsection\label{grammatical-index}\addcontentsline{toc}{section}{Grammatical index}",
-                      r"\booktitle{REFERENCE}{Grammatical index}",
-                      r"\fontsize{10.5}{13.2}\selectfont\setlength{\columnsep}{6mm}\raggedcolumns",
+                      r"\booktitle{REFERENCE}{Grammatical index}\thispagestyle{fancy}",
+                      r"\fontsize{10.5}{13.2}\selectfont\setlength{\columnsep}{8mm}\raggedcolumns",
                       r"\input{grammar-index.tex}", r"\clearpage\endgroup"]
         lines += [r"\end{document}"]
         (OUT / (stem + ".tex")).write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")

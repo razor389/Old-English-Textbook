@@ -1,12 +1,26 @@
 # Unit 1 exports
 
-The current [learner PDF](chapter-01.pdf) has **23 pages**; its separate [answer key](answer-key.pdf) has **14 pages**. The opening revision teaches all ten nominative subject forms beside the copula, labels all 44 noun entries with a section and model noun, and uses new contexts for original practice. All 46 Cook prompts retain their exact wording. See the [number and agreement revision](../../docs/revisions/darkness-2026-12/README.md) and [larger-page trials](../large-page/README.md).
+## Current A4 edition
+
+The current [learner PDF](chapter-01.pdf) has **14 pages**; its separate [answer key](answer-key.pdf) has **9 pages**. The opening revision teaches all ten nominative subject forms beside the copula, labels all 44 noun entries with a section and model noun, and uses new contexts for original practice. All 46 Cook prompts retain their exact wording. See the [number and agreement revision](../../docs/revisions/darkness-2026-12/README.md) and [larger-page trials](../large-page/README.md).
+
+The [A4 record](../../docs/revisions/a4/components.json) covers these PDFs. Run the following from the repository root to compile the [lesson TeX](chapter-01.tex) and [key TeX](answer-key.tex) into separate build directories.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py ch01/learner ch01/key
+~~~
+
+Follow the [current print workflow](../README.md#reproduction) for verification and composite assembly.
+
+## Before the A4 conversion
+
+The commands and receipts below apply to earlier checkpoints through 99f565b. Their PDF links now open the A4 files.
 
 The [independent review](../../docs/revisions/darkness-2026-12/ch01-review.md), [audit](../../docs/revisions/darkness-2026-12/ch01-audit.json) and [complete content check](../../docs/revisions/darkness-2026-12/ch01-check.json) cover the 92 tasks, reading, key and tables. The [opening review](../../docs/revisions/opening/reviews/unit1-review.md) records the prior edition.
 
 Editable masters are [student.md](../../chapters/ch01/student.md) and [answer-key.md](../../chapters/ch01/answer-key.md). Complete TeX sources are [chapter-01.tex](chapter-01.tex) and [answer-key.tex](answer-key.tex), using the shared Cambria layout. The [current edition](../../docs/revisions/darkness-2026-12/ch01-edition.json) records the reviewed inputs and exports.
 
-## Reproduction
+### Earlier reproduction
 
 Run from the repository root:
 

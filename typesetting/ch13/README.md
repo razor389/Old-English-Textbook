@@ -1,6 +1,20 @@
 # Unit 13 exports
 
-The [lesson](chapter-13.pdf) has 51 pages and the [answer key](answer-key.pdf) has 30. All 90 items follow the same order in both books. See the [revision notes](../../docs/revisions/word-order-2026-12/README.md), [source corrections](../../docs/revisions/word-order-2026-12/source-amendments.json) and [independent review](../../docs/revisions/word-order-2026-12/ch13-review.md). The [current revision](../../docs/revisions/dictionaries-2026-12/README.md) corrects the initial vowel of *Ēastęngla* in 22.2. See the [page review](../../docs/revisions/dictionaries-2026-12/ch13-review.md).
+## Current A4 edition
+
+The [lesson](chapter-13.pdf) has 34 pages and the [answer key](answer-key.pdf) has 19. All 90 items follow the same order in both books. See the [revision notes](../../docs/revisions/word-order-2026-12/README.md), [source corrections](../../docs/revisions/word-order-2026-12/source-amendments.json) and [independent review](../../docs/revisions/word-order-2026-12/ch13-review.md). The [current revision](../../docs/revisions/dictionaries-2026-12/README.md) corrects the initial vowel of *Ēastęngla* in 22.2. See the [page review](../../docs/revisions/dictionaries-2026-12/ch13-review.md).
+
+The [A4 record](../../docs/revisions/a4/components.json) covers these PDFs. Run the following from the repository root to compile the [lesson TeX](chapter-13.tex) and [key TeX](answer-key.tex) into separate build directories.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py ch13/learner ch13/key
+~~~
+
+Follow the [current print workflow](../README.md#reproduction) for verification and composite assembly.
+
+## Before the A4 conversion
+
+The commands and receipts below apply to earlier checkpoints through 99f565b. Their PDF links now open the A4 files.
 
 Edit the [lesson](../../chapters/ch13/student.md) and [key](../../chapters/ch13/answer-key.md) with the corresponding [lesson TeX](chapter-13.tex) and [key TeX](answer-key.tex). Run LuaLaTeX twice per file in this directory using `-output-directory=build`. Verify and inspect every page before replacing retained exports. From the repository root, verify the accepted edition with the following command.
 
@@ -18,7 +32,7 @@ Editable masters are [student.md](../../chapters/ch13/student.md) and [answer-ke
 
 Tables follow the shared [layout](../book-layout.tex): 10.5-point type with 13.2-point leading, bold headings, horizontal rules and consistent case/person labels. Identical verbal plural cells share `1–3 pl.`; distinct forms remain separate. Counts of grammatical forms and cells describe the complete logical paradigm, which is unchanged by fewer printed rows. Nominal cases, variants, supported uses and teaching milestones retain their stated scope.
 
-## Reproduction
+### Earlier reproduction
 
 Run from the repository root with the configured TeX Live, Cambria, Xpdf and Ghostscript installation:
 

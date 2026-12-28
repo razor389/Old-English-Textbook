@@ -1,6 +1,20 @@
 # Unit 18 exports
 
-The [lesson](chapter-18.pdf) has 64 pages and the [answer key](answer-key.pdf) has 32. All 60 items follow the same order in both books. See the [revision notes](../../docs/revisions/farewell-2026-12/README.md), [source corrections](../../docs/revisions/farewell-2026-12/source-amendments.json) and [independent review](../../docs/revisions/farewell-2026-12/ch18-review.md).
+## Current A4 edition
+
+The [lesson](chapter-18.pdf) has 37 pages and the [answer key](answer-key.pdf) has 18. All 60 items follow the same order in both books. See the [revision notes](../../docs/revisions/farewell-2026-12/README.md), [source corrections](../../docs/revisions/farewell-2026-12/source-amendments.json) and [independent review](../../docs/revisions/farewell-2026-12/ch18-review.md).
+
+The [A4 record](../../docs/revisions/a4/components.json) covers these PDFs. Run the following from the repository root to compile the [lesson TeX](chapter-18.tex) and [key TeX](answer-key.tex) into separate build directories.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py ch18/learner ch18/key
+~~~
+
+Follow the [current print workflow](../README.md#reproduction) for verification and composite assembly.
+
+## Before the A4 conversion
+
+The commands and receipts below apply to earlier checkpoints through 99f565b. Their PDF links now open the A4 files.
 
 Edit the [lesson](../../chapters/ch18/student.md) and [key](../../chapters/ch18/answer-key.md) with the corresponding [lesson TeX](chapter-18.tex) and [key TeX](answer-key.tex). Run LuaLaTeX twice per file in this directory using `-output-directory=build`. Verify and inspect every page before replacing retained exports. From the repository root, verify the accepted edition with the following command.
 

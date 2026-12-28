@@ -1,6 +1,6 @@
 # Course glossaries
 
-The [Old English–English PDF](../typesetting/glossaries/old-english.pdf) has 58 pages; the [English–Old English PDF](../typesetting/glossaries/english.pdf) has 96. The editable masters are [old-english.md](old-english.md) and [english.md](english.md). The [export notes](../typesetting/glossaries/README.md) give complete reproduction commands and acceptance records.
+The [Old English–English PDF](../typesetting/glossaries/old-english.pdf) has 35 pages. The [English–Old English PDF](../typesetting/glossaries/english.pdf) has 57. The editable masters are [old-english.md](old-english.md) and [english.md](english.md). The [export notes](../typesetting/glossaries/README.md) give complete reproduction commands and acceptance records.
 
 The Old English–English glossary covers all eighteen lessons and keys, the pronunciation guide and its key. It includes **1,306 lexical entries** with **1,735 sense or usage records**. The **299 selected cross-reference spellings** provide 305 routes. Of these spellings 288 stand alone and eleven accompany an existing homograph.
 
@@ -12,7 +12,7 @@ The later [sound-history appendix](../appendices/sound-history/README.md) uses 4
 
 ## Coverage and evidence
 
-The [Unit 1 revision](../docs/revisions/darkness-2026-12/README.md) updates the [forms](../docs/revisions/opening/darkness-2026-12/glossary-current-inventory.json), [tasks](../docs/revisions/opening/darkness-2026-12/glossary-current-exercises.json) and [coverage](../docs/revisions/darkness-2026-12/glossary-supplement.json). Its [check](../docs/revisions/darkness-2026-12/glossary-check.json) covers 5,591 spellings, 1,417 tasks and 1,693 registered senses. The current record covers changes to all 137 protected files, including the black-and-white layout. The [dictionary revision](../docs/revisions/dictionaries-2026-12/README.md) describes the English lookup routes. The [earlier review](../docs/revisions/coordination-2026-12/glossary-review.md) covers *nē* in 30.1.
+The [A4 edition](../docs/revisions/a4/README.md) retains the Unit 1 revision and refreshes the [forms](../docs/revisions/opening/a4/glossary-current-inventory.json), [tasks](../docs/revisions/opening/a4/glossary-current-exercises.json) and [coverage](../docs/revisions/a4/glossary-supplement.json). Its [check](../docs/revisions/a4/glossary-check.json) covers 5,591 spellings, 1,417 tasks and 1,693 registered senses. The current record covers changes to all 137 protected files, including the black-and-white layout. The [dictionary revision](../docs/revisions/dictionaries-2026-12/README.md) describes the English lookup routes. The [earlier review](../docs/revisions/coordination-2026-12/glossary-review.md) covers *nē* in 30.1.
 
 Look up **its** by the gender of the possessor. Compare **of us two** with **our**, **not have** with **not possess**, and **went** with **go**. Both Old English entries for the preposition *ōð* now share a paragraph. Each keeps its own sense and exercise links.
 

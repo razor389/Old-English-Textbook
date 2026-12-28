@@ -1,6 +1,20 @@
 # Unit 5 exports
 
-The revised [learner chapter](chapter-05.pdf) has **26 pages** and the [key](answer-key.pdf) **22 pages**. Practice follows Classes IV–VII and the four additions to Classes I–III. All 67 tasks are retained, including the 16 original prompts in Cook I.5. See the [learning contract](../../docs/revisions/strong-verbs-ii-2026-12/ch05-contract.json), [independent review](../../docs/revisions/strong-verbs-ii-2026-12/ch05-review.md) and [export record](../../docs/revisions/strong-verbs-ii-2026-12/ch05-edition.json).
+## Current A4 edition
+
+The revised [learner chapter](chapter-05.pdf) has **15 pages** and the [key](answer-key.pdf) **12 pages**. Practice follows Classes IV–VII and the four additions to Classes I–III. All 67 tasks are retained, including the 16 original prompts in Cook I.5. See the [learning contract](../../docs/revisions/strong-verbs-ii-2026-12/ch05-contract.json), [independent review](../../docs/revisions/strong-verbs-ii-2026-12/ch05-review.md) and [export record](../../docs/revisions/strong-verbs-ii-2026-12/ch05-edition.json).
+
+The [A4 record](../../docs/revisions/a4/components.json) covers these PDFs. Run the following from the repository root to compile the [lesson TeX](chapter-05.tex) and [key TeX](answer-key.tex) into separate build directories.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py ch05/learner ch05/key
+~~~
+
+Follow the [current print workflow](../README.md#reproduction) for verification and composite assembly.
+
+## Before the A4 conversion
+
+The commands and receipts below apply to earlier checkpoints through 99f565b. Their PDF links now open the A4 files.
 
 To check these files from the repository root, run the following command.
 
@@ -23,7 +37,7 @@ Editable masters are [student.md](../../chapters/ch05/student.md) and [answer-ke
 
 Tables follow the shared [layout](../book-layout.tex): 10.5-point type with 13.2-point leading, bold headings, horizontal rules and consistent case/person labels. Identical verbal plural cells share `1–3 pl.`; distinct forms remain separate. Counts of grammatical forms and cells describe the complete logical paradigm, which is unchanged by fewer printed rows. Nominal cases, variants, supported uses and teaching milestones retain their stated scope.
 
-## Reproduction
+### Earlier reproduction
 
 Run from the repository root with the configured TeX Live, Cambria, Xpdf and Ghostscript installation:
 

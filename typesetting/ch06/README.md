@@ -1,6 +1,20 @@
 # Unit 6 exports
 
-The revised [learner chapter](chapter-06.pdf) has **26 pages** and the [answer key](answer-key.pdf) **27 pages**. All 72 exercises and answers use the same short labels. The course record retains the original task IDs. The dialogue and the fisherman excerpt retain their wording. See the [learning contract](../../docs/revisions/irregular-verbs-2026-12/ch06-contract.json), [independent solutions and review](../../docs/revisions/irregular-verbs-2026-12/ch06-review.md) and [edition record](../../docs/revisions/irregular-verbs-2026-12/ch06-edition.json).
+## Current A4 edition
+
+The revised [learner chapter](chapter-06.pdf) has **14 pages** and the [answer key](answer-key.pdf) **13 pages**. All 72 exercises and answers use the same short labels. The course record retains the original task IDs. The dialogue and the fisherman excerpt retain their wording. See the [learning contract](../../docs/revisions/irregular-verbs-2026-12/ch06-contract.json), [independent solutions and review](../../docs/revisions/irregular-verbs-2026-12/ch06-review.md) and [edition record](../../docs/revisions/irregular-verbs-2026-12/ch06-edition.json).
+
+The [A4 record](../../docs/revisions/a4/components.json) covers these PDFs. Run the following from the repository root to compile the [lesson TeX](chapter-06.tex) and [key TeX](answer-key.tex) into separate build directories.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py ch06/learner ch06/key
+~~~
+
+Follow the [current print workflow](../README.md#reproduction) for verification and composite assembly.
+
+## Before the A4 conversion
+
+The commands and receipts below apply to earlier checkpoints through 99f565b. Their PDF links now open the A4 files.
 
 The editable sources are [student.md](../../chapters/ch06/student.md), [answer-key.md](../../chapters/ch06/answer-key.md), [chapter-06.tex](chapter-06.tex) and [answer-key.tex](answer-key.tex). To verify the retained edition from the repository root, run the following command.
 
@@ -22,7 +36,7 @@ Editable masters are [student.md](../../chapters/ch06/student.md) and [answer-ke
 
 Tables follow the shared [layout](../book-layout.tex): 10.5-point type with 13.2-point leading, bold headings, horizontal rules and consistent case/person labels. Identical verbal plural cells share `1–3 pl.`; distinct forms remain separate. Counts of grammatical forms and cells describe the complete logical paradigm, which is unchanged by fewer printed rows. Nominal cases, variants, supported uses and teaching milestones retain their stated scope.
 
-## Reproduction
+### Earlier reproduction
 
 Run from the repository root with the configured TeX Live, Cambria, Xpdf and Ghostscript installation:
 

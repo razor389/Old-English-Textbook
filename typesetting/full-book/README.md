@@ -1,42 +1,33 @@
-# Complete course volumes
+# Complete A4 volumes
 
-| Volume | Physical pages | Contents |
-| --- | ---: | --- |
-| [Learner’s Book](book.pdf) | 967 | Pronunciation, Units 1–18, sound history, both glossaries, linked contents and grammatical index |
-| [Answer Key](answer-key.pdf) | 488 | Pronunciation answers, Units 1–18 keys and linked contents |
+| Volume | Physical pages | Opening matter | Component pages | Blank versos in body | Index pages |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Learner’s Book](book.pdf) | 615 | 10 | 582 | 12 | 11 |
+| [Answer Key](answer-key.pdf) | 284 | 4 | 270 | 10 | — |
 
-The learner volume has twelve Roman-numbered front-matter pages, 938 Arabic-numbered component pages (932 content pages and six blank versos) and a seventeen-page index at printed pages **939–955**. The key has four front-matter pages and 484 Arabic-numbered pages (479 content pages and five blank versos). Components begin on rectos. Title pages and deliberate blank pages omit visible folios.
+The complete edition runs to 899 pages. Print at actual size on A4 with two-sided long-edge binding. Each component starts on a right-hand page. The first page of each component has a local title and no running head. Subsequent pages carry the title inside and the folio outside at the top. PDF page labels distinguish Roman front matter and Arabic pagination.
 
-The index has **450 entries under 112 substantive headings**, 75 see headings and 32 see-also groups. Its **501 printed page references** derive from 370 actual explanation/paradigm targets. Contents links, nested PDF bookmarks and continuous page labels are verified. The learner volume contains no answer keys.
-
-The [manifest](../../book/contents.json) and [inventory](../../book/proposals/darkness-components.json) bind 41 components and 123 source identities. The [preservation record](../../book/preservation.json) gives the 63 changes from checkpoint `1f67c17`. The Unit 1 lesson, key and both glossaries have textual changes. The other 37 PDFs were reset from the same sources with the labels in black.
+The [learner contents](book.pdf#page=3) link to 280 entries and the [key contents](answer-key.pdf#page=3) to 19. The pronunciation guide and Units 1–18 have separate keys. The learner book continues with [sound history](book.pdf#page=503), [Old English–English](book.pdf#page=511) and [English–Old English](book.pdf#page=547). The [grammatical index](book.pdf#page=605) runs from printed page 595 to 605. It has 450 entries and 497 printed page references derived from 370 distinct destinations.
 
 ## Reproduction
 
-On a fresh checkout run `python -B docs/revisions/practice-2026-12/check_checkout.py` to verify the TeX input bytes. All current TeX files use LF. The [helper](../../docs/revisions/practice-2026-12/check_checkout.py) also supports historical editions whose inputs used Windows line endings.
+The [manifest](../../book/contents.json) and [source inventory](../../book/proposals/a4-components.json) identify 41 components and 123 source files. The [preservation record](../../book/preservation.json) covers the entire course boundary. To regenerate the individual parts see the [typesetting guide](../README.md#reproduction). To assemble the volumes from the accepted parts, run the following from the repository root with LuaLaTeX, Cambria, Xpdf, Ghostscript and PowerShell with System.Drawing.
 
-Run from the repository root with the configured LuaLaTeX, Cambria, Xpdf, Ghostscript and PowerShell/System.Drawing installation:
-
-```powershell
+~~~powershell
+python -B docs/revisions/practice-2026-12/check_checkout.py
 python -B -X utf8 scripts/build_full_book.py --stage all
 python -B -X utf8 scripts/check_full_book.py
-python -B -X utf8 scripts/render_full_book.py sources --jobs 4
-python -B -X utf8 scripts/render_full_book.py source-pixels --jobs 4
-python -B -X utf8 scripts/render_full_book.py combined --jobs 4
-python -B -X utf8 scripts/render_full_book.py compare --jobs 4
-python -B -X utf8 scripts/render_full_book.py proofs --jobs 4
-```
+python -B -X utf8 scripts/render_full_book.py sources --jobs 4 --output build/full-book/raster/a4
+python -B -X utf8 scripts/render_full_book.py source-pixels --jobs 4 --output build/full-book/raster/a4
+python -B -X utf8 scripts/render_full_book.py combined --jobs 4 --output build/full-book/raster/a4
+python -B -X utf8 scripts/render_full_book.py compare --jobs 4 --output build/full-book/raster/a4
+python -B -X utf8 scripts/render_full_book.py proofs --jobs 4 --output build/full-book/raster/a4
+~~~
 
-The builder verifies all protected and source identities, generates 41 fragments, resolves the index from actual labels, and recompiles until pagination stabilizes. `--stage assemble` resets the index placeholder; use `--stage compile` for subsequent compilation of an existing assembly. Rebuilding does not promote PDFs automatically.
+The builder verifies source identities, generates 41 fragments, and resolves all index entries from actual labels. Compilation repeats until pagination stabilizes. Assembly alone resets the index placeholder. Keep the checked standalone sources and PDF together. Rebuilding the volumes leaves the retained PDFs in place for comparison.
 
-The checker compares all **1,411 component pages** in complete text, verifies every source body after removing only allowed navigation commands, checks answer separation, headers, folios, destinations, bookmarks and labels, and binds all 501 numeric index links to their actual visible rows and targets. The renderer compares decoded body/header RGB pixels at 150 dpi through 225 mm, with a full-width 224–226 mm blank guard separating the changed folio. Footer proofs are inspected separately.
+Verify the full text and page images, the new contents and index, all headers and the blank versos before promoting the PDFs. The comparator checks the whole page at 150 dpi except for the number at the outer corner of a running page. It compares the entire opener and checks every page for colored pixels before masking. Printed folios are verified separately. After copying approved PDFs here, run `python -B -X utf8 scripts/check_full_book.py --retained`. The retained check uses the labels and logs of the current assembly.
 
-## Current acceptance
+## Acceptance
 
-The [export receipt](darkness-2026-12-export-review.json) identifies both PDFs and records [text parity](text-parity.json), [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [checks](checks.json) and [pixel comparison](raster-comparison.json). All 1,411 component pages match their standalone editions. The English glossary ends on printed page 938. The index starts on printed page 939, as in the [previous edition](prayer-2026-12-export-review.json).
-
-The [ink review](../../docs/revisions/darkness-2026-12/ink-review.md) compares the black labels and [channel checks](../../docs/revisions/darkness-2026-12/ink-pages.json) verify monochrome pages. The [navigation review](../../docs/revisions/darkness-2026-12/navigation-review.md) checks the direct index link to *ðīestru* on printed p. 18. The [sheet review](../../docs/revisions/darkness-2026-12/sheets-review.md) covers the [proof manifest](darkness-2026-12-proofs.json).
-
-The combined volumes have 68 changed page images and 1,387 that match the previous edition. The changes affect 43 contact sheets and four full-size pages. All 62 folio sheets match. These counts describe the result of the reflow. The [larger-page trials](../large-page/README.md) compare US Letter and A4.
-
-After copying accepted PDFs, run `python -B -X utf8 scripts/check_full_book.py --retained` to verify both retained copies.
+The [A4 review](../../docs/revisions/a4/README.md) and [export receipt](a4-export-review.json) cover both retained PDFs. See [pagination](pagination.json), [navigation](navigation.json), [index locations](index-locations.json), [text parity](text-parity.json), [checks](checks.json), [pixel comparison](raster-comparison.json) and the [proof manifest](a4-proofs.json). The earlier [small edition](darkness-2026-12-export-review.json) is recoverable at `99f565b`.

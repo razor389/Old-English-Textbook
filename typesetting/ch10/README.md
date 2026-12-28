@@ -1,6 +1,20 @@
 # Unit 10 exports
 
-The revised [learner chapter](chapter-10.pdf) has **40 pages** and the [answer key](answer-key.pdf) **29 pages**. All 89 exercises and answers follow the same order. Both readings and all 55 Cook prompts retain their wording. See the [learning contract](../../docs/revisions/case-government-2026-12/ch10-contract.json), [amendment](../../docs/revisions/case-government-2026-12/ch10-amendment.json), [independent solutions](../../docs/revisions/case-government-2026-12/ch10-review.md) and [edition record](../../docs/revisions/case-government-2026-12/ch10-edition.json).
+## Current A4 edition
+
+The revised [learner chapter](chapter-10.pdf) has **23 pages** and the [answer key](answer-key.pdf) **13 pages**. All 89 exercises and answers follow the same order. Both readings and all 55 Cook prompts retain their wording. See the [learning contract](../../docs/revisions/case-government-2026-12/ch10-contract.json), [amendment](../../docs/revisions/case-government-2026-12/ch10-amendment.json), [independent solutions](../../docs/revisions/case-government-2026-12/ch10-review.md) and [edition record](../../docs/revisions/case-government-2026-12/ch10-edition.json).
+
+The [A4 record](../../docs/revisions/a4/components.json) covers these PDFs. Run the following from the repository root to compile the [lesson TeX](chapter-10.tex) and [key TeX](answer-key.tex) into separate build directories.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py ch10/learner ch10/key
+~~~
+
+Follow the [current print workflow](../README.md#reproduction) for verification and composite assembly.
+
+## Before the A4 conversion
+
+The commands and receipts below apply to earlier checkpoints through 99f565b. Their PDF links now open the A4 files.
 
 The editable sources are [student.md](../../chapters/ch10/student.md), [answer-key.md](../../chapters/ch10/answer-key.md), [chapter-10.tex](chapter-10.tex) and [answer-key.tex](answer-key.tex). To verify the retained edition from the repository root, run the following command.
 
@@ -22,7 +36,7 @@ Editable masters are [student.md](../../chapters/ch10/student.md) and [answer-ke
 
 Tables follow the shared [layout](../book-layout.tex): 10.5-point type with 13.2-point leading, bold headings, horizontal rules and consistent case/person labels. Identical verbal plural cells share `1–3 pl.`; distinct forms remain separate. Counts of grammatical forms and cells describe the complete logical paradigm, which is unchanged by fewer printed rows. Nominal cases, variants, supported uses and teaching milestones retain their stated scope.
 
-## Reproduction
+### Earlier reproduction
 
 Run from the repository root with the configured TeX Live, Cambria, Xpdf and Ghostscript installation:
 

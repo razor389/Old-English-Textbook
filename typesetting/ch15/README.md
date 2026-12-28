@@ -1,6 +1,20 @@
 # Unit 15 exports
 
-The [lesson](chapter-15.pdf) has 63 pages and the [answer key](answer-key.pdf) has 30. All 105 tasks and 339 responses follow the same order in both. See the [prayer revision](../../docs/revisions/prayer-2026-12/README.md), [correction to 30.1](../../docs/revisions/coordination-2026-12/README.md), [independent review](../../docs/revisions/prayer-2026-12/ch15-review.md) and [original practice revision](../../docs/revisions/negation-2026-12/README.md).
+## Current A4 edition
+
+The [lesson](chapter-15.pdf) has 45 pages and the [answer key](answer-key.pdf) has 19. All 105 tasks and 339 responses follow the same order in both. See the [prayer revision](../../docs/revisions/prayer-2026-12/README.md), [correction to 30.1](../../docs/revisions/coordination-2026-12/README.md), [independent review](../../docs/revisions/prayer-2026-12/ch15-review.md) and [original practice revision](../../docs/revisions/negation-2026-12/README.md).
+
+The [A4 record](../../docs/revisions/a4/components.json) covers these PDFs. Run the following from the repository root to compile the [lesson TeX](chapter-15.tex) and [key TeX](answer-key.tex) into separate build directories.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py ch15/learner ch15/key
+~~~
+
+Follow the [current print workflow](../README.md#reproduction) for verification and composite assembly.
+
+## Before the A4 conversion
+
+The commands and receipts below apply to earlier checkpoints through 99f565b. Their PDF links now open the A4 files.
 
 Edit the [lesson](../../chapters/ch15/student.md) and [key](../../chapters/ch15/answer-key.md) with the corresponding [lesson TeX](chapter-15.tex) and [key TeX](answer-key.tex). Run LuaLaTeX twice per file in this directory using `-output-directory=build`. Verify and inspect every page before replacing retained exports. From the repository root, verify the accepted edition with the following command.
 

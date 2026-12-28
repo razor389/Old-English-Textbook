@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "documents": [
+    {
+      "id": "old-english",
+      "pages": 35,
+      "blocks": 1640,
+      "master_sha256": "038b954e561ddeb3e4c720d775e0901a114701a1f135000b859f4c5ff86a4a57",
+      "tex_sha256": "0a3f78755c7a4c464bf9e3c9164df285574f703a3e5c8d61b281f7506f782c52",
+      "pdf_sha256": "5b3f44e4369dc925cc42ba67ac2020e2d11e44d51d5a8afc716ddcf8813cd232"
+    },
+    {
+      "id": "english",
+      "pages": 57,
+      "blocks": 2086,
+      "master_sha256": "c8996bcda687b9262c7dff5b3a48371b05f196fd38c012bbe65b48043d6f346f",
+      "tex_sha256": "d5af1db4405d27be2f749aa2f2f102a0f07f12f7a39b27f88a0e9a6384b9e2c5",
+      "pdf_sha256": "b61511bcb4154f22dc7a559ea38a967d33e72f36ca435920ef401e584be3cec1"
+    }
+  ],
+  "counts": {
+    "oe_entries": 1306,
+    "english_entries": 2055,
+    "surfaces": 5591,
+    "cross_references": 299,
+    "tasks": 1417,
+    "register_senses": 1693,
+    "protected_files": 137
+  },
+  "errors": [],
+  "limits": "Structural/text checks only; independent linguistic and every-page visual review are required.",
+  "revision": {
+    "id": "a4",
+    "bridge": "docs/revisions/a4/glossary-supplement.json",
+    "bridge_sha256": "bb022b8b1a6ddb3e0cc4bc43174f72d6b84ab618e9c0035d5ad7ba9701ba7c2b",
+    "inventories": {
+      "surface_inventory": "docs/revisions/opening/a4/glossary-current-inventory.json",
+      "task_inventory": "docs/revisions/opening/a4/glossary-current-exercises.json",
+      "occurrences": "build/opening/glossary/a4-occurrences.jsonl"
+    },
+    "sense_display_aliases": {
+      "ic-subject": {
+        "entry_id": "OE-ic",
+        "target_sense_id": "ic-personal"
+      },
+      "thu-subject": {
+        "entry_id": "OE-thu",
+        "target_sense_id": "thu-personal"
+      },
+      "he-subject": {
+        "entry_id": "OE-he",
+        "target_sense_id": "he-1"
+      }
+    },
+    "protected_files_checked": 137
+  }
+}

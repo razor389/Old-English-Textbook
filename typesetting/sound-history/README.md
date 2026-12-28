@@ -1,14 +1,28 @@
 # Sound-history appendix export
 
-The complete [learner PDF](sound-history.pdf) has **12 pages**. Its editable master is [student.md](../../appendices/sound-history/student.md); [sound-history.tex](sound-history.tex) is generated from that entire master. The appendix uses the shared Cambria layout, with eight tables and thirteen source notes. It has no exercises or answer key.
+The complete [learner PDF](sound-history.pdf) has **8 pages**. Its editable master is [student.md](../../appendices/sound-history/student.md); [sound-history.tex](sound-history.tex) is generated from that entire master. The appendix uses the shared Cambria layout, with eight tables and thirteen source notes. It has no exercises or answer key.
 
 The contract preceded prose at `86ca81e`. Independent [Cook](../../appendices/sound-history/review/cook.md) and [Fulk](../../appendices/sound-history/review/fulk.md) reviews accept all nine sections, fifteen example groups and twenty-five historical claims. The [amendments](../../appendices/sound-history/authoring-amendments.json) retain the stress-scope correction and two clarity refinements. All 44 Old English forms have existing dictionary routes in the [additive access inventory](../../appendices/sound-history/glossary-access.json).
+
+## A4 reproduction
+
+Run the following from the repository root to compile the appendix.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py sound-history/learner
+~~~
+
+See the [current A4 checks](../../docs/revisions/a4/early-review.md) and [volume build](../full-book/README.md).
+
+## Before the A4 conversion
+
+The following evidence and commands apply to the previous setting at 99f565b and its predecessors.
 
 The [complete-content check](content-check.json) covers all 91 prose and heading blocks, eight tables / 100 cells, 242 bold example and notation occurrences, and the complete ordered PDF text. Compilation has no overfull/underfull boxes, missing characters or other reported diagnostics. All 191 protected earlier course/glossary files retain their exact identities. These checks support, rather than replace, the independent linguistic review and [actual twelve-page inspection](page-review.json). The [export receipt](export-review.json) binds the final artifacts and evidence.
 
 An initial proof exposed narrow noun-table headings and an incorrect intercolumn-space allocation. The builder now allocates the actual table padding, uses an elastic right margin and gives the two noun-form columns adequate width. All content is unchanged. The reference table continues onto page 11 with its header repeated; the final row and all thirteen source notes were inspected.
 
-## Reproduction
+### Earlier reproduction
 
 Run from the repository root with Python, LuaLaTeX and Cambria installed:
 

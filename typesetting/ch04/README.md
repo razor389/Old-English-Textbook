@@ -1,6 +1,20 @@
 # Unit 4 exports
 
-The revised [learner chapter](chapter-04.pdf) has **22 pages** and the [key](answer-key.pdf) **18 pages**. Practice now follows each strong verb class. The 52 tasks include an independent change of speaker and a reading from Apollonius. See the [learning contract](../../docs/revisions/strong-verbs-2026-12/ch04-contract.json), [independent review](../../docs/revisions/strong-verbs-2026-12/ch04-review.md) and [export record](../../docs/revisions/strong-verbs-2026-12/ch04-edition.json).
+## Current A4 edition
+
+The revised [learner chapter](chapter-04.pdf) has **13 pages** and the [key](answer-key.pdf) **12 pages**. Practice now follows each strong verb class. The 52 tasks include an independent change of speaker and a reading from Apollonius. See the [learning contract](../../docs/revisions/strong-verbs-2026-12/ch04-contract.json), [independent review](../../docs/revisions/strong-verbs-2026-12/ch04-review.md) and [export record](../../docs/revisions/strong-verbs-2026-12/ch04-edition.json).
+
+The [A4 record](../../docs/revisions/a4/components.json) covers these PDFs. Run the following from the repository root to compile the [lesson TeX](chapter-04.tex) and [key TeX](answer-key.tex) into separate build directories.
+
+~~~powershell
+python -B -X utf8 scripts/build_a4.py ch04/learner ch04/key
+~~~
+
+Follow the [current print workflow](../README.md#reproduction) for verification and composite assembly.
+
+## Before the A4 conversion
+
+The commands and receipts below apply to earlier checkpoints through 99f565b. Their PDF links now open the A4 files.
 
 To check these files from the repository root, run the following command.
 
@@ -23,7 +37,7 @@ Editable masters are [student.md](../../chapters/ch04/student.md) and [answer-ke
 
 Tables follow the shared [layout](../book-layout.tex): 10.5-point type with 13.2-point leading, bold headings, horizontal rules and consistent case/person labels. Identical verbal plural cells share `1–3 pl.`; distinct forms remain separate. Counts of grammatical forms and cells describe the complete logical paradigm, which is unchanged by fewer printed rows. Nominal cases, variants, supported uses and teaching milestones retain their stated scope.
 
-## Reproduction
+### Earlier reproduction
 
 Run from the repository root with the configured TeX Live, Cambria, Xpdf and Ghostscript installation:
 
